@@ -1,0 +1,1338 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/sample/platform/uart/Kconfig",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 12,
+      "nonEmptyLines": 11,
+      "metrics": {}
+    },
+    {
+      "path": "framework/sample/platform/uart/src/buf_fifo.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 23,
+      "functions": [
+        {
+          "name": "BufferFifoInit",
+          "startLine": 12,
+          "endLine": 25,
+          "params": [
+            "fifo",
+            "fifoBuffer",
+            "fifoSize"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BufferFifoInit",
+          "line": 12,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BufferFifoInit",
+          "callee": "IsPowerOfTwo",
+          "lineNumber": 17
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/sample/platform/uart/src/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 19,
+      "metrics": {}
+    },
+    {
+      "path": "framework/sample/platform/uart/src/uart_dev_sample.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 191,
+      "nonEmptyLines": 172,
+      "functions": [
+        {
+          "name": "UartSampleDevOpen",
+          "startLine": 20,
+          "endLine": 35,
+          "params": [
+            "filep"
+          ]
+        },
+        {
+          "name": "UartSampleRelease",
+          "startLine": 37,
+          "endLine": 52,
+          "params": [
+            "filep"
+          ]
+        },
+        {
+          "name": "UartSampleRead",
+          "startLine": 54,
+          "endLine": 80,
+          "params": [
+            "filep",
+            "buf",
+            "count"
+          ]
+        },
+        {
+          "name": "UartSampleWrite",
+          "startLine": 82,
+          "endLine": 110,
+          "params": [
+            "filep",
+            "buf",
+            "count"
+          ]
+        },
+        {
+          "name": "UartSampleDevIoctl",
+          "startLine": 112,
+          "endLine": 136,
+          "params": [
+            "filep",
+            "cmd",
+            "arg"
+          ]
+        },
+        {
+          "name": "AddRemoveUartDev",
+          "startLine": 147,
+          "endLine": 181,
+          "params": [
+            "host",
+            "add"
+          ]
+        },
+        {
+          "name": "AddUartDevice",
+          "startLine": 183,
+          "endLine": 186,
+          "params": [
+            "host"
+          ]
+        },
+        {
+          "name": "RemoveUartDevice",
+          "startLine": 188,
+          "endLine": 191,
+          "params": [
+            "host"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "file_operations_vfs",
+          "startLine": 138,
+          "endLine": 138,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "file_operations_vfs",
+          "line": 138,
+          "isDefault": false
+        },
+        {
+          "name": "AddUartDevice",
+          "line": 183,
+          "isDefault": false
+        },
+        {
+          "name": "RemoveUartDevice",
+          "line": 188,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "UartSampleDevOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 30
+        },
+        {
+          "caller": "UartSampleDevOpen",
+          "callee": "HDF_LOGI",
+          "lineNumber": 33
+        },
+        {
+          "caller": "UartSampleRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 47
+        },
+        {
+          "caller": "UartSampleRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 50
+        },
+        {
+          "caller": "UartSampleRead",
+          "callee": "LOS_IsUserAddressRange",
+          "lineNumber": 65
+        },
+        {
+          "caller": "UartSampleRead",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 66
+        },
+        {
+          "caller": "UartSampleRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 68
+        },
+        {
+          "caller": "UartSampleRead",
+          "callee": "UartHostRead",
+          "lineNumber": 71
+        },
+        {
+          "caller": "UartSampleRead",
+          "callee": "LOS_ArchCopyToUser",
+          "lineNumber": 73
+        },
+        {
+          "caller": "UartSampleRead",
+          "callee": "OsalMemFree",
+          "lineNumber": 75
+        },
+        {
+          "caller": "UartSampleRead",
+          "callee": "UartHostRead",
+          "lineNumber": 78
+        },
+        {
+          "caller": "UartSampleWrite",
+          "callee": "LOS_IsUserAddressRange",
+          "lineNumber": 93
+        },
+        {
+          "caller": "UartSampleWrite",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 94
+        },
+        {
+          "caller": "UartSampleWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 96
+        },
+        {
+          "caller": "UartSampleWrite",
+          "callee": "LOS_ArchCopyFromUser",
+          "lineNumber": 99
+        },
+        {
+          "caller": "UartSampleWrite",
+          "callee": "OsalMemFree",
+          "lineNumber": 101
+        },
+        {
+          "caller": "UartSampleWrite",
+          "callee": "UartHostWrite",
+          "lineNumber": 104
+        },
+        {
+          "caller": "UartSampleWrite",
+          "callee": "OsalMemFree",
+          "lineNumber": 105
+        },
+        {
+          "caller": "UartSampleWrite",
+          "callee": "UartHostWrite",
+          "lineNumber": 108
+        },
+        {
+          "caller": "UartSampleDevIoctl",
+          "callee": "UartHostSetBaud",
+          "lineNumber": 128
+        },
+        {
+          "caller": "UartSampleDevIoctl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 131
+        },
+        {
+          "caller": "AddRemoveUartDev",
+          "callee": "HDF_LOGW",
+          "lineNumber": 153
+        },
+        {
+          "caller": "AddRemoveUartDev",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 156
+        },
+        {
+          "caller": "AddRemoveUartDev",
+          "callee": "HDF_LOGE",
+          "lineNumber": 158
+        },
+        {
+          "caller": "AddRemoveUartDev",
+          "callee": "snprintf_s",
+          "lineNumber": 161
+        },
+        {
+          "caller": "AddRemoveUartDev",
+          "callee": "HDF_LOGE",
+          "lineNumber": 163
+        },
+        {
+          "caller": "AddRemoveUartDev",
+          "callee": "OsalMemFree",
+          "lineNumber": 164
+        },
+        {
+          "caller": "AddRemoveUartDev",
+          "callee": "register_driver",
+          "lineNumber": 168
+        },
+        {
+          "caller": "AddRemoveUartDev",
+          "callee": "HDF_LOGE",
+          "lineNumber": 169
+        },
+        {
+          "caller": "AddRemoveUartDev",
+          "callee": "OsalMemFree",
+          "lineNumber": 170
+        },
+        {
+          "caller": "AddRemoveUartDev",
+          "callee": "unregister_driver",
+          "lineNumber": 174
+        },
+        {
+          "caller": "AddRemoveUartDev",
+          "callee": "HDF_LOGE",
+          "lineNumber": 175
+        },
+        {
+          "caller": "AddRemoveUartDev",
+          "callee": "OsalMemFree",
+          "lineNumber": 176
+        },
+        {
+          "caller": "AddRemoveUartDev",
+          "callee": "OsalMemFree",
+          "lineNumber": 180
+        },
+        {
+          "caller": "AddUartDevice",
+          "callee": "AddRemoveUartDev",
+          "lineNumber": 185
+        },
+        {
+          "caller": "RemoveUartDevice",
+          "callee": "AddRemoveUartDev",
+          "lineNumber": 190
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 8,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/sample/platform/uart/src/uart_dispatch_sample.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 67,
+      "nonEmptyLines": 61,
+      "functions": [
+        {
+          "name": "SampleDispatchWrite",
+          "startLine": 17,
+          "endLine": 38,
+          "params": [
+            "device",
+            "txBuf"
+          ]
+        },
+        {
+          "name": "SampleDispatch",
+          "startLine": 40,
+          "endLine": 67,
+          "params": [
+            "client",
+            "cmdId",
+            "data",
+            "reply"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SampleDispatch",
+          "line": 40,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SampleDispatchWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 25
+        },
+        {
+          "caller": "SampleDispatchWrite",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 29
+        },
+        {
+          "caller": "SampleDispatchWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 30
+        },
+        {
+          "caller": "SampleDispatchWrite",
+          "callee": "UartPl011Write",
+          "lineNumber": 35
+        },
+        {
+          "caller": "SampleDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 45
+        },
+        {
+          "caller": "SampleDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "SampleDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 55
+        },
+        {
+          "caller": "SampleDispatch",
+          "callee": "SampleDispatchWrite",
+          "lineNumber": 60
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/sample/platform/uart/src/uart_pl011_sample.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 87,
+      "nonEmptyLines": 79,
+      "functions": [
+        {
+          "name": "UartPl011SetLcrBits",
+          "startLine": 11,
+          "endLine": 21,
+          "params": [
+            "regMap",
+            "bits"
+          ]
+        },
+        {
+          "name": "UartPl011UpdateLcr",
+          "startLine": 23,
+          "endLine": 32,
+          "params": [
+            "regMap"
+          ]
+        },
+        {
+          "name": "UartPl011SetBaudrate",
+          "startLine": 34,
+          "endLine": 54,
+          "params": [
+            "regMap",
+            "clk",
+            "baudrate"
+          ]
+        },
+        {
+          "name": "UartPl011SetDataFormat",
+          "startLine": 56,
+          "endLine": 69,
+          "params": [
+            "regMap",
+            "wordLen",
+            "parity",
+            "stopBits"
+          ]
+        },
+        {
+          "name": "UartPl011ResetRegisters",
+          "startLine": 71,
+          "endLine": 87,
+          "params": [
+            "regMap"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "UartPl011SetLcrBits",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "UartPl011SetBaudrate",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "UartPl011SetDataFormat",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "UartPl011ResetRegisters",
+          "line": 71,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "UartPl011SetLcrBits",
+          "callee": "UartPl011IsEnabled",
+          "lineNumber": 13
+        },
+        {
+          "caller": "UartPl011SetLcrBits",
+          "callee": "UartPl011Disable",
+          "lineNumber": 15
+        },
+        {
+          "caller": "UartPl011SetLcrBits",
+          "callee": "UartPl011Enable",
+          "lineNumber": 19
+        },
+        {
+          "caller": "UartPl011UpdateLcr",
+          "callee": "UartPl011IsEnabled",
+          "lineNumber": 25
+        },
+        {
+          "caller": "UartPl011UpdateLcr",
+          "callee": "UartPl011Disable",
+          "lineNumber": 27
+        },
+        {
+          "caller": "UartPl011UpdateLcr",
+          "callee": "UartPl011Enable",
+          "lineNumber": 30
+        },
+        {
+          "caller": "UartPl011SetBaudrate",
+          "callee": "UartPl011UpdateLcr",
+          "lineNumber": 52
+        },
+        {
+          "caller": "UartPl011SetDataFormat",
+          "callee": "UartPl011IsEnabled",
+          "lineNumber": 58
+        },
+        {
+          "caller": "UartPl011SetDataFormat",
+          "callee": "UartPl011Disable",
+          "lineNumber": 64
+        },
+        {
+          "caller": "UartPl011SetDataFormat",
+          "callee": "UartPl011Enable",
+          "lineNumber": 67
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/sample/platform/uart/src/uart_sample.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 343,
+      "nonEmptyLines": 313,
+      "functions": [
+        {
+          "name": "SampleUartHostInit",
+          "startLine": 64,
+          "endLine": 72,
+          "params": [
+            "host"
+          ]
+        },
+        {
+          "name": "SampleUartHostDeinit",
+          "startLine": 74,
+          "endLine": 82,
+          "params": [
+            "host"
+          ]
+        },
+        {
+          "name": "SampleUartHostWrite",
+          "startLine": 84,
+          "endLine": 105,
+          "params": [
+            "host",
+            "data",
+            "size"
+          ]
+        },
+        {
+          "name": "SampleUartHostSetBaud",
+          "startLine": 107,
+          "endLine": 135,
+          "params": [
+            "host",
+            "baudRate"
+          ]
+        },
+        {
+          "name": "SampleUartHostGetBaud",
+          "startLine": 137,
+          "endLine": 153,
+          "params": [
+            "host",
+            "baudRate"
+          ]
+        },
+        {
+          "name": "InitUartDevice",
+          "startLine": 155,
+          "endLine": 181,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "GetUartDeviceResource",
+          "startLine": 183,
+          "endLine": 231,
+          "params": [
+            "device",
+            "resourceNode"
+          ]
+        },
+        {
+          "name": "AttachUartDevice",
+          "startLine": 233,
+          "endLine": 255,
+          "params": [
+            "host",
+            "device"
+          ]
+        },
+        {
+          "name": "DeinitUartDevice",
+          "startLine": 257,
+          "endLine": 266,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "DetachUartDevice",
+          "startLine": 268,
+          "endLine": 280,
+          "params": [
+            "host"
+          ]
+        },
+        {
+          "name": "SampleUartDriverBind",
+          "startLine": 283,
+          "endLine": 299,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "SampleUartDriverInit",
+          "startLine": 301,
+          "endLine": 323,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "SampleUartDriverRelease",
+          "startLine": 325,
+          "endLine": 343,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 32,
+          "endLine": 32,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "UartHostMethod",
+          "startLine": 51,
+          "endLine": 51,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfDriverEntry",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "UartHostMethod",
+          "line": 51,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SampleUartHostInit",
+          "callee": "HDF_LOGD",
+          "lineNumber": 66
+        },
+        {
+          "caller": "SampleUartHostInit",
+          "callee": "HDF_LOGW",
+          "lineNumber": 68
+        },
+        {
+          "caller": "SampleUartHostDeinit",
+          "callee": "HDF_LOGD",
+          "lineNumber": 76
+        },
+        {
+          "caller": "SampleUartHostDeinit",
+          "callee": "HDF_LOGW",
+          "lineNumber": 78
+        },
+        {
+          "caller": "SampleUartHostWrite",
+          "callee": "HDF_LOGD",
+          "lineNumber": 89
+        },
+        {
+          "caller": "SampleUartHostWrite",
+          "callee": "HDF_LOGW",
+          "lineNumber": 92
+        },
+        {
+          "caller": "SampleUartHostWrite",
+          "callee": "HDF_LOGW",
+          "lineNumber": 97
+        },
+        {
+          "caller": "SampleUartHostWrite",
+          "callee": "UartPl011Write",
+          "lineNumber": 102
+        },
+        {
+          "caller": "SampleUartHostSetBaud",
+          "callee": "HDF_LOGD",
+          "lineNumber": 112
+        },
+        {
+          "caller": "SampleUartHostSetBaud",
+          "callee": "HDF_LOGW",
+          "lineNumber": 115
+        },
+        {
+          "caller": "SampleUartHostSetBaud",
+          "callee": "HDF_LOGW",
+          "lineNumber": 120
+        },
+        {
+          "caller": "SampleUartHostSetBaud",
+          "callee": "UartPl011SetBaudrate",
+          "lineNumber": 130
+        },
+        {
+          "caller": "SampleUartHostGetBaud",
+          "callee": "HDF_LOGD",
+          "lineNumber": 140
+        },
+        {
+          "caller": "SampleUartHostGetBaud",
+          "callee": "HDF_LOGW",
+          "lineNumber": 143
+        },
+        {
+          "caller": "SampleUartHostGetBaud",
+          "callee": "HDF_LOGW",
+          "lineNumber": 148
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "uart_clk_cfg",
+          "lineNumber": 165
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "UartPl011ResetRegisters",
+          "lineNumber": 167
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "UartPl011SetBaudrate",
+          "lineNumber": 169
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "UartPl011SetDataFormat",
+          "lineNumber": 174
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "UartPl011EnableFifo",
+          "lineNumber": 176
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "UartPl011Enable",
+          "lineNumber": 177
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "BufferFifoInit",
+          "lineNumber": 178
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 187
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 189
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 193
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 194
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 197
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 198
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "OsalIoRemap",
+          "lineNumber": 201
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 203
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 206
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 207
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 210
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 211
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 214
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 215
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 218
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 219
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 222
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 223
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 226
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 227
+        },
+        {
+          "caller": "AttachUartDevice",
+          "callee": "HDF_LOGW",
+          "lineNumber": 238
+        },
+        {
+          "caller": "AttachUartDevice",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 241
+        },
+        {
+          "caller": "AttachUartDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 243
+        },
+        {
+          "caller": "AttachUartDevice",
+          "callee": "GetUartDeviceResource",
+          "lineNumber": 246
+        },
+        {
+          "caller": "AttachUartDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 248
+        },
+        {
+          "caller": "AttachUartDevice",
+          "callee": "AddUartDevice",
+          "lineNumber": 253
+        },
+        {
+          "caller": "AttachUartDevice",
+          "callee": "InitUartDevice",
+          "lineNumber": 254
+        },
+        {
+          "caller": "DeinitUartDevice",
+          "callee": "UartPl011IsBusy",
+          "lineNumber": 261
+        },
+        {
+          "caller": "DeinitUartDevice",
+          "callee": "UartPl011ResetRegisters",
+          "lineNumber": 262
+        },
+        {
+          "caller": "DeinitUartDevice",
+          "callee": "uart_clk_cfg",
+          "lineNumber": 263
+        },
+        {
+          "caller": "DeinitUartDevice",
+          "callee": "OsalIoUnmap",
+          "lineNumber": 264
+        },
+        {
+          "caller": "DetachUartDevice",
+          "callee": "HDF_LOGW",
+          "lineNumber": 273
+        },
+        {
+          "caller": "DetachUartDevice",
+          "callee": "DeinitUartDevice",
+          "lineNumber": 277
+        },
+        {
+          "caller": "DetachUartDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 278
+        },
+        {
+          "caller": "SampleUartDriverBind",
+          "callee": "HDF_LOGD",
+          "lineNumber": 286
+        },
+        {
+          "caller": "SampleUartDriverBind",
+          "callee": "UartHostCreate",
+          "lineNumber": 292
+        },
+        {
+          "caller": "SampleUartDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 294
+        },
+        {
+          "caller": "SampleUartDriverInit",
+          "callee": "HDF_LOGD",
+          "lineNumber": 305
+        },
+        {
+          "caller": "SampleUartDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 308
+        },
+        {
+          "caller": "SampleUartDriverInit",
+          "callee": "UartHostFromDevice",
+          "lineNumber": 311
+        },
+        {
+          "caller": "SampleUartDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 313
+        },
+        {
+          "caller": "SampleUartDriverInit",
+          "callee": "AttachUartDevice",
+          "lineNumber": 316
+        },
+        {
+          "caller": "SampleUartDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 318
+        },
+        {
+          "caller": "SampleUartDriverRelease",
+          "callee": "HDF_LOGD",
+          "lineNumber": 328
+        },
+        {
+          "caller": "SampleUartDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 331
+        },
+        {
+          "caller": "SampleUartDriverRelease",
+          "callee": "UartHostFromDevice",
+          "lineNumber": 334
+        },
+        {
+          "caller": "SampleUartDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 336
+        },
+        {
+          "caller": "SampleUartDriverRelease",
+          "callee": "DetachUartDevice",
+          "lineNumber": 340
+        },
+        {
+          "caller": "SampleUartDriverRelease",
+          "callee": "UartHostDestroy",
+          "lineNumber": 342
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 13,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/support/platform/include/adc/adc_core.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 69,
+      "nonEmptyLines": 52,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/can/can_client.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 43,
+      "nonEmptyLines": 28,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/can/can_core.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 113,
+      "nonEmptyLines": 92,
+      "callGraph": [
+        {
+          "caller": "CanCntlrSetHdfDev",
+          "callee": "PlatformDeviceSetHdfDev",
+          "lineNumber": 83
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/can/can_mail.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 53,
+      "nonEmptyLines": 39,
+      "callGraph": [
+        {
+          "caller": "CanRxBoxLock",
+          "callee": "OsalSpinLock",
+          "lineNumber": 33
+        },
+        {
+          "caller": "CanRxBoxUnlock",
+          "callee": "OsalSpinUnlock",
+          "lineNumber": 38
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/can/can_manager.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 35,
+      "nonEmptyLines": 24,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/can/can_msg.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 36,
+      "nonEmptyLines": 25,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/can/can_service.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 33,
+      "nonEmptyLines": 25,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/clock/clock_core.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 88,
+      "nonEmptyLines": 66,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/dac/dac_core.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 69,
+      "nonEmptyLines": 52,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/dma/dmac_core.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 212,
+      "nonEmptyLines": 183,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/fwk/platform_core.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 81,
+      "nonEmptyLines": 70,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/fwk/platform_device.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 267,
+      "nonEmptyLines": 240,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/fwk/platform_dumper.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 69,
+      "nonEmptyLines": 59,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/fwk/platform_errno.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 46,
+      "nonEmptyLines": 40,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/fwk/platform_event.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 130,
+      "nonEmptyLines": 115,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/fwk/platform_listener_common.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 28,
+      "nonEmptyLines": 23,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/fwk/platform_listener_u.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 83,
+      "nonEmptyLines": 70,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/fwk/platform_log.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 20,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

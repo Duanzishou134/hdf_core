@@ -1,0 +1,905 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "type": "file",
+      "name": "hdi_add_handler.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "summary": "实现 HDI（硬件驱动接口）添加命令处理器，涵盖接口/外设模板文件生成、HDI 配置、SELinux 配置、组密码管理和单元测试创建。",
+      "tags": ["api-handler", "hdi", "template-generation", "selinux", "driver-interface"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "type": "file",
+      "name": "hdi_delete_handler.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "summary": "实现 HDI 删除命令处理器，支持删除接口/外设驱动配置、清理生成文件、移除 SELinux 配置和单元测试配置。",
+      "tags": ["api-handler", "hdi", "cleanup", "selinux", "driver-interface"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_get_handler.py",
+      "type": "file",
+      "name": "hdi_get_handler.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_get_handler.py",
+      "summary": "实现 HDI 查询命令处理器，获取已创建的接口/外设配置信息并格式化输出结果。",
+      "tags": ["api-handler", "hdi", "query", "driver-interface"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/command_line/operate_group_passwd.py",
+      "type": "file",
+      "name": "operate_group_passwd.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/operate_group_passwd.py",
+      "summary": "管理 Linux 系统的 group/passwd 文件，为 HDF 驱动服务分配 GID/UID 并支持自动生成递增 ID。",
+      "tags": ["utility", "system-config", "user-management", "security"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_daemon_server.py",
+      "type": "file",
+      "name": "hdf_tool_daemon_server.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_tool_daemon_server.py",
+      "summary": "实现 hdf_dev_eco_tool 的守护进程服务器入口，根据服务器类型分发到对应的命令行服务。",
+      "tags": ["daemon", "server", "entry-point", "command-line"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_exception.py",
+      "type": "file",
+      "name": "hdf_tool_exception.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_tool_exception.py",
+      "summary": "定义 HDF 工具的专用异常类 HdfToolException，用于统一的错误处理和消息传递。",
+      "tags": ["utility", "exception", "error-handling"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py",
+      "type": "file",
+      "name": "hdf_tool_settings.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py",
+      "summary": "提供 HDF 工具的全局配置管理，包括单例模式装饰器、资源路径解析、开发板信息查询和 HDI 配置读取。",
+      "tags": ["configuration", "settings", "singleton", "hdi-config"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_version.py",
+      "type": "file",
+      "name": "hdf_tool_version.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_tool_version.py",
+      "summary": "定义 HDF 工具的版本信息获取类，从 GITEE_CODE 环境变量或默认值读取版本号。",
+      "tags": ["utility", "version", "environment"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "type": "file",
+      "name": "hdf_utils.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "summary": "HDF 工具的核心公共模块，提供路径解析、文件读写、模板管理、单词转换、INI 文件操作、构建文件解析等共享工具函数和类。",
+      "tags": ["utility", "file-io", "path-resolution", "template", "core"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/main.py",
+      "type": "file",
+      "name": "main.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/main.py",
+      "summary": "hdf_dev_eco_tool 的主入口点，负责 Python 版本检查、命令路由和守护进程服务器的启动。",
+      "tags": ["entry-point", "cli", "daemon", "bootstrap"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py:HdiAddHandler",
+      "type": "class",
+      "name": "HdiAddHandler",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "lineRange": [25, 552],
+      "summary": "HDI 添加命令的主处理器，负责接口/外设驱动的完整创建流程：参数校验、模板文件生成、HDI 配置更新、SELinux 配置、组密码管理和单元测试创建。",
+      "tags": ["api-handler", "hdi", "template-generation", "selinux", "driver-interface"],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py:HdiDeleteHandler",
+      "type": "class",
+      "name": "HdiDeleteHandler",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "lineRange": [27, 220],
+      "summary": "HDI 删除命令处理器，调用 HdiGetHandler 获取已有配置后执行接口/外设文件清理、配置项移除和 SELinux 配置回滚。",
+      "tags": ["api-handler", "hdi", "cleanup", "selinux"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_get_handler.py:HdiGetHandler",
+      "type": "class",
+      "name": "HdiGetHandler",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_get_handler.py",
+      "lineRange": [19, 85],
+      "summary": "HDI 查询命令处理器，根据类型参数获取已创建的接口或外设配置信息并格式化返回 JSON 结果。",
+      "tags": ["api-handler", "hdi", "query"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/command_line/operate_group_passwd.py:OperateGroupPasswd",
+      "type": "class",
+      "name": "OperateGroupPasswd",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/operate_group_passwd.py",
+      "lineRange": [18, 75],
+      "summary": "Linux group/passwd 文件管理类，为 HDF 驱动服务自动分配 GID/UID，支持新建、删除和 ID 冲突检测。",
+      "tags": ["system-config", "user-management", "security"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_daemon_server.py:HdfToolDaemonServer",
+      "type": "class",
+      "name": "HdfToolDaemonServer",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_tool_daemon_server.py",
+      "lineRange": [18, 31],
+      "summary": "HDF 工具守护进程服务器，预注册命令行服务和 ping 处理器，根据服务器类型分发执行。",
+      "tags": ["daemon", "server", "command-line"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py:HdfToolSettings",
+      "type": "class",
+      "name": "HdfToolSettings",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py",
+      "lineRange": [34, 159],
+      "summary": "HDF 工具全局配置管理单例类，从 JSON 配置文件加载设置，提供开发板列表、驱动路径、模板路径、dot configs、HDI 配置等访问接口。",
+      "tags": ["configuration", "settings", "singleton", "json"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py:HdiToolConfig",
+      "type": "class",
+      "name": "HdiToolConfig",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py",
+      "lineRange": [163, 228],
+      "summary": "HDI 专项配置管理类，从 hdi_gen 配置文件读取 passwd/group 信息和 SELinux 策略配置。",
+      "tags": ["configuration", "hdi", "selinux", "security"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_version.py:GetToolVersion",
+      "type": "class",
+      "name": "GetToolVersion",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_tool_version.py",
+      "lineRange": [10, 18],
+      "summary": "工具版本信息获取类，从环境变量 GITEE_CODE 读取版本号，支持 X.Y.Z 三段式格式化。",
+      "tags": ["version", "utility"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/hdf_utils.py:WordsConverter",
+      "type": "class",
+      "name": "WordsConverter",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "lineRange": [24, 69],
+      "summary": "单词格式转换工具类，支持大驼峰/小驼峰/全大写/全小写/下划线分隔等多种命名风格之间的转换。",
+      "tags": ["utility", "string-conversion", "naming"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/hdf_utils.py:SectionContent",
+      "type": "class",
+      "name": "SectionContent",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "lineRange": [78, 85],
+      "summary": "文件内容块模型类，封装 begin/end 标记和中间行数据，支持序列化为字符串。",
+      "tags": ["data-model", "section", "serialization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/hdf_utils.py:GnMkFileParse",
+      "type": "class",
+      "name": "GnMkFileParse",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "lineRange": [478, 512],
+      "summary": "GN/Makefile 构建文件解析器，根据起止标记提取驱动配置块。",
+      "tags": ["parser", "build-system", "gn", "makefile"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/hdf_utils.py:MakefileAndKconfigFileParse",
+      "type": "class",
+      "name": "MakefileAndKconfigFileParse",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "lineRange": [515, 541],
+      "summary": "Makefile和Kconfig文件解析器，根据起止标记和分隔符提取驱动配置块。",
+      "tags": ["parser", "makefile", "kconfig", "build-system"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:module_save_file_info",
+      "type": "function",
+      "name": "module_save_file_info",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "lineRange": [222, 234],
+      "summary": "模块文件保存路径信息验证函数，检查厂商框架目录和模块保存路径是否存在。",
+      "tags": ["utility", "path-validation", "module-management"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:get_hcs_file_path",
+      "type": "function",
+      "name": "get_hcs_file_path",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "lineRange": [354, 364],
+      "summary": "根据根路径、厂商和开发板名称查找对应的 HCS 配置文件路径。",
+      "tags": ["utility", "path-resolution", "hcs"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:type_judge",
+      "type": "function",
+      "name": "type_judge",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "lineRange": [375, 386],
+      "summary": "判断驱动文件类型并构建对应的路径字典信息。",
+      "tags": ["utility", "file-type", "driver"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:model_info",
+      "type": "function",
+      "name": "model_info",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "lineRange": [389, 399],
+      "summary": "构建驱动模型信息字典，包含模板文件路径、模块名和驱动模型名称。",
+      "tags": ["utility", "model", "driver"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:get_create_model_info",
+      "type": "function",
+      "name": "get_create_model_info",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "lineRange": [402, 416],
+      "summary": "根据创建数据生成模型信息列表，遍历模板文件目录识别驱动类型并构建模型信息。",
+      "tags": ["utility", "model", "template", "driver"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:write_config",
+      "type": "function",
+      "name": "write_config",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "lineRange": [430, 440],
+      "summary": "将配置 JSON 数据写入指定路径，自动创建不存在的目录。",
+      "tags": ["utility", "file-io", "configuration"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:ini_file_read_operation",
+      "type": "function",
+      "name": "ini_file_read_operation",
+      "filePath": "framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "lineRange": [443, 455],
+      "summary": "INI 文件读取操作函数，解析指定 section 和 key 的值，以字典形式返回。",
+      "tags": ["utility", "ini", "file-io", "parser"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdf_dev_eco_tool/main.py:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "framework/tools/hdf_dev_eco_tool/main.py",
+      "lineRange": [26, 48],
+      "summary": "hdf_dev_eco_tool 的主入口函数，初始化命令路由和参数解析，支持守护进程模式和命令行模式。",
+      "tags": ["entry-point", "cli", "daemon"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_command_handler_base.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_command_error_code.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_dot_config_file.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_driver_config_file.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_hcs_file.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_kconfig_file.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_mk_file.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_settings_mk_file.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_liteos_scann.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_manager_config_file.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_linux_scann.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_command_handler_base.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_command_error_code.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_dot_config_file.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_driver_config_file.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_hcs_file.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_kconfig_file.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_mk_file.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_settings_mk_file.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_liteos_scann.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_manager_config_file.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_linux_scann.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_get_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_command_handler_base.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_get_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_command_error_code.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_get_handler.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_daemon_server.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_tool_commands.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_daemon_server.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_command_line_server.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_daemon_server.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_ping_handler.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/main.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_daemon_server.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/main.py",
+      "target": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_version.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py:HdiAddHandler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py:HdiDeleteHandler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_get_handler.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_get_handler.py:HdiGetHandler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/operate_group_passwd.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/command_line/operate_group_passwd.py:OperateGroupPasswd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_daemon_server.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_daemon_server.py:HdfToolDaemonServer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py:HdfToolSettings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py:HdiToolConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_version.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_version.py:GetToolVersion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_utils.py:WordsConverter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_utils.py:SectionContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_utils.py:GnMkFileParse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_utils.py:MakefileAndKconfigFileParse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:module_save_file_info",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:get_hcs_file_path",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:type_judge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:model_info",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:get_create_model_info",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:write_config",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:ini_file_read_operation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/main.py",
+      "target": "function:framework/tools/hdf_dev_eco_tool/main.py:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py:HdiAddHandler",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py:HdiDeleteHandler",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_get_handler.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_get_handler.py:HdiGetHandler",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/operate_group_passwd.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/command_line/operate_group_passwd.py:OperateGroupPasswd",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_daemon_server.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_daemon_server.py:HdfToolDaemonServer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py:HdfToolSettings",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py:HdiToolConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_version.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_version.py:GetToolVersion",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_utils.py:WordsConverter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_utils.py:SectionContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_utils.py:GnMkFileParse",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_utils.py:MakefileAndKconfigFileParse",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:module_save_file_info",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:get_hcs_file_path",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:type_judge",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:model_info",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:get_create_model_info",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:write_config",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "target": "function:framework/tools/hdf_dev_eco_tool/hdf_utils.py:ini_file_read_operation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/main.py",
+      "target": "function:framework/tools/hdf_dev_eco_tool/main.py:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_get_handler.py:HdiGetHandler",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/command_line/operate_group_passwd.py:OperateGroupPasswd",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/command_line/operate_group_passwd.py:OperateGroupPasswd",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py:HdfToolSettings",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py:HdiToolConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py:HdfToolSettings",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py:HdiToolConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_get_handler.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_settings.py:HdfToolSettings",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/main.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_tool_commands.py:HdfToolCommands",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/main.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_daemon_server.py:HdfToolDaemonServer",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdf_dev_eco_tool/main.py",
+      "target": "class:framework/tools/hdf_dev_eco_tool/hdf_tool_version.py:GetToolVersion",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_add_handler.py:HdiAddHandler",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_command_handler_base.py",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_delete_handler.py:HdiDeleteHandler",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_command_handler_base.py",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:framework/tools/hdf_dev_eco_tool/command_line/hdi_operate/hdi_get_handler.py:HdiGetHandler",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_command_handler_base.py",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:framework/tools/hdf_dev_eco_tool/command_line/operate_group_passwd.py:OperateGroupPasswd",
+      "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_command_handler_base.py",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}

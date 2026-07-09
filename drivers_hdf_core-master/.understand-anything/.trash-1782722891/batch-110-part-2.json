@@ -1,0 +1,322 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hcs-view/examples/a.hcs",
+      "type": "file",
+      "name": "a.hcs",
+      "filePath": "framework/tools/hcs-view/examples/a.hcs",
+      "summary": "HCS可视化工具的示例配置文件，展示典型的HCS节点层次结构，用于演示可视化效果。",
+      "tags": ["example", "hcs-config", "demo", "visualization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/FAQ.md",
+      "type": "document",
+      "name": "FAQ.md",
+      "filePath": "framework/tools/hcs-view/FAQ.md",
+      "summary": "HCS可视化工具常见问题解答文档，涵盖复制节点、引用节点和模板继承等约束说明。",
+      "tags": ["documentation", "faq", "hcs-view", "constraints"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsVSCode/extension.js",
+      "type": "file",
+      "name": "extension.js",
+      "filePath": "framework/tools/hcs-view/hcsVSCode/extension.js",
+      "summary": "VS Code扩展入口文件，实现HCS可视化面板功能，包含Webview面板创建、文件监听、截图字典管理和主题适配等核心逻辑。",
+      "tags": ["vscode-extension", "webview", "visualization", "entry-point"],
+      "complexity": "moderate",
+      "languageNotes": "使用VS Code Extension API实现自定义Webview面板，支持与WebView双向通信，监听文件保存事件并自动刷新可视化视图。"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsVSCode/extension.js:activate",
+      "type": "function",
+      "name": "activate",
+      "filePath": "framework/tools/hcs-view/hcsVSCode/extension.js",
+      "lineRange": [65, 114],
+      "summary": "VS Code扩展激活入口函数，注册命令、创建Webview面板、设置消息处理管道和主题变更监听。",
+      "tags": ["vscode-extension", "entry-point", "activation", "webview-setup"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsVSCode/extension.js:cutImgDict",
+      "type": "function",
+      "name": "cutImgDict",
+      "filePath": "framework/tools/hcs-view/hcsVSCode/extension.js",
+      "lineRange": [22, 60],
+      "summary": "加载并发送截图字典资源（png图片文件），为可视化面板提供工具栏和菜单图标。",
+      "tags": ["utility", "resource-loading", "image-processing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsVSCode/extension.js:getWebViewContent",
+      "type": "function",
+      "name": "getWebViewContent",
+      "filePath": "framework/tools/hcs-view/hcsVSCode/extension.js",
+      "lineRange": [157, 176],
+      "summary": "读取HTML模板并替换其中的资源路径为VS Code资源URI，生成最终Webview页面内容。",
+      "tags": ["utility", "webview", "template-rendering", "resource-uri"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsVSCode/extension.js:sendMsgFunc",
+      "type": "function",
+      "name": "sendMsgFunc",
+      "filePath": "framework/tools/hcs-view/hcsVSCode/extension.js",
+      "lineRange": [116, 126],
+      "summary": "监听文档保存事件，当HCS文件保存时读取文件内容并发送给Webview面板进行实时更新。",
+      "tags": ["event-handler", "file-watcher", "webview-communication"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/build.py",
+      "type": "file",
+      "name": "build.py",
+      "filePath": "framework/tools/hcs-view/hcsWebView/build.py",
+      "summary": "HCS可视化WebView工具的构建脚本，执行npm构建流程生成前端资源文件。",
+      "tags": ["build-system", "npm", "webview", "script"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/index.html",
+      "type": "file",
+      "name": "index.html",
+      "filePath": "framework/tools/hcs-view/hcsWebView/index.html",
+      "summary": "HCS可视化工具的主页面HTML文件，包含Canvas绘图、节点编辑、属性管理等完整的交互式HCS树形可视化界面。",
+      "tags": ["webview", "frontend", "canvas", "visualization", "user-interface"],
+      "complexity": "complex",
+      "languageNotes": "使用HTML Canvas实现HCS节点树的图形化渲染，包含节点拖拽、复制、引用、模板继承等复杂的可视化交互功能。"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/package.json",
+      "type": "config",
+      "name": "package.json",
+      "filePath": "framework/tools/hcs-view/hcsWebView/package.json",
+      "summary": "HCS可视化WebView的npm包配置文件，定义项目元数据、脚本命令和依赖项（electron等）。",
+      "tags": ["configuration", "npm", "webview", "build-system"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/test/conftest.py",
+      "type": "file",
+      "name": "conftest.py",
+      "filePath": "framework/tools/hcs-view/hcsWebView/test/conftest.py",
+      "summary": "pytest配置文件，定义Selenium WebDriver的fixture，支持Firefox和Chrome浏览器驱动的全局管理。",
+      "tags": ["test", "pytest", "selenium", "webdriver", "fixture"],
+      "complexity": "simple",
+      "languageNotes": "使用pytest框架的conftest.py模式提供浏览器驱动fixture，支持通过命令行参数选择Firefox或Chrome浏览器。"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsWebView/test/conftest.py:browser",
+      "type": "function",
+      "name": "browser",
+      "filePath": "framework/tools/hcs-view/hcsWebView/test/conftest.py",
+      "lineRange": [35, 50],
+      "summary": "pytest fixture函数，根据命令行参数创建并返回Firefox或Chrome的Selenium WebDriver实例，测试结束后自动退出。",
+      "tags": ["test", "fixture", "webdriver", "selenium", "browser-automation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/test/public_moudle/__init__.py",
+      "type": "file",
+      "name": "__init__.py",
+      "filePath": "framework/tools/hcs-view/hcsWebView/test/public_moudle/__init__.py",
+      "summary": "Python包初始化文件（空文件），标记public_moudle为可导入的Python包。",
+      "tags": ["package-init", "barrel", "python-package"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/test/public_moudle/base.py",
+      "type": "file",
+      "name": "base.py",
+      "filePath": "framework/tools/hcs-view/hcsWebView/test/public_moudle/base.py",
+      "summary": "HCS可视化工具UI自动化测试基类，封装Selenium操作、Canvas交互、OCR文本识别等通用测试方法。",
+      "tags": ["test", "base-class", "selenium", "canvas-interaction", "ocr"],
+      "complexity": "complex",
+      "languageNotes": "封装了基于Selenium ActionChains的Canvas精确点击操作和EasyOCR文字识别，实现可视化UI的自动化测试能力。"
+    },
+    {
+      "id": "class:framework/tools/hcs-view/hcsWebView/test/public_moudle/base.py:Base",
+      "type": "class",
+      "name": "Base",
+      "filePath": "framework/tools/hcs-view/hcsWebView/test/public_moudle/base.py",
+      "lineRange": [23, 206],
+      "summary": "UI自动化测试基类，提供元素查找、Canvas点击、节点/属性操作、OCR文字识别、复制粘贴等16个通用测试方法。",
+      "tags": ["test", "base-class", "selenium", "canvas", "utility"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/test/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "framework/tools/hcs-view/hcsWebView/test/README.md",
+      "summary": "HCS可视化工具单元测试说明文档，包含环境准备、依赖安装和测试执行的使用指南。",
+      "tags": ["documentation", "test", "readme", "setup-guide"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/test/testsuits/__init__.py",
+      "type": "file",
+      "name": "__init__.py",
+      "filePath": "framework/tools/hcs-view/hcsWebView/test/testsuits/__init__.py",
+      "summary": "Python测试套件包初始化文件（空文件），标记testsuits为可导入的Python包。",
+      "tags": ["package-init", "barrel", "python-package"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/test/testsuits/test_index.py",
+      "type": "file",
+      "name": "test_index.py",
+      "filePath": "framework/tools/hcs-view/hcsWebView/test/testsuits/test_index.py",
+      "summary": "HCS可视化工具的核心UI自动化测试套件，包含47个测试方法，全面覆盖节点操作（复制、引用、继承、删除）、属性编辑、拖拽和Canvas交互等场景。",
+      "tags": ["test", "ui-test", "selenium", "test-suite", "canvas"],
+      "complexity": "complex",
+      "languageNotes": "基于pytest框架的UI自动化测试，使用Selenium WebDriver结合EasyOCR驱动浏览器进行Canvas可视化交互验证，通过继承Base类复用通用操作。"
+    },
+    {
+      "id": "class:framework/tools/hcs-view/hcsWebView/test/testsuits/test_index.py:TestHcsTool",
+      "type": "class",
+      "name": "TestHcsTool",
+      "filePath": "framework/tools/hcs-view/hcsWebView/test/testsuits/test_index.py",
+      "lineRange": [26, 987],
+      "summary": "HCS可视化工具UI测试主类，包含47个测试方法，覆盖节点增删改查、复制/引用/继承/模板操作、属性编辑、拖拽交互和Canvas剪贴板功能。",
+      "tags": ["test", "test-class", "selenium", "ui-automation", "integration"],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hcs-view/hcsVSCode/extension.js",
+      "target": "function:framework/tools/hcs-view/hcsVSCode/extension.js:activate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsVSCode/extension.js",
+      "target": "function:framework/tools/hcs-view/hcsVSCode/extension.js:cutImgDict",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsVSCode/extension.js",
+      "target": "function:framework/tools/hcs-view/hcsVSCode/extension.js:getWebViewContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsVSCode/extension.js",
+      "target": "function:framework/tools/hcs-view/hcsVSCode/extension.js:sendMsgFunc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/test/conftest.py",
+      "target": "function:framework/tools/hcs-view/hcsWebView/test/conftest.py:browser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/test/public_moudle/base.py",
+      "target": "class:framework/tools/hcs-view/hcsWebView/test/public_moudle/base.py:Base",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/test/public_moudle/base.py",
+      "target": "class:framework/tools/hcs-view/hcsWebView/test/public_moudle/base.py:Base",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/test/testsuits/test_index.py",
+      "target": "class:framework/tools/hcs-view/hcsWebView/test/testsuits/test_index.py:TestHcsTool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/test/testsuits/test_index.py",
+      "target": "class:framework/tools/hcs-view/hcsWebView/test/testsuits/test_index.py:TestHcsTool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/test/testsuits/test_index.py",
+      "target": "file:framework/tools/hcs-view/hcsWebView/test/public_moudle/base.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/test/testsuits/test_index.py",
+      "target": "file:framework/tools/hcs-view/hcsWebView/test/public_moudle/base.py",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsVSCode/extension.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/index.html",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/package.json",
+      "target": "file:framework/tools/hcs-view/hcsWebView/index.html",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/package.json",
+      "target": "file:framework/tools/hcs-view/hcsWebView/build.py",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/build.py",
+      "target": "file:framework/tools/hcs-view/hcsWebView/package.json",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/test/README.md",
+      "target": "file:framework/tools/hcs-view/hcsWebView/test/testsuits/test_index.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/test/README.md",
+      "target": "file:framework/tools/hcs-view/hcsWebView/test/conftest.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hcs-view/FAQ.md",
+      "target": "file:framework/tools/hcs-view/hcsVSCode/extension.js",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hcs-view/FAQ.md",
+      "target": "file:framework/tools/hcs-view/hcsWebView/index.html",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

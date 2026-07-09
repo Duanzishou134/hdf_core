@@ -1,0 +1,54 @@
+{
+  "nodes": [
+    {
+      "id": "file:adapter/khdf/liteos/Makefile",
+      "type": "service",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/liteos/Makefile",
+      "summary": "LiteOS内核适配层的构建文件，定义了HDF驱动框架在LiteOS轻量级内核上的编译规则和模块依赖，用于将HDF核心组件编译集成到LiteOS系统中。",
+      "tags": ["infrastructure", "build-system", "liteos", "内核适配"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:adapter/khdf/liteos/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "adapter/khdf/liteos/README.md",
+      "summary": "LiteOS内核HDF适配层英文说明文档，介绍LiteOS适配层的功能、目录结构和相关代码仓。",
+      "tags": ["documentation", "liteos", "内核适配", "overview"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:adapter/khdf/liteos/README_zh.md",
+      "type": "document",
+      "name": "README_zh.md",
+      "filePath": "adapter/khdf/liteos/README_zh.md",
+      "summary": "LiteOS内核HDF适配层中文说明文档，介绍LiteOS适配层的简介、目录结构和相关代码仓。",
+      "tags": ["documentation", "liteos", "内核适配", "overview", "中文文档"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:adapter/khdf/liteos/README.md",
+      "target": "file:adapter/khdf/liteos/Makefile",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:adapter/khdf/liteos/README_zh.md",
+      "target": "file:adapter/khdf/liteos/Makefile",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:adapter/khdf/liteos/README.md",
+      "target": "document:adapter/khdf/liteos/README_zh.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

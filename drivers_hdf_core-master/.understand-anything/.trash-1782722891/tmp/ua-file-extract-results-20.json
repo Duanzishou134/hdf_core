@@ -1,0 +1,835 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/model/network/wifi/platform/src/qos/flow_control.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 404,
+      "nonEmptyLines": 371,
+      "functions": [
+        {
+          "name": "TosToFcQueueId",
+          "startLine": 38,
+          "endLine": 44,
+          "params": [
+            "priority"
+          ]
+        },
+        {
+          "name": "IsDhcpPort",
+          "startLine": 46,
+          "endLine": 60,
+          "params": [
+            "udpHdr",
+            "len"
+          ]
+        },
+        {
+          "name": "IsTcpKeyFrame",
+          "startLine": 63,
+          "endLine": 92,
+          "params": [
+            "ipHeader",
+            "len"
+          ]
+        },
+        {
+          "name": "IpProcessFunc",
+          "startLine": 94,
+          "endLine": 135,
+          "params": [
+            "buff",
+            "len"
+          ]
+        },
+        {
+          "name": "FlowControlQueueInit",
+          "startLine": 137,
+          "endLine": 151,
+          "params": [
+            "fcm"
+          ]
+        },
+        {
+          "name": "FlowControlQueueDeinit",
+          "startLine": 153,
+          "endLine": 169,
+          "params": [
+            "fcm"
+          ]
+        },
+        {
+          "name": "SchedTransfer",
+          "startLine": 171,
+          "endLine": 179,
+          "params": [
+            "fcm",
+            "dir"
+          ]
+        },
+        {
+          "name": "RegisterFlowControlOp",
+          "startLine": 181,
+          "endLine": 189,
+          "params": [
+            "fcm",
+            "op"
+          ]
+        },
+        {
+          "name": "IsValidSentToFCMPra",
+          "startLine": 191,
+          "endLine": 202,
+          "params": [
+            "fcm",
+            "id",
+            "dir"
+          ]
+        },
+        {
+          "name": "SetQueueThreshold",
+          "startLine": 204,
+          "endLine": 214,
+          "params": [
+            "fcm",
+            "queueThreshold",
+            "id",
+            "dir"
+          ]
+        },
+        {
+          "name": "FcmQueuePreProcess",
+          "startLine": 216,
+          "endLine": 230,
+          "params": [
+            "fcmQueue"
+          ]
+        },
+        {
+          "name": "SendBuffToFCM",
+          "startLine": 232,
+          "endLine": 254,
+          "params": [
+            "fcm",
+            "buff",
+            "id",
+            "dir"
+          ]
+        },
+        {
+          "name": "GetQueueIdByEtherBuff",
+          "startLine": 256,
+          "endLine": 284,
+          "params": [
+            "buff"
+          ]
+        },
+        {
+          "name": "SendFlowControlQueue",
+          "startLine": 296,
+          "endLine": 333,
+          "params": [
+            "fcm",
+            "id",
+            "dir"
+          ]
+        },
+        {
+          "name": "DeInitFlowControl",
+          "startLine": 382,
+          "endLine": 399,
+          "params": [
+            "fcm"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "EtherProcessMap",
+          "startLine": 27,
+          "endLine": 27,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "FlowControlInterface",
+          "startLine": 286,
+          "endLine": 286,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "FlowControlModule",
+          "startLine": 294,
+          "endLine": 294,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "EtherProcessMap",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "FlowControlInterface",
+          "line": 286,
+          "isDefault": false
+        },
+        {
+          "name": "FlowControlModule",
+          "line": 294,
+          "isDefault": false
+        },
+        {
+          "name": "SendFlowControlQueue",
+          "line": 296,
+          "isDefault": false
+        },
+        {
+          "name": "DeInitFlowControl",
+          "line": 382,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IsDhcpPort",
+          "callee": "HDF_LOGE",
+          "lineNumber": 49
+        },
+        {
+          "caller": "IsDhcpPort",
+          "callee": "HDF_LOGE",
+          "lineNumber": 53
+        },
+        {
+          "caller": "IsDhcpPort",
+          "callee": "ntohs",
+          "lineNumber": 56
+        },
+        {
+          "caller": "IsDhcpPort",
+          "callee": "ntohs",
+          "lineNumber": 56
+        },
+        {
+          "caller": "IsTcpKeyFrame",
+          "callee": "HDF_LOGE",
+          "lineNumber": 71
+        },
+        {
+          "caller": "IsTcpKeyFrame",
+          "callee": "HDF_LOGE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "IsTcpKeyFrame",
+          "callee": "HDF_LOGE",
+          "lineNumber": 79
+        },
+        {
+          "caller": "IsTcpKeyFrame",
+          "callee": "ntohs",
+          "lineNumber": 85
+        },
+        {
+          "caller": "IpProcessFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 100
+        },
+        {
+          "caller": "IpProcessFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "IpProcessFunc",
+          "callee": "TosToFcQueueId",
+          "lineNumber": 118
+        },
+        {
+          "caller": "IpProcessFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 120
+        },
+        {
+          "caller": "IpProcessFunc",
+          "callee": "ntohs",
+          "lineNumber": 124
+        },
+        {
+          "caller": "IpProcessFunc",
+          "callee": "IsDhcpPort",
+          "lineNumber": 124
+        },
+        {
+          "caller": "IpProcessFunc",
+          "callee": "IsTcpKeyFrame",
+          "lineNumber": 128
+        },
+        {
+          "caller": "FlowControlQueueInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 142
+        },
+        {
+          "caller": "FlowControlQueueInit",
+          "callee": "NetBufQueueInit",
+          "lineNumber": 147
+        },
+        {
+          "caller": "FlowControlQueueInit",
+          "callee": "OsalSpinInit",
+          "lineNumber": 148
+        },
+        {
+          "caller": "FlowControlQueueDeinit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 158
+        },
+        {
+          "caller": "FlowControlQueueDeinit",
+          "callee": "NetBufQueueClear",
+          "lineNumber": 164
+        },
+        {
+          "caller": "FlowControlQueueDeinit",
+          "callee": "OsalSpinDestroy",
+          "lineNumber": 165
+        },
+        {
+          "caller": "SchedTransfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 174
+        },
+        {
+          "caller": "SchedTransfer",
+          "callee": "OsalSemPost",
+          "lineNumber": 177
+        },
+        {
+          "caller": "RegisterFlowControlOp",
+          "callee": "HDF_LOGE",
+          "lineNumber": 184
+        },
+        {
+          "caller": "IsValidSentToFCMPra",
+          "callee": "HDF_LOGE",
+          "lineNumber": 194
+        },
+        {
+          "caller": "IsValidSentToFCMPra",
+          "callee": "HDF_LOGE",
+          "lineNumber": 198
+        },
+        {
+          "caller": "SetQueueThreshold",
+          "callee": "IsValidSentToFCMPra",
+          "lineNumber": 207
+        },
+        {
+          "caller": "SetQueueThreshold",
+          "callee": "HDF_LOGE",
+          "lineNumber": 208
+        },
+        {
+          "caller": "FcmQueuePreProcess",
+          "callee": "NetBufQueueSize",
+          "lineNumber": 221
+        },
+        {
+          "caller": "FcmQueuePreProcess",
+          "callee": "HDF_LOGE",
+          "lineNumber": 223
+        },
+        {
+          "caller": "FcmQueuePreProcess",
+          "callee": "NetBufQueueDequeue",
+          "lineNumber": 224
+        },
+        {
+          "caller": "FcmQueuePreProcess",
+          "callee": "NetBufFree",
+          "lineNumber": 226
+        },
+        {
+          "caller": "SendBuffToFCM",
+          "callee": "NetBufGetDataLen",
+          "lineNumber": 236
+        },
+        {
+          "caller": "SendBuffToFCM",
+          "callee": "HDF_LOGE",
+          "lineNumber": 237
+        },
+        {
+          "caller": "SendBuffToFCM",
+          "callee": "IsValidSentToFCMPra",
+          "lineNumber": 240
+        },
+        {
+          "caller": "SendBuffToFCM",
+          "callee": "HDF_LOGE",
+          "lineNumber": 241
+        },
+        {
+          "caller": "SendBuffToFCM",
+          "callee": "FcmQueuePreProcess",
+          "lineNumber": 247
+        },
+        {
+          "caller": "SendBuffToFCM",
+          "callee": "NetBufQueueIsEmpty",
+          "lineNumber": 248
+        },
+        {
+          "caller": "SendBuffToFCM",
+          "callee": "NetBufQueueEnqueue",
+          "lineNumber": 251
+        },
+        {
+          "caller": "GetQueueIdByEtherBuff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 263
+        },
+        {
+          "caller": "GetQueueIdByEtherBuff",
+          "callee": "NetBufGetDataLen",
+          "lineNumber": 266
+        },
+        {
+          "caller": "GetQueueIdByEtherBuff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 268
+        },
+        {
+          "caller": "GetQueueIdByEtherBuff",
+          "callee": "NetBufGetAddress",
+          "lineNumber": 271
+        },
+        {
+          "caller": "GetQueueIdByEtherBuff",
+          "callee": "ntohs",
+          "lineNumber": 272
+        },
+        {
+          "caller": "GetQueueIdByEtherBuff",
+          "callee": "processFun",
+          "lineNumber": 278
+        },
+        {
+          "caller": "SendFlowControlQueue",
+          "callee": "IsValidSentToFCMPra",
+          "lineNumber": 301
+        },
+        {
+          "caller": "SendFlowControlQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 302
+        },
+        {
+          "caller": "SendFlowControlQueue",
+          "callee": "NetBufQueueIsEmpty",
+          "lineNumber": 306
+        },
+        {
+          "caller": "SendFlowControlQueue",
+          "callee": "getTxPriorityId",
+          "lineNumber": 311
+        },
+        {
+          "caller": "SendFlowControlQueue",
+          "callee": "txDataPacket",
+          "lineNumber": 314
+        },
+        {
+          "caller": "SendFlowControlQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 316
+        },
+        {
+          "caller": "SendFlowControlQueue",
+          "callee": "getRxPriorityId",
+          "lineNumber": 323
+        },
+        {
+          "caller": "SendFlowControlQueue",
+          "callee": "rxDataPacket",
+          "lineNumber": 326
+        },
+        {
+          "caller": "SendFlowControlQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 328
+        },
+        {
+          "caller": "DeInitFlowControl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 386
+        },
+        {
+          "caller": "DeInitFlowControl",
+          "callee": "DestroyFlowControlTask",
+          "lineNumber": 391
+        },
+        {
+          "caller": "DeInitFlowControl",
+          "callee": "OsalSemDestroy",
+          "lineNumber": 393
+        },
+        {
+          "caller": "DeInitFlowControl",
+          "callee": "FlowControlQueueDeinit",
+          "lineNumber": 395
+        },
+        {
+          "caller": "DeInitFlowControl",
+          "callee": "OsalMemFree",
+          "lineNumber": 396
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 5,
+        "functionCount": 15,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/platform/src/qos/flow_control_task.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 210,
+      "nonEmptyLines": 193,
+      "functions": [
+        {
+          "name": "IsFcThreadNeedStop",
+          "startLine": 41,
+          "endLine": 47,
+          "params": [
+            "fcm",
+            "dir"
+          ]
+        },
+        {
+          "name": "FlowControlTxTreadProcess",
+          "startLine": 49,
+          "endLine": 65,
+          "params": [
+            "fcm"
+          ]
+        },
+        {
+          "name": "FlowControlRxTreadProcess",
+          "startLine": 67,
+          "endLine": 83,
+          "params": [
+            "fcm"
+          ]
+        },
+        {
+          "name": "RunWiFiFlowControl",
+          "startLine": 85,
+          "endLine": 114,
+          "params": [
+            "para",
+            "dir"
+          ]
+        },
+        {
+          "name": "RunWiFiTxFlowControl",
+          "startLine": 116,
+          "endLine": 119,
+          "params": [
+            "para"
+          ]
+        },
+        {
+          "name": "RunWiFiRxFlowControl",
+          "startLine": 121,
+          "endLine": 124,
+          "params": [
+            "para"
+          ]
+        },
+        {
+          "name": "CreateTask",
+          "startLine": 126,
+          "endLine": 142,
+          "params": [
+            "thread",
+            "taskName",
+            "threadEntry",
+            "para",
+            "entryPara"
+          ]
+        },
+        {
+          "name": "DestroyTask",
+          "startLine": 144,
+          "endLine": 171,
+          "params": [
+            "fcm",
+            "dir"
+          ]
+        },
+        {
+          "name": "CreateFlowControlTask",
+          "startLine": 173,
+          "endLine": 199,
+          "params": [
+            "fcm"
+          ]
+        },
+        {
+          "name": "DestroyFlowControlTask",
+          "startLine": 201,
+          "endLine": 210,
+          "params": [
+            "fcm"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "FcPriority",
+          "startLine": 16,
+          "endLine": 19,
+          "methods": [],
+          "properties": [
+            "dir",
+            "id"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "FcPriority",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "CreateFlowControlTask",
+          "line": 173,
+          "isDefault": false
+        },
+        {
+          "name": "DestroyFlowControlTask",
+          "line": 201,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "FlowControlTxTreadProcess",
+          "callee": "isDeviceStaOrP2PClient",
+          "lineNumber": 54
+        },
+        {
+          "caller": "FlowControlTxTreadProcess",
+          "callee": "SendFlowControlQueue",
+          "lineNumber": 58
+        },
+        {
+          "caller": "FlowControlTxTreadProcess",
+          "callee": "SendFlowControlQueue",
+          "lineNumber": 62
+        },
+        {
+          "caller": "FlowControlRxTreadProcess",
+          "callee": "isDeviceStaOrP2PClient",
+          "lineNumber": 72
+        },
+        {
+          "caller": "FlowControlRxTreadProcess",
+          "callee": "SendFlowControlQueue",
+          "lineNumber": 76
+        },
+        {
+          "caller": "FlowControlRxTreadProcess",
+          "callee": "SendFlowControlQueue",
+          "lineNumber": 80
+        },
+        {
+          "caller": "RunWiFiFlowControl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 89
+        },
+        {
+          "caller": "RunWiFiFlowControl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "RunWiFiFlowControl",
+          "callee": "OsalSemWait",
+          "lineNumber": 96
+        },
+        {
+          "caller": "RunWiFiFlowControl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 97
+        },
+        {
+          "caller": "RunWiFiFlowControl",
+          "callee": "IsFcThreadNeedStop",
+          "lineNumber": 100
+        },
+        {
+          "caller": "RunWiFiFlowControl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 101
+        },
+        {
+          "caller": "RunWiFiFlowControl",
+          "callee": "FlowControlTxTreadProcess",
+          "lineNumber": 106
+        },
+        {
+          "caller": "RunWiFiFlowControl",
+          "callee": "FlowControlRxTreadProcess",
+          "lineNumber": 108
+        },
+        {
+          "caller": "RunWiFiFlowControl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 111
+        },
+        {
+          "caller": "RunWiFiTxFlowControl",
+          "callee": "RunWiFiFlowControl",
+          "lineNumber": 118
+        },
+        {
+          "caller": "RunWiFiRxFlowControl",
+          "callee": "RunWiFiFlowControl",
+          "lineNumber": 123
+        },
+        {
+          "caller": "CreateTask",
+          "callee": "OsalThreadCreate",
+          "lineNumber": 129
+        },
+        {
+          "caller": "CreateTask",
+          "callee": "HDF_LOGE",
+          "lineNumber": 132
+        },
+        {
+          "caller": "CreateTask",
+          "callee": "OsalThreadStart",
+          "lineNumber": 135
+        },
+        {
+          "caller": "CreateTask",
+          "callee": "HDF_LOGE",
+          "lineNumber": 137
+        },
+        {
+          "caller": "CreateTask",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 138
+        },
+        {
+          "caller": "DestroyTask",
+          "callee": "HDF_LOGE",
+          "lineNumber": 148
+        },
+        {
+          "caller": "DestroyTask",
+          "callee": "HDF_LOGE",
+          "lineNumber": 152
+        },
+        {
+          "caller": "DestroyTask",
+          "callee": "OsalSemPost",
+          "lineNumber": 156
+        },
+        {
+          "caller": "DestroyTask",
+          "callee": "OsalMSleep",
+          "lineNumber": 160
+        },
+        {
+          "caller": "DestroyTask",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 164
+        },
+        {
+          "caller": "DestroyTask",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 166
+        },
+        {
+          "caller": "DestroyTask",
+          "callee": "HDF_LOGE",
+          "lineNumber": 169
+        },
+        {
+          "caller": "CreateFlowControlTask",
+          "callee": "memset_s",
+          "lineNumber": 177
+        },
+        {
+          "caller": "CreateFlowControlTask",
+          "callee": "HDF_LOGE",
+          "lineNumber": 182
+        },
+        {
+          "caller": "CreateFlowControlTask",
+          "callee": "CreateTask",
+          "lineNumber": 185
+        },
+        {
+          "caller": "CreateFlowControlTask",
+          "callee": "CreateTask",
+          "lineNumber": 190
+        },
+        {
+          "caller": "CreateFlowControlTask",
+          "callee": "DestroyTask",
+          "lineNumber": 194
+        },
+        {
+          "caller": "DestroyFlowControlTask",
+          "callee": "HDF_LOGE",
+          "lineNumber": 204
+        },
+        {
+          "caller": "DestroyFlowControlTask",
+          "callee": "DestroyTask",
+          "lineNumber": 207
+        },
+        {
+          "caller": "DestroyFlowControlTask",
+          "callee": "DestroyTask",
+          "lineNumber": 208
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 3,
+        "functionCount": 10,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/platform/src/qos/flow_control_task.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 19,
+      "nonEmptyLines": 16,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

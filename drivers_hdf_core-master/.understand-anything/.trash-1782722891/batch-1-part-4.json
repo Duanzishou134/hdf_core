@@ -1,0 +1,880 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hc-gen/src/logger.h",
+      "type": "file",
+      "name": "logger.h",
+      "filePath": "framework/tools/hc-gen/src/logger.h",
+      "summary": "日志工具类头文件，提供Debug、Error、Logger等级别的格式化日志输出，支持Verbose模式控制，是hc-gen工具统一的日志基础设施。",
+      "tags": [
+        "logging",
+        "debugging",
+        "utility"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "基于模板的日志工具类，使用std::cerr输出带颜色标记的日志，支持Debug/Error/Logger三级日志，Verbose模式通过Option单例控制"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "type": "file",
+      "name": "macro_gen.cpp",
+      "filePath": "framework/tools/hc-gen/src/macro_gen.cpp",
+      "summary": "HCS宏定义生成器实现，将AST配置树转换为C语言宏定义格式输出，支持节点遍历生成foreach宏、数组展开、引用对象名生成及类型数据序列化。",
+      "tags": [
+        "code-generation",
+        "macro",
+        "template"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/src/macro_gen.h",
+      "type": "file",
+      "name": "macro_gen.h",
+      "filePath": "framework/tools/hc-gen/src/macro_gen.h",
+      "summary": "HCS宏定义生成器头文件，声明MacroGen类及其C宏输出接口。",
+      "tags": [
+        "code-generation",
+        "interface",
+        "macro"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/src/main.cpp",
+      "type": "file",
+      "name": "main.cpp",
+      "filePath": "framework/tools/hc-gen/src/main.cpp",
+      "summary": "hc-gen工具主入口文件，解析命令行选项，根据选项调用词法分析、语法解析，并协调各生成器（字节码、文本、宏、启动配置、反编译）执行对应的编译流程。",
+      "tags": [
+        "entry-point",
+        "orchestration",
+        "cli"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/macro_gen.cpp:MacroGen",
+      "type": "function",
+      "name": "MacroGen",
+      "filePath": "framework/tools/hc-gen/src/macro_gen.cpp",
+      "lineRange": [
+        23,
+        23
+      ],
+      "summary": "MacroGen类构造函数，初始化宏定义生成器。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/macro_gen.cpp:HeaderTopOutput",
+      "type": "function",
+      "name": "HeaderTopOutput",
+      "filePath": "framework/tools/hc-gen/src/macro_gen.cpp",
+      "lineRange": [
+        34,
+        43
+      ],
+      "summary": "输出宏定义头文件的顶部内容（include保护宏和头文件引用）。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/macro_gen.cpp:HeaderBottomOutput",
+      "type": "function",
+      "name": "HeaderBottomOutput",
+      "filePath": "framework/tools/hc-gen/src/macro_gen.cpp",
+      "lineRange": [
+        45,
+        51
+      ],
+      "summary": "输出宏定义头文件的底部内容（闭合保护宏）。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/macro_gen.cpp:Output",
+      "type": "function",
+      "name": "Output",
+      "filePath": "framework/tools/hc-gen/src/macro_gen.cpp",
+      "lineRange": [
+        53,
+        72
+      ],
+      "summary": "执行字节码生成输出的主流程，包括初始化、转换、写入和可选的hexdump生成。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/macro_gen.cpp:Initialize",
+      "type": "function",
+      "name": "Initialize",
+      "filePath": "framework/tools/hc-gen/src/macro_gen.cpp",
+      "lineRange": [
+        74,
+        94
+      ],
+      "summary": "初始化宏定义生成器，打开输出文件。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/macro_gen.cpp:TemplateNodeSeparate",
+      "type": "function",
+      "name": "TemplateNodeSeparate",
+      "filePath": "framework/tools/hc-gen/src/macro_gen.cpp",
+      "lineRange": [
+        96,
+        106
+      ],
+      "summary": "遍历AST并将模板节点从普通节点中分离出来。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/macro_gen.cpp:GenFullName",
+      "type": "function",
+      "name": "GenFullName",
+      "filePath": "framework/tools/hc-gen/src/macro_gen.cpp",
+      "lineRange": [
+        108,
+        116
+      ],
+      "summary": "GenFullName函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/macro_gen.cpp:GenArray",
+      "type": "function",
+      "name": "GenArray",
+      "filePath": "framework/tools/hc-gen/src/macro_gen.cpp",
+      "lineRange": [
+        118,
+        152
+      ],
+      "summary": "生成数组类型的宏定义。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/macro_gen.cpp:GenNodeForeach",
+      "type": "function",
+      "name": "GenNodeForeach",
+      "filePath": "framework/tools/hc-gen/src/macro_gen.cpp",
+      "lineRange": [
+        154,
+        202
+      ],
+      "summary": "生成节点foreach遍历宏，递归处理子节点并生成完整的节点路径宏定义。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/macro_gen.cpp:GenRefObjName",
+      "type": "function",
+      "name": "GenRefObjName",
+      "filePath": "framework/tools/hc-gen/src/macro_gen.cpp",
+      "lineRange": [
+        204,
+        213
+      ],
+      "summary": "生成引用对象的宏名称。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/macro_gen.cpp:NodeWalk",
+      "type": "function",
+      "name": "NodeWalk",
+      "filePath": "framework/tools/hc-gen/src/macro_gen.cpp",
+      "lineRange": [
+        215,
+        227
+      ],
+      "summary": "AST节点遍历回调，对每个节点调用类型数据序列化方法。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/macro_gen.cpp:SetTypeData",
+      "type": "function",
+      "name": "SetTypeData",
+      "filePath": "framework/tools/hc-gen/src/macro_gen.cpp",
+      "lineRange": [
+        229,
+        277
+      ],
+      "summary": "根据节点属性类型序列化数据，处理数字、字符串、数组和子节点。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/macro_gen.cpp:SetTypeDataUinit64",
+      "type": "function",
+      "name": "SetTypeDataUinit64",
+      "filePath": "framework/tools/hc-gen/src/macro_gen.cpp",
+      "lineRange": [
+        279,
+        287
+      ],
+      "summary": "SetTypeDataUinit64函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "framework/tools/hc-gen/src/main.cpp",
+      "lineRange": [
+        19,
+        71
+      ],
+      "summary": "hc-gen工具主入口函数，解析命令行参数，根据选项协调各编译器模块执行HCS配置文件的编译流程。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/logger.h:~Logger",
+      "type": "function",
+      "name": "~Logger",
+      "filePath": "framework/tools/hc-gen/src/logger.h",
+      "lineRange": [
+        0,
+        0
+      ],
+      "summary": "Logger析构函数，在销毁时输出Verbose日志并检查Option实例。",
+      "tags": [
+        "function",
+        "inline"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:MacroGen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:MacroGen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:HeaderTopOutput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:HeaderTopOutput",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:HeaderBottomOutput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:HeaderBottomOutput",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:Output",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:Output",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:Initialize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:Initialize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:TemplateNodeSeparate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:TemplateNodeSeparate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:GenFullName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:GenFullName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:GenArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:GenArray",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:GenNodeForeach",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:GenNodeForeach",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:GenRefObjName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:GenRefObjName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:NodeWalk",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:NodeWalk",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:SetTypeData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:SetTypeData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:SetTypeDataUinit64",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:SetTypeDataUinit64",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/main.cpp",
+      "target": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/main.cpp",
+      "target": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/macro_gen.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/ast.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/option.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/logger.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/parser.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/text_gen.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.h",
+      "target": "file:framework/tools/hc-gen/src/ast.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/main.cpp",
+      "target": "file:framework/tools/hc-gen/src/option.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/main.cpp",
+      "target": "file:framework/tools/hc-gen/src/logger.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/main.cpp",
+      "target": "file:framework/tools/hc-gen/src/ast.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/main.cpp",
+      "target": "file:framework/tools/hc-gen/src/lexer.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/main.cpp",
+      "target": "file:framework/tools/hc-gen/src/parser.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/main.cpp",
+      "target": "file:framework/tools/hc-gen/src/bytecode_gen.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/main.cpp",
+      "target": "file:framework/tools/hc-gen/src/decompile_gen.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/main.cpp",
+      "target": "file:framework/tools/hc-gen/src/text_gen.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/main.cpp",
+      "target": "file:framework/tools/hc-gen/src/file.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/main.cpp",
+      "target": "file:framework/tools/hc-gen/src/macro_gen.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/main.cpp",
+      "target": "file:framework/tools/hc-gen/src/decompile.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/main.cpp",
+      "target": "file:framework/tools/hc-gen/src/startup_cfg_gen.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/macro_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/macro_gen.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/logger.h:~Logger",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:VerboseLog",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/macro_gen.cpp:Initialize",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetOutputName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/macro_gen.cpp:Initialize",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetSourceNameBase",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/macro_gen.cpp:TemplateNodeSeparate",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IsNode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/macro_gen.cpp:TemplateNodeSeparate",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetNodeType",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/macro_gen.cpp:TemplateNodeSeparate",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Separate",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/macro_gen.cpp:GenArray",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IntegerValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/macro_gen.cpp:GenNodeForeach",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Child",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/macro_gen.cpp:GenNodeForeach",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IsNode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/macro_gen.cpp:GenNodeForeach",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Next",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/macro_gen.cpp:NodeWalk",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Type",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/macro_gen.cpp:SetTypeData",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Parent",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/macro_gen.cpp:SetTypeData",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:ArraySize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/macro_gen.cpp:SetTypeData",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:ArrayType",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/macro_gen.cpp:SetTypeDataUinit64",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IntegerValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:Parse",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:OptionError",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldShowUsage",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShowUsage",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldShowVersion",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShowVersion",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldDecompile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetSourceName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:DoDecompile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenBinaryConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/text_gen.cpp:Output",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeGen",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:GetAst",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenTextConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/text_gen.cpp:TextGen",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenMacroConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/macro_gen.cpp:MacroGen",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenStartConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/main.cpp:main",
+      "target": "function:framework/tools/hc-gen/src/startup_cfg_gen.cpp:StartupCfgGen",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/logger.h",
+      "target": "function:framework/tools/hc-gen/src/logger.h:~Logger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

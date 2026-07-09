@@ -1,0 +1,349 @@
+{
+  "nodes": [
+    {
+      "id": "file:adapter/khdf/linux/model/storage/sdio_adapter.c",
+      "type": "file",
+      "name": "sdio_adapter.c",
+      "filePath": "adapter/khdf/linux/model/storage/sdio_adapter.c",
+      "summary": "Linux内核SDIO存储适配核心实现文件（607行），提供SDIO设备的完整操作接口，包括固定/增量地址读写、函数管理、中断处理、设备扫描和绑定/初始化流程。",
+      "tags": ["sdio", "存储", "linux内核", "适配层", "设备驱动"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:adapter/khdf/linux/model/storage/sdio_adapter.c:LinuxSdioBind",
+      "type": "function",
+      "name": "LinuxSdioBind",
+      "filePath": "adapter/khdf/linux/model/storage/sdio_adapter.c",
+      "lineRange": [538, 583],
+      "summary": "SDIO设备绑定函数，分配SDIO控制器内存、解析配置、添加MMC控制器并创建设备节点。",
+      "tags": ["sdio", "设备绑定", "linux内核", "初始化"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/model/storage/sdio_adapter.c:LinuxSdioRescan",
+      "type": "function",
+      "name": "LinuxSdioRescan",
+      "filePath": "adapter/khdf/linux/model/storage/sdio_adapter.c",
+      "lineRange": [458, 482],
+      "summary": "SDIO设备重扫描函数，调用SdioRescan触发硬件重新扫描后等待设备就绪并完成适配注册。",
+      "tags": ["sdio", "设备扫描", "linux内核", "热插拔"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/model/storage/vendor_adapter/hi35xx_mmc_adapter.c",
+      "type": "file",
+      "name": "hi35xx_mmc_adapter.c",
+      "filePath": "adapter/khdf/linux/model/storage/vendor_adapter/hi35xx_mmc_adapter.c",
+      "summary": "海思Hi35xx平台MMC适配文件，实现平台特定的SdioRescan函数，调用hisi_sdio_rescan进行海思芯片的SDIO重扫描。",
+      "tags": ["mmc", "海思", "hi35xx", "厂商适配", "linux内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/model/storage/vendor_adapter/imx8mm_mmc_adapter.c",
+      "type": "file",
+      "name": "imx8mm_mmc_adapter.c",
+      "filePath": "adapter/khdf/linux/model/storage/vendor_adapter/imx8mm_mmc_adapter.c",
+      "summary": "NXP i.MX8MM平台MMC适配文件，实现平台特定的SdioRescan函数，调用sdhci_esdhc_sdio_rescan进行i.MX8MM的SDIO重扫描。",
+      "tags": ["mmc", "imx8mm", "nxp", "厂商适配", "linux内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/model/usb/host/include/usb_net_adapter.h",
+      "type": "file",
+      "name": "usb_net_adapter.h",
+      "filePath": "adapter/khdf/linux/model/usb/host/include/usb_net_adapter.h",
+      "summary": "Linux内核USB网络适配器头文件，定义USB网络设备适配的结构体、状态标志和RNDIS等管理接口函数声明。",
+      "tags": ["头文件", "usb", "网络", "linux内核", "适配层"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/linux/model/usb/host/include/usb_pnp_notify.h",
+      "type": "file",
+      "name": "usb_pnp_notify.h",
+      "filePath": "adapter/khdf/linux/model/usb/host/include/usb_pnp_notify.h",
+      "summary": "Linux内核USB即插即用通知头文件，定义USB设备热插拔通知和电源事件的数据结构和接口。",
+      "tags": ["头文件", "usb", "即插即用", "linux内核", "热插拔"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/linux/model/usb/host/Kconfig",
+      "type": "file",
+      "name": "Kconfig",
+      "filePath": "adapter/khdf/linux/model/usb/host/Kconfig",
+      "summary": "Linux内核USB主机驱动模型Kconfig配置文件，定义USB HDF主机适配的编译选项。",
+      "tags": ["configuration", "linux内核", "usb", "host", "kconfig"],
+      "complexity": "simple"
+    },
+    {
+      "id": "service:adapter/khdf/linux/model/usb/host/Makefile",
+      "type": "service",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/linux/model/usb/host/Makefile",
+      "summary": "Linux内核USB主机驱动模型构建文件，定义USB网络适配器和即插即用通知模块的编译规则。",
+      "tags": ["infrastructure", "build-system", "linux内核", "usb", "host"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/model/usb/host/src/usb_net_adapter.c",
+      "type": "file",
+      "name": "usb_net_adapter.c",
+      "filePath": "adapter/khdf/linux/model/usb/host/src/usb_net_adapter.c",
+      "summary": "Linux内核USB网络适配器核心实现文件（1220行），提供USB网络设备的完整驱动框架，包括RNDIS协议处理、数据收发、网络设备注册、MTU管理和统计信息等。",
+      "tags": ["usb", "网络", "linux内核", "rndis", "设备驱动", "以太网"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:adapter/khdf/linux/model/usb/host/src/usb_pnp_notify.c",
+      "type": "file",
+      "name": "usb_pnp_notify.c",
+      "filePath": "adapter/khdf/linux/model/usb/host/src/usb_pnp_notify.c",
+      "summary": "Linux内核USB即插即用通知实现文件（943行），提供USB设备插入/拔出事件通知、驱动匹配、电源管理事件处理和设备管理服务接口。",
+      "tags": ["usb", "即插即用", "linux内核", "事件通知", "热插拔"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:adapter/khdf/linux/network/include/net_device_adapter.h",
+      "type": "file",
+      "name": "net_device_adapter.h",
+      "filePath": "adapter/khdf/linux/network/include/net_device_adapter.h",
+      "summary": "Linux内核网络设备适配头文件，定义网络设备适配器的数据结构和操作接口。",
+      "tags": ["头文件", "网络设备", "linux内核", "适配层"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/network/include/net_device_types_adapter.h",
+      "type": "file",
+      "name": "net_device_types_adapter.h",
+      "filePath": "adapter/khdf/linux/network/include/net_device_types_adapter.h",
+      "summary": "Linux内核网络设备类型适配头文件，定义网络设备类型相关的适配结构体和常量。",
+      "tags": ["头文件", "网络设备", "类型定义", "linux内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/network/include/netbuf_adapter.h",
+      "type": "file",
+      "name": "netbuf_adapter.h",
+      "filePath": "adapter/khdf/linux/network/include/netbuf_adapter.h",
+      "summary": "Linux内核网络缓冲区适配头文件，定义网络数据包缓冲区的适配结构体和操作接口，对接Linux sk_buff。",
+      "tags": ["头文件", "网络缓冲区", "linux内核", "skb", "适配层"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/network/Kconfig",
+      "type": "file",
+      "name": "Kconfig",
+      "filePath": "adapter/khdf/linux/network/Kconfig",
+      "summary": "Linux内核网络Kconfig配置文件，定义HDF网络子系统的编译选项。",
+      "tags": ["configuration", "linux内核", "network", "kconfig"],
+      "complexity": "simple"
+    },
+    {
+      "id": "service:adapter/khdf/linux/network/Makefile",
+      "type": "service",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/linux/network/Makefile",
+      "summary": "Linux内核网络顶层构建文件，定义HDF网络子系统的编译入口和子目录。",
+      "tags": ["infrastructure", "build-system", "linux内核", "network"],
+      "complexity": "simple"
+    },
+    {
+      "id": "service:adapter/khdf/linux/network/src/Makefile",
+      "type": "service",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/linux/network/src/Makefile",
+      "summary": "Linux内核网络源文件构建文件，定义网络设备适配和网络缓冲区适配源码的编译规则。",
+      "tags": ["infrastructure", "build-system", "linux内核", "network"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/network/src/net_device_adapter.c",
+      "type": "file",
+      "name": "net_device_adapter.c",
+      "filePath": "adapter/khdf/linux/network/src/net_device_adapter.c",
+      "summary": "Linux内核网络设备适配实现文件（466行），提供Linux网络设备到HDF框架的适配转换，实现net_device操作注册和管理。",
+      "tags": ["网络设备", "linux内核", "适配层", "驱动适配"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:adapter/khdf/linux/network/src/netbuf_adapter.c",
+      "type": "file",
+      "name": "netbuf_adapter.c",
+      "filePath": "adapter/khdf/linux/network/src/netbuf_adapter.c",
+      "summary": "Linux内核网络缓冲区适配实现文件（441行），提供HDF NetBuf与Linux sk_buff之间的双向转换和内存管理。",
+      "tags": ["网络缓冲区", "linux内核", "skb", "适配层", "内存管理"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/include/hdf_log_adapter.h",
+      "type": "file",
+      "name": "hdf_log_adapter.h",
+      "filePath": "adapter/khdf/linux/osal/include/hdf_log_adapter.h",
+      "summary": "Linux内核HDF日志适配接口头文件，对接Linux printk日志系统，定义HDF日志级别宏和输出格式。",
+      "tags": ["日志", "头文件", "linux内核", "适配层"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/include/hdf_types.h",
+      "type": "file",
+      "name": "hdf_types.h",
+      "filePath": "adapter/khdf/linux/osal/include/hdf_types.h",
+      "summary": "Linux内核HDF类型定义头文件，定义HDF框架在Linux系统下的基础数据类型。",
+      "tags": ["类型定义", "头文件", "linux内核", "基础类型"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/include/osal_atomic_def.h",
+      "type": "file",
+      "name": "osal_atomic_def.h",
+      "filePath": "adapter/khdf/linux/osal/include/osal_atomic_def.h",
+      "summary": "Linux内核原子操作定义头文件，对接Linux atomic接口，提供原子类型和操作宏。",
+      "tags": ["原子操作", "头文件", "linux内核", "并发同步"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/include/osal_cdev_adapter.h",
+      "type": "file",
+      "name": "osal_cdev_adapter.h",
+      "filePath": "adapter/khdf/linux/osal/include/osal_cdev_adapter.h",
+      "summary": "Linux内核字符设备适配头文件，定义Linux字符设备操作的结构体和接口。",
+      "tags": ["字符设备", "头文件", "linux内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/include/osal_io_adapter.h",
+      "type": "file",
+      "name": "osal_io_adapter.h",
+      "filePath": "adapter/khdf/linux/osal/include/osal_io_adapter.h",
+      "summary": "Linux内核IO适配头文件，定义IO读写操作适配接口和数据宽度枚举。",
+      "tags": ["io操作", "头文件", "linux内核", "适配层"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/include/osal_math.h",
+      "type": "file",
+      "name": "osal_math.h",
+      "filePath": "adapter/khdf/linux/osal/include/osal_math.h",
+      "summary": "Linux内核数学运算头文件，提供安全整数除法和数学运算适配接口。",
+      "tags": ["数学运算", "头文件", "linux内核", "工具函数"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/include/osal_uaccess.h",
+      "type": "file",
+      "name": "osal_uaccess.h",
+      "filePath": "adapter/khdf/linux/osal/include/osal_uaccess.h",
+      "summary": "Linux内核用户空间访问头文件，提供内核态与用户态之间的数据安全拷贝接口。",
+      "tags": ["用户空间访问", "头文件", "linux内核", "内存管理"],
+      "complexity": "simple"
+    },
+    {
+      "id": "service:adapter/khdf/linux/osal/Makefile",
+      "type": "service",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/linux/osal/Makefile",
+      "summary": "Linux内核OSAL顶层构建文件，定义操作系统抽象层源码的编译入口和子目录。",
+      "tags": ["infrastructure", "build-system", "linux内核", "osal"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/khdf/linux/model/storage/sdio_adapter.c",
+      "target": "function:adapter/khdf/linux/model/storage/sdio_adapter.c:LinuxSdioBind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/linux/model/storage/sdio_adapter.c",
+      "target": "function:adapter/khdf/linux/model/storage/sdio_adapter.c:LinuxSdioRescan",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/linux/model/storage/sdio_adapter.c",
+      "target": "function:adapter/khdf/linux/model/storage/sdio_adapter.c:LinuxSdioBind",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:adapter/khdf/linux/model/storage/sdio_adapter.c:LinuxSdioRescan",
+      "target": "file:adapter/khdf/linux/model/storage/mmc_adapter.c",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:adapter/khdf/linux/model/storage/sdio_adapter.c",
+      "target": "file:adapter/khdf/linux/model/storage/vendor_adapter/hi35xx_mmc_adapter.c",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:adapter/khdf/linux/model/storage/sdio_adapter.c",
+      "target": "file:adapter/khdf/linux/model/storage/vendor_adapter/imx8mm_mmc_adapter.c",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "service:adapter/khdf/linux/model/usb/host/Makefile",
+      "target": "file:adapter/khdf/linux/model/usb/host/src/usb_net_adapter.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "service:adapter/khdf/linux/model/usb/host/Makefile",
+      "target": "file:adapter/khdf/linux/model/usb/host/src/usb_pnp_notify.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/linux/model/usb/host/src/usb_net_adapter.c",
+      "target": "file:adapter/khdf/linux/model/usb/host/include/usb_net_adapter.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:adapter/khdf/linux/model/usb/host/src/usb_pnp_notify.c",
+      "target": "file:adapter/khdf/linux/model/usb/host/include/usb_pnp_notify.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "service:adapter/khdf/linux/network/src/Makefile",
+      "target": "file:adapter/khdf/linux/network/src/net_device_adapter.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "service:adapter/khdf/linux/network/src/Makefile",
+      "target": "file:adapter/khdf/linux/network/src/netbuf_adapter.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/linux/network/src/net_device_adapter.c",
+      "target": "file:adapter/khdf/linux/network/include/net_device_adapter.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:adapter/khdf/linux/network/src/netbuf_adapter.c",
+      "target": "file:adapter/khdf/linux/network/include/netbuf_adapter.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

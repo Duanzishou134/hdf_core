@@ -1,0 +1,565 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/test/unittest/platform/common/spi_driver_test.c",
+      "type": "file",
+      "name": "spi_driver_test.c",
+      "filePath": "framework/test/unittest/platform/common/spi_driver_test.c",
+      "summary": "SPI驱动接口单元测试，验证SPI设备驱动的注册和基础SPI设备管理。",
+      "tags": [
+        "test",
+        "unit-test",
+        "spi",
+        "driver"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/spi_driver_test.c:SpiTestDispatch",
+      "type": "function",
+      "name": "SpiTestDispatch",
+      "filePath": "framework/test/unittest/platform/common/spi_driver_test.c",
+      "lineRange": [
+        21,
+        46
+      ],
+      "summary": "驱动命令分发函数，根据客户端传入的命令码路由到对应的处理函数执行具体操作。",
+      "tags": [
+        "command-dispatch",
+        "ioctl-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/spi_driver_test.c:SpiTestInitFromHcs",
+      "type": "function",
+      "name": "SpiTestInitFromHcs",
+      "filePath": "framework/test/unittest/platform/common/spi_driver_test.c",
+      "lineRange": [
+        48,
+        91
+      ],
+      "summary": "驱动初始化函数，负责设备资源配置、硬件初始化和驱动级数据结构的创建。",
+      "tags": [
+        "driver-init",
+        "initialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/spi_driver_test.c:SpiTestBind",
+      "type": "function",
+      "name": "SpiTestBind",
+      "filePath": "framework/test/unittest/platform/common/spi_driver_test.c",
+      "lineRange": [
+        93,
+        119
+      ],
+      "summary": "驱动绑定函数，将驱动与HDF设备对象建立关联并注册设备服务接口。",
+      "tags": [
+        "driver-bind",
+        "service-registration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/spi_driver_test.c:SpiTestRelease",
+      "type": "function",
+      "name": "SpiTestRelease",
+      "filePath": "framework/test/unittest/platform/common/spi_driver_test.c",
+      "lineRange": [
+        127,
+        136
+      ],
+      "summary": "驱动资源释放函数，负责回收初始化阶段分配的内存、关闭硬件设备并清理状态。",
+      "tags": [
+        "driver-release",
+        "cleanup"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/test/unittest/platform/common/spi_driver_test.c:SpiTestConfig",
+      "type": "class",
+      "name": "SpiTestConfig",
+      "filePath": "framework/test/unittest/platform/common/spi_driver_test.c",
+      "lineRange": [
+        19,
+        19
+      ],
+      "summary": "SpiTestConfig数据结构定义。",
+      "tags": [
+        "data-model",
+        "struct"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/spi_test.c",
+      "type": "file",
+      "name": "spi_test.c",
+      "filePath": "framework/test/unittest/platform/common/spi_test.c",
+      "summary": "SPI服务接口综合单元测试（超过550行），验证SPI的传输模式、时钟配置、全双工/半双工读写等功能。",
+      "tags": [
+        "test",
+        "unit-test",
+        "spi",
+        "service",
+        "transfer"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/spi_test.c:SpiTestGetConfig",
+      "type": "function",
+      "name": "SpiTestGetConfig",
+      "filePath": "framework/test/unittest/platform/common/spi_test.c",
+      "lineRange": [
+        25,
+        102
+      ],
+      "summary": "属性查询函数，从设备或驱动数据结构中获取指定属性的当前值。",
+      "tags": [
+        "getter",
+        "query"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/spi_test.c:SpiTesterPut",
+      "type": "function",
+      "name": "SpiTesterPut",
+      "filePath": "framework/test/unittest/platform/common/spi_test.c",
+      "lineRange": [
+        135,
+        151
+      ],
+      "summary": "测试/检查函数，验证设备状态或数据有效性的条件判断逻辑。",
+      "tags": [
+        "validation",
+        "check"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/spi_test.c:SpiCmpMemByBits",
+      "type": "function",
+      "name": "SpiCmpMemByBits",
+      "filePath": "framework/test/unittest/platform/common/spi_test.c",
+      "lineRange": [
+        168,
+        197
+      ],
+      "summary": "测试用例函数，对特定API/功能进行单元测试验证，包含测试前置条件准备、执行被测操作和结果断言。",
+      "tags": [
+        "test-case",
+        "unit-test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/spi_test.c:SpiDoTransferTest",
+      "type": "function",
+      "name": "SpiDoTransferTest",
+      "filePath": "framework/test/unittest/platform/common/spi_test.c",
+      "lineRange": [
+        199,
+        234
+      ],
+      "summary": "测试/检查函数，验证设备状态或数据有效性的条件判断逻辑。",
+      "tags": [
+        "validation",
+        "check"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/spi_test.c:SpiTransferTest",
+      "type": "function",
+      "name": "SpiTransferTest",
+      "filePath": "framework/test/unittest/platform/common/spi_test.c",
+      "lineRange": [
+        236,
+        265
+      ],
+      "summary": "测试/检查函数，验证设备状态或数据有效性的条件判断逻辑。",
+      "tags": [
+        "validation",
+        "check"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/spi_test.c:SpiMultiTransferTest",
+      "type": "function",
+      "name": "SpiMultiTransferTest",
+      "filePath": "framework/test/unittest/platform/common/spi_test.c",
+      "lineRange": [
+        272,
+        310
+      ],
+      "summary": "测试/检查函数，验证设备状态或数据有效性的条件判断逻辑。",
+      "tags": [
+        "validation",
+        "check"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/spi_test.c:SpiSetDmaIntMsg",
+      "type": "function",
+      "name": "SpiSetDmaIntMsg",
+      "filePath": "framework/test/unittest/platform/common/spi_test.c",
+      "lineRange": [
+        319,
+        349
+      ],
+      "summary": "属性配置函数，设置设备或驱动的指定参数/状态。",
+      "tags": [
+        "setter",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/spi_test.c:SpiDmaTransferTest",
+      "type": "function",
+      "name": "SpiDmaTransferTest",
+      "filePath": "framework/test/unittest/platform/common/spi_test.c",
+      "lineRange": [
+        361,
+        397
+      ],
+      "summary": "测试/检查函数，验证设备状态或数据有效性的条件判断逻辑。",
+      "tags": [
+        "validation",
+        "check"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/spi_test.c:SpiIntTransferTest",
+      "type": "function",
+      "name": "SpiIntTransferTest",
+      "filePath": "framework/test/unittest/platform/common/spi_test.c",
+      "lineRange": [
+        399,
+        432
+      ],
+      "summary": "测试/检查函数，验证设备状态或数据有效性的条件判断逻辑。",
+      "tags": [
+        "validation",
+        "check"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/spi_test.c:SpiReliabilityTest",
+      "type": "function",
+      "name": "SpiReliabilityTest",
+      "filePath": "framework/test/unittest/platform/common/spi_test.c",
+      "lineRange": [
+        434,
+        451
+      ],
+      "summary": "测试/检查函数，验证设备状态或数据有效性的条件判断逻辑。",
+      "tags": [
+        "validation",
+        "check"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/spi_test.c:SpiTestAll",
+      "type": "function",
+      "name": "SpiTestAll",
+      "filePath": "framework/test/unittest/platform/common/spi_test.c",
+      "lineRange": [
+        453,
+        480
+      ],
+      "summary": "测试/检查函数，验证设备状态或数据有效性的条件判断逻辑。",
+      "tags": [
+        "validation",
+        "check"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/spi_test.c:SpiIfPerformanceTest",
+      "type": "function",
+      "name": "SpiIfPerformanceTest",
+      "filePath": "framework/test/unittest/platform/common/spi_test.c",
+      "lineRange": [
+        482,
+        509
+      ],
+      "summary": "测试/检查函数，验证设备状态或数据有效性的条件判断逻辑。",
+      "tags": [
+        "validation",
+        "check"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/spi_test.c:SpiTestExecute",
+      "type": "function",
+      "name": "SpiTestExecute",
+      "filePath": "framework/test/unittest/platform/common/spi_test.c",
+      "lineRange": [
+        527,
+        558
+      ],
+      "summary": "测试/检查函数，验证设备状态或数据有效性的条件判断逻辑。",
+      "tags": [
+        "validation",
+        "check"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/test/unittest/platform/common/spi_test.c:SpiCfg",
+      "type": "class",
+      "name": "SpiCfg",
+      "filePath": "framework/test/unittest/platform/common/spi_test.c",
+      "lineRange": [
+        158,
+        158
+      ],
+      "summary": "SpiCfg数据结构定义。",
+      "tags": [
+        "data-model",
+        "struct"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/test/unittest/platform/common/spi_test.c:SpiTestFunc",
+      "type": "class",
+      "name": "SpiTestFunc",
+      "filePath": "framework/test/unittest/platform/common/spi_test.c",
+      "lineRange": [
+        511,
+        515
+      ],
+      "summary": "SpiTestFunc数据结构定义。",
+      "tags": [
+        "data-model",
+        "struct"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/spi_test.h",
+      "type": "file",
+      "name": "spi_test.h",
+      "filePath": "framework/test/unittest/platform/common/spi_test.h",
+      "summary": "SPI测试头文件，定义SPI测试用例函数声明和传输配置结构。",
+      "tags": [
+        "test",
+        "unit-test",
+        "spi",
+        "header"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_driver_test.c",
+      "target": "function:framework/test/unittest/platform/common/spi_driver_test.c:SpiTestDispatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_driver_test.c",
+      "target": "function:framework/test/unittest/platform/common/spi_driver_test.c:SpiTestInitFromHcs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_driver_test.c",
+      "target": "function:framework/test/unittest/platform/common/spi_driver_test.c:SpiTestBind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_driver_test.c",
+      "target": "function:framework/test/unittest/platform/common/spi_driver_test.c:SpiTestRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_driver_test.c",
+      "target": "class:framework/test/unittest/platform/common/spi_driver_test.c:SpiTestConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_driver_test.c",
+      "target": "class:framework/test/unittest/platform/common/spi_driver_test.c:SpiTestConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_driver_test.c",
+      "target": "file:framework/test/unittest/platform/common/spi_test.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "function:framework/test/unittest/platform/common/spi_test.c:SpiTestGetConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "function:framework/test/unittest/platform/common/spi_test.c:SpiTesterPut",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "function:framework/test/unittest/platform/common/spi_test.c:SpiCmpMemByBits",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "function:framework/test/unittest/platform/common/spi_test.c:SpiDoTransferTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "function:framework/test/unittest/platform/common/spi_test.c:SpiTransferTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "function:framework/test/unittest/platform/common/spi_test.c:SpiMultiTransferTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "function:framework/test/unittest/platform/common/spi_test.c:SpiSetDmaIntMsg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "function:framework/test/unittest/platform/common/spi_test.c:SpiDmaTransferTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "function:framework/test/unittest/platform/common/spi_test.c:SpiIntTransferTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "function:framework/test/unittest/platform/common/spi_test.c:SpiReliabilityTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "function:framework/test/unittest/platform/common/spi_test.c:SpiTestAll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "function:framework/test/unittest/platform/common/spi_test.c:SpiIfPerformanceTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "function:framework/test/unittest/platform/common/spi_test.c:SpiTestExecute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "function:framework/test/unittest/platform/common/spi_test.c:SpiTestExecute",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "class:framework/test/unittest/platform/common/spi_test.c:SpiCfg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "class:framework/test/unittest/platform/common/spi_test.c:SpiCfg",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "class:framework/test/unittest/platform/common/spi_test.c:SpiTestFunc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "class:framework/test/unittest/platform/common/spi_test.c:SpiTestFunc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "class:framework/test/unittest/platform/common/spi_test.c:SpiTestFunc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "class:framework/test/unittest/platform/common/spi_test.c:SpiTestFunc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/spi_test.c",
+      "target": "file:framework/test/unittest/platform/common/spi_test.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

@@ -1,0 +1,1518 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hc-gen/src/opcode.h",
+      "type": "file",
+      "name": "opcode.h",
+      "filePath": "framework/tools/hc-gen/src/opcode.h",
+      "summary": "HCS字节码操作码定义头文件，定义各AST节点类型对应的字节码操作码枚举值，是字节码生成与反编译的协议定义。",
+      "tags": [
+        "protocol",
+        "enum",
+        "bytecode"
+      ],
+      "complexity": "simple",
+      "languageNotes": "定义18种字节码操作码（BYTECODE_NODE_OP~BYTECODE_TERM_OP），对应AST各节点类型的二进制编码"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/src/option.cpp",
+      "type": "file",
+      "name": "option.cpp",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "summary": "命令行选项解析实现，使用getopt解析标准选项（帮助、版本、输出名、反编译、字节码/文本/宏/启动配置生成），提供选项查询接口。",
+      "tags": [
+        "cli",
+        "option-parsing",
+        "configuration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/src/option.h",
+      "type": "file",
+      "name": "option.h",
+      "filePath": "framework/tools/hc-gen/src/option.h",
+      "summary": "命令行选项解析头文件，声明Option单例类，提供所有生成输出类型的布尔开关及源文件路径、输出文件名、符号前缀等配置项。",
+      "tags": [
+        "cli",
+        "interface",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/src/parser.cpp",
+      "type": "file",
+      "name": "parser.cpp",
+      "filePath": "framework/tools/hc-gen/src/parser.cpp",
+      "summary": "HCS语法解析器实现，将Token流解析为AST树，支持节点定义、属性定义、模板、引用（copy/ref/delete/inherit）、数组及include指令处理。",
+      "tags": [
+        "parser",
+        "syntax-analysis",
+        "ast-builder"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:ParseOptions",
+      "type": "function",
+      "name": "ParseOptions",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        57,
+        69
+      ],
+      "summary": "解析命令行选项，使用getopt处理参数并设置Option单例。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:SetOptionData",
+      "type": "function",
+      "name": "SetOptionData",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        71,
+        121
+      ],
+      "summary": "设置具体的选项数据，根据opt字符设置对应的布尔开关。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:ShowUsage",
+      "type": "function",
+      "name": "ShowUsage",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        123,
+        139
+      ],
+      "summary": "输出工具的完整使用帮助信息，包括所有可用选项的说明。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:ShowOption",
+      "type": "function",
+      "name": "ShowOption",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        141,
+        144
+      ],
+      "summary": "ShowOption函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:ShouldShowUsage",
+      "type": "function",
+      "name": "ShouldShowUsage",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        146,
+        149
+      ],
+      "summary": "ShouldShowUsage函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:ShowVersion",
+      "type": "function",
+      "name": "ShowVersion",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        151,
+        155
+      ],
+      "summary": "ShowVersion函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:OptionError",
+      "type": "function",
+      "name": "OptionError",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        157,
+        160
+      ],
+      "summary": "OptionError函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:ShouldShowVersion",
+      "type": "function",
+      "name": "ShouldShowVersion",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        162,
+        165
+      ],
+      "summary": "ShouldShowVersion函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:ShouldAlign",
+      "type": "function",
+      "name": "ShouldAlign",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        167,
+        170
+      ],
+      "summary": "ShouldAlign函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenTextConfig",
+      "type": "function",
+      "name": "ShouldGenTextConfig",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        172,
+        175
+      ],
+      "summary": "ShouldGenTextConfig函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenMacroConfig",
+      "type": "function",
+      "name": "ShouldGenMacroConfig",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        177,
+        180
+      ],
+      "summary": "ShouldGenMacroConfig函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenBinaryConfig",
+      "type": "function",
+      "name": "ShouldGenBinaryConfig",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        182,
+        185
+      ],
+      "summary": "ShouldGenBinaryConfig函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenHexDump",
+      "type": "function",
+      "name": "ShouldGenHexDump",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        187,
+        190
+      ],
+      "summary": "ShouldGenHexDump函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:ShouldDecompile",
+      "type": "function",
+      "name": "ShouldDecompile",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        192,
+        195
+      ],
+      "summary": "ShouldDecompile函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenStartConfig",
+      "type": "function",
+      "name": "ShouldGenStartConfig",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        197,
+        200
+      ],
+      "summary": "ShouldGenStartConfig函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:GetSymbolPrefix",
+      "type": "function",
+      "name": "GetSymbolPrefix",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        202,
+        205
+      ],
+      "summary": "GetSymbolPrefix函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:VerboseLog",
+      "type": "function",
+      "name": "VerboseLog",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        207,
+        210
+      ],
+      "summary": "VerboseLog函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:SetOptionError",
+      "type": "function",
+      "name": "SetOptionError",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        212,
+        216
+      ],
+      "summary": "SetOptionError函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:GetSourceName",
+      "type": "function",
+      "name": "GetSourceName",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        218,
+        221
+      ],
+      "summary": "GetSourceName函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:GetSourceNameBase",
+      "type": "function",
+      "name": "GetSourceNameBase",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        223,
+        226
+      ],
+      "summary": "GetSourceNameBase函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:GetOutputName",
+      "type": "function",
+      "name": "GetOutputName",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        228,
+        231
+      ],
+      "summary": "GetOutputName函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:SetSourceOption",
+      "type": "function",
+      "name": "SetSourceOption",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        233,
+        245
+      ],
+      "summary": "设置源文件选项，验证文件可读性并提取文件名信息。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/option.cpp:GetVersion",
+      "type": "function",
+      "name": "GetVersion",
+      "filePath": "framework/tools/hc-gen/src/option.cpp",
+      "lineRange": [
+        247,
+        251
+      ],
+      "summary": "GetVersion函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/parser.cpp:CleanError",
+      "type": "function",
+      "name": "CleanError",
+      "filePath": "framework/tools/hc-gen/src/parser.cpp",
+      "lineRange": [
+        18,
+        21
+      ],
+      "summary": "CleanError函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/parser.cpp:Parse",
+      "type": "function",
+      "name": "Parse",
+      "filePath": "framework/tools/hc-gen/src/parser.cpp",
+      "lineRange": [
+        23,
+        48
+      ],
+      "summary": "语法分析主入口，协调词法分析和语法解析。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/parser.cpp:ParseOneContent",
+      "type": "function",
+      "name": "ParseOneContent",
+      "filePath": "framework/tools/hc-gen/src/parser.cpp",
+      "lineRange": [
+        50,
+        87
+      ],
+      "summary": "解析单个HCS文件的完整内容，包括词法分析和节点/属性解析。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/parser.cpp:ParseOne",
+      "type": "function",
+      "name": "ParseOne",
+      "filePath": "framework/tools/hc-gen/src/parser.cpp",
+      "lineRange": [
+        89,
+        119
+      ],
+      "summary": "递归解析HCS文件及其include的文件，支持循环包含检测。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/parser.cpp:CheckCycleInclude",
+      "type": "function",
+      "name": "CheckCycleInclude",
+      "filePath": "framework/tools/hc-gen/src/parser.cpp",
+      "lineRange": [
+        121,
+        124
+      ],
+      "summary": "CheckCycleInclude函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/parser.cpp:ProcessInclude",
+      "type": "function",
+      "name": "ProcessInclude",
+      "filePath": "framework/tools/hc-gen/src/parser.cpp",
+      "lineRange": [
+        126,
+        168
+      ],
+      "summary": "处理include指令，解析被包含文件的完整路径并递归解析。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/parser.cpp:ParseNode",
+      "type": "function",
+      "name": "ParseNode",
+      "filePath": "framework/tools/hc-gen/src/parser.cpp",
+      "lineRange": [
+        170,
+        207
+      ],
+      "summary": "解析HCS节点定义（关键字后跟大括号块），创建ConfigNode。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/parser.cpp:ParseTerm",
+      "type": "function",
+      "name": "ParseTerm",
+      "filePath": "framework/tools/hc-gen/src/parser.cpp",
+      "lineRange": [
+        209,
+        253
+      ],
+      "summary": "解析HCS属性定义（键值对），创建ConfigTerm。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/parser.cpp:ParseTemplate",
+      "type": "function",
+      "name": "ParseTemplate",
+      "filePath": "framework/tools/hc-gen/src/parser.cpp",
+      "lineRange": [
+        255,
+        270
+      ],
+      "summary": "解析模板节点定义，设置节点类型为模板。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeAndTerm",
+      "type": "function",
+      "name": "ParseNodeAndTerm",
+      "filePath": "framework/tools/hc-gen/src/parser.cpp",
+      "lineRange": [
+        272,
+        297
+      ],
+      "summary": "解析节点和属性的混合体，在节点定义后继续解析其内部的属性和子节点。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeWithRef",
+      "type": "function",
+      "name": "ParseNodeWithRef",
+      "filePath": "framework/tools/hc-gen/src/parser.cpp",
+      "lineRange": [
+        299,
+        318
+      ],
+      "summary": "解析带引用类型的节点，分发到copy/ref/delete/inherit处理。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeCopy",
+      "type": "function",
+      "name": "ParseNodeCopy",
+      "filePath": "framework/tools/hc-gen/src/parser.cpp",
+      "lineRange": [
+        321,
+        335
+      ],
+      "summary": "解析节点复制语法（::前缀），创建复制引用节点。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeRef",
+      "type": "function",
+      "name": "ParseNodeRef",
+      "filePath": "framework/tools/hc-gen/src/parser.cpp",
+      "lineRange": [
+        338,
+        354
+      ],
+      "summary": "解析节点引用语法（&前缀），创建引用节点。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeDelete",
+      "type": "function",
+      "name": "ParseNodeDelete",
+      "filePath": "framework/tools/hc-gen/src/parser.cpp",
+      "lineRange": [
+        357,
+        368
+      ],
+      "summary": "解析节点删除语法（~前缀），创建删除引用节点。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeInherit",
+      "type": "function",
+      "name": "ParseNodeInherit",
+      "filePath": "framework/tools/hc-gen/src/parser.cpp",
+      "lineRange": [
+        371,
+        390
+      ],
+      "summary": "解析节点继承语法（^前缀），创建继承引用节点。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/parser.cpp:ParseArray",
+      "type": "function",
+      "name": "ParseArray",
+      "filePath": "framework/tools/hc-gen/src/parser.cpp",
+      "lineRange": [
+        392,
+        433
+      ],
+      "summary": "解析数组定义（方括号语法），创建ConfigArray并解析数组元素。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/parser.cpp:GetAst",
+      "type": "function",
+      "name": "GetAst",
+      "filePath": "framework/tools/hc-gen/src/parser.cpp",
+      "lineRange": [
+        435,
+        438
+      ],
+      "summary": "GetAst函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ParseOptions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ParseOptions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:SetOptionData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:SetOptionData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShowUsage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShowUsage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShowOption",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShowOption",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldShowUsage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldShowUsage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShowVersion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShowVersion",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:OptionError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:OptionError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldShowVersion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldShowVersion",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldAlign",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldAlign",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenTextConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenTextConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenMacroConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenMacroConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenBinaryConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenBinaryConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenHexDump",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenHexDump",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldDecompile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldDecompile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenStartConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenStartConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetSymbolPrefix",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetSymbolPrefix",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:VerboseLog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:VerboseLog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:SetOptionError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:SetOptionError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetSourceName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetSourceName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetSourceNameBase",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetSourceNameBase",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetOutputName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetOutputName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:SetSourceOption",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:SetSourceOption",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetVersion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetVersion",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:CleanError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:CleanError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:Parse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:Parse",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseOneContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseOneContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseOne",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseOne",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:CheckCycleInclude",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:CheckCycleInclude",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ProcessInclude",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ProcessInclude",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseTerm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseTerm",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseTemplate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseTemplate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeAndTerm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeAndTerm",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeWithRef",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeWithRef",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeCopy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeCopy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeRef",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeRef",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeDelete",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeDelete",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeInherit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeInherit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:ParseArray",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:GetAst",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "function:framework/tools/hc-gen/src/parser.cpp:GetAst",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "file:framework/tools/hc-gen/src/option.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "file:framework/tools/hc-gen/src/logger.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "file:framework/tools/hc-gen/src/parser.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "file:framework/tools/hc-gen/src/ast.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "file:framework/tools/hc-gen/src/lexer.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "file:framework/tools/hc-gen/src/logger.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "file:framework/tools/hc-gen/src/option.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "file:framework/tools/hc-gen/src/types.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/option.cpp",
+      "target": "file:framework/tools/hc-gen/src/option.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/parser.cpp",
+      "target": "file:framework/tools/hc-gen/src/parser.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:Parse",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetSourceName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:Parse",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Merge",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:Parse",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Dump",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:Parse",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetAstRoot",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:Parse",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Expand",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseOneContent",
+      "target": "function:framework/tools/hc-gen/src/text_gen.cpp:Initialize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseOneContent",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:Lex",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseOne",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Dump",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ProcessInclude",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:Lex",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseNode",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:Lex",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseNode",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:AddChild",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseTerm",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:Lex",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseTerm",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:AddChild",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseTemplate",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:Lex",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseTemplate",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetNodeType",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeAndTerm",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:Lex",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeCopy",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetNodeType",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeCopy",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetRefPath",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeRef",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:Lex",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeRef",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetNodeType",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeRef",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetRefPath",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeDelete",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetNodeType",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeInherit",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:Lex",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeInherit",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetNodeType",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseNodeInherit",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetRefPath",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseArray",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:Lex",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/parser.cpp:ParseArray",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:AddChild",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

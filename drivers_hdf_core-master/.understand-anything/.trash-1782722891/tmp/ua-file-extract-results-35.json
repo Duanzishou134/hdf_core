@@ -1,0 +1,871 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/test/unittest/platform/common/uart_driver_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 138,
+      "nonEmptyLines": 125,
+      "functions": [
+        {
+          "name": "UartTestDispatch",
+          "startLine": 18,
+          "endLine": 44,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "UartTestReadConfig",
+          "startLine": 46,
+          "endLine": 91,
+          "params": [
+            "config",
+            "node"
+          ]
+        },
+        {
+          "name": "UartTestBind",
+          "startLine": 93,
+          "endLine": 113,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "UartTestInit",
+          "startLine": 115,
+          "endLine": 119,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "UartTestRelease",
+          "startLine": 121,
+          "endLine": 129,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "UartTestConfig",
+          "startLine": 16,
+          "endLine": 16,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 131,
+          "endLine": 131,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "UartTestConfig",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 131,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "UartTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 24
+        },
+        {
+          "caller": "UartTestDispatch",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 27
+        },
+        {
+          "caller": "UartTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 28
+        },
+        {
+          "caller": "UartTestDispatch",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 31
+        },
+        {
+          "caller": "UartTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 32
+        },
+        {
+          "caller": "UartTestDispatch",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 35
+        },
+        {
+          "caller": "UartTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 36
+        },
+        {
+          "caller": "UartTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 40
+        },
+        {
+          "caller": "UartTestReadConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 53
+        },
+        {
+          "caller": "UartTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 55
+        },
+        {
+          "caller": "UartTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 58
+        },
+        {
+          "caller": "UartTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 60
+        },
+        {
+          "caller": "UartTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 63
+        },
+        {
+          "caller": "UartTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 65
+        },
+        {
+          "caller": "UartTestReadConfig",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 68
+        },
+        {
+          "caller": "UartTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 70
+        },
+        {
+          "caller": "UartTestReadConfig",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 73
+        },
+        {
+          "caller": "UartTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "UartTestReadConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 76
+        },
+        {
+          "caller": "UartTestReadConfig",
+          "callee": "GetUint32Array",
+          "lineNumber": 79
+        },
+        {
+          "caller": "UartTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 81
+        },
+        {
+          "caller": "UartTestReadConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 82
+        },
+        {
+          "caller": "UartTestReadConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 83
+        },
+        {
+          "caller": "UartTestReadConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 89
+        },
+        {
+          "caller": "UartTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 99
+        },
+        {
+          "caller": "UartTestBind",
+          "callee": "UartTestReadConfig",
+          "lineNumber": 103
+        },
+        {
+          "caller": "UartTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 105
+        },
+        {
+          "caller": "UartTestRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 126
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 5,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/uart_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 372,
+      "nonEmptyLines": 329,
+      "functions": [
+        {
+          "name": "UartTestGetConfig",
+          "startLine": 20,
+          "endLine": 97,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "UartBufFree",
+          "startLine": 99,
+          "endLine": 105,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "UartTesterPut",
+          "startLine": 127,
+          "endLine": 136,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "UartWriteTest",
+          "startLine": 138,
+          "endLine": 150,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "UartReadTest",
+          "startLine": 152,
+          "endLine": 168,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "UartSetBaudTest",
+          "startLine": 171,
+          "endLine": 182,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "UartGetBaudTest",
+          "startLine": 184,
+          "endLine": 196,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "UartSetAttributeTest",
+          "startLine": 198,
+          "endLine": 217,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "UartGetAttributeTest",
+          "startLine": 219,
+          "endLine": 238,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "UartSetTransModeTest",
+          "startLine": 240,
+          "endLine": 251,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "UartReliabilityTest",
+          "startLine": 253,
+          "endLine": 274,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "UartIfPerformanceTest",
+          "startLine": 276,
+          "endLine": 302,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "UartMiniBlockWriteTest",
+          "startLine": 304,
+          "endLine": 320,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "UartTestExecute",
+          "startLine": 341,
+          "endLine": 372,
+          "params": [
+            "cmd"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "UartTestEntry",
+          "startLine": 322,
+          "endLine": 326,
+          "methods": [
+            "(*func)"
+          ],
+          "properties": [
+            "cmd",
+            "name"
+          ]
+        },
+        {
+          "name": "UartTestEntry",
+          "startLine": 328,
+          "endLine": 328,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "(*func)",
+          "line": 324,
+          "isDefault": false
+        },
+        {
+          "name": "UartTestEntry",
+          "line": 322,
+          "isDefault": false
+        },
+        {
+          "name": "UartTestEntry",
+          "line": 328,
+          "isDefault": false
+        },
+        {
+          "name": "UartTestExecute",
+          "line": 341,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "HdfIoServiceBind",
+          "lineNumber": 28
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 30
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 35
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "Dispatch",
+          "lineNumber": 42
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 44
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 48
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 49
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 53
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 54
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 59
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 60
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 66
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 71
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 73
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 78
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 80
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "memcpy_s",
+          "lineNumber": 85
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 86
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 91
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 94
+        },
+        {
+          "caller": "UartTestGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 95
+        },
+        {
+          "caller": "UartBufFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 101
+        },
+        {
+          "caller": "UartBufFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 103
+        },
+        {
+          "caller": "UartTesterPut",
+          "callee": "HDF_LOGE",
+          "lineNumber": 130
+        },
+        {
+          "caller": "UartTesterPut",
+          "callee": "UartBufFree",
+          "lineNumber": 133
+        },
+        {
+          "caller": "UartTesterPut",
+          "callee": "UartClose",
+          "lineNumber": 134
+        },
+        {
+          "caller": "UartWriteTest",
+          "callee": "UartWrite",
+          "lineNumber": 142
+        },
+        {
+          "caller": "UartWriteTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 143
+        },
+        {
+          "caller": "UartWriteTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 145
+        },
+        {
+          "caller": "UartWriteTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 148
+        },
+        {
+          "caller": "UartReadTest",
+          "callee": "UartSetTransMode",
+          "lineNumber": 156
+        },
+        {
+          "caller": "UartReadTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 158
+        },
+        {
+          "caller": "UartReadTest",
+          "callee": "UartRead",
+          "lineNumber": 161
+        },
+        {
+          "caller": "UartReadTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 163
+        },
+        {
+          "caller": "UartReadTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 166
+        },
+        {
+          "caller": "UartSetBaudTest",
+          "callee": "UartSetBaud",
+          "lineNumber": 175
+        },
+        {
+          "caller": "UartSetBaudTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 177
+        },
+        {
+          "caller": "UartSetBaudTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 180
+        },
+        {
+          "caller": "UartGetBaudTest",
+          "callee": "UartGetBaud",
+          "lineNumber": 189
+        },
+        {
+          "caller": "UartGetBaudTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 191
+        },
+        {
+          "caller": "UartGetBaudTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 194
+        },
+        {
+          "caller": "UartSetAttributeTest",
+          "callee": "UartSetAttribute",
+          "lineNumber": 210
+        },
+        {
+          "caller": "UartSetAttributeTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 212
+        },
+        {
+          "caller": "UartSetAttributeTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 215
+        },
+        {
+          "caller": "UartGetAttributeTest",
+          "callee": "UartGetAttribute",
+          "lineNumber": 224
+        },
+        {
+          "caller": "UartGetAttributeTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 226
+        },
+        {
+          "caller": "UartGetAttributeTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 229
+        },
+        {
+          "caller": "UartGetAttributeTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 230
+        },
+        {
+          "caller": "UartGetAttributeTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 231
+        },
+        {
+          "caller": "UartGetAttributeTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 232
+        },
+        {
+          "caller": "UartGetAttributeTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 233
+        },
+        {
+          "caller": "UartGetAttributeTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 234
+        },
+        {
+          "caller": "UartGetAttributeTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 235
+        },
+        {
+          "caller": "UartGetAttributeTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 236
+        },
+        {
+          "caller": "UartSetTransModeTest",
+          "callee": "UartSetTransMode",
+          "lineNumber": 244
+        },
+        {
+          "caller": "UartSetTransModeTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 246
+        },
+        {
+          "caller": "UartSetTransModeTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 249
+        },
+        {
+          "caller": "UartReliabilityTest",
+          "callee": "UartSetTransMode",
+          "lineNumber": 258
+        },
+        {
+          "caller": "UartReliabilityTest",
+          "callee": "UartSetTransMode",
+          "lineNumber": 259
+        },
+        {
+          "caller": "UartReliabilityTest",
+          "callee": "UartWrite",
+          "lineNumber": 260
+        },
+        {
+          "caller": "UartReliabilityTest",
+          "callee": "UartWrite",
+          "lineNumber": 261
+        },
+        {
+          "caller": "UartReliabilityTest",
+          "callee": "UartRead",
+          "lineNumber": 262
+        },
+        {
+          "caller": "UartReliabilityTest",
+          "callee": "UartRead",
+          "lineNumber": 263
+        },
+        {
+          "caller": "UartReliabilityTest",
+          "callee": "UartSetBaud",
+          "lineNumber": 264
+        },
+        {
+          "caller": "UartReliabilityTest",
+          "callee": "UartSetBaud",
+          "lineNumber": 265
+        },
+        {
+          "caller": "UartReliabilityTest",
+          "callee": "UartGetBaud",
+          "lineNumber": 266
+        },
+        {
+          "caller": "UartReliabilityTest",
+          "callee": "UartGetBaud",
+          "lineNumber": 267
+        },
+        {
+          "caller": "UartReliabilityTest",
+          "callee": "UartSetAttribute",
+          "lineNumber": 268
+        },
+        {
+          "caller": "UartReliabilityTest",
+          "callee": "UartSetAttribute",
+          "lineNumber": 269
+        },
+        {
+          "caller": "UartReliabilityTest",
+          "callee": "UartGetAttribute",
+          "lineNumber": 270
+        },
+        {
+          "caller": "UartReliabilityTest",
+          "callee": "UartGetAttribute",
+          "lineNumber": 271
+        },
+        {
+          "caller": "UartReliabilityTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 272
+        },
+        {
+          "caller": "UartIfPerformanceTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 280
+        },
+        {
+          "caller": "UartIfPerformanceTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 291
+        },
+        {
+          "caller": "UartIfPerformanceTest",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 294
+        },
+        {
+          "caller": "UartIfPerformanceTest",
+          "callee": "UartGetBaud",
+          "lineNumber": 295
+        },
+        {
+          "caller": "UartIfPerformanceTest",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 296
+        },
+        {
+          "caller": "UartIfPerformanceTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 299
+        },
+        {
+          "caller": "UartMiniBlockWriteTest",
+          "callee": "UartBlockWrite",
+          "lineNumber": 310
+        },
+        {
+          "caller": "UartMiniBlockWriteTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 312
+        },
+        {
+          "caller": "UartMiniBlockWriteTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 318
+        },
+        {
+          "caller": "UartTestExecute",
+          "callee": "UartTesterGet",
+          "lineNumber": 347
+        },
+        {
+          "caller": "UartTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 349
+        },
+        {
+          "caller": "UartTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 354
+        },
+        {
+          "caller": "UartTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 356
+        },
+        {
+          "caller": "UartTestExecute",
+          "callee": "UartTesterPut",
+          "lineNumber": 357
+        },
+        {
+          "caller": "UartTestExecute",
+          "callee": "func",
+          "lineNumber": 365
+        },
+        {
+          "caller": "UartTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 369
+        },
+        {
+          "caller": "UartTestExecute",
+          "callee": "UartTesterPut",
+          "lineNumber": 370
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 14,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/uart_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 52,
+      "nonEmptyLines": 43,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

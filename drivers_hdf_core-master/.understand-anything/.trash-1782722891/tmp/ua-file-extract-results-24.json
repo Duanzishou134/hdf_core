@@ -1,0 +1,768 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/test/unittest/platform/common/clock_driver_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 106,
+      "nonEmptyLines": 89,
+      "functions": [
+        {
+          "name": "ClockTestDispatch",
+          "startLine": 19,
+          "endLine": 39,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "ClockTestReadConfig",
+          "startLine": 41,
+          "endLine": 59,
+          "params": [
+            "config",
+            "node"
+          ]
+        },
+        {
+          "name": "ClockTestBind",
+          "startLine": 61,
+          "endLine": 81,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ClockTestInit",
+          "startLine": 83,
+          "endLine": 88,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ClockTestRelease",
+          "startLine": 90,
+          "endLine": 97,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ClockTestConfig",
+          "startLine": 17,
+          "endLine": 17,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 99,
+          "endLine": 99,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ClockTestConfig",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 99,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ClockTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 26
+        },
+        {
+          "caller": "ClockTestDispatch",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 29
+        },
+        {
+          "caller": "ClockTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 30
+        },
+        {
+          "caller": "ClockTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 34
+        },
+        {
+          "caller": "ClockTestReadConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 46
+        },
+        {
+          "caller": "ClockTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 48
+        },
+        {
+          "caller": "ClockTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 52
+        },
+        {
+          "caller": "ClockTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 54
+        },
+        {
+          "caller": "ClockTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 67
+        },
+        {
+          "caller": "ClockTestBind",
+          "callee": "ClockTestReadConfig",
+          "lineNumber": 71
+        },
+        {
+          "caller": "ClockTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 73
+        },
+        {
+          "caller": "ClockTestBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 79
+        },
+        {
+          "caller": "ClockTestInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 86
+        },
+        {
+          "caller": "ClockTestRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 95
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 5,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/clock_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 401,
+      "nonEmptyLines": 341,
+      "functions": [
+        {
+          "name": "ClockTestGetConfig",
+          "startLine": 26,
+          "endLine": 78,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "ClockTestEnable",
+          "startLine": 105,
+          "endLine": 122,
+          "params": []
+        },
+        {
+          "name": "ClockTestThreadFunc",
+          "startLine": 124,
+          "endLine": 147,
+          "params": [
+            "param"
+          ]
+        },
+        {
+          "name": "ClockTestStartThread",
+          "startLine": 149,
+          "endLine": 188,
+          "params": [
+            "thread1",
+            "thread2",
+            "count1",
+            "count2"
+          ]
+        },
+        {
+          "name": "ClockTestDisable",
+          "startLine": 190,
+          "endLine": 206,
+          "params": []
+        },
+        {
+          "name": "ClockTestSetrate",
+          "startLine": 208,
+          "endLine": 224,
+          "params": []
+        },
+        {
+          "name": "ClockTestGetrate",
+          "startLine": 226,
+          "endLine": 243,
+          "params": []
+        },
+        {
+          "name": "ClockTestGetparent",
+          "startLine": 245,
+          "endLine": 260,
+          "params": []
+        },
+        {
+          "name": "ClockTestSetparent",
+          "startLine": 262,
+          "endLine": 278,
+          "params": []
+        },
+        {
+          "name": "ClockTestMultiThread",
+          "startLine": 280,
+          "endLine": 309,
+          "params": []
+        },
+        {
+          "name": "ClockTestReliability",
+          "startLine": 311,
+          "endLine": 329,
+          "params": []
+        },
+        {
+          "name": "ClockIfPerformanceTest",
+          "startLine": 331,
+          "endLine": 359,
+          "params": []
+        },
+        {
+          "name": "ClockTestExecute",
+          "startLine": 379,
+          "endLine": 401,
+          "params": [
+            "cmd"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ClockTestEntry",
+          "startLine": 361,
+          "endLine": 365,
+          "methods": [
+            "(*func)"
+          ],
+          "properties": [
+            "cmd",
+            "name"
+          ]
+        },
+        {
+          "name": "ClockTestEntry",
+          "startLine": 367,
+          "endLine": 367,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "(*func)",
+          "line": 363,
+          "isDefault": false
+        },
+        {
+          "name": "ClockTestEntry",
+          "line": 361,
+          "isDefault": false
+        },
+        {
+          "name": "ClockTestEntry",
+          "line": 367,
+          "isDefault": false
+        },
+        {
+          "name": "ClockTestExecute",
+          "line": 379,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ClockTestGetConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 34
+        },
+        {
+          "caller": "ClockTestGetConfig",
+          "callee": "HdfIoServiceBind",
+          "lineNumber": 35
+        },
+        {
+          "caller": "ClockTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "ClockTestGetConfig",
+          "callee": "HdfSbufObtain",
+          "lineNumber": 42
+        },
+        {
+          "caller": "ClockTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 44
+        },
+        {
+          "caller": "ClockTestGetConfig",
+          "callee": "Dispatch",
+          "lineNumber": 49
+        },
+        {
+          "caller": "ClockTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 51
+        },
+        {
+          "caller": "ClockTestGetConfig",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 55
+        },
+        {
+          "caller": "ClockTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "ClockTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 62
+        },
+        {
+          "caller": "ClockTestGetConfig",
+          "callee": "memcpy_s",
+          "lineNumber": 67
+        },
+        {
+          "caller": "ClockTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 68
+        },
+        {
+          "caller": "ClockTestGetConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 72
+        },
+        {
+          "caller": "ClockTestGetConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 75
+        },
+        {
+          "caller": "ClockTestGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 76
+        },
+        {
+          "caller": "ClockTestEnable",
+          "callee": "HDF_LOGI",
+          "lineNumber": 110
+        },
+        {
+          "caller": "ClockTestEnable",
+          "callee": "ClockTesterGet",
+          "lineNumber": 111
+        },
+        {
+          "caller": "ClockTestEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 113
+        },
+        {
+          "caller": "ClockTestEnable",
+          "callee": "ClockEnable",
+          "lineNumber": 117
+        },
+        {
+          "caller": "ClockTestEnable",
+          "callee": "HDF_LOGI",
+          "lineNumber": 119
+        },
+        {
+          "caller": "ClockTestEnable",
+          "callee": "HDF_LOGI",
+          "lineNumber": 120
+        },
+        {
+          "caller": "ClockTestThreadFunc",
+          "callee": "HDF_LOGI",
+          "lineNumber": 129
+        },
+        {
+          "caller": "ClockTestThreadFunc",
+          "callee": "ClockTesterGet",
+          "lineNumber": 130
+        },
+        {
+          "caller": "ClockTestThreadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 132
+        },
+        {
+          "caller": "ClockTestThreadFunc",
+          "callee": "ClockEnable",
+          "lineNumber": 137
+        },
+        {
+          "caller": "ClockTestThreadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 139
+        },
+        {
+          "caller": "ClockTestThreadFunc",
+          "callee": "HDF_LOGI",
+          "lineNumber": 145
+        },
+        {
+          "caller": "ClockTestStartThread",
+          "callee": "memset_s",
+          "lineNumber": 157
+        },
+        {
+          "caller": "ClockTestStartThread",
+          "callee": "memset_s",
+          "lineNumber": 158
+        },
+        {
+          "caller": "ClockTestStartThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 159
+        },
+        {
+          "caller": "ClockTestStartThread",
+          "callee": "OsalThreadStart",
+          "lineNumber": 168
+        },
+        {
+          "caller": "ClockTestStartThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 170
+        },
+        {
+          "caller": "ClockTestStartThread",
+          "callee": "OsalThreadStart",
+          "lineNumber": 174
+        },
+        {
+          "caller": "ClockTestStartThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 176
+        },
+        {
+          "caller": "ClockTestStartThread",
+          "callee": "HDF_LOGD",
+          "lineNumber": 180
+        },
+        {
+          "caller": "ClockTestStartThread",
+          "callee": "OsalMSleep",
+          "lineNumber": 181
+        },
+        {
+          "caller": "ClockTestDisable",
+          "callee": "HDF_LOGI",
+          "lineNumber": 195
+        },
+        {
+          "caller": "ClockTestDisable",
+          "callee": "ClockTesterGet",
+          "lineNumber": 196
+        },
+        {
+          "caller": "ClockTestDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 198
+        },
+        {
+          "caller": "ClockTestDisable",
+          "callee": "ClockDisable",
+          "lineNumber": 202
+        },
+        {
+          "caller": "ClockTestDisable",
+          "callee": "HDF_LOGI",
+          "lineNumber": 204
+        },
+        {
+          "caller": "ClockTestSetrate",
+          "callee": "HDF_LOGI",
+          "lineNumber": 213
+        },
+        {
+          "caller": "ClockTestSetrate",
+          "callee": "ClockTesterGet",
+          "lineNumber": 214
+        },
+        {
+          "caller": "ClockTestSetrate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 216
+        },
+        {
+          "caller": "ClockTestSetrate",
+          "callee": "ClockSetRate",
+          "lineNumber": 220
+        },
+        {
+          "caller": "ClockTestSetrate",
+          "callee": "HDF_LOGI",
+          "lineNumber": 222
+        },
+        {
+          "caller": "ClockTestGetrate",
+          "callee": "HDF_LOGI",
+          "lineNumber": 232
+        },
+        {
+          "caller": "ClockTestGetrate",
+          "callee": "ClockTesterGet",
+          "lineNumber": 233
+        },
+        {
+          "caller": "ClockTestGetrate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 235
+        },
+        {
+          "caller": "ClockTestGetrate",
+          "callee": "ClockGetRate",
+          "lineNumber": 239
+        },
+        {
+          "caller": "ClockTestGetrate",
+          "callee": "HDF_LOGI",
+          "lineNumber": 241
+        },
+        {
+          "caller": "ClockTestGetparent",
+          "callee": "HDF_LOGI",
+          "lineNumber": 249
+        },
+        {
+          "caller": "ClockTestGetparent",
+          "callee": "ClockTesterGet",
+          "lineNumber": 250
+        },
+        {
+          "caller": "ClockTestGetparent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 252
+        },
+        {
+          "caller": "ClockTestGetparent",
+          "callee": "ClockGetParent",
+          "lineNumber": 256
+        },
+        {
+          "caller": "ClockTestGetparent",
+          "callee": "HDF_LOGI",
+          "lineNumber": 258
+        },
+        {
+          "caller": "ClockTestSetparent",
+          "callee": "HDF_LOGI",
+          "lineNumber": 267
+        },
+        {
+          "caller": "ClockTestSetparent",
+          "callee": "ClockTesterGet",
+          "lineNumber": 268
+        },
+        {
+          "caller": "ClockTestSetparent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 270
+        },
+        {
+          "caller": "ClockTestSetparent",
+          "callee": "ClockSetParent",
+          "lineNumber": 274
+        },
+        {
+          "caller": "ClockTestSetparent",
+          "callee": "HDF_LOGI",
+          "lineNumber": 276
+        },
+        {
+          "caller": "ClockTestMultiThread",
+          "callee": "OsalThreadCreate",
+          "lineNumber": 288
+        },
+        {
+          "caller": "ClockTestMultiThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 290
+        },
+        {
+          "caller": "ClockTestMultiThread",
+          "callee": "OsalThreadCreate",
+          "lineNumber": 294
+        },
+        {
+          "caller": "ClockTestMultiThread",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 296
+        },
+        {
+          "caller": "ClockTestMultiThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 297
+        },
+        {
+          "caller": "ClockTestMultiThread",
+          "callee": "ClockTestStartThread",
+          "lineNumber": 301
+        },
+        {
+          "caller": "ClockTestMultiThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 303
+        },
+        {
+          "caller": "ClockTestMultiThread",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 306
+        },
+        {
+          "caller": "ClockTestMultiThread",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 307
+        },
+        {
+          "caller": "ClockTestReliability",
+          "callee": "HDF_LOGI",
+          "lineNumber": 314
+        },
+        {
+          "caller": "ClockTestReliability",
+          "callee": "ClockEnable",
+          "lineNumber": 316
+        },
+        {
+          "caller": "ClockTestReliability",
+          "callee": "ClockDisable",
+          "lineNumber": 318
+        },
+        {
+          "caller": "ClockTestReliability",
+          "callee": "ClockSetRate",
+          "lineNumber": 320
+        },
+        {
+          "caller": "ClockTestReliability",
+          "callee": "ClockGetRate",
+          "lineNumber": 322
+        },
+        {
+          "caller": "ClockTestReliability",
+          "callee": "ClockGetParent",
+          "lineNumber": 324
+        },
+        {
+          "caller": "ClockTestReliability",
+          "callee": "ClockSetParent",
+          "lineNumber": 326
+        },
+        {
+          "caller": "ClockTestReliability",
+          "callee": "HDF_LOGI",
+          "lineNumber": 327
+        },
+        {
+          "caller": "ClockIfPerformanceTest",
+          "callee": "ClockTesterGet",
+          "lineNumber": 343
+        },
+        {
+          "caller": "ClockIfPerformanceTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 345
+        },
+        {
+          "caller": "ClockIfPerformanceTest",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 349
+        },
+        {
+          "caller": "ClockIfPerformanceTest",
+          "callee": "ClockEnable",
+          "lineNumber": 350
+        },
+        {
+          "caller": "ClockIfPerformanceTest",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 352
+        },
+        {
+          "caller": "ClockIfPerformanceTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 354
+        },
+        {
+          "caller": "ClockTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 385
+        },
+        {
+          "caller": "ClockTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 387
+        },
+        {
+          "caller": "ClockTestExecute",
+          "callee": "func",
+          "lineNumber": 395
+        },
+        {
+          "caller": "ClockTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 399
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 13,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/clock_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 50,
+      "nonEmptyLines": 41,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

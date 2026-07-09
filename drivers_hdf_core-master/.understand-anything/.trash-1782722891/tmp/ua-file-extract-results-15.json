@@ -1,0 +1,1232 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 4,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 408,
+      "nonEmptyLines": 323,
+      "functions": [
+        {
+          "name": "SubscribeAccelDataCallbackFunc",
+          "startLine": 32,
+          "endLine": 43,
+          "params": [
+            "cb"
+          ]
+        },
+        {
+          "name": "AccelRegisterChipOps",
+          "startLine": 45,
+          "endLine": 55,
+          "params": [
+            "ops"
+          ]
+        },
+        {
+          "name": "AccelDataWorkEntry",
+          "startLine": 57,
+          "endLine": 83,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "AccelTimerEntry",
+          "startLine": 85,
+          "endLine": 102,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "InitAccelData",
+          "startLine": 104,
+          "endLine": 121,
+          "params": [
+            "drvData"
+          ]
+        },
+        {
+          "name": "SetAccelEnable",
+          "startLine": 123,
+          "endLine": 156,
+          "params": []
+        },
+        {
+          "name": "SetAccelDisable",
+          "startLine": 158,
+          "endLine": 185,
+          "params": []
+        },
+        {
+          "name": "SetAccelBatch",
+          "startLine": 187,
+          "endLine": 199,
+          "params": [
+            "samplingInterval",
+            "interval"
+          ]
+        },
+        {
+          "name": "SetAccelMode",
+          "startLine": 201,
+          "endLine": 209,
+          "params": [
+            "mode"
+          ]
+        },
+        {
+          "name": "SetAccelOption",
+          "startLine": 211,
+          "endLine": 215,
+          "params": [
+            "option"
+          ]
+        },
+        {
+          "name": "DispatchAccel",
+          "startLine": 217,
+          "endLine": 226,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "AccelBindDriver",
+          "startLine": 228,
+          "endLine": 243,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "InitAccelOps",
+          "startLine": 245,
+          "endLine": 262,
+          "params": [
+            "config",
+            "deviceInfo"
+          ]
+        },
+        {
+          "name": "InitAccelAfterDetected",
+          "startLine": 264,
+          "endLine": 293,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "AccelReleaseCfgData",
+          "startLine": 342,
+          "endLine": 355,
+          "params": [
+            "accelCfg"
+          ]
+        },
+        {
+          "name": "AccelInitDriver",
+          "startLine": 357,
+          "endLine": 379,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "AccelReleaseDriver",
+          "startLine": 381,
+          "endLine": 398,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AccelDrvData",
+          "startLine": 23,
+          "endLine": 23,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "SensorRegCfgGroupNode",
+          "startLine": 30,
+          "endLine": 30,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 400,
+          "endLine": 400,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "AccelDrvData",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "SensorRegCfgGroupNode",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "SubscribeAccelDataCallbackFunc",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "AccelRegisterChipOps",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "AccelBindDriver",
+          "line": 228,
+          "isDefault": false
+        },
+        {
+          "name": "AccelReleaseCfgData",
+          "line": 342,
+          "isDefault": false
+        },
+        {
+          "name": "AccelInitDriver",
+          "line": 357,
+          "isDefault": false
+        },
+        {
+          "name": "AccelReleaseDriver",
+          "line": 381,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 400,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SubscribeAccelDataCallbackFunc",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 34
+        },
+        {
+          "caller": "SubscribeAccelDataCallbackFunc",
+          "callee": "AccelGetDrvData",
+          "lineNumber": 36
+        },
+        {
+          "caller": "SubscribeAccelDataCallbackFunc",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 38
+        },
+        {
+          "caller": "AccelRegisterChipOps",
+          "callee": "AccelGetDrvData",
+          "lineNumber": 47
+        },
+        {
+          "caller": "AccelRegisterChipOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 49
+        },
+        {
+          "caller": "AccelRegisterChipOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "AccelDataWorkEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 63
+        },
+        {
+          "caller": "AccelDataWorkEntry",
+          "callee": "HDF_LOGI",
+          "lineNumber": 66
+        },
+        {
+          "caller": "AccelDataWorkEntry",
+          "callee": "ReadData",
+          "lineNumber": 70
+        },
+        {
+          "caller": "AccelDataWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 71
+        },
+        {
+          "caller": "AccelDataWorkEntry",
+          "callee": "ReportSensorEvent",
+          "lineNumber": 75
+        },
+        {
+          "caller": "AccelDataWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 76
+        },
+        {
+          "caller": "AccelDataWorkEntry",
+          "callee": "cb",
+          "lineNumber": 81
+        },
+        {
+          "caller": "AccelTimerEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 90
+        },
+        {
+          "caller": "AccelTimerEntry",
+          "callee": "HdfAddWork",
+          "lineNumber": 92
+        },
+        {
+          "caller": "AccelTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 93
+        },
+        {
+          "caller": "AccelTimerEntry",
+          "callee": "OsalDivS64",
+          "lineNumber": 96
+        },
+        {
+          "caller": "AccelTimerEntry",
+          "callee": "OsalTimerSetTimeout",
+          "lineNumber": 98
+        },
+        {
+          "caller": "AccelTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 100
+        },
+        {
+          "caller": "InitAccelData",
+          "callee": "HdfWorkQueueInit",
+          "lineNumber": 106
+        },
+        {
+          "caller": "InitAccelData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 107
+        },
+        {
+          "caller": "InitAccelData",
+          "callee": "HdfWorkInit",
+          "lineNumber": 111
+        },
+        {
+          "caller": "InitAccelData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 112
+        },
+        {
+          "caller": "SetAccelEnable",
+          "callee": "AccelGetDrvData",
+          "lineNumber": 126
+        },
+        {
+          "caller": "SetAccelEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 128
+        },
+        {
+          "caller": "SetAccelEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 129
+        },
+        {
+          "caller": "SetAccelEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 132
+        },
+        {
+          "caller": "SetAccelEnable",
+          "callee": "SetSensorRegCfgArray",
+          "lineNumber": 136
+        },
+        {
+          "caller": "SetAccelEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 138
+        },
+        {
+          "caller": "SetAccelEnable",
+          "callee": "OsalTimerCreate",
+          "lineNumber": 142
+        },
+        {
+          "caller": "SetAccelEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 144
+        },
+        {
+          "caller": "SetAccelEnable",
+          "callee": "OsalTimerStartLoop",
+          "lineNumber": 148
+        },
+        {
+          "caller": "SetAccelEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 150
+        },
+        {
+          "caller": "SetAccelDisable",
+          "callee": "AccelGetDrvData",
+          "lineNumber": 161
+        },
+        {
+          "caller": "SetAccelDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 163
+        },
+        {
+          "caller": "SetAccelDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 164
+        },
+        {
+          "caller": "SetAccelDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 167
+        },
+        {
+          "caller": "SetAccelDisable",
+          "callee": "SetSensorRegCfgArray",
+          "lineNumber": 171
+        },
+        {
+          "caller": "SetAccelDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 173
+        },
+        {
+          "caller": "SetAccelDisable",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 177
+        },
+        {
+          "caller": "SetAccelDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 179
+        },
+        {
+          "caller": "SetAccelBatch",
+          "callee": "AccelGetDrvData",
+          "lineNumber": 193
+        },
+        {
+          "caller": "SetAccelBatch",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 194
+        },
+        {
+          "caller": "SetAccelMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 204
+        },
+        {
+          "caller": "AccelBindDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 230
+        },
+        {
+          "caller": "AccelBindDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 232
+        },
+        {
+          "caller": "AccelBindDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 234
+        },
+        {
+          "caller": "InitAccelOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 247
+        },
+        {
+          "caller": "InitAccelOps",
+          "callee": "memcpy_s",
+          "lineNumber": 255
+        },
+        {
+          "caller": "InitAccelOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 257
+        },
+        {
+          "caller": "InitAccelAfterDetected",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 267
+        },
+        {
+          "caller": "InitAccelAfterDetected",
+          "callee": "InitAccelOps",
+          "lineNumber": 269
+        },
+        {
+          "caller": "InitAccelAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 270
+        },
+        {
+          "caller": "InitAccelAfterDetected",
+          "callee": "AddSensorDevice",
+          "lineNumber": 274
+        },
+        {
+          "caller": "InitAccelAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 275
+        },
+        {
+          "caller": "InitAccelAfterDetected",
+          "callee": "ParseSensorDirection",
+          "lineNumber": 279
+        },
+        {
+          "caller": "InitAccelAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 280
+        },
+        {
+          "caller": "InitAccelAfterDetected",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 281
+        },
+        {
+          "caller": "InitAccelAfterDetected",
+          "callee": "ParseSensorRegConfig",
+          "lineNumber": 285
+        },
+        {
+          "caller": "InitAccelAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 286
+        },
+        {
+          "caller": "InitAccelAfterDetected",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 287
+        },
+        {
+          "caller": "InitAccelAfterDetected",
+          "callee": "ReleaseSensorAllRegConfig",
+          "lineNumber": 288
+        },
+        {
+          "caller": "InitAccelAfterDetected",
+          "callee": "ReleaseSensorDirectionConfig",
+          "lineNumber": 289
+        },
+        {
+          "caller": "AccelReleaseCfgData",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 344
+        },
+        {
+          "caller": "AccelReleaseCfgData",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 346
+        },
+        {
+          "caller": "AccelReleaseCfgData",
+          "callee": "ReleaseSensorAllRegConfig",
+          "lineNumber": 347
+        },
+        {
+          "caller": "AccelReleaseCfgData",
+          "callee": "ReleaseSensorBusHandle",
+          "lineNumber": 348
+        },
+        {
+          "caller": "AccelReleaseCfgData",
+          "callee": "ReleaseSensorDirectionConfig",
+          "lineNumber": 349
+        },
+        {
+          "caller": "AccelReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 352
+        },
+        {
+          "caller": "AccelReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 353
+        },
+        {
+          "caller": "AccelReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 354
+        },
+        {
+          "caller": "AccelInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 359
+        },
+        {
+          "caller": "AccelInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 361
+        },
+        {
+          "caller": "AccelInitDriver",
+          "callee": "InitAccelData",
+          "lineNumber": 363
+        },
+        {
+          "caller": "AccelInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 364
+        },
+        {
+          "caller": "AccelInitDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 368
+        },
+        {
+          "caller": "AccelInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 370
+        },
+        {
+          "caller": "AccelInitDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 377
+        },
+        {
+          "caller": "AccelReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 383
+        },
+        {
+          "caller": "AccelReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 386
+        },
+        {
+          "caller": "AccelReleaseDriver",
+          "callee": "AccelReleaseCfgData",
+          "lineNumber": 389
+        },
+        {
+          "caller": "AccelReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 392
+        },
+        {
+          "caller": "AccelReleaseDriver",
+          "callee": "HdfWorkDestroy",
+          "lineNumber": 395
+        },
+        {
+          "caller": "AccelReleaseDriver",
+          "callee": "HdfWorkQueueDestroy",
+          "lineNumber": 396
+        },
+        {
+          "caller": "AccelReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 397
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 9,
+        "functionCount": 17,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/accel/sensor_accel_driver.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 66,
+      "nonEmptyLines": 57,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 340,
+      "nonEmptyLines": 273,
+      "functions": [
+        {
+          "name": "GravitySubscribeAccelData",
+          "startLine": 32,
+          "endLine": 46,
+          "params": [
+            "accelData",
+            "size"
+          ]
+        },
+        {
+          "name": "GravityDataWorkEntry",
+          "startLine": 48,
+          "endLine": 78,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "GravityTimerEntry",
+          "startLine": 80,
+          "endLine": 94,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "InitGravityData",
+          "startLine": 96,
+          "endLine": 112,
+          "params": [
+            "drvData"
+          ]
+        },
+        {
+          "name": "SetGravityEnable",
+          "startLine": 114,
+          "endLine": 141,
+          "params": []
+        },
+        {
+          "name": "SetGravityDisable",
+          "startLine": 143,
+          "endLine": 164,
+          "params": []
+        },
+        {
+          "name": "SetGravityBatch",
+          "startLine": 166,
+          "endLine": 181,
+          "params": [
+            "samplingInterval",
+            "interval"
+          ]
+        },
+        {
+          "name": "SetGravityMode",
+          "startLine": 183,
+          "endLine": 191,
+          "params": [
+            "mode"
+          ]
+        },
+        {
+          "name": "SetGravityOption",
+          "startLine": 193,
+          "endLine": 197,
+          "params": [
+            "option"
+          ]
+        },
+        {
+          "name": "DispatchGravity",
+          "startLine": 199,
+          "endLine": 208,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "GravityBindDriver",
+          "startLine": 210,
+          "endLine": 225,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "InitGravityOps",
+          "startLine": 227,
+          "endLine": 249,
+          "params": [
+            "config",
+            "deviceInfo"
+          ]
+        },
+        {
+          "name": "InitGravityAfterBase",
+          "startLine": 251,
+          "endLine": 266,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "GravityCreateCfgData",
+          "startLine": 268,
+          "endLine": 286,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "GravityInitDriver",
+          "startLine": 288,
+          "endLine": 312,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "GravityReleaseDriver",
+          "startLine": 314,
+          "endLine": 330,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "GravityDrvData",
+          "startLine": 24,
+          "endLine": 24,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 332,
+          "endLine": 332,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "GravityDrvData",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "GravityBindDriver",
+          "line": 210,
+          "isDefault": false
+        },
+        {
+          "name": "GravityInitDriver",
+          "line": 288,
+          "isDefault": false
+        },
+        {
+          "name": "GravityReleaseDriver",
+          "line": 314,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 332,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GravitySubscribeAccelData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 34
+        },
+        {
+          "caller": "GravitySubscribeAccelData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "GravityDataWorkEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 54
+        },
+        {
+          "caller": "GravityDataWorkEntry",
+          "callee": "OsalGetTime",
+          "lineNumber": 64
+        },
+        {
+          "caller": "GravityDataWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 65
+        },
+        {
+          "caller": "GravityDataWorkEntry",
+          "callee": "ReportSensorEvent",
+          "lineNumber": 75
+        },
+        {
+          "caller": "GravityDataWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 76
+        },
+        {
+          "caller": "GravityTimerEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 84
+        },
+        {
+          "caller": "GravityTimerEntry",
+          "callee": "HdfAddWork",
+          "lineNumber": 86
+        },
+        {
+          "caller": "GravityTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 87
+        },
+        {
+          "caller": "GravityTimerEntry",
+          "callee": "OsalTimerSetTimeout",
+          "lineNumber": 90
+        },
+        {
+          "caller": "GravityTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "InitGravityData",
+          "callee": "HdfWorkQueueInit",
+          "lineNumber": 98
+        },
+        {
+          "caller": "InitGravityData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 99
+        },
+        {
+          "caller": "InitGravityData",
+          "callee": "HdfWorkInit",
+          "lineNumber": 103
+        },
+        {
+          "caller": "InitGravityData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "SetGravityEnable",
+          "callee": "GravityGetDrvData",
+          "lineNumber": 117
+        },
+        {
+          "caller": "SetGravityEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "SetGravityEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 120
+        },
+        {
+          "caller": "SetGravityEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 123
+        },
+        {
+          "caller": "SetGravityEnable",
+          "callee": "OsalTimerCreate",
+          "lineNumber": 127
+        },
+        {
+          "caller": "SetGravityEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 129
+        },
+        {
+          "caller": "SetGravityEnable",
+          "callee": "OsalTimerStartLoop",
+          "lineNumber": 133
+        },
+        {
+          "caller": "SetGravityEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 135
+        },
+        {
+          "caller": "SetGravityDisable",
+          "callee": "GravityGetDrvData",
+          "lineNumber": 146
+        },
+        {
+          "caller": "SetGravityDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 148
+        },
+        {
+          "caller": "SetGravityDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 149
+        },
+        {
+          "caller": "SetGravityDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 152
+        },
+        {
+          "caller": "SetGravityDisable",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 156
+        },
+        {
+          "caller": "SetGravityDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 158
+        },
+        {
+          "caller": "SetGravityBatch",
+          "callee": "GravityGetDrvData",
+          "lineNumber": 173
+        },
+        {
+          "caller": "SetGravityBatch",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 174
+        },
+        {
+          "caller": "SetGravityBatch",
+          "callee": "OsalDivS64",
+          "lineNumber": 176
+        },
+        {
+          "caller": "SetGravityMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 186
+        },
+        {
+          "caller": "GravityBindDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 212
+        },
+        {
+          "caller": "GravityBindDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 214
+        },
+        {
+          "caller": "GravityBindDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 216
+        },
+        {
+          "caller": "InitGravityOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 229
+        },
+        {
+          "caller": "InitGravityOps",
+          "callee": "memcpy_s",
+          "lineNumber": 237
+        },
+        {
+          "caller": "InitGravityOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 239
+        },
+        {
+          "caller": "InitGravityOps",
+          "callee": "SubscribeAccelDataCallbackFunc",
+          "lineNumber": 243
+        },
+        {
+          "caller": "InitGravityOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 244
+        },
+        {
+          "caller": "InitGravityAfterBase",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 254
+        },
+        {
+          "caller": "InitGravityAfterBase",
+          "callee": "InitGravityOps",
+          "lineNumber": 256
+        },
+        {
+          "caller": "InitGravityAfterBase",
+          "callee": "HDF_LOGE",
+          "lineNumber": 257
+        },
+        {
+          "caller": "InitGravityAfterBase",
+          "callee": "AddSensorDevice",
+          "lineNumber": 261
+        },
+        {
+          "caller": "InitGravityAfterBase",
+          "callee": "HDF_LOGE",
+          "lineNumber": 262
+        },
+        {
+          "caller": "GravityCreateCfgData",
+          "callee": "GravityGetDrvData",
+          "lineNumber": 270
+        },
+        {
+          "caller": "GravityCreateCfgData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 272
+        },
+        {
+          "caller": "GravityCreateCfgData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 273
+        },
+        {
+          "caller": "GravityCreateCfgData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 274
+        },
+        {
+          "caller": "GravityCreateCfgData",
+          "callee": "GetSensorBaseConfigData",
+          "lineNumber": 276
+        },
+        {
+          "caller": "GravityCreateCfgData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 277
+        },
+        {
+          "caller": "GravityCreateCfgData",
+          "callee": "InitGravityAfterBase",
+          "lineNumber": 281
+        },
+        {
+          "caller": "GravityCreateCfgData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 282
+        },
+        {
+          "caller": "GravityInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 290
+        },
+        {
+          "caller": "GravityInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 292
+        },
+        {
+          "caller": "GravityInitDriver",
+          "callee": "InitGravityData",
+          "lineNumber": 294
+        },
+        {
+          "caller": "GravityInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 295
+        },
+        {
+          "caller": "GravityInitDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 299
+        },
+        {
+          "caller": "GravityInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 301
+        },
+        {
+          "caller": "GravityInitDriver",
+          "callee": "GravityCreateCfgData",
+          "lineNumber": 305
+        },
+        {
+          "caller": "GravityInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 306
+        },
+        {
+          "caller": "GravityInitDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 307
+        },
+        {
+          "caller": "GravityInitDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 310
+        },
+        {
+          "caller": "GravityReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 316
+        },
+        {
+          "caller": "GravityReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 319
+        },
+        {
+          "caller": "GravityReleaseDriver",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 322
+        },
+        {
+          "caller": "GravityReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 323
+        },
+        {
+          "caller": "GravityReleaseDriver",
+          "callee": "HdfWorkDestroy",
+          "lineNumber": 327
+        },
+        {
+          "caller": "GravityReleaseDriver",
+          "callee": "HdfWorkQueueDestroy",
+          "lineNumber": 328
+        },
+        {
+          "caller": "GravityReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 329
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 5,
+        "functionCount": 16,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/accel/sensor_gravity_driver.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 39,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

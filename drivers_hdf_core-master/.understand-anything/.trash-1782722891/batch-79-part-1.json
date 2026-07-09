@@ -1,0 +1,756 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/model/network/ethernet/src/eth_device.c",
+      "type": "file",
+      "name": "eth_device.c",
+      "filePath": "framework/model/network/ethernet/src/eth_device.c",
+      "summary": "以太网设备实现，解析以太网MAC/PHY/设备实例配置及HCS属性配置，提供网络接口名称获取和设备释放功能。",
+      "tags": [
+        "network",
+        "ethernet",
+        "config-parsing",
+        "hcs-config",
+        "device-release"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/ethernet/src/eth_device.c:GetEthIfName",
+      "type": "function",
+      "name": "GetEthIfName",
+      "filePath": "framework/model/network/ethernet/src/eth_device.c",
+      "lineRange": [
+        24,
+        35
+      ],
+      "summary": "GetEthIfName——寄存器操作函数，位于eth_device.c第24-35行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/ethernet/src/eth_device.c:ParseEthMacConfig",
+      "type": "function",
+      "name": "ParseEthMacConfig",
+      "filePath": "framework/model/network/ethernet/src/eth_device.c",
+      "lineRange": [
+        79,
+        118
+      ],
+      "summary": "ParseEthMacConfig——配置解析函数，位于eth_device.c第79-118行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/ethernet/src/eth_device.c:ParseEthPhyConfig",
+      "type": "function",
+      "name": "ParseEthPhyConfig",
+      "filePath": "framework/model/network/ethernet/src/eth_device.c",
+      "lineRange": [
+        120,
+        140
+      ],
+      "summary": "ParseEthPhyConfig——配置解析函数，位于eth_device.c第120-140行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/ethernet/src/eth_device.c:ParseEthDevInstConfig",
+      "type": "function",
+      "name": "ParseEthDevInstConfig",
+      "filePath": "framework/model/network/ethernet/src/eth_device.c",
+      "lineRange": [
+        142,
+        197
+      ],
+      "summary": "ParseEthDevInstConfig——配置解析函数，位于eth_device.c第142-197行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/network/ethernet/src/eth_device.c:ParseEthDevListNode",
+      "type": "function",
+      "name": "ParseEthDevListNode",
+      "filePath": "framework/model/network/ethernet/src/eth_device.c",
+      "lineRange": [
+        199,
+        218
+      ],
+      "summary": "ParseEthDevListNode——配置解析函数，位于eth_device.c第199-218行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/ethernet/src/eth_device.c:ParseConfigFromProperty",
+      "type": "function",
+      "name": "ParseConfigFromProperty",
+      "filePath": "framework/model/network/ethernet/src/eth_device.c",
+      "lineRange": [
+        220,
+        236
+      ],
+      "summary": "ParseConfigFromProperty——配置解析函数，位于eth_device.c第220-236行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/ethernet/src/eth_device.c:ReleaseEthDevice",
+      "type": "function",
+      "name": "ReleaseEthDevice",
+      "filePath": "framework/model/network/ethernet/src/eth_device.c",
+      "lineRange": [
+        269,
+        297
+      ],
+      "summary": "ReleaseEthDevice——生命周期函数，位于eth_device.c第269-297行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/network/ethernet/src/hdf_eth_core.c",
+      "type": "file",
+      "name": "hdf_eth_core.c",
+      "filePath": "framework/model/network/ethernet/src/hdf_eth_core.c",
+      "summary": "HDF以太网核心驱动，实现以太网MAC接口初始化、设备初始化/去初始化及HDF驱动框架Bind/Init/Release接口。",
+      "tags": [
+        "network",
+        "ethernet",
+        "core-driver",
+        "mac-interface",
+        "hdf-entry"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "作为HDF以太网子系统的主入口驱动，负责协调芯片驱动和网络设备层的初始化流程。"
+    },
+    {
+      "id": "function:framework/model/network/ethernet/src/hdf_eth_core.c:DeinitEth",
+      "type": "function",
+      "name": "DeinitEth",
+      "filePath": "framework/model/network/ethernet/src/hdf_eth_core.c",
+      "lineRange": [
+        31,
+        50
+      ],
+      "summary": "DeinitEth——工具函数函数，位于hdf_eth_core.c第31-50行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/ethernet/src/hdf_eth_core.c:InitMacInterface",
+      "type": "function",
+      "name": "InitMacInterface",
+      "filePath": "framework/model/network/ethernet/src/hdf_eth_core.c",
+      "lineRange": [
+        71,
+        105
+      ],
+      "summary": "InitMacInterface——生命周期函数，位于hdf_eth_core.c第71-105行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/ethernet/src/hdf_eth_core.c:InitEth",
+      "type": "function",
+      "name": "InitEth",
+      "filePath": "framework/model/network/ethernet/src/hdf_eth_core.c",
+      "lineRange": [
+        107,
+        159
+      ],
+      "summary": "InitEth——生命周期函数，位于hdf_eth_core.c第107-159行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/network/ethernet/src/hdf_eth_core.c:HdfEthDriverInit",
+      "type": "function",
+      "name": "HdfEthDriverInit",
+      "filePath": "framework/model/network/ethernet/src/hdf_eth_core.c",
+      "lineRange": [
+        161,
+        196
+      ],
+      "summary": "HdfEthDriverInit——生命周期函数，位于hdf_eth_core.c第161-196行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/network/wifi/bus/hdf_ibus_intf.c",
+      "type": "file",
+      "name": "hdf_ibus_intf.c",
+      "filePath": "framework/model/network/wifi/bus/hdf_ibus_intf.c",
+      "summary": "WiFi内部总线接口实现，定义内部总线操作的基础框架。",
+      "tags": [
+        "wifi",
+        "bus-interface",
+        "internal-bus"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/network/wifi/bus/hdf_pcie_intf.c",
+      "type": "file",
+      "name": "hdf_pcie_intf.c",
+      "filePath": "framework/model/network/wifi/bus/hdf_pcie_intf.c",
+      "summary": "WiFi PCIe总线接口实现，定义PCIe设备基类结构体，提供PCIe总线操作的抽象接口。",
+      "tags": [
+        "wifi",
+        "bus-interface",
+        "pcie",
+        "type-definition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/model/network/wifi/bus/hdf_pcie_intf.c:PcieDeviceBase",
+      "type": "class",
+      "name": "PcieDeviceBase",
+      "filePath": "framework/model/network/wifi/bus/hdf_pcie_intf.c",
+      "lineRange": [
+        18,
+        22
+      ],
+      "summary": "PcieDeviceBase——结构体/类型定义，位于hdf_pcie_intf.c。",
+      "tags": [
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/network/wifi/bus/hdf_sdio_intf.c",
+      "type": "file",
+      "name": "hdf_sdio_intf.c",
+      "filePath": "framework/model/network/wifi/bus/hdf_sdio_intf.c",
+      "summary": "WiFi SDIO总线接口实现，提供SDIO总线相关的WiFi设备操作框架。",
+      "tags": [
+        "wifi",
+        "bus-interface",
+        "sdio"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/network/wifi/bus/hdf_usb_intf.c",
+      "type": "file",
+      "name": "hdf_usb_intf.c",
+      "filePath": "framework/model/network/wifi/bus/hdf_usb_intf.c",
+      "summary": "WiFi USB总线接口实现，提供USB总线相关的WiFi设备操作框架。",
+      "tags": [
+        "wifi",
+        "bus-interface",
+        "usb"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/network/wifi/core/components/eapol/eapol.c",
+      "type": "file",
+      "name": "eapol.c",
+      "filePath": "framework/model/network/wifi/core/components/eapol/eapol.c",
+      "summary": "WiFi EAPOL协议处理实现，提供EAPOL帧的启用/禁用、发送/接收、队列处理及EAPOL数据结构生命周期管理。",
+      "tags": [
+        "wifi",
+        "eapol",
+        "authentication",
+        "frame-handling",
+        "queue-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/components/eapol/eapol.c:EnableEapol",
+      "type": "function",
+      "name": "EnableEapol",
+      "filePath": "framework/model/network/wifi/core/components/eapol/eapol.c",
+      "lineRange": [
+        28,
+        38
+      ],
+      "summary": "EnableEapol——设备控制函数，位于eapol.c第28-38行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/components/eapol/eapol.c:DisableEapol",
+      "type": "function",
+      "name": "DisableEapol",
+      "filePath": "framework/model/network/wifi/core/components/eapol/eapol.c",
+      "lineRange": [
+        40,
+        53
+      ],
+      "summary": "DisableEapol——设备控制函数，位于eapol.c第40-53行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/components/eapol/eapol.c:GetEapol",
+      "type": "function",
+      "name": "GetEapol",
+      "filePath": "framework/model/network/wifi/core/components/eapol/eapol.c",
+      "lineRange": [
+        55,
+        93
+      ],
+      "summary": "GetEapol——寄存器操作函数，位于eapol.c第55-93行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/components/eapol/eapol.c:SendEapol",
+      "type": "function",
+      "name": "SendEapol",
+      "filePath": "framework/model/network/wifi/core/components/eapol/eapol.c",
+      "lineRange": [
+        95,
+        126
+      ],
+      "summary": "SendEapol——工具函数函数，位于eapol.c第95-126行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/components/eapol/eapol.c:HandleEapolQueue",
+      "type": "function",
+      "name": "HandleEapolQueue",
+      "filePath": "framework/model/network/wifi/core/components/eapol/eapol.c",
+      "lineRange": [
+        128,
+        173
+      ],
+      "summary": "HandleEapolQueue——命令处理函数，位于eapol.c第128-173行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/components/eapol/eapol.c:WriteEapolToQueue",
+      "type": "function",
+      "name": "WriteEapolToQueue",
+      "filePath": "framework/model/network/wifi/core/components/eapol/eapol.c",
+      "lineRange": [
+        175,
+        194
+      ],
+      "summary": "WriteEapolToQueue——寄存器操作函数，位于eapol.c第175-194行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/components/eapol/eapol.c:CreateEapolData",
+      "type": "function",
+      "name": "CreateEapolData",
+      "filePath": "framework/model/network/wifi/core/components/eapol/eapol.c",
+      "lineRange": [
+        208,
+        230
+      ],
+      "summary": "CreateEapolData——工具函数函数，位于eapol.c第208-230行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/components/eapol/eapol.c:DestroyEapolData",
+      "type": "function",
+      "name": "DestroyEapolData",
+      "filePath": "framework/model/network/wifi/core/components/eapol/eapol.c",
+      "lineRange": [
+        232,
+        246
+      ],
+      "summary": "DestroyEapolData——工具函数函数，位于eapol.c第232-246行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/network/wifi/core/components/eapol/eapol.h",
+      "type": "file",
+      "name": "eapol.h",
+      "filePath": "framework/model/network/wifi/core/components/eapol/eapol.h",
+      "summary": "EAPOL组件头文件，定义EAPOL接口结构体和EAPOL数据结构。",
+      "tags": [
+        "wifi",
+        "eapol",
+        "header-only",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/network/wifi/core/components/p2p/p2p.c",
+      "type": "file",
+      "name": "p2p.c",
+      "filePath": "framework/model/network/wifi/core/components/p2p/p2p.c",
+      "summary": "WiFi P2P（WiFi Direct）组件实现，提供P2P连接管理的核心功能。",
+      "tags": [
+        "wifi",
+        "p2p",
+        "wifi-direct",
+        "peer-to-peer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/network/wifi/core/components/p2p/p2p.h",
+      "type": "file",
+      "name": "p2p.h",
+      "filePath": "framework/model/network/wifi/core/components/p2p/p2p.h",
+      "summary": "P2P组件头文件，声明P2P功能接口。",
+      "tags": [
+        "wifi",
+        "p2p",
+        "header-only",
+        "interface"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/network/wifi/core/components/softap/ap.c",
+      "type": "file",
+      "name": "ap.c",
+      "filePath": "framework/model/network/wifi/core/components/softap/ap.c",
+      "summary": "WiFi软AP（SoftAP）组件实现，提供WiFi热点模式的启动、停止和客户端管理功能。",
+      "tags": [
+        "wifi",
+        "softap",
+        "access-point",
+        "hotspot"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/model/network/wifi/core/components/softap/ap.h",
+      "type": "file",
+      "name": "ap.h",
+      "filePath": "framework/model/network/wifi/core/components/softap/ap.h",
+      "summary": "软AP组件头文件，声明WiFi热点模式接口。",
+      "tags": [
+        "wifi",
+        "softap",
+        "header-only",
+        "interface"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/network/wifi/core/components/sta/sta.c",
+      "type": "file",
+      "name": "sta.c",
+      "filePath": "framework/model/network/wifi/core/components/sta/sta.c",
+      "summary": "WiFi STA（站点）组件实现，提供WiFi客户端模式的连接、扫描、断开和信号管理功能。",
+      "tags": [
+        "wifi",
+        "sta",
+        "station-mode",
+        "client"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/model/network/ethernet/src/eth_device.c",
+      "target": "function:framework/model/network/ethernet/src/eth_device.c:GetEthIfName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/ethernet/src/eth_device.c",
+      "target": "function:framework/model/network/ethernet/src/eth_device.c:GetEthIfName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/ethernet/src/eth_device.c",
+      "target": "function:framework/model/network/ethernet/src/eth_device.c:ParseEthMacConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/ethernet/src/eth_device.c",
+      "target": "function:framework/model/network/ethernet/src/eth_device.c:ParseEthPhyConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/ethernet/src/eth_device.c",
+      "target": "function:framework/model/network/ethernet/src/eth_device.c:ParseEthDevInstConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/ethernet/src/eth_device.c",
+      "target": "function:framework/model/network/ethernet/src/eth_device.c:ParseEthDevListNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/ethernet/src/eth_device.c",
+      "target": "function:framework/model/network/ethernet/src/eth_device.c:ParseConfigFromProperty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/ethernet/src/eth_device.c",
+      "target": "function:framework/model/network/ethernet/src/eth_device.c:ReleaseEthDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/ethernet/src/eth_device.c",
+      "target": "function:framework/model/network/ethernet/src/eth_device.c:ReleaseEthDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/ethernet/src/eth_device.c:ParseEthDevInstConfig",
+      "target": "function:framework/model/network/ethernet/src/eth_device.c:ParseEthMacConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/ethernet/src/eth_device.c:ParseEthDevInstConfig",
+      "target": "function:framework/model/network/ethernet/src/eth_device.c:ParseEthPhyConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/ethernet/src/eth_device.c:ParseConfigFromProperty",
+      "target": "function:framework/model/network/ethernet/src/eth_device.c:ParseEthDevListNode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/ethernet/src/hdf_eth_core.c",
+      "target": "function:framework/model/network/ethernet/src/hdf_eth_core.c:DeinitEth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/ethernet/src/hdf_eth_core.c",
+      "target": "function:framework/model/network/ethernet/src/hdf_eth_core.c:InitMacInterface",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/ethernet/src/hdf_eth_core.c",
+      "target": "function:framework/model/network/ethernet/src/hdf_eth_core.c:InitEth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/ethernet/src/hdf_eth_core.c",
+      "target": "function:framework/model/network/ethernet/src/hdf_eth_core.c:HdfEthDriverInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:framework/model/network/ethernet/src/hdf_eth_core.c:InitEth",
+      "target": "function:framework/model/network/ethernet/src/hdf_eth_core.c:DeinitEth",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/ethernet/src/hdf_eth_core.c:InitEth",
+      "target": "function:framework/model/network/ethernet/src/hdf_eth_core.c:InitMacInterface",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/ethernet/src/hdf_eth_core.c:InitEth",
+      "target": "function:framework/model/network/ethernet/src/hdf_eth_core.c:DeinitEth",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/ethernet/src/hdf_eth_core.c:InitEth",
+      "target": "function:framework/model/network/ethernet/src/hdf_eth_core.c:DeinitEth",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/ethernet/src/hdf_eth_core.c:HdfEthDriverInit",
+      "target": "function:framework/model/network/ethernet/src/hdf_eth_core.c:InitEth",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/wifi/bus/hdf_pcie_intf.c",
+      "target": "class:framework/model/network/wifi/bus/hdf_pcie_intf.c:PcieDeviceBase",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/bus/hdf_pcie_intf.c",
+      "target": "class:framework/model/network/wifi/bus/hdf_pcie_intf.c:PcieDeviceBase",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/components/eapol/eapol.c",
+      "target": "function:framework/model/network/wifi/core/components/eapol/eapol.c:EnableEapol",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/components/eapol/eapol.c",
+      "target": "function:framework/model/network/wifi/core/components/eapol/eapol.c:DisableEapol",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/components/eapol/eapol.c",
+      "target": "function:framework/model/network/wifi/core/components/eapol/eapol.c:GetEapol",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/components/eapol/eapol.c",
+      "target": "function:framework/model/network/wifi/core/components/eapol/eapol.c:SendEapol",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/components/eapol/eapol.c",
+      "target": "function:framework/model/network/wifi/core/components/eapol/eapol.c:HandleEapolQueue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/components/eapol/eapol.c",
+      "target": "function:framework/model/network/wifi/core/components/eapol/eapol.c:WriteEapolToQueue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/components/eapol/eapol.c",
+      "target": "function:framework/model/network/wifi/core/components/eapol/eapol.c:CreateEapolData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/components/eapol/eapol.c",
+      "target": "function:framework/model/network/wifi/core/components/eapol/eapol.c:CreateEapolData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/components/eapol/eapol.c",
+      "target": "function:framework/model/network/wifi/core/components/eapol/eapol.c:DestroyEapolData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/components/eapol/eapol.c",
+      "target": "function:framework/model/network/wifi/core/components/eapol/eapol.c:DestroyEapolData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/components/eapol/eapol.c",
+      "target": "file:framework/model/network/wifi/core/components/eapol/eapol.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:framework/model/network/wifi/core/components/eapol/eapol.c:WriteEapolToQueue",
+      "target": "function:framework/model/network/wifi/core/components/eapol/eapol.c:HandleEapolQueue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/components/p2p/p2p.c",
+      "target": "file:framework/model/network/wifi/core/components/p2p/p2p.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/components/softap/ap.c",
+      "target": "file:framework/model/network/wifi/core/components/softap/ap.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/components/sta/sta.c",
+      "target": "file:framework/model/network/wifi/core/components/sta/sta.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

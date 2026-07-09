@@ -1,0 +1,789 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_namespace.h",
+      "type": "file",
+      "name": "ast_namespace.h",
+      "filePath": "framework/tools/hdi-gen/ast/ast_namespace.h",
+      "summary": "HDI代码生成器中命名空间AST节点的头文件声明，定义命名空间、接口和序列化类型的层级管理接口。",
+      "tags": ["ast节点", "命名空间", "头文件", "hdi"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "type": "file",
+      "name": "ast_native_buffer_type.cpp",
+      "filePath": "framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "summary": "HDI代码生成器中NativeBuffer类型AST节点的实现文件，提供跨语言类型发射、序列化/反序列化及内存回收代码生成。",
+      "tags": ["ast节点", "类型定义", "代码生成", "序列化", "内存管理", "hdi"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.h",
+      "type": "file",
+      "name": "ast_native_buffer_type.h",
+      "filePath": "framework/tools/hdi-gen/ast/ast_native_buffer_type.h",
+      "summary": "HDI代码生成器中NativeBuffer类型AST节点的头文件声明，定义本地缓冲区类型的接口。",
+      "tags": ["ast节点", "类型定义", "头文件", "hdi"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_node.cpp",
+      "type": "file",
+      "name": "ast_node.cpp",
+      "filePath": "framework/tools/hdi-gen/ast/ast_node.cpp",
+      "summary": "HDI代码生成器中AST基类节点的实现文件，提供析构函数、字符串转换和调试输出等基础功能。",
+      "tags": ["ast节点", "基类", "调试", "hdi"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_node.h",
+      "type": "file",
+      "name": "ast_node.h",
+      "filePath": "framework/tools/hdi-gen/ast/ast_node.h",
+      "summary": "HDI代码生成器中AST基类节点的头文件声明，定义所有AST节点的基础接口。",
+      "tags": ["ast节点", "基类", "头文件", "hdi"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "type": "file",
+      "name": "ast_parameter.cpp",
+      "filePath": "framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "summary": "HDI代码生成器中参数AST节点的实现文件，提供跨语言参数声明、本地变量发射和读写代码生成功能。",
+      "tags": ["ast节点", "参数管理", "代码生成", "序列化", "hdi"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_parameter.h",
+      "type": "file",
+      "name": "ast_parameter.h",
+      "filePath": "framework/tools/hdi-gen/ast/ast_parameter.h",
+      "summary": "HDI代码生成器中参数AST节点的头文件声明，定义参数属性的查询和设置接口。",
+      "tags": ["ast节点", "参数管理", "头文件", "hdi"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:IsNativeBufferType",
+      "type": "function",
+      "name": "IsNativeBufferType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "lineRange": [13, 16],
+      "summary": "判断当前AST节点是否为NativeBuffer类型。",
+      "tags": ["类型判断", "查询"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:ToString",
+      "type": "function",
+      "name": "ToString",
+      "filePath": "framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "lineRange": [18, 21],
+      "summary": "返回NativeBuffer类型AST节点的字符串表示形式。",
+      "tags": ["序列化", "字符串转换"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:GetTypeKind",
+      "type": "function",
+      "name": "GetTypeKind",
+      "filePath": "framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "lineRange": [23, 26],
+      "summary": "获取NativeBuffer类型的类型种类枚举值。",
+      "tags": ["类型查询", "枚举"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCType",
+      "type": "function",
+      "name": "EmitCType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "lineRange": [28, 42],
+      "summary": "根据模式参数发射NativeBuffer类型的C语言类型声明代码。",
+      "tags": ["代码生成", "c语言", "类型发射"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCppType",
+      "type": "function",
+      "name": "EmitCppType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "lineRange": [44, 58],
+      "summary": "根据模式参数发射NativeBuffer类型的C++语言类型声明代码。",
+      "tags": ["代码生成", "c++语言", "类型发射"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCWriteVar",
+      "type": "function",
+      "name": "EmitCWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "lineRange": [60, 68],
+      "summary": "发射NativeBuffer类型的C语言向Parcel写入变量的代码。",
+      "tags": ["代码生成", "c语言", "序列化", "parcel写入"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCProxyReadVar",
+      "type": "function",
+      "name": "EmitCProxyReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "lineRange": [70, 83],
+      "summary": "发射NativeBuffer类型的C语言代理端从Parcel读取变量的代码，支持内部类型处理。",
+      "tags": ["代码生成", "c语言", "反序列化", "parcel读取"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCStubReadVar",
+      "type": "function",
+      "name": "EmitCStubReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "lineRange": [85, 94],
+      "summary": "发射NativeBuffer类型的C语言存根端从Parcel读取变量的代码。",
+      "tags": ["代码生成", "c语言", "反序列化", "parcel读取"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCppWriteVar",
+      "type": "function",
+      "name": "EmitCppWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "lineRange": [96, 103],
+      "summary": "发射NativeBuffer类型的C++语言向Parcel写入变量的代码，支持嵌套层级。",
+      "tags": ["代码生成", "c++语言", "序列化", "parcel写入"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCppReadVar",
+      "type": "function",
+      "name": "EmitCppReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "lineRange": [105, 113],
+      "summary": "发射NativeBuffer类型的C++语言从Parcel读取变量的代码，支持变量初始化。",
+      "tags": ["代码生成", "c++语言", "反序列化", "parcel读取"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCMarshalling",
+      "type": "function",
+      "name": "EmitCMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "lineRange": [115, 121],
+      "summary": "发射NativeBuffer类型的C语言编组（序列化）代码。",
+      "tags": ["代码生成", "c语言", "编组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCUnMarshalling",
+      "type": "function",
+      "name": "EmitCUnMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "lineRange": [123, 132],
+      "summary": "发射NativeBuffer类型的C语言解组（反序列化）代码，包含内存释放语句。",
+      "tags": ["代码生成", "c语言", "解组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCppMarshalling",
+      "type": "function",
+      "name": "EmitCppMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "lineRange": [134, 141],
+      "summary": "发射NativeBuffer类型的C++语言编组（序列化）代码，支持嵌套层级。",
+      "tags": ["代码生成", "c++语言", "编组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCppUnMarshalling",
+      "type": "function",
+      "name": "EmitCppUnMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "lineRange": [143, 151],
+      "summary": "发射NativeBuffer类型的C++语言解组（反序列化）代码，支持自定义发射类型。",
+      "tags": ["代码生成", "c++语言", "解组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitMemoryRecycle",
+      "type": "function",
+      "name": "EmitMemoryRecycle",
+      "filePath": "framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "lineRange": [153, 160],
+      "summary": "发射NativeBuffer类型的内存回收代码，根据所有权模式决定是否释放内存。",
+      "tags": ["代码生成", "内存管理", "资源回收"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_node.cpp:~ASTNode",
+      "type": "function",
+      "name": "~ASTNode",
+      "filePath": "framework/tools/hdi-gen/ast/ast_node.cpp",
+      "lineRange": [13, 13],
+      "summary": "AST节点基类的析构函数。",
+      "tags": ["析构函数", "生命周期"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_node.cpp:ToString",
+      "type": "function",
+      "name": "ToString",
+      "filePath": "framework/tools/hdi-gen/ast/ast_node.cpp",
+      "lineRange": [15, 18],
+      "summary": "返回AST节点基类的字符串表示形式。",
+      "tags": ["序列化", "字符串转换"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_node.cpp:Dump",
+      "type": "function",
+      "name": "Dump",
+      "filePath": "framework/tools/hdi-gen/ast/ast_node.cpp",
+      "lineRange": [20, 23],
+      "summary": "输出AST节点基类的调试信息。",
+      "tags": ["调试", "输出"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:Dump",
+      "type": "function",
+      "name": "Dump",
+      "filePath": "framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "lineRange": [15, 33],
+      "summary": "调试输出参数AST节点的详细信息，包括属性标记和类型名。",
+      "tags": ["调试", "输出"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCParameter",
+      "type": "function",
+      "name": "EmitCParameter",
+      "filePath": "framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "lineRange": [35, 85],
+      "summary": "发射参数的C语言参数声明代码，根据参数属性（in/out）和类型生成对应声明。",
+      "tags": ["代码生成", "c语言", "参数声明"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCppParameter",
+      "type": "function",
+      "name": "EmitCppParameter",
+      "filePath": "framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "lineRange": [87, 94],
+      "summary": "发射参数的C++语言参数声明代码。",
+      "tags": ["代码生成", "c++语言", "参数声明"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitJavaParameter",
+      "type": "function",
+      "name": "EmitJavaParameter",
+      "filePath": "framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "lineRange": [96, 129],
+      "summary": "发射参数的Java语言参数声明代码，根据参数属性生成不同的参数声明。",
+      "tags": ["代码生成", "java语言", "参数声明"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCLocalVar",
+      "type": "function",
+      "name": "EmitCLocalVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "lineRange": [131, 168],
+      "summary": "发射参数的C语言本地变量声明代码，包含内存分配和子类型处理。",
+      "tags": ["代码生成", "c语言", "本地变量"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCppLocalVar",
+      "type": "function",
+      "name": "EmitCppLocalVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "lineRange": [170, 201],
+      "summary": "发射参数的C++语言本地变量声明代码，根据参数属性和类型生成变量声明。",
+      "tags": ["代码生成", "c++语言", "本地变量"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitJavaLocalVar",
+      "type": "function",
+      "name": "EmitJavaLocalVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "lineRange": [203, 206],
+      "summary": "发射参数的Java语言本地变量声明代码。",
+      "tags": ["代码生成", "java语言", "本地变量"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCWriteVar",
+      "type": "function",
+      "name": "EmitCWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "lineRange": [208, 216],
+      "summary": "发射参数的C语言向Parcel写入变量的代码，根据参数属性调用不同的写入方法。",
+      "tags": ["代码生成", "c语言", "序列化", "parcel写入"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCProxyWriteOutVar",
+      "type": "function",
+      "name": "EmitCProxyWriteOutVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "lineRange": [218, 231],
+      "summary": "发射参数的C语言代理端输出变量写入代码，包含数组类型特殊处理。",
+      "tags": ["代码生成", "c语言", "序列化", "代理端"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCStubReadOutVar",
+      "type": "function",
+      "name": "EmitCStubReadOutVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "lineRange": [233, 244],
+      "summary": "发射参数的C语言存根端输出变量读取代码，处理缓冲区大小和内存标志。",
+      "tags": ["代码生成", "c语言", "反序列化", "存根端"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitJavaWriteVar",
+      "type": "function",
+      "name": "EmitJavaWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "lineRange": [246, 259],
+      "summary": "发射参数的Java语言向Parcel写入变量的代码，根据参数属性调用写入方法。",
+      "tags": ["代码生成", "java语言", "序列化", "parcel写入"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitJavaReadVar",
+      "type": "function",
+      "name": "EmitJavaReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "lineRange": [261, 266],
+      "summary": "发射参数的Java语言从Parcel读取变量的代码。",
+      "tags": ["代码生成", "java语言", "反序列化", "parcel读取"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:IsNativeBufferType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:ToString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:GetTypeKind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCppType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCProxyReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCStubReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCppWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCppReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCUnMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCppMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCppUnMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitMemoryRecycle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:IsNativeBufferType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:ToString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:GetTypeKind",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCppType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCProxyReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCStubReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCppWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCppReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCUnMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCppMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitCppUnMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_native_buffer_type.cpp:EmitMemoryRecycle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_node.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_node.cpp:~ASTNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_node.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_node.cpp:ToString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_node.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_node.cpp:Dump",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_node.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_node.cpp:~ASTNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_node.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_node.cpp:ToString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_node.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_node.cpp:Dump",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:Dump",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCParameter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCppParameter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitJavaParameter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCLocalVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCppLocalVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitJavaLocalVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCProxyWriteOutVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCStubReadOutVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitJavaWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitJavaReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:Dump",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCParameter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCppParameter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitJavaParameter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCLocalVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCppLocalVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitJavaLocalVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCProxyWriteOutVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitCStubReadOutVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitJavaWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_parameter.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_parameter.cpp:EmitJavaReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

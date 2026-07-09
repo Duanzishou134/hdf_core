@@ -1,0 +1,618 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/test/unittest/platform/common/dac_driver_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 130,
+      "nonEmptyLines": 110,
+      "functions": [
+        {
+          "name": "DacTestDispatch",
+          "startLine": 19,
+          "endLine": 40,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "DacTestReadConfig",
+          "startLine": 42,
+          "endLine": 84,
+          "params": [
+            "config",
+            "node"
+          ]
+        },
+        {
+          "name": "DacTestBind",
+          "startLine": 86,
+          "endLine": 105,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "DacTestInit",
+          "startLine": 107,
+          "endLine": 112,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "DacTestRelease",
+          "startLine": 114,
+          "endLine": 121,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "DacTestConfig",
+          "startLine": 17,
+          "endLine": 17,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 123,
+          "endLine": 123,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "DacTestConfig",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 123,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DacTestDispatch",
+          "callee": "HDF_LOGD",
+          "lineNumber": 21
+        },
+        {
+          "caller": "DacTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 27
+        },
+        {
+          "caller": "DacTestDispatch",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 30
+        },
+        {
+          "caller": "DacTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 31
+        },
+        {
+          "caller": "DacTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 35
+        },
+        {
+          "caller": "DacTestReadConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 47
+        },
+        {
+          "caller": "DacTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 49
+        },
+        {
+          "caller": "DacTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 53
+        },
+        {
+          "caller": "DacTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 55
+        },
+        {
+          "caller": "DacTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 59
+        },
+        {
+          "caller": "DacTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 61
+        },
+        {
+          "caller": "DacTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 65
+        },
+        {
+          "caller": "DacTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 67
+        },
+        {
+          "caller": "DacTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 71
+        },
+        {
+          "caller": "DacTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 73
+        },
+        {
+          "caller": "DacTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 77
+        },
+        {
+          "caller": "DacTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 79
+        },
+        {
+          "caller": "DacTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "DacTestBind",
+          "callee": "DacTestReadConfig",
+          "lineNumber": 96
+        },
+        {
+          "caller": "DacTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 98
+        },
+        {
+          "caller": "DacTestBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 103
+        },
+        {
+          "caller": "DacTestInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 110
+        },
+        {
+          "caller": "DacTestRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 119
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 5,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/dac_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 308,
+      "nonEmptyLines": 268,
+      "functions": [
+        {
+          "name": "DacTestGetConfig",
+          "startLine": 22,
+          "endLine": 73,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "DacTestWrite",
+          "startLine": 98,
+          "endLine": 120,
+          "params": []
+        },
+        {
+          "name": "DacTestThreadFunc",
+          "startLine": 122,
+          "endLine": 147,
+          "params": [
+            "param"
+          ]
+        },
+        {
+          "name": "DacTestStartThread",
+          "startLine": 149,
+          "endLine": 188,
+          "params": [
+            "thread1",
+            "thread2",
+            "count1",
+            "count2"
+          ]
+        },
+        {
+          "name": "DacTestMultiThread",
+          "startLine": 190,
+          "endLine": 219,
+          "params": []
+        },
+        {
+          "name": "DacTestReliability",
+          "startLine": 221,
+          "endLine": 237,
+          "params": []
+        },
+        {
+          "name": "DacIfPerformanceTest",
+          "startLine": 239,
+          "endLine": 272,
+          "params": []
+        },
+        {
+          "name": "DacTestExecute",
+          "startLine": 286,
+          "endLine": 308,
+          "params": [
+            "cmd"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "DacTestEntry",
+          "startLine": 274,
+          "endLine": 278,
+          "methods": [
+            "(*func)"
+          ],
+          "properties": [
+            "cmd",
+            "name"
+          ]
+        },
+        {
+          "name": "DacTestEntry",
+          "startLine": 279,
+          "endLine": 279,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "(*func)",
+          "line": 276,
+          "isDefault": false
+        },
+        {
+          "name": "DacTestEntry",
+          "line": 274,
+          "isDefault": false
+        },
+        {
+          "name": "DacTestEntry",
+          "line": 279,
+          "isDefault": false
+        },
+        {
+          "name": "DacTestExecute",
+          "line": 286,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DacTestGetConfig",
+          "callee": "HdfIoServiceBind",
+          "lineNumber": 30
+        },
+        {
+          "caller": "DacTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 32
+        },
+        {
+          "caller": "DacTestGetConfig",
+          "callee": "HdfSbufObtain",
+          "lineNumber": 37
+        },
+        {
+          "caller": "DacTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 39
+        },
+        {
+          "caller": "DacTestGetConfig",
+          "callee": "Dispatch",
+          "lineNumber": 44
+        },
+        {
+          "caller": "DacTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 46
+        },
+        {
+          "caller": "DacTestGetConfig",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 50
+        },
+        {
+          "caller": "DacTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 51
+        },
+        {
+          "caller": "DacTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "DacTestGetConfig",
+          "callee": "memcpy_s",
+          "lineNumber": 62
+        },
+        {
+          "caller": "DacTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 63
+        },
+        {
+          "caller": "DacTestGetConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 67
+        },
+        {
+          "caller": "DacTestGetConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 70
+        },
+        {
+          "caller": "DacTestGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 71
+        },
+        {
+          "caller": "DacTestWrite",
+          "callee": "DacTesterGet",
+          "lineNumber": 105
+        },
+        {
+          "caller": "DacTestWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 107
+        },
+        {
+          "caller": "DacTestWrite",
+          "callee": "DacWrite",
+          "lineNumber": 112
+        },
+        {
+          "caller": "DacTestWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 114
+        },
+        {
+          "caller": "DacTestThreadFunc",
+          "callee": "DacTesterGet",
+          "lineNumber": 129
+        },
+        {
+          "caller": "DacTestThreadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 131
+        },
+        {
+          "caller": "DacTestThreadFunc",
+          "callee": "DacWrite",
+          "lineNumber": 137
+        },
+        {
+          "caller": "DacTestThreadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 139
+        },
+        {
+          "caller": "DacTestStartThread",
+          "callee": "memset_s",
+          "lineNumber": 157
+        },
+        {
+          "caller": "DacTestStartThread",
+          "callee": "memset_s",
+          "lineNumber": 158
+        },
+        {
+          "caller": "DacTestStartThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 159
+        },
+        {
+          "caller": "DacTestStartThread",
+          "callee": "OsalThreadStart",
+          "lineNumber": 168
+        },
+        {
+          "caller": "DacTestStartThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 170
+        },
+        {
+          "caller": "DacTestStartThread",
+          "callee": "OsalThreadStart",
+          "lineNumber": 174
+        },
+        {
+          "caller": "DacTestStartThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 176
+        },
+        {
+          "caller": "DacTestStartThread",
+          "callee": "HDF_LOGD",
+          "lineNumber": 180
+        },
+        {
+          "caller": "DacTestStartThread",
+          "callee": "OsalMSleep",
+          "lineNumber": 181
+        },
+        {
+          "caller": "DacTestMultiThread",
+          "callee": "OsalThreadCreate",
+          "lineNumber": 198
+        },
+        {
+          "caller": "DacTestMultiThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 200
+        },
+        {
+          "caller": "DacTestMultiThread",
+          "callee": "OsalThreadCreate",
+          "lineNumber": 204
+        },
+        {
+          "caller": "DacTestMultiThread",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 206
+        },
+        {
+          "caller": "DacTestMultiThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 207
+        },
+        {
+          "caller": "DacTestMultiThread",
+          "callee": "DacTestStartThread",
+          "lineNumber": 211
+        },
+        {
+          "caller": "DacTestMultiThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 213
+        },
+        {
+          "caller": "DacTestMultiThread",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 216
+        },
+        {
+          "caller": "DacTestMultiThread",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 217
+        },
+        {
+          "caller": "DacTestReliability",
+          "callee": "DacTesterGet",
+          "lineNumber": 227
+        },
+        {
+          "caller": "DacTestReliability",
+          "callee": "DacWrite",
+          "lineNumber": 232
+        },
+        {
+          "caller": "DacTestReliability",
+          "callee": "DacWrite",
+          "lineNumber": 234
+        },
+        {
+          "caller": "DacTestReliability",
+          "callee": "HDF_LOGI",
+          "lineNumber": 235
+        },
+        {
+          "caller": "DacIfPerformanceTest",
+          "callee": "DacTesterGet",
+          "lineNumber": 254
+        },
+        {
+          "caller": "DacIfPerformanceTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 256
+        },
+        {
+          "caller": "DacIfPerformanceTest",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 260
+        },
+        {
+          "caller": "DacIfPerformanceTest",
+          "callee": "DacWrite",
+          "lineNumber": 261
+        },
+        {
+          "caller": "DacIfPerformanceTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 263
+        },
+        {
+          "caller": "DacIfPerformanceTest",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 266
+        },
+        {
+          "caller": "DacIfPerformanceTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 269
+        },
+        {
+          "caller": "DacTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 292
+        },
+        {
+          "caller": "DacTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 294
+        },
+        {
+          "caller": "DacTestExecute",
+          "callee": "func",
+          "lineNumber": 302
+        },
+        {
+          "caller": "DacTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 306
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 8,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/dac_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 49,
+      "nonEmptyLines": 40,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

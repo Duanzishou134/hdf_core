@@ -1,0 +1,306 @@
+{
+  "nodes": [
+    {
+      "id": "file:adapter/khdf/liteos/model/usb/device/Kconfig",
+      "type": "file",
+      "name": "Kconfig",
+      "filePath": "adapter/khdf/liteos/model/usb/device/Kconfig",
+      "summary": "LiteOS平台Kconfig配置，定义标准系统驱动功能的编译选项。",
+      "tags": [
+        "内核配置",
+        "kconfig",
+        "liteos",
+        "编译开关"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "service:adapter/khdf/liteos/model/usb/device/Makefile",
+      "type": "service",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/liteos/model/usb/device/Makefile",
+      "summary": "USB模型驱动的Makefile构建脚本。",
+      "tags": [
+        "构建系统",
+        "makefile",
+        "usb"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "type": "file",
+      "name": "BUILD.gn",
+      "filePath": "adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "summary": "LiteOS平台BUILD.gn构建配置，定义标准系统的编译目标。",
+      "tags": [
+        "构建系统",
+        "gn",
+        "liteos",
+        "编译目标"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/device/Kconfig",
+      "target": "file:adapter/khdf/liteos/model/usb/device/BUILD.gn",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/device/Kconfig",
+      "target": "service:adapter/khdf/liteos/model/usb/device/Makefile",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "file:adapter/khdf/liteos/model/usb/host/src/usb_pnp_manager.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_manager.c:UsbPnpManagerWriteModuleName",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_manager.c:UsbPnpManagerDispatch",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_manager.c:UsbPnpManagerBind",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_manager.c:UsbPnpManagerInit",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_manager.c:UsbPnpManagerRelease",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "file:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyFindDeviceList",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyDestroyInfo",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyAddInitInfo",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyAddInterfaceInitInfo",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyInitInfo",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifySendEventLoader",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyGetDeviceInfo",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyHdfSendEvent",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyFirstReportDevice",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyReportThread",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyCreateDeviceList",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyAddDevice",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyAttachDevice",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyDetachDevice",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyDevice",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyReadPnpInfo",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyDriverRegisterDevice",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyDriverUnregisterDevice",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyDispatch",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyBind",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyInit",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c:UsbPnpNotifyRelease",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "file:adapter/khdf/liteos/model/usb/host/src/usb_test_pnp_notify.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_test_pnp_notify.c:UsbTestPnpNotifyDispatch",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_test_pnp_notify.c:UsbTestPnpNotifyBind",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_test_pnp_notify.c:UsbTestPnpNotifyInit",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/model/usb/host/src/usb_test_pnp_notify.c:UsbTestPnpNotifyRelease",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "target": "service:adapter/khdf/liteos/model/usb/host/Makefile",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

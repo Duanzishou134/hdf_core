@@ -1,0 +1,20 @@
+{
+  "fixedSectionOk": true,
+  "nodesRecovered": 260,
+  "edgesRestored": 434,
+  "crossBatchEdgesAdded": 168,
+  "typesRemapped": 0,
+  "complexityRemapped": 565,
+  "notes": [
+    "228 nodes (2.3% of total) had malformed IDs that the merge script could not fix. Breakdown: 22 used 'func:' prefix instead of 'function:', 48 used '#' separator instead of ':', 8 used '::' separator instead of ':', 150 had file paths as IDs with no type prefix (25 of those were truncated hc-gen test paths missing 'framework/tools/hc-gen/test/' prefix). All fixed by reconstructing correct IDs from node type and available fields.",
+    "565 nodes (5.7% of total) had no complexity value assigned. All set to 'moderate' as a reasonable default. These were predominantly fuzz-test infrastructure files and hc-gen test golden/output files from batch files that did not assign complexity.",
+    "No unknown node types were found. All 10,286 nodes use recognized types (file, function, class, document, config, service, infra).",
+    "No unknown complexity values were found aside from missing values. The merge script's complexity canonicalization appears to have worked correctly.",
+    "0 dangling edges remained after the merge script's dedup pass (it dropped 1,253 duplicate/dangling edges). After ID fixes, edge references were updated and no new dangling edges were introduced.",
+    "168 cross-batch import edges were added from the scan result's importMap. These represent file-to-file imports where both files exist as nodes in the graph but no 'imports' edge was created during batch analysis (likely because the batches that analyzed each file did not have visibility into each other's import targets).",
+    "401 edge references were updated to match the corrected node IDs (edges whose source or target pointed to one of the 228 nodes with malformed IDs).",
+    "The merge script's 'Fixed' report was not provided with detailed pattern counts, only aggregate stats. The aggregate counts (e.g., node type distribution, edge type distribution) are internally consistent and reasonable for a C/C++ driver framework project of this size.",
+    "Data quality concern: 25 nodes from batch-109.json had both truncated file paths and missing filePath/name fields, requiring path reconstruction (prepending 'framework/tools/hc-gen/test/'). The originating batch file produced these nodes without complete metadata, indicating a possible issue in the file-analyzer batch for those test directories.",
+    "Additional 32 nodes had ID prefix mismatched with their semantic type (3 config-typed, 28 document-typed, 1 service-typed, all with 'file:' prefix). Fixed by aligning ID prefixes to match the node's type field, which is the authoritative semantic classification."
+  ]
+}

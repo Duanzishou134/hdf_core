@@ -1,0 +1,987 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_type.h",
+      "type": "file",
+      "name": "ast_type.h",
+      "filePath": "framework/tools/hdi-gen/ast/ast_type.h",
+      "summary": "HDI 类型基类的头文件，定义所有类型的纯虚接口，包括类型判断、代码生成、序列化/反序列化方法声明。",
+      "tags": [
+        "ast",
+        "base-type",
+        "header",
+        "type-definition",
+        "idl"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "type": "file",
+      "name": "ast_uchar_type.cpp",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "summary": "无符号字符（uchar）类型的 AST 节点实现，提供 C/C++/Java 多语言的类型发射与序列化代码生成。",
+      "tags": [
+        "ast",
+        "uchar-type",
+        "code-generation",
+        "serialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:IsUcharType",
+      "type": "function",
+      "name": "IsUcharType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "lineRange": [
+        13,
+        16
+      ],
+      "summary": "判断当前类型是否为Uchar类型，返回布尔值。",
+      "tags": [
+        "type-check",
+        "predicate"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:ToString",
+      "type": "function",
+      "name": "ToString",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "lineRange": [
+        18,
+        21
+      ],
+      "summary": "生成当前类型的完整字符串表示。",
+      "tags": [
+        "utility",
+        "string"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:GetTypeKind",
+      "type": "function",
+      "name": "GetTypeKind",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "lineRange": [
+        23,
+        26
+      ],
+      "summary": "获取当前类型的种类枚举值。",
+      "tags": [
+        "accessor",
+        "getter"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCType",
+      "type": "function",
+      "name": "EmitCType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "lineRange": [
+        28,
+        42
+      ],
+      "summary": "发射 C 语言的类型声明代码。",
+      "tags": [
+        "code-generation",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCppType",
+      "type": "function",
+      "name": "EmitCppType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "lineRange": [
+        44,
+        58
+      ],
+      "summary": "发射 C++ 语言的类型声明代码。",
+      "tags": [
+        "code-generation",
+        "cpp"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitJavaType",
+      "type": "function",
+      "name": "EmitJavaType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "lineRange": [
+        60,
+        64
+      ],
+      "summary": "发射 Java 语言的类型声明代码。",
+      "tags": [
+        "code-generation",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCWriteVar",
+      "type": "function",
+      "name": "EmitCWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "lineRange": [
+        66,
+        74
+      ],
+      "summary": "发射 C 语言将变量写入 Parcel 的代码。",
+      "tags": [
+        "code-generation",
+        "serialization",
+        "write"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCProxyReadVar",
+      "type": "function",
+      "name": "EmitCProxyReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "lineRange": [
+        76,
+        84
+      ],
+      "summary": "发射 C 语言代理端从 Parcel 读取变量的代码。",
+      "tags": [
+        "code-generation",
+        "serialization",
+        "read"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCStubReadVar",
+      "type": "function",
+      "name": "EmitCStubReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "lineRange": [
+        86,
+        94
+      ],
+      "summary": "发射 C 语言存根端从 Parcel 读取变量的代码。",
+      "tags": [
+        "code-generation",
+        "serialization",
+        "read"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCppWriteVar",
+      "type": "function",
+      "name": "EmitCppWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "lineRange": [
+        96,
+        103
+      ],
+      "summary": "发射 C++ 语言将变量写入 Parcel 的代码。",
+      "tags": [
+        "code-generation",
+        "serialization",
+        "write"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCppReadVar",
+      "type": "function",
+      "name": "EmitCppReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "lineRange": [
+        105,
+        115
+      ],
+      "summary": "发射 C++ 语言从 Parcel 读取变量的代码。",
+      "tags": [
+        "code-generation",
+        "serialization",
+        "read"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCMarshalling",
+      "type": "function",
+      "name": "EmitCMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "lineRange": [
+        117,
+        123
+      ],
+      "summary": "发射 C 语言的序列化（Marshalling）代码。",
+      "tags": [
+        "code-generation",
+        "marshalling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCUnMarshalling",
+      "type": "function",
+      "name": "EmitCUnMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "lineRange": [
+        125,
+        133
+      ],
+      "summary": "发射 C 语言的反序列化（Unmarshalling）代码。",
+      "tags": [
+        "code-generation",
+        "marshalling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCppMarshalling",
+      "type": "function",
+      "name": "EmitCppMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "lineRange": [
+        135,
+        142
+      ],
+      "summary": "发射 C++ 语言的序列化（Marshalling）代码。",
+      "tags": [
+        "code-generation",
+        "marshalling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCppUnMarshalling",
+      "type": "function",
+      "name": "EmitCppUnMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "lineRange": [
+        144,
+        154
+      ],
+      "summary": "发射 C++ 语言的反序列化（Unmarshalling）代码。",
+      "tags": [
+        "code-generation",
+        "marshalling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_uchar_type.h",
+      "type": "file",
+      "name": "ast_uchar_type.h",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uchar_type.h",
+      "summary": "无符号字符类型的 AST 节点头文件声明。",
+      "tags": [
+        "ast",
+        "uchar-type",
+        "header",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "type": "file",
+      "name": "ast_uint_type.cpp",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "summary": "无符号整型（uint）的 AST 节点实现，提供 C/C++/Java 多语言的类型发射与序列化代码生成。",
+      "tags": [
+        "ast",
+        "uint-type",
+        "code-generation",
+        "serialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:IsUintType",
+      "type": "function",
+      "name": "IsUintType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "lineRange": [
+        13,
+        16
+      ],
+      "summary": "判断当前类型是否为Uint类型，返回布尔值。",
+      "tags": [
+        "type-check",
+        "predicate"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:ToString",
+      "type": "function",
+      "name": "ToString",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "lineRange": [
+        18,
+        21
+      ],
+      "summary": "生成当前类型的完整字符串表示。",
+      "tags": [
+        "utility",
+        "string"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:GetTypeKind",
+      "type": "function",
+      "name": "GetTypeKind",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "lineRange": [
+        23,
+        26
+      ],
+      "summary": "获取当前类型的种类枚举值。",
+      "tags": [
+        "accessor",
+        "getter"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCType",
+      "type": "function",
+      "name": "EmitCType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "lineRange": [
+        28,
+        42
+      ],
+      "summary": "发射 C 语言的类型声明代码。",
+      "tags": [
+        "code-generation",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCppType",
+      "type": "function",
+      "name": "EmitCppType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "lineRange": [
+        44,
+        58
+      ],
+      "summary": "发射 C++ 语言的类型声明代码。",
+      "tags": [
+        "code-generation",
+        "cpp"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitJavaType",
+      "type": "function",
+      "name": "EmitJavaType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "lineRange": [
+        60,
+        64
+      ],
+      "summary": "发射 Java 语言的类型声明代码。",
+      "tags": [
+        "code-generation",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCWriteVar",
+      "type": "function",
+      "name": "EmitCWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "lineRange": [
+        66,
+        74
+      ],
+      "summary": "发射 C 语言将变量写入 Parcel 的代码。",
+      "tags": [
+        "code-generation",
+        "serialization",
+        "write"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCProxyReadVar",
+      "type": "function",
+      "name": "EmitCProxyReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "lineRange": [
+        76,
+        84
+      ],
+      "summary": "发射 C 语言代理端从 Parcel 读取变量的代码。",
+      "tags": [
+        "code-generation",
+        "serialization",
+        "read"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCStubReadVar",
+      "type": "function",
+      "name": "EmitCStubReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "lineRange": [
+        86,
+        94
+      ],
+      "summary": "发射 C 语言存根端从 Parcel 读取变量的代码。",
+      "tags": [
+        "code-generation",
+        "serialization",
+        "read"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCppWriteVar",
+      "type": "function",
+      "name": "EmitCppWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "lineRange": [
+        96,
+        103
+      ],
+      "summary": "发射 C++ 语言将变量写入 Parcel 的代码。",
+      "tags": [
+        "code-generation",
+        "serialization",
+        "write"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCppReadVar",
+      "type": "function",
+      "name": "EmitCppReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "lineRange": [
+        105,
+        115
+      ],
+      "summary": "发射 C++ 语言从 Parcel 读取变量的代码。",
+      "tags": [
+        "code-generation",
+        "serialization",
+        "read"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCMarshalling",
+      "type": "function",
+      "name": "EmitCMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "lineRange": [
+        117,
+        123
+      ],
+      "summary": "发射 C 语言的序列化（Marshalling）代码。",
+      "tags": [
+        "code-generation",
+        "marshalling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCUnMarshalling",
+      "type": "function",
+      "name": "EmitCUnMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "lineRange": [
+        125,
+        133
+      ],
+      "summary": "发射 C 语言的反序列化（Unmarshalling）代码。",
+      "tags": [
+        "code-generation",
+        "marshalling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCppMarshalling",
+      "type": "function",
+      "name": "EmitCppMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "lineRange": [
+        135,
+        142
+      ],
+      "summary": "发射 C++ 语言的序列化（Marshalling）代码。",
+      "tags": [
+        "code-generation",
+        "marshalling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCppUnMarshalling",
+      "type": "function",
+      "name": "EmitCppUnMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "lineRange": [
+        144,
+        154
+      ],
+      "summary": "发射 C++ 语言的反序列化（Unmarshalling）代码。",
+      "tags": [
+        "code-generation",
+        "marshalling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_uint_type.h",
+      "type": "file",
+      "name": "ast_uint_type.h",
+      "filePath": "framework/tools/hdi-gen/ast/ast_uint_type.h",
+      "summary": "无符号整型的 AST 节点头文件声明。",
+      "tags": [
+        "ast",
+        "uint-type",
+        "header",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:IsUcharType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:IsUcharType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:ToString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:ToString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:GetTypeKind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:GetTypeKind",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCppType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCppType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitJavaType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitJavaType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCProxyReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCProxyReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCStubReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCStubReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCppWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCppWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCppReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCppReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCUnMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCUnMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCppMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCppMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCppUnMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uchar_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uchar_type.cpp:EmitCppUnMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:IsUintType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:IsUintType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:ToString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:ToString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:GetTypeKind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:GetTypeKind",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCppType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCppType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitJavaType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitJavaType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCProxyReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCProxyReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCStubReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCStubReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCppWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCppWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCppReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCppReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCUnMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCUnMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCppMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCppMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCppUnMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_uint_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_uint_type.cpp:EmitCppUnMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

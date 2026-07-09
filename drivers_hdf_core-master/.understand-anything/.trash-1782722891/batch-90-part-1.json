@@ -1,0 +1,1249 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/support/platform/src/uart/uart_service.c",
+      "type": "file",
+      "name": "uart_service.c",
+      "filePath": "framework/support/platform/src/uart/uart_service.c",
+      "summary": "HDF平台通用异步收发器（UART）驱动的服务层实现，处理跨进程IO请求分发。",
+      "tags": [
+        "服务层",
+        "UART",
+        "C语言"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/uart/uart_service.c:UartIoRead",
+      "type": "function",
+      "name": "UartIoRead",
+      "filePath": "framework/support/platform/src/uart/uart_service.c",
+      "lineRange": [
+        17,
+        54
+      ],
+      "summary": "通用异步收发器（UART）数据读取函数。",
+      "tags": [
+        "数据读取"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/uart/uart_service.c:UartIoWrite",
+      "type": "function",
+      "name": "UartIoWrite",
+      "filePath": "framework/support/platform/src/uart/uart_service.c",
+      "lineRange": [
+        56,
+        66
+      ],
+      "summary": "通用异步收发器（UART）数据写入函数。",
+      "tags": [
+        "数据写入"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/uart/uart_service.c:UartIoGetBaud",
+      "type": "function",
+      "name": "UartIoGetBaud",
+      "filePath": "framework/support/platform/src/uart/uart_service.c",
+      "lineRange": [
+        68,
+        83
+      ],
+      "summary": "通用异步收发器（UART）内部辅助函数。",
+      "tags": [
+        "配置获取"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/uart/uart_service.c:UartIoSetBaud",
+      "type": "function",
+      "name": "UartIoSetBaud",
+      "filePath": "framework/support/platform/src/uart/uart_service.c",
+      "lineRange": [
+        85,
+        94
+      ],
+      "summary": "通用异步收发器（UART）内部辅助函数。",
+      "tags": [
+        "配置设置"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/uart/uart_service.c:UartIoGetAttribute",
+      "type": "function",
+      "name": "UartIoGetAttribute",
+      "filePath": "framework/support/platform/src/uart/uart_service.c",
+      "lineRange": [
+        96,
+        110
+      ],
+      "summary": "通用异步收发器（UART）内部辅助函数。",
+      "tags": [
+        "配置获取"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/uart/uart_service.c:UartIoSetAttribute",
+      "type": "function",
+      "name": "UartIoSetAttribute",
+      "filePath": "framework/support/platform/src/uart/uart_service.c",
+      "lineRange": [
+        112,
+        128
+      ],
+      "summary": "通用异步收发器（UART）内部辅助函数。",
+      "tags": [
+        "配置设置"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/uart/uart_service.c:UartIoSetTransMode",
+      "type": "function",
+      "name": "UartIoSetTransMode",
+      "filePath": "framework/support/platform/src/uart/uart_service.c",
+      "lineRange": [
+        130,
+        139
+      ],
+      "summary": "通用异步收发器（UART）内部辅助函数。",
+      "tags": [
+        "配置设置"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/uart/uart_service.c:UartIoDispatch",
+      "type": "function",
+      "name": "UartIoDispatch",
+      "filePath": "framework/support/platform/src/uart/uart_service.c",
+      "lineRange": [
+        141,
+        184
+      ],
+      "summary": "导出给Dispatch层的调度函数，根据命令码分发到对应处理函数。",
+      "tags": [
+        "调度分发"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "type": "file",
+      "name": "watchdog_core.c",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_core.c",
+      "summary": "HDF平台看门狗定时器（Watchdog）驱动的核心实现，管理设备生命周期、配置加载和方法注册。",
+      "tags": [
+        "核心逻辑",
+        "看门狗",
+        "C语言"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrAdd",
+      "type": "function",
+      "name": "WatchdogCntlrAdd",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_core.c",
+      "lineRange": [
+        20,
+        47
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrRemove",
+      "type": "function",
+      "name": "WatchdogCntlrRemove",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_core.c",
+      "lineRange": [
+        49,
+        63
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogGetPrivData",
+      "type": "function",
+      "name": "WatchdogGetPrivData",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_core.c",
+      "lineRange": [
+        65,
+        75
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "配置获取"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogReleasePriv",
+      "type": "function",
+      "name": "WatchdogReleasePriv",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_core.c",
+      "lineRange": [
+        77,
+        87
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "资源释放"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrGetStatus",
+      "type": "function",
+      "name": "WatchdogCntlrGetStatus",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_core.c",
+      "lineRange": [
+        89,
+        119
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "配置获取"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrStart",
+      "type": "function",
+      "name": "WatchdogCntlrStart",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_core.c",
+      "lineRange": [
+        121,
+        149
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrStop",
+      "type": "function",
+      "name": "WatchdogCntlrStop",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_core.c",
+      "lineRange": [
+        151,
+        180
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrSetTimeout",
+      "type": "function",
+      "name": "WatchdogCntlrSetTimeout",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_core.c",
+      "lineRange": [
+        182,
+        203
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "配置设置"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrGetTimeout",
+      "type": "function",
+      "name": "WatchdogCntlrGetTimeout",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_core.c",
+      "lineRange": [
+        205,
+        230
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "配置获取"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrFeed",
+      "type": "function",
+      "name": "WatchdogCntlrFeed",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_core.c",
+      "lineRange": [
+        232,
+        253
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogUserGetPrivData",
+      "type": "function",
+      "name": "WatchdogUserGetPrivData",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_core.c",
+      "lineRange": [
+        255,
+        269
+      ],
+      "summary": "看门狗定时器（Watchdog）内部辅助函数。",
+      "tags": [
+        "配置获取"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogUserGetStatus",
+      "type": "function",
+      "name": "WatchdogUserGetStatus",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_core.c",
+      "lineRange": [
+        271,
+        290
+      ],
+      "summary": "看门狗定时器（Watchdog）内部辅助函数。",
+      "tags": [
+        "配置获取"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogUserSetTimeout",
+      "type": "function",
+      "name": "WatchdogUserSetTimeout",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_core.c",
+      "lineRange": [
+        292,
+        307
+      ],
+      "summary": "看门狗定时器（Watchdog）内部辅助函数。",
+      "tags": [
+        "配置设置"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogUserGetTimeout",
+      "type": "function",
+      "name": "WatchdogUserGetTimeout",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_core.c",
+      "lineRange": [
+        309,
+        329
+      ],
+      "summary": "看门狗定时器（Watchdog）内部辅助函数。",
+      "tags": [
+        "配置获取"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogIoDispatch",
+      "type": "function",
+      "name": "WatchdogIoDispatch",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_core.c",
+      "lineRange": [
+        331,
+        371
+      ],
+      "summary": "看门狗定时器（Watchdog）内部辅助函数。",
+      "tags": [
+        "调度分发"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "type": "file",
+      "name": "watchdog_if_u.c",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "summary": "HDF平台看门狗定时器（Watchdog）驱动的用户态接口实现，提供设备操作的系统调用级封装。",
+      "tags": [
+        "接口层",
+        "看门狗",
+        "C语言"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogOpen",
+      "type": "function",
+      "name": "WatchdogOpen",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "lineRange": [
+        43,
+        91
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "资源打开"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogClose",
+      "type": "function",
+      "name": "WatchdogClose",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "lineRange": [
+        93,
+        110
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "资源关闭"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogGetStatus",
+      "type": "function",
+      "name": "WatchdogGetStatus",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "lineRange": [
+        112,
+        149
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "配置获取"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogStart",
+      "type": "function",
+      "name": "WatchdogStart",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "lineRange": [
+        151,
+        174
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogStop",
+      "type": "function",
+      "name": "WatchdogStop",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "lineRange": [
+        176,
+        199
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogSetTimeout",
+      "type": "function",
+      "name": "WatchdogSetTimeout",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "lineRange": [
+        201,
+        233
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "配置设置"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogGetTimeout",
+      "type": "function",
+      "name": "WatchdogGetTimeout",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "lineRange": [
+        235,
+        272
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "配置获取"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogFeed",
+      "type": "function",
+      "name": "WatchdogFeed",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "lineRange": [
+        274,
+        292
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/support/platform/src/watchdog/watchdog_if.c",
+      "type": "file",
+      "name": "watchdog_if.c",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_if.c",
+      "summary": "HDF平台看门狗定时器（Watchdog）驱动的接口定义，包含通用方法分发表和操作结构体。",
+      "tags": [
+        "接口层",
+        "看门狗",
+        "C语言"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogOpen",
+      "type": "function",
+      "name": "WatchdogOpen",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_if.c",
+      "lineRange": [
+        50,
+        75
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "资源打开"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogClose",
+      "type": "function",
+      "name": "WatchdogClose",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_if.c",
+      "lineRange": [
+        77,
+        87
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "资源关闭"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogGetStatus",
+      "type": "function",
+      "name": "WatchdogGetStatus",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_if.c",
+      "lineRange": [
+        89,
+        96
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "配置获取"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogStart",
+      "type": "function",
+      "name": "WatchdogStart",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_if.c",
+      "lineRange": [
+        98,
+        105
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogStop",
+      "type": "function",
+      "name": "WatchdogStop",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_if.c",
+      "lineRange": [
+        107,
+        114
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogSetTimeout",
+      "type": "function",
+      "name": "WatchdogSetTimeout",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_if.c",
+      "lineRange": [
+        116,
+        123
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "配置设置"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogGetTimeout",
+      "type": "function",
+      "name": "WatchdogGetTimeout",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_if.c",
+      "lineRange": [
+        125,
+        132
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "配置获取"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogFeed",
+      "type": "function",
+      "name": "WatchdogFeed",
+      "filePath": "framework/support/platform/src/watchdog/watchdog_if.c",
+      "lineRange": [
+        134,
+        141
+      ],
+      "summary": "已导出的看门狗定时器（Watchdog）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/support/platform/test/fuzztest/BUILD.gn",
+      "type": "file",
+      "name": "BUILD.gn",
+      "filePath": "framework/support/platform/test/fuzztest/BUILD.gn",
+      "summary": "模糊测试顶级构建配置，定义所有平台驱动模糊测试目标。",
+      "tags": [
+        "测试",
+        "模糊测试",
+        "构建配置"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/support/platform/test/fuzztest/fuzz.gni",
+      "type": "file",
+      "name": "fuzz.gni",
+      "filePath": "framework/support/platform/test/fuzztest/fuzz.gni",
+      "summary": "模糊测试GN模板，封装fuzzer测试目标的通用编译和链接规则。",
+      "tags": [
+        "测试",
+        "模糊测试",
+        "构建配置"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/support/platform/test/fuzztest/gpio_fuzzer/BUILD.gn",
+      "type": "file",
+      "name": "BUILD.gn",
+      "filePath": "framework/support/platform/test/fuzztest/gpio_fuzzer/BUILD.gn",
+      "summary": "单个驱动模糊测试的构建配置，指定fuzz测试目标和依赖项。",
+      "tags": [
+        "测试",
+        "模糊测试",
+        "构建配置"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/support/platform/test/fuzztest/gpio_fuzzer/corpus/init",
+      "type": "file",
+      "name": "init",
+      "filePath": "framework/support/platform/test/fuzztest/gpio_fuzzer/corpus/init",
+      "summary": "模糊测试语料库初始种子文件，为fuzz引擎提供有效的输入起点。",
+      "tags": [
+        "测试",
+        "模糊测试"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/support/platform/test/fuzztest/gpio_fuzzer/gpio_fuzzer.cpp",
+      "type": "file",
+      "name": "gpio_fuzzer.cpp",
+      "filePath": "framework/support/platform/test/fuzztest/gpio_fuzzer/gpio_fuzzer.cpp",
+      "summary": "HDF GPIO 驱动的模糊测试入口，使用LibFuzzer引擎对驱动接口进行fuzz测试。",
+      "tags": [
+        "测试",
+        "模糊测试",
+        "C++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/test/fuzztest/gpio_fuzzer/gpio_fuzzer.cpp:GpioFuzzTest",
+      "type": "function",
+      "name": "GpioFuzzTest",
+      "filePath": "framework/support/platform/test/fuzztest/gpio_fuzzer/gpio_fuzzer.cpp",
+      "lineRange": [
+        39,
+        59
+      ],
+      "summary": "内部辅助函数。",
+      "tags": [
+        "模糊测试",
+        "单元测试"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/support/platform/test/fuzztest/gpio_fuzzer/gpio_fuzzer.h",
+      "type": "file",
+      "name": "gpio_fuzzer.h",
+      "filePath": "framework/support/platform/test/fuzztest/gpio_fuzzer/gpio_fuzzer.h",
+      "summary": "HDF GPIO 模糊测试头文件，定义模糊测试所需的公共数据结构和函数签名。",
+      "tags": [
+        "测试",
+        "模糊测试",
+        "C语言"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:framework/support/platform/test/fuzztest/gpio_fuzzer/project.xml",
+      "type": "config",
+      "name": "project.xml",
+      "filePath": "framework/support/platform/test/fuzztest/gpio_fuzzer/project.xml",
+      "summary": "OHOS模糊测试项目配置文件，定义测试所需的依赖和权限。",
+      "tags": [
+        "配置",
+        "模糊测试配置"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/support/platform/test/fuzztest/i2c_fuzzer/BUILD.gn",
+      "type": "file",
+      "name": "BUILD.gn",
+      "filePath": "framework/support/platform/test/fuzztest/i2c_fuzzer/BUILD.gn",
+      "summary": "单个驱动模糊测试的构建配置，指定fuzz测试目标和依赖项。",
+      "tags": [
+        "测试",
+        "模糊测试",
+        "构建配置"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/support/platform/test/fuzztest/i2c_fuzzer/corpus/init",
+      "type": "file",
+      "name": "init",
+      "filePath": "framework/support/platform/test/fuzztest/i2c_fuzzer/corpus/init",
+      "summary": "模糊测试语料库初始种子文件，为fuzz引擎提供有效的输入起点。",
+      "tags": [
+        "测试",
+        "模糊测试"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/support/platform/src/uart/uart_service.c",
+      "target": "function:framework/support/platform/src/uart/uart_service.c:UartIoRead",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/uart/uart_service.c",
+      "target": "function:framework/support/platform/src/uart/uart_service.c:UartIoWrite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/uart/uart_service.c",
+      "target": "function:framework/support/platform/src/uart/uart_service.c:UartIoGetBaud",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/uart/uart_service.c",
+      "target": "function:framework/support/platform/src/uart/uart_service.c:UartIoSetBaud",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/uart/uart_service.c",
+      "target": "function:framework/support/platform/src/uart/uart_service.c:UartIoGetAttribute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/uart/uart_service.c",
+      "target": "function:framework/support/platform/src/uart/uart_service.c:UartIoSetAttribute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/uart/uart_service.c",
+      "target": "function:framework/support/platform/src/uart/uart_service.c:UartIoSetTransMode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/uart/uart_service.c",
+      "target": "function:framework/support/platform/src/uart/uart_service.c:UartIoDispatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/uart/uart_service.c",
+      "target": "function:framework/support/platform/src/uart/uart_service.c:UartIoDispatch",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrAdd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrAdd",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrRemove",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrRemove",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogGetPrivData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogGetPrivData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogReleasePriv",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogReleasePriv",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrGetStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrGetStatus",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrStart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrStop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrStop",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrSetTimeout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrSetTimeout",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrGetTimeout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrGetTimeout",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrFeed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogCntlrFeed",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogUserGetPrivData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogUserGetStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogUserSetTimeout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogUserGetTimeout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_core.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_core.c:WatchdogIoDispatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogOpen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogOpen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogClose",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogClose",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogGetStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogGetStatus",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogStart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogStop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogStop",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogSetTimeout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogSetTimeout",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogGetTimeout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogGetTimeout",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogFeed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if_u.c:WatchdogFeed",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogOpen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogOpen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogClose",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogClose",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogGetStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogGetStatus",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogStart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogStop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogStop",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogSetTimeout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogSetTimeout",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogGetTimeout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogGetTimeout",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogFeed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/watchdog/watchdog_if.c",
+      "target": "function:framework/support/platform/src/watchdog/watchdog_if.c:WatchdogFeed",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/support/platform/test/fuzztest/gpio_fuzzer/gpio_fuzzer.cpp",
+      "target": "function:framework/support/platform/test/fuzztest/gpio_fuzzer/gpio_fuzzer.cpp:GpioFuzzTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/test/fuzztest/gpio_fuzzer/gpio_fuzzer.cpp",
+      "target": "file:framework/support/platform/test/fuzztest/gpio_fuzzer/gpio_fuzzer.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

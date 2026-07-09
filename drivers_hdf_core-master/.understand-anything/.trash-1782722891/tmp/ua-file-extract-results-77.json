@@ -1,0 +1,7458 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/model/camera/event/include/camera_event.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 17,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/camera/event/src/camera_event.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 52,
+      "nonEmptyLines": 45,
+      "functions": [
+        {
+          "name": "HdfCameraAddDevice",
+          "startLine": 19,
+          "endLine": 27,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HdfCameraDelDevice",
+          "startLine": 29,
+          "endLine": 37,
+          "params": []
+        },
+        {
+          "name": "HdfCameraSendEvent",
+          "startLine": 39,
+          "endLine": 52,
+          "params": [
+            "eventId",
+            "data"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfDeviceObject",
+          "startLine": 17,
+          "endLine": 17,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfDeviceObject",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "HdfCameraAddDevice",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "HdfCameraDelDevice",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "HdfCameraSendEvent",
+          "line": 39,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfCameraAddDevice",
+          "callee": "HDF_LOGI",
+          "lineNumber": 22
+        },
+        {
+          "caller": "HdfCameraDelDevice",
+          "callee": "HDF_LOGI",
+          "lineNumber": 32
+        },
+        {
+          "caller": "HdfCameraSendEvent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 43
+        },
+        {
+          "caller": "HdfCameraSendEvent",
+          "callee": "HdfDeviceSendEvent",
+          "lineNumber": 47
+        },
+        {
+          "caller": "HdfCameraSendEvent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 49
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/model/camera/parser/include/camera_config_parser.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 164,
+      "nonEmptyLines": 144,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/camera/parser/src/camera_config_parser.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 527,
+      "nonEmptyLines": 453,
+      "functions": [
+        {
+          "name": "SetCtrlCapInfo",
+          "startLine": 23,
+          "endLine": 38,
+          "params": [
+            "ctrlCap",
+            "ctrlValueNum",
+            "ctrlValue"
+          ]
+        },
+        {
+          "name": "ParseCameraSensorDeviceConfig",
+          "startLine": 40,
+          "endLine": 69,
+          "params": [
+            "node",
+            "drsOps",
+            "sensorConfig"
+          ]
+        },
+        {
+          "name": "ParseCameraIspDeviceConfig",
+          "startLine": 71,
+          "endLine": 110,
+          "params": [
+            "node",
+            "drsOps",
+            "ispConfig"
+          ]
+        },
+        {
+          "name": "ParseCameraVcmDeviceConfig",
+          "startLine": 112,
+          "endLine": 143,
+          "params": [
+            "node",
+            "drsOps",
+            "vcmConfig"
+          ]
+        },
+        {
+          "name": "ParseCameraLensDeviceConfig",
+          "startLine": 145,
+          "endLine": 168,
+          "params": [
+            "node",
+            "drsOps",
+            "lensConfig"
+          ]
+        },
+        {
+          "name": "ParseCameraFlashDeviceConfig",
+          "startLine": 170,
+          "endLine": 195,
+          "params": [
+            "node",
+            "drsOps",
+            "flashConfig"
+          ]
+        },
+        {
+          "name": "ParseCameraStreamDeviceConfigs",
+          "startLine": 197,
+          "endLine": 216,
+          "params": [
+            "node",
+            "drsOps",
+            "streamConfig"
+          ]
+        },
+        {
+          "name": "ParseCameraStreamDeviceConfig",
+          "startLine": 218,
+          "endLine": 255,
+          "params": [
+            "node",
+            "drsOps",
+            "streamConfig"
+          ]
+        },
+        {
+          "name": "ParseCameraSensorConfig",
+          "startLine": 257,
+          "endLine": 284,
+          "params": [
+            "node",
+            "drsOps",
+            "sensorConfig"
+          ]
+        },
+        {
+          "name": "ParseCameraIspConfig",
+          "startLine": 286,
+          "endLine": 313,
+          "params": [
+            "node",
+            "drsOps",
+            "ispConfig"
+          ]
+        },
+        {
+          "name": "ParseCameraLensConfig",
+          "startLine": 315,
+          "endLine": 342,
+          "params": [
+            "node",
+            "drsOps",
+            "lensConfig"
+          ]
+        },
+        {
+          "name": "ParseCameraVcmConfig",
+          "startLine": 344,
+          "endLine": 371,
+          "params": [
+            "node",
+            "drsOps",
+            "vcmConfig"
+          ]
+        },
+        {
+          "name": "ParseCameraFlashConfig",
+          "startLine": 373,
+          "endLine": 400,
+          "params": [
+            "node",
+            "drsOps",
+            "flashConfig"
+          ]
+        },
+        {
+          "name": "ParseCameraStreamConfig",
+          "startLine": 402,
+          "endLine": 429,
+          "params": [
+            "node",
+            "drsOps",
+            "streamConfig"
+          ]
+        },
+        {
+          "name": "ParseCameraDeviceConfig",
+          "startLine": 431,
+          "endLine": 464,
+          "params": [
+            "node",
+            "drsOps",
+            "deviceConfig"
+          ]
+        },
+        {
+          "name": "ParseCameraConfig",
+          "startLine": 466,
+          "endLine": 492,
+          "params": [
+            "node",
+            "drsOps",
+            "cameraConfig"
+          ]
+        },
+        {
+          "name": "HdfParseCameraConfig",
+          "startLine": 494,
+          "endLine": 522,
+          "params": [
+            "node"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "CameraConfigRoot",
+          "startLine": 21,
+          "endLine": 21,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "CameraConfigRoot",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "HdfParseCameraConfig",
+          "line": 494,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SetCtrlCapInfo",
+          "callee": "HDF_LOGD",
+          "lineNumber": 33
+        },
+        {
+          "caller": "ParseCameraSensorDeviceConfig",
+          "callee": "GetString",
+          "lineNumber": 45
+        },
+        {
+          "caller": "ParseCameraSensorDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 46
+        },
+        {
+          "caller": "ParseCameraSensorDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 47
+        },
+        {
+          "caller": "ParseCameraSensorDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 48
+        },
+        {
+          "caller": "ParseCameraSensorDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 49
+        },
+        {
+          "caller": "ParseCameraSensorDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 50
+        },
+        {
+          "caller": "ParseCameraSensorDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 51
+        },
+        {
+          "caller": "ParseCameraSensorDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 52
+        },
+        {
+          "caller": "ParseCameraSensorDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 53
+        },
+        {
+          "caller": "ParseCameraSensorDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 54
+        },
+        {
+          "caller": "ParseCameraSensorDeviceConfig",
+          "callee": "GetElemNum",
+          "lineNumber": 55
+        },
+        {
+          "caller": "ParseCameraSensorDeviceConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "ParseCameraSensorDeviceConfig",
+          "callee": "GetUint32Array",
+          "lineNumber": 60
+        },
+        {
+          "caller": "ParseCameraSensorDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 61
+        },
+        {
+          "caller": "ParseCameraSensorDeviceConfig",
+          "callee": "SetCtrlCapInfo",
+          "lineNumber": 62
+        },
+        {
+          "caller": "ParseCameraSensorDeviceConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 64
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "GetString",
+          "lineNumber": 76
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 77
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 78
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 79
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 80
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 81
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 82
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 83
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 84
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 85
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 86
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 87
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 88
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 89
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 90
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 91
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 92
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 93
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 94
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 95
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "GetElemNum",
+          "lineNumber": 96
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 98
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "GetUint32Array",
+          "lineNumber": 101
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 102
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "SetCtrlCapInfo",
+          "lineNumber": 103
+        },
+        {
+          "caller": "ParseCameraIspDeviceConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 105
+        },
+        {
+          "caller": "ParseCameraVcmDeviceConfig",
+          "callee": "GetString",
+          "lineNumber": 117
+        },
+        {
+          "caller": "ParseCameraVcmDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 118
+        },
+        {
+          "caller": "ParseCameraVcmDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 119
+        },
+        {
+          "caller": "ParseCameraVcmDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 120
+        },
+        {
+          "caller": "ParseCameraVcmDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 121
+        },
+        {
+          "caller": "ParseCameraVcmDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 122
+        },
+        {
+          "caller": "ParseCameraVcmDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 123
+        },
+        {
+          "caller": "ParseCameraVcmDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 124
+        },
+        {
+          "caller": "ParseCameraVcmDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 125
+        },
+        {
+          "caller": "ParseCameraVcmDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 126
+        },
+        {
+          "caller": "ParseCameraVcmDeviceConfig",
+          "callee": "GetUint32",
+          "lineNumber": 127
+        },
+        {
+          "caller": "ParseCameraVcmDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 128
+        },
+        {
+          "caller": "ParseCameraVcmDeviceConfig",
+          "callee": "GetElemNum",
+          "lineNumber": 129
+        },
+        {
+          "caller": "ParseCameraVcmDeviceConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 131
+        },
+        {
+          "caller": "ParseCameraVcmDeviceConfig",
+          "callee": "GetUint32Array",
+          "lineNumber": 134
+        },
+        {
+          "caller": "ParseCameraVcmDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 135
+        },
+        {
+          "caller": "ParseCameraVcmDeviceConfig",
+          "callee": "SetCtrlCapInfo",
+          "lineNumber": 136
+        },
+        {
+          "caller": "ParseCameraVcmDeviceConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 138
+        },
+        {
+          "caller": "ParseCameraLensDeviceConfig",
+          "callee": "GetString",
+          "lineNumber": 150
+        },
+        {
+          "caller": "ParseCameraLensDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 151
+        },
+        {
+          "caller": "ParseCameraLensDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 152
+        },
+        {
+          "caller": "ParseCameraLensDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 153
+        },
+        {
+          "caller": "ParseCameraLensDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 154
+        },
+        {
+          "caller": "ParseCameraLensDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 155
+        },
+        {
+          "caller": "ParseCameraLensDeviceConfig",
+          "callee": "GetElemNum",
+          "lineNumber": 156
+        },
+        {
+          "caller": "ParseCameraLensDeviceConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 158
+        },
+        {
+          "caller": "ParseCameraLensDeviceConfig",
+          "callee": "GetUint32Array",
+          "lineNumber": 161
+        },
+        {
+          "caller": "ParseCameraLensDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 162
+        },
+        {
+          "caller": "ParseCameraLensDeviceConfig",
+          "callee": "SetCtrlCapInfo",
+          "lineNumber": 163
+        },
+        {
+          "caller": "ParseCameraLensDeviceConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 165
+        },
+        {
+          "caller": "ParseCameraFlashDeviceConfig",
+          "callee": "GetString",
+          "lineNumber": 175
+        },
+        {
+          "caller": "ParseCameraFlashDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 176
+        },
+        {
+          "caller": "ParseCameraFlashDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 177
+        },
+        {
+          "caller": "ParseCameraFlashDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 178
+        },
+        {
+          "caller": "ParseCameraFlashDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 179
+        },
+        {
+          "caller": "ParseCameraFlashDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 180
+        },
+        {
+          "caller": "ParseCameraFlashDeviceConfig",
+          "callee": "GetUint8",
+          "lineNumber": 181
+        },
+        {
+          "caller": "ParseCameraFlashDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 182
+        },
+        {
+          "caller": "ParseCameraFlashDeviceConfig",
+          "callee": "GetElemNum",
+          "lineNumber": 183
+        },
+        {
+          "caller": "ParseCameraFlashDeviceConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 185
+        },
+        {
+          "caller": "ParseCameraFlashDeviceConfig",
+          "callee": "GetUint32Array",
+          "lineNumber": 188
+        },
+        {
+          "caller": "ParseCameraFlashDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 189
+        },
+        {
+          "caller": "ParseCameraFlashDeviceConfig",
+          "callee": "SetCtrlCapInfo",
+          "lineNumber": 190
+        },
+        {
+          "caller": "ParseCameraFlashDeviceConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 192
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfigs",
+          "callee": "GetString",
+          "lineNumber": 202
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfigs",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 203
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfigs",
+          "callee": "GetUint8",
+          "lineNumber": 204
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfigs",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 205
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfigs",
+          "callee": "GetUint32",
+          "lineNumber": 206
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfigs",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 207
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfigs",
+          "callee": "GetUint32",
+          "lineNumber": 208
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfigs",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 209
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfigs",
+          "callee": "GetUint32",
+          "lineNumber": 210
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfigs",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 211
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfigs",
+          "callee": "GetUint8",
+          "lineNumber": 212
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfigs",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 213
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfig",
+          "callee": "ParseCameraStreamDeviceConfigs",
+          "lineNumber": 224
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 225
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfig",
+          "callee": "GetElemNum",
+          "lineNumber": 226
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 228
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfig",
+          "callee": "GetUint32Array",
+          "lineNumber": 231
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 232
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 235
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfig",
+          "callee": "GetElemNum",
+          "lineNumber": 238
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 240
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfig",
+          "callee": "GetUint32Array",
+          "lineNumber": 243
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 244
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 247
+        },
+        {
+          "caller": "ParseCameraStreamDeviceConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 250
+        },
+        {
+          "caller": "ParseCameraSensorConfig",
+          "callee": "GetUint8",
+          "lineNumber": 264
+        },
+        {
+          "caller": "ParseCameraSensorConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 265
+        },
+        {
+          "caller": "ParseCameraSensorConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 268
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "ParseCameraSensorDeviceConfig",
+          "lineNumber": 274
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "HDF_LOGE",
+          "lineNumber": 275
+        },
+        {
+          "caller": "ParseCameraSensorConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 281
+        },
+        {
+          "caller": "ParseCameraIspConfig",
+          "callee": "GetUint8",
+          "lineNumber": 293
+        },
+        {
+          "caller": "ParseCameraIspConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 294
+        },
+        {
+          "caller": "ParseCameraIspConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 297
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "ParseCameraIspDeviceConfig",
+          "lineNumber": 303
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "HDF_LOGE",
+          "lineNumber": 304
+        },
+        {
+          "caller": "ParseCameraIspConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 310
+        },
+        {
+          "caller": "ParseCameraLensConfig",
+          "callee": "GetUint8",
+          "lineNumber": 322
+        },
+        {
+          "caller": "ParseCameraLensConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 323
+        },
+        {
+          "caller": "ParseCameraLensConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 326
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "ParseCameraLensDeviceConfig",
+          "lineNumber": 332
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "HDF_LOGE",
+          "lineNumber": 333
+        },
+        {
+          "caller": "ParseCameraLensConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 339
+        },
+        {
+          "caller": "ParseCameraVcmConfig",
+          "callee": "GetUint8",
+          "lineNumber": 351
+        },
+        {
+          "caller": "ParseCameraVcmConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 352
+        },
+        {
+          "caller": "ParseCameraVcmConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 355
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "ParseCameraVcmDeviceConfig",
+          "lineNumber": 361
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "HDF_LOGE",
+          "lineNumber": 362
+        },
+        {
+          "caller": "ParseCameraVcmConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 368
+        },
+        {
+          "caller": "ParseCameraFlashConfig",
+          "callee": "GetUint8",
+          "lineNumber": 380
+        },
+        {
+          "caller": "ParseCameraFlashConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 381
+        },
+        {
+          "caller": "ParseCameraFlashConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 384
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "ParseCameraFlashDeviceConfig",
+          "lineNumber": 390
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "HDF_LOGE",
+          "lineNumber": 391
+        },
+        {
+          "caller": "ParseCameraFlashConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 397
+        },
+        {
+          "caller": "ParseCameraStreamConfig",
+          "callee": "GetUint8",
+          "lineNumber": 409
+        },
+        {
+          "caller": "ParseCameraStreamConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 410
+        },
+        {
+          "caller": "ParseCameraStreamConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 413
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "ParseCameraStreamDeviceConfig",
+          "lineNumber": 419
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "HDF_LOGE",
+          "lineNumber": 420
+        },
+        {
+          "caller": "ParseCameraStreamConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 426
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "GetString",
+          "lineNumber": 441
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 442
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 445
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 446
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 447
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 448
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 449
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 450
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 453
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 456
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "ParseCameraSensorConfig",
+          "lineNumber": 456
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 457
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "ParseCameraIspConfig",
+          "lineNumber": 457
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 458
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "ParseCameraVcmConfig",
+          "lineNumber": 458
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 459
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "ParseCameraLensConfig",
+          "lineNumber": 459
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 460
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "ParseCameraFlashConfig",
+          "lineNumber": 460
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 461
+        },
+        {
+          "caller": "ParseCameraDeviceConfig",
+          "callee": "ParseCameraStreamConfig",
+          "lineNumber": 461
+        },
+        {
+          "caller": "ParseCameraConfig",
+          "callee": "GetUint8",
+          "lineNumber": 473
+        },
+        {
+          "caller": "ParseCameraConfig",
+          "callee": "CHECK_PARSER_CONFIG_RET",
+          "lineNumber": 474
+        },
+        {
+          "caller": "ParseCameraConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 477
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "ParseCameraDeviceConfig",
+          "lineNumber": 482
+        },
+        {
+          "caller": "ParseCameraConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 488
+        },
+        {
+          "caller": "HdfParseCameraConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 501
+        },
+        {
+          "caller": "HdfParseCameraConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 504
+        },
+        {
+          "caller": "HdfParseCameraConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 508
+        },
+        {
+          "caller": "HdfParseCameraConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 512
+        },
+        {
+          "caller": "HdfParseCameraConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 514
+        },
+        {
+          "caller": "HdfParseCameraConfig",
+          "callee": "ParseCameraConfig",
+          "lineNumber": 517
+        },
+        {
+          "caller": "HdfParseCameraConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 519
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 17,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/model/camera/utils/include/camera_utils.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 49,
+      "nonEmptyLines": 44,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/camera/utils/src/camera_utils.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 608,
+      "nonEmptyLines": 556,
+      "functions": [
+        {
+          "name": "FindAvailableId",
+          "startLine": 25,
+          "endLine": 39,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "AddPermissionId",
+          "startLine": 41,
+          "endLine": 53,
+          "params": [
+            "id",
+            "permissionId"
+          ]
+        },
+        {
+          "name": "RemovePermissionId",
+          "startLine": 55,
+          "endLine": 67,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "GetCameraId",
+          "startLine": 69,
+          "endLine": 100,
+          "params": [
+            "str",
+            "length",
+            "id"
+          ]
+        },
+        {
+          "name": "CheckPermission",
+          "startLine": 111,
+          "endLine": 118,
+          "params": [
+            "permissionId"
+          ]
+        },
+        {
+          "name": "CheckSwitchType",
+          "startLine": 120,
+          "endLine": 166,
+          "params": [
+            "type",
+            "rootConfig",
+            "camId"
+          ]
+        },
+        {
+          "name": "CheckCameraDevice",
+          "startLine": 168,
+          "endLine": 188,
+          "params": [
+            "deviceName",
+            "type"
+          ]
+        },
+        {
+          "name": "GetSensorNum",
+          "startLine": 292,
+          "endLine": 303,
+          "params": [
+            "driverName",
+            "camId",
+            "rootConfig"
+          ]
+        },
+        {
+          "name": "GetIspNum",
+          "startLine": 305,
+          "endLine": 316,
+          "params": [
+            "driverName",
+            "camId",
+            "rootConfig"
+          ]
+        },
+        {
+          "name": "GetVcmNum",
+          "startLine": 318,
+          "endLine": 329,
+          "params": [
+            "driverName",
+            "camId",
+            "rootConfig"
+          ]
+        },
+        {
+          "name": "GetLensNum",
+          "startLine": 331,
+          "endLine": 342,
+          "params": [
+            "driverName",
+            "camId",
+            "rootConfig"
+          ]
+        },
+        {
+          "name": "GetFlashNum",
+          "startLine": 344,
+          "endLine": 355,
+          "params": [
+            "driverName",
+            "camId",
+            "rootConfig"
+          ]
+        },
+        {
+          "name": "GetStreamNum",
+          "startLine": 357,
+          "endLine": 369,
+          "params": [
+            "driverName",
+            "deviceDriver"
+          ]
+        },
+        {
+          "name": "GetUvcNum",
+          "startLine": 371,
+          "endLine": 383,
+          "params": [
+            "driverName",
+            "deviceDriver"
+          ]
+        },
+        {
+          "name": "GetDeviceNum",
+          "startLine": 385,
+          "endLine": 419,
+          "params": [
+            "driverName",
+            "camId",
+            "type"
+          ]
+        },
+        {
+          "name": "CheckFrameRate",
+          "startLine": 421,
+          "endLine": 459,
+          "params": [
+            "camId",
+            "driverName",
+            "type",
+            "ctrlConfig"
+          ]
+        },
+        {
+          "name": "CameraGetDeviceInfo",
+          "startLine": 461,
+          "endLine": 495,
+          "params": [
+            "type",
+            "reqData",
+            "driverName",
+            "camId",
+            "camDev"
+          ]
+        },
+        {
+          "name": "CameraGetNames",
+          "startLine": 497,
+          "endLine": 514,
+          "params": [
+            "type",
+            "reqData",
+            "deviceName",
+            "driverName"
+          ]
+        },
+        {
+          "name": "GetDeviceOps",
+          "startLine": 516,
+          "endLine": 550,
+          "params": [
+            "deviceDriver",
+            "type",
+            "camId",
+            "driverName",
+            "devOps"
+          ]
+        },
+        {
+          "name": "CameraDeviceGetCtrlConfig",
+          "startLine": 552,
+          "endLine": 574,
+          "params": [
+            "comDev",
+            "deviceConfig",
+            "deviceId"
+          ]
+        },
+        {
+          "name": "CameraGetDevice",
+          "startLine": 576,
+          "endLine": 593,
+          "params": [
+            "reqData",
+            "comDev"
+          ]
+        },
+        {
+          "name": "CameraDispatchCommonInfo",
+          "startLine": 595,
+          "endLine": 608,
+          "params": [
+            "client",
+            "reqData",
+            "rspData",
+            "comDev"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "FindAvailableId",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "AddPermissionId",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "RemovePermissionId",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "GetCameraId",
+          "line": 69,
+          "isDefault": false
+        },
+        {
+          "name": "CheckPermission",
+          "line": 111,
+          "isDefault": false
+        },
+        {
+          "name": "CheckCameraDevice",
+          "line": 168,
+          "isDefault": false
+        },
+        {
+          "name": "GetStreamNum",
+          "line": 357,
+          "isDefault": false
+        },
+        {
+          "name": "GetUvcNum",
+          "line": 371,
+          "isDefault": false
+        },
+        {
+          "name": "GetDeviceNum",
+          "line": 385,
+          "isDefault": false
+        },
+        {
+          "name": "CheckFrameRate",
+          "line": 421,
+          "isDefault": false
+        },
+        {
+          "name": "CameraGetDeviceInfo",
+          "line": 461,
+          "isDefault": false
+        },
+        {
+          "name": "CameraGetNames",
+          "line": 497,
+          "isDefault": false
+        },
+        {
+          "name": "GetDeviceOps",
+          "line": 516,
+          "isDefault": false
+        },
+        {
+          "name": "CameraDeviceGetCtrlConfig",
+          "line": 552,
+          "isDefault": false
+        },
+        {
+          "name": "CameraGetDevice",
+          "line": 576,
+          "isDefault": false
+        },
+        {
+          "name": "CameraDispatchCommonInfo",
+          "line": 595,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "FindAvailableId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 29
+        },
+        {
+          "caller": "AddPermissionId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 44
+        },
+        {
+          "caller": "AddPermissionId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 48
+        },
+        {
+          "caller": "GetCameraId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 76
+        },
+        {
+          "caller": "GetCameraId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 85
+        },
+        {
+          "caller": "GetCameraId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 96
+        },
+        {
+          "caller": "CheckPermission",
+          "callee": "HDF_LOGE",
+          "lineNumber": 114
+        },
+        {
+          "caller": "CheckSwitchType",
+          "callee": "HDF_LOGE",
+          "lineNumber": 125
+        },
+        {
+          "caller": "CheckSwitchType",
+          "callee": "HDF_LOGE",
+          "lineNumber": 131
+        },
+        {
+          "caller": "CheckSwitchType",
+          "callee": "HDF_LOGE",
+          "lineNumber": 137
+        },
+        {
+          "caller": "CheckSwitchType",
+          "callee": "HDF_LOGE",
+          "lineNumber": 143
+        },
+        {
+          "caller": "CheckSwitchType",
+          "callee": "HDF_LOGE",
+          "lineNumber": 149
+        },
+        {
+          "caller": "CheckSwitchType",
+          "callee": "HDF_LOGE",
+          "lineNumber": 155
+        },
+        {
+          "caller": "CheckSwitchType",
+          "callee": "HDF_LOGE",
+          "lineNumber": 162
+        },
+        {
+          "caller": "CheckCameraDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 175
+        },
+        {
+          "caller": "CheckCameraDevice",
+          "callee": "HdfCameraGetConfigRoot",
+          "lineNumber": 178
+        },
+        {
+          "caller": "CheckCameraDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 180
+        },
+        {
+          "caller": "CheckCameraDevice",
+          "callee": "GetCameraId",
+          "lineNumber": 183
+        },
+        {
+          "caller": "CheckCameraDevice",
+          "callee": "strlen",
+          "lineNumber": 183
+        },
+        {
+          "caller": "CheckCameraDevice",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 184
+        },
+        {
+          "caller": "CheckCameraDevice",
+          "callee": "CheckSwitchType",
+          "lineNumber": 186
+        },
+        {
+          "caller": "GetSensorNum",
+          "callee": "strcmp",
+          "lineNumber": 297
+        },
+        {
+          "caller": "GetIspNum",
+          "callee": "strcmp",
+          "lineNumber": 310
+        },
+        {
+          "caller": "GetVcmNum",
+          "callee": "strcmp",
+          "lineNumber": 323
+        },
+        {
+          "caller": "GetLensNum",
+          "callee": "strcmp",
+          "lineNumber": 336
+        },
+        {
+          "caller": "GetFlashNum",
+          "callee": "strcmp",
+          "lineNumber": 349
+        },
+        {
+          "caller": "GetStreamNum",
+          "callee": "strcmp",
+          "lineNumber": 364
+        },
+        {
+          "caller": "GetUvcNum",
+          "callee": "strcmp",
+          "lineNumber": 378
+        },
+        {
+          "caller": "GetDeviceNum",
+          "callee": "HdfCameraGetConfigRoot",
+          "lineNumber": 390
+        },
+        {
+          "caller": "GetDeviceNum",
+          "callee": "HDF_LOGE",
+          "lineNumber": 392
+        },
+        {
+          "caller": "GetDeviceNum",
+          "callee": "GetSensorNum",
+          "lineNumber": 397
+        },
+        {
+          "caller": "GetDeviceNum",
+          "callee": "GetIspNum",
+          "lineNumber": 400
+        },
+        {
+          "caller": "GetDeviceNum",
+          "callee": "GetVcmNum",
+          "lineNumber": 403
+        },
+        {
+          "caller": "GetDeviceNum",
+          "callee": "GetLensNum",
+          "lineNumber": 406
+        },
+        {
+          "caller": "GetDeviceNum",
+          "callee": "GetFlashNum",
+          "lineNumber": 409
+        },
+        {
+          "caller": "GetDeviceNum",
+          "callee": "HDF_LOGE",
+          "lineNumber": 415
+        },
+        {
+          "caller": "CheckFrameRate",
+          "callee": "HdfCameraGetConfigRoot",
+          "lineNumber": 427
+        },
+        {
+          "caller": "CheckFrameRate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 429
+        },
+        {
+          "caller": "CheckFrameRate",
+          "callee": "GetDeviceNum",
+          "lineNumber": 432
+        },
+        {
+          "caller": "CheckFrameRate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 437
+        },
+        {
+          "caller": "CheckFrameRate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 442
+        },
+        {
+          "caller": "CheckFrameRate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 450
+        },
+        {
+          "caller": "CheckFrameRate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 455
+        },
+        {
+          "caller": "CameraGetDeviceInfo",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 467
+        },
+        {
+          "caller": "CameraGetDeviceInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 469
+        },
+        {
+          "caller": "CameraGetDeviceInfo",
+          "callee": "GetCameraId",
+          "lineNumber": 473
+        },
+        {
+          "caller": "CameraGetDeviceInfo",
+          "callee": "strlen",
+          "lineNumber": 473
+        },
+        {
+          "caller": "CameraGetDeviceInfo",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 474
+        },
+        {
+          "caller": "CameraGetDeviceInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 476
+        },
+        {
+          "caller": "CameraGetDeviceInfo",
+          "callee": "CheckCameraDevice",
+          "lineNumber": 480
+        },
+        {
+          "caller": "CameraGetDeviceInfo",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 481
+        },
+        {
+          "caller": "CameraGetDeviceInfo",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 483
+        },
+        {
+          "caller": "CameraGetDeviceInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 485
+        },
+        {
+          "caller": "CameraGetDeviceInfo",
+          "callee": "CameraDeviceGetByName",
+          "lineNumber": 489
+        },
+        {
+          "caller": "CameraGetDeviceInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 491
+        },
+        {
+          "caller": "CameraGetNames",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 501
+        },
+        {
+          "caller": "CameraGetNames",
+          "callee": "HDF_LOGE",
+          "lineNumber": 503
+        },
+        {
+          "caller": "CameraGetNames",
+          "callee": "CheckCameraDevice",
+          "lineNumber": 506
+        },
+        {
+          "caller": "CameraGetNames",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 507
+        },
+        {
+          "caller": "CameraGetNames",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 508
+        },
+        {
+          "caller": "CameraGetNames",
+          "callee": "HDF_LOGE",
+          "lineNumber": 510
+        },
+        {
+          "caller": "GetDeviceOps",
+          "callee": "GetDeviceNum",
+          "lineNumber": 521
+        },
+        {
+          "caller": "GetDeviceOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 523
+        },
+        {
+          "caller": "GetDeviceOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 546
+        },
+        {
+          "caller": "CameraDeviceGetCtrlConfig",
+          "callee": "HdfCameraGetConfigRoot",
+          "lineNumber": 558
+        },
+        {
+          "caller": "CameraDeviceGetCtrlConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 560
+        },
+        {
+          "caller": "CameraDeviceGetCtrlConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 564
+        },
+        {
+          "caller": "CameraDeviceGetCtrlConfig",
+          "callee": "GetDeviceNum",
+          "lineNumber": 568
+        },
+        {
+          "caller": "CameraGetDevice",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 580
+        },
+        {
+          "caller": "CameraGetDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 581
+        },
+        {
+          "caller": "CameraGetDevice",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 584
+        },
+        {
+          "caller": "CameraGetDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 585
+        },
+        {
+          "caller": "CameraGetDevice",
+          "callee": "CheckPermission",
+          "lineNumber": 588
+        },
+        {
+          "caller": "CameraGetDevice",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 589
+        },
+        {
+          "caller": "CameraGetDevice",
+          "callee": "CameraGetDeviceInfo",
+          "lineNumber": 590
+        },
+        {
+          "caller": "CameraGetDevice",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 591
+        },
+        {
+          "caller": "CameraDispatchCommonInfo",
+          "callee": "CameraGetDevice",
+          "lineNumber": 603
+        },
+        {
+          "caller": "CameraDispatchCommonInfo",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 604
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 16,
+        "functionCount": 22,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 327,
+      "nonEmptyLines": 303,
+      "functions": [
+        {
+          "name": "MipiMuxCfg",
+          "startLine": 21,
+          "endLine": 38,
+          "params": [
+            "ioCfgBase"
+          ]
+        },
+        {
+          "name": "Lcd6BitMuxCfg",
+          "startLine": 40,
+          "endLine": 52,
+          "params": [
+            "ioCfgBase"
+          ]
+        },
+        {
+          "name": "Lcd8BitMuxCfg",
+          "startLine": 54,
+          "endLine": 68,
+          "params": [
+            "ioCfgBase"
+          ]
+        },
+        {
+          "name": "Lcd24BitMuxCfg",
+          "startLine": 70,
+          "endLine": 100,
+          "params": [
+            "ioCfgBase"
+          ]
+        },
+        {
+          "name": "LcdPinMuxCfg",
+          "startLine": 102,
+          "endLine": 118,
+          "params": [
+            "intf"
+          ]
+        },
+        {
+          "name": "PwmPinMuxCfg",
+          "startLine": 120,
+          "endLine": 136,
+          "params": [
+            "dev"
+          ]
+        },
+        {
+          "name": "GetBitsPerPixel",
+          "startLine": 138,
+          "endLine": 157,
+          "params": [
+            "format"
+          ]
+        },
+        {
+          "name": "CalcPixelClk",
+          "startLine": 159,
+          "endLine": 171,
+          "params": [
+            "info"
+          ]
+        },
+        {
+          "name": "CalcDataRate",
+          "startLine": 173,
+          "endLine": 195,
+          "params": [
+            "info"
+          ]
+        },
+        {
+          "name": "MipiDsiInit",
+          "startLine": 197,
+          "endLine": 232,
+          "params": [
+            "info"
+          ]
+        },
+        {
+          "name": "GetLcdIntfType",
+          "startLine": 234,
+          "endLine": 263,
+          "params": [
+            "type",
+            "out"
+          ]
+        },
+        {
+          "name": "Hi35xxHardWareInit",
+          "startLine": 265,
+          "endLine": 310,
+          "params": []
+        },
+        {
+          "name": "Hi35xxEntryInit",
+          "startLine": 312,
+          "endLine": 319,
+          "params": [
+            "object"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 321,
+          "endLine": 321,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfDriverEntry",
+          "line": 321,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MipiMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 24
+        },
+        {
+          "caller": "MipiMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 25
+        },
+        {
+          "caller": "MipiMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 27
+        },
+        {
+          "caller": "MipiMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 28
+        },
+        {
+          "caller": "MipiMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 30
+        },
+        {
+          "caller": "MipiMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 31
+        },
+        {
+          "caller": "MipiMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 33
+        },
+        {
+          "caller": "MipiMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 34
+        },
+        {
+          "caller": "MipiMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 36
+        },
+        {
+          "caller": "MipiMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 37
+        },
+        {
+          "caller": "Lcd6BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 42
+        },
+        {
+          "caller": "Lcd6BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 43
+        },
+        {
+          "caller": "Lcd6BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 44
+        },
+        {
+          "caller": "Lcd6BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 45
+        },
+        {
+          "caller": "Lcd6BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 46
+        },
+        {
+          "caller": "Lcd6BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 47
+        },
+        {
+          "caller": "Lcd6BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 48
+        },
+        {
+          "caller": "Lcd6BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 49
+        },
+        {
+          "caller": "Lcd6BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 50
+        },
+        {
+          "caller": "Lcd6BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 51
+        },
+        {
+          "caller": "Lcd8BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 56
+        },
+        {
+          "caller": "Lcd8BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 57
+        },
+        {
+          "caller": "Lcd8BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 58
+        },
+        {
+          "caller": "Lcd8BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 59
+        },
+        {
+          "caller": "Lcd8BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 60
+        },
+        {
+          "caller": "Lcd8BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 61
+        },
+        {
+          "caller": "Lcd8BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 62
+        },
+        {
+          "caller": "Lcd8BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 63
+        },
+        {
+          "caller": "Lcd8BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 64
+        },
+        {
+          "caller": "Lcd8BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 65
+        },
+        {
+          "caller": "Lcd8BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 66
+        },
+        {
+          "caller": "Lcd8BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 67
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 72
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 73
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 74
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 75
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 76
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 77
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 78
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 79
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 80
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 81
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 82
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 83
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 84
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 85
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 86
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 87
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 88
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 89
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 90
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 91
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 92
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 93
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 94
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 95
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 96
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 97
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 98
+        },
+        {
+          "caller": "Lcd24BitMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 99
+        },
+        {
+          "caller": "LcdPinMuxCfg",
+          "callee": "OsalIoRemap",
+          "lineNumber": 106
+        },
+        {
+          "caller": "LcdPinMuxCfg",
+          "callee": "MipiMuxCfg",
+          "lineNumber": 108
+        },
+        {
+          "caller": "LcdPinMuxCfg",
+          "callee": "Lcd6BitMuxCfg",
+          "lineNumber": 110
+        },
+        {
+          "caller": "LcdPinMuxCfg",
+          "callee": "Lcd8BitMuxCfg",
+          "lineNumber": 112
+        },
+        {
+          "caller": "LcdPinMuxCfg",
+          "callee": "Lcd24BitMuxCfg",
+          "lineNumber": 114
+        },
+        {
+          "caller": "LcdPinMuxCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 116
+        },
+        {
+          "caller": "PwmPinMuxCfg",
+          "callee": "OsalIoRemap",
+          "lineNumber": 124
+        },
+        {
+          "caller": "PwmPinMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 127
+        },
+        {
+          "caller": "PwmPinMuxCfg",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 130
+        },
+        {
+          "caller": "PwmPinMuxCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 133
+        },
+        {
+          "caller": "CalcDataRate",
+          "callee": "GetBitsPerPixel",
+          "lineNumber": 181
+        },
+        {
+          "caller": "MipiDsiInit",
+          "callee": "MipiDsiOpen",
+          "lineNumber": 203
+        },
+        {
+          "caller": "MipiDsiInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 205
+        },
+        {
+          "caller": "MipiDsiInit",
+          "callee": "CalcPixelClk",
+          "lineNumber": 222
+        },
+        {
+          "caller": "MipiDsiInit",
+          "callee": "CalcDataRate",
+          "lineNumber": 223
+        },
+        {
+          "caller": "MipiDsiInit",
+          "callee": "MipiDsiSetCfg",
+          "lineNumber": 225
+        },
+        {
+          "caller": "MipiDsiInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 227
+        },
+        {
+          "caller": "MipiDsiInit",
+          "callee": "MipiDsiClose",
+          "lineNumber": 229
+        },
+        {
+          "caller": "MipiDsiInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 230
+        },
+        {
+          "caller": "GetLcdIntfType",
+          "callee": "HDF_LOGE",
+          "lineNumber": 258
+        },
+        {
+          "caller": "Hi35xxHardWareInit",
+          "callee": "GetPanelManager",
+          "lineNumber": 273
+        },
+        {
+          "caller": "Hi35xxHardWareInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 275
+        },
+        {
+          "caller": "Hi35xxHardWareInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 282
+        },
+        {
+          "caller": "Hi35xxHardWareInit",
+          "callee": "PwmPinMuxCfg",
+          "lineNumber": 286
+        },
+        {
+          "caller": "Hi35xxHardWareInit",
+          "callee": "LcdPinMuxCfg",
+          "lineNumber": 289
+        },
+        {
+          "caller": "Hi35xxHardWareInit",
+          "callee": "MipiDsiInit",
+          "lineNumber": 292
+        },
+        {
+          "caller": "Hi35xxHardWareInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 294
+        },
+        {
+          "caller": "Hi35xxHardWareInit",
+          "callee": "GetLcdIntfType",
+          "lineNumber": 298
+        },
+        {
+          "caller": "Hi35xxHardWareInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 299
+        },
+        {
+          "caller": "Hi35xxHardWareInit",
+          "callee": "init",
+          "lineNumber": 303
+        },
+        {
+          "caller": "Hi35xxHardWareInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 304
+        },
+        {
+          "caller": "Hi35xxEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 315
+        },
+        {
+          "caller": "Hi35xxEntryInit",
+          "callee": "Hi35xxHardWareInit",
+          "lineNumber": 318
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 13,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/model/display/driver/adapter_soc/hi35xx_disp.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 80,
+      "nonEmptyLines": 74,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/display/driver/hdf_disp.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 692,
+      "nonEmptyLines": 637,
+      "functions": [
+        {
+          "name": "RegisterPanel",
+          "startLine": 19,
+          "endLine": 45,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "InitDisp",
+          "startLine": 92,
+          "endLine": 95,
+          "params": [
+            "devId"
+          ]
+        },
+        {
+          "name": "DispOn",
+          "startLine": 97,
+          "endLine": 100,
+          "params": [
+            "devId"
+          ]
+        },
+        {
+          "name": "DispOff",
+          "startLine": 102,
+          "endLine": 105,
+          "params": [
+            "devId"
+          ]
+        },
+        {
+          "name": "SetDispBacklight",
+          "startLine": 107,
+          "endLine": 122,
+          "params": [
+            "devId",
+            "level"
+          ]
+        },
+        {
+          "name": "GetDispInfo",
+          "startLine": 124,
+          "endLine": 158,
+          "params": [
+            "devId",
+            "info"
+          ]
+        },
+        {
+          "name": "SetDispPower",
+          "startLine": 160,
+          "endLine": 205,
+          "params": [
+            "devId",
+            "powerStatus"
+          ]
+        },
+        {
+          "name": "SetPowerStatus",
+          "startLine": 207,
+          "endLine": 223,
+          "params": [
+            "device",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "GetPowerStatus",
+          "startLine": 225,
+          "endLine": 254,
+          "params": [
+            "device",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "SetBacklight",
+          "startLine": 256,
+          "endLine": 274,
+          "params": [
+            "device",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "GetBacklight",
+          "startLine": 276,
+          "endLine": 306,
+          "params": [
+            "device",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "GetInfo",
+          "startLine": 308,
+          "endLine": 332,
+          "params": [
+            "device",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "DispCmdProcess",
+          "startLine": 342,
+          "endLine": 359,
+          "params": [
+            "device",
+            "cmd",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "HdfDispDispatch",
+          "startLine": 361,
+          "endLine": 368,
+          "params": [
+            "client",
+            "id",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "HdfDispBind",
+          "startLine": 370,
+          "endLine": 381,
+          "params": [
+            "dev"
+          ]
+        },
+        {
+          "name": "PanelRecovery",
+          "startLine": 383,
+          "endLine": 393,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "EsdTimerHandler",
+          "startLine": 395,
+          "endLine": 411,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "EsdWorkHandler",
+          "startLine": 413,
+          "endLine": 462,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "EsdCheckStartUp",
+          "startLine": 464,
+          "endLine": 480,
+          "params": [
+            "esd",
+            "devId"
+          ]
+        },
+        {
+          "name": "EsdCheckEnd",
+          "startLine": 482,
+          "endLine": 497,
+          "params": [
+            "esd",
+            "devId"
+          ]
+        },
+        {
+          "name": "EsdMemFree",
+          "startLine": 542,
+          "endLine": 557,
+          "params": [
+            "esd"
+          ]
+        },
+        {
+          "name": "EsdResInit",
+          "startLine": 559,
+          "endLine": 593,
+          "params": [
+            "esd",
+            "panel"
+          ]
+        },
+        {
+          "name": "EsdCheckInit",
+          "startLine": 595,
+          "endLine": 634,
+          "params": [
+            "disp"
+          ]
+        },
+        {
+          "name": "DispManagerInit",
+          "startLine": 636,
+          "endLine": 660,
+          "params": [
+            "panelManager"
+          ]
+        },
+        {
+          "name": "HdfDispEntryInit",
+          "startLine": 662,
+          "endLine": 683,
+          "params": [
+            "object"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "DispManager",
+          "startLine": 17,
+          "endLine": 17,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "PanelManager",
+          "startLine": 18,
+          "endLine": 18,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 685,
+          "endLine": 685,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "DispManager",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "PanelManager",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "RegisterPanel",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "DispOn",
+          "line": 97,
+          "isDefault": false
+        },
+        {
+          "name": "DispOff",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "SetDispBacklight",
+          "line": 107,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 685,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "RegisterPanel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 24
+        },
+        {
+          "caller": "RegisterPanel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 28
+        },
+        {
+          "caller": "RegisterPanel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 32
+        },
+        {
+          "caller": "RegisterPanel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 38
+        },
+        {
+          "caller": "RegisterPanel",
+          "callee": "HDF_LOGI",
+          "lineNumber": 43
+        },
+        {
+          "caller": "DispOn",
+          "callee": "SetDispPower",
+          "lineNumber": 99
+        },
+        {
+          "caller": "DispOff",
+          "callee": "SetDispPower",
+          "lineNumber": 104
+        },
+        {
+          "caller": "SetDispBacklight",
+          "callee": "GetDispManager",
+          "lineNumber": 112
+        },
+        {
+          "caller": "SetDispBacklight",
+          "callee": "UpdateBrightness",
+          "lineNumber": 116
+        },
+        {
+          "caller": "SetDispBacklight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 117
+        },
+        {
+          "caller": "SetDispBacklight",
+          "callee": "HDF_LOGI",
+          "lineNumber": 120
+        },
+        {
+          "caller": "GetDispInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 130
+        },
+        {
+          "caller": "GetDispInfo",
+          "callee": "GetDispManager",
+          "lineNumber": 133
+        },
+        {
+          "caller": "GetDispInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 135
+        },
+        {
+          "caller": "GetDispInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 139
+        },
+        {
+          "caller": "SetDispPower",
+          "callee": "GetDispManager",
+          "lineNumber": 166
+        },
+        {
+          "caller": "SetDispPower",
+          "callee": "HDF_LOGE",
+          "lineNumber": 168
+        },
+        {
+          "caller": "SetDispPower",
+          "callee": "HDF_LOGE",
+          "lineNumber": 172
+        },
+        {
+          "caller": "SetDispPower",
+          "callee": "OsalMutexLock",
+          "lineNumber": 176
+        },
+        {
+          "caller": "SetDispPower",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 178
+        },
+        {
+          "caller": "SetDispPower",
+          "callee": "HDF_LOGE",
+          "lineNumber": 179
+        },
+        {
+          "caller": "SetDispPower",
+          "callee": "on",
+          "lineNumber": 184
+        },
+        {
+          "caller": "SetDispPower",
+          "callee": "UpdateBacklightState",
+          "lineNumber": 187
+        },
+        {
+          "caller": "SetDispPower",
+          "callee": "EsdCheckStartUp",
+          "lineNumber": 188
+        },
+        {
+          "caller": "SetDispPower",
+          "callee": "off",
+          "lineNumber": 192
+        },
+        {
+          "caller": "SetDispPower",
+          "callee": "UpdateBacklightState",
+          "lineNumber": 195
+        },
+        {
+          "caller": "SetDispPower",
+          "callee": "EsdCheckEnd",
+          "lineNumber": 196
+        },
+        {
+          "caller": "SetDispPower",
+          "callee": "HDF_LOGE",
+          "lineNumber": 200
+        },
+        {
+          "caller": "SetDispPower",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 203
+        },
+        {
+          "caller": "SetPowerStatus",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 216
+        },
+        {
+          "caller": "SetPowerStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 217
+        },
+        {
+          "caller": "SetPowerStatus",
+          "callee": "SetDispPower",
+          "lineNumber": 222
+        },
+        {
+          "caller": "GetPowerStatus",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 236
+        },
+        {
+          "caller": "GetPowerStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 237
+        },
+        {
+          "caller": "GetPowerStatus",
+          "callee": "GetDispManager",
+          "lineNumber": 240
+        },
+        {
+          "caller": "GetPowerStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 242
+        },
+        {
+          "caller": "GetPowerStatus",
+          "callee": "OsalMutexLock",
+          "lineNumber": 245
+        },
+        {
+          "caller": "GetPowerStatus",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 248
+        },
+        {
+          "caller": "GetPowerStatus",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 249
+        },
+        {
+          "caller": "GetPowerStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 250
+        },
+        {
+          "caller": "SetBacklight",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 266
+        },
+        {
+          "caller": "SetBacklight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 267
+        },
+        {
+          "caller": "SetBacklight",
+          "callee": "SetDispBacklight",
+          "lineNumber": 272
+        },
+        {
+          "caller": "GetBacklight",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 287
+        },
+        {
+          "caller": "GetBacklight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 288
+        },
+        {
+          "caller": "GetBacklight",
+          "callee": "GetDispManager",
+          "lineNumber": 291
+        },
+        {
+          "caller": "GetBacklight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 293
+        },
+        {
+          "caller": "GetBacklight",
+          "callee": "GetCurrBrightness",
+          "lineNumber": 297
+        },
+        {
+          "caller": "GetBacklight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 298
+        },
+        {
+          "caller": "GetBacklight",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 301
+        },
+        {
+          "caller": "GetBacklight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 302
+        },
+        {
+          "caller": "GetInfo",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 318
+        },
+        {
+          "caller": "GetInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 319
+        },
+        {
+          "caller": "GetInfo",
+          "callee": "memset_s",
+          "lineNumber": 322
+        },
+        {
+          "caller": "GetInfo",
+          "callee": "GetDispInfo",
+          "lineNumber": 323
+        },
+        {
+          "caller": "GetInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 324
+        },
+        {
+          "caller": "GetInfo",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 327
+        },
+        {
+          "caller": "GetInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 328
+        },
+        {
+          "caller": "DispCmdProcess",
+          "callee": "HDF_LOGE",
+          "lineNumber": 350
+        },
+        {
+          "caller": "DispCmdProcess",
+          "callee": "HDF_LOGD",
+          "lineNumber": 353
+        },
+        {
+          "caller": "DispCmdProcess",
+          "callee": "g_dispCmdHandle[cmd]",
+          "lineNumber": 358
+        },
+        {
+          "caller": "HdfDispDispatch",
+          "callee": "DispCmdProcess",
+          "lineNumber": 367
+        },
+        {
+          "caller": "PanelRecovery",
+          "callee": "HDF_LOGI",
+          "lineNumber": 385
+        },
+        {
+          "caller": "PanelRecovery",
+          "callee": "off",
+          "lineNumber": 387
+        },
+        {
+          "caller": "PanelRecovery",
+          "callee": "OsalMSleep",
+          "lineNumber": 389
+        },
+        {
+          "caller": "PanelRecovery",
+          "callee": "on",
+          "lineNumber": 391
+        },
+        {
+          "caller": "EsdTimerHandler",
+          "callee": "GetDispManager",
+          "lineNumber": 400
+        },
+        {
+          "caller": "EsdTimerHandler",
+          "callee": "HDF_LOGE",
+          "lineNumber": 402
+        },
+        {
+          "caller": "EsdTimerHandler",
+          "callee": "HDF_LOGE",
+          "lineNumber": 406
+        },
+        {
+          "caller": "EsdTimerHandler",
+          "callee": "HdfAddWork",
+          "lineNumber": 409
+        },
+        {
+          "caller": "EsdTimerHandler",
+          "callee": "HDF_LOGD",
+          "lineNumber": 410
+        },
+        {
+          "caller": "EsdWorkHandler",
+          "callee": "GetDispManager",
+          "lineNumber": 420
+        },
+        {
+          "caller": "EsdWorkHandler",
+          "callee": "HDF_LOGE",
+          "lineNumber": 422
+        },
+        {
+          "caller": "EsdWorkHandler",
+          "callee": "HDF_LOGE",
+          "lineNumber": 426
+        },
+        {
+          "caller": "EsdWorkHandler",
+          "callee": "HDF_LOGE",
+          "lineNumber": 431
+        },
+        {
+          "caller": "EsdWorkHandler",
+          "callee": "checkFunc",
+          "lineNumber": 434
+        },
+        {
+          "caller": "EsdWorkHandler",
+          "callee": "OsalMutexLock",
+          "lineNumber": 436
+        },
+        {
+          "caller": "EsdWorkHandler",
+          "callee": "PanelRecovery",
+          "lineNumber": 438
+        },
+        {
+          "caller": "EsdWorkHandler",
+          "callee": "HDF_LOGI",
+          "lineNumber": 440
+        },
+        {
+          "caller": "EsdWorkHandler",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 441
+        },
+        {
+          "caller": "EsdWorkHandler",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 444
+        },
+        {
+          "caller": "EsdWorkHandler",
+          "callee": "HDF_LOGD",
+          "lineNumber": 447
+        },
+        {
+          "caller": "EsdWorkHandler",
+          "callee": "OsalMutexLock",
+          "lineNumber": 450
+        },
+        {
+          "caller": "EsdWorkHandler",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 452
+        },
+        {
+          "caller": "EsdWorkHandler",
+          "callee": "HDF_LOGI",
+          "lineNumber": 454
+        },
+        {
+          "caller": "EsdWorkHandler",
+          "callee": "HDF_LOGI",
+          "lineNumber": 456
+        },
+        {
+          "caller": "EsdWorkHandler",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 457
+        },
+        {
+          "caller": "EsdWorkHandler",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 460
+        },
+        {
+          "caller": "EsdCheckStartUp",
+          "callee": "HDF_LOGE",
+          "lineNumber": 467
+        },
+        {
+          "caller": "EsdCheckStartUp",
+          "callee": "HDF_LOGD",
+          "lineNumber": 470
+        },
+        {
+          "caller": "EsdCheckStartUp",
+          "callee": "OsalTimerCreate",
+          "lineNumber": 473
+        },
+        {
+          "caller": "EsdCheckStartUp",
+          "callee": "OsalTimerStartLoop",
+          "lineNumber": 475
+        },
+        {
+          "caller": "EsdCheckStartUp",
+          "callee": "HDF_LOGI",
+          "lineNumber": 477
+        },
+        {
+          "caller": "EsdCheckEnd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 485
+        },
+        {
+          "caller": "EsdCheckEnd",
+          "callee": "HDF_LOGD",
+          "lineNumber": 488
+        },
+        {
+          "caller": "EsdCheckEnd",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 492
+        },
+        {
+          "caller": "EsdCheckEnd",
+          "callee": "HDF_LOGI",
+          "lineNumber": 494
+        },
+        {
+          "caller": "EsdMemFree",
+          "callee": "HdfWorkDestroy",
+          "lineNumber": 548
+        },
+        {
+          "caller": "EsdMemFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 550
+        },
+        {
+          "caller": "EsdMemFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 551
+        },
+        {
+          "caller": "EsdMemFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 553
+        },
+        {
+          "caller": "EsdMemFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 554
+        },
+        {
+          "caller": "EsdMemFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 555
+        },
+        {
+          "caller": "EsdMemFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 556
+        },
+        {
+          "caller": "EsdResInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 567
+        },
+        {
+          "caller": "EsdResInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 569
+        },
+        {
+          "caller": "EsdResInit",
+          "callee": "EsdMemFree",
+          "lineNumber": 570
+        },
+        {
+          "caller": "EsdResInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 573
+        },
+        {
+          "caller": "EsdResInit",
+          "callee": "EsdMemFree",
+          "lineNumber": 575
+        },
+        {
+          "caller": "EsdResInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 576
+        },
+        {
+          "caller": "EsdResInit",
+          "callee": "HdfWorkInit",
+          "lineNumber": 582
+        },
+        {
+          "caller": "EsdResInit",
+          "callee": "EsdMemFree",
+          "lineNumber": 584
+        },
+        {
+          "caller": "EsdResInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 585
+        },
+        {
+          "caller": "EsdCheckInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 605
+        },
+        {
+          "caller": "EsdCheckInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 617
+        },
+        {
+          "caller": "EsdCheckInit",
+          "callee": "EsdResMalloc",
+          "lineNumber": 620
+        },
+        {
+          "caller": "EsdCheckInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 622
+        },
+        {
+          "caller": "EsdCheckInit",
+          "callee": "EsdResInit",
+          "lineNumber": 626
+        },
+        {
+          "caller": "EsdCheckInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 628
+        },
+        {
+          "caller": "EsdCheckInit",
+          "callee": "EsdMemFree",
+          "lineNumber": 629
+        },
+        {
+          "caller": "DispManagerInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 640
+        },
+        {
+          "caller": "DispManagerInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 642
+        },
+        {
+          "caller": "DispManagerInit",
+          "callee": "HdfWorkQueueInit",
+          "lineNumber": 646
+        },
+        {
+          "caller": "DispManagerInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 648
+        },
+        {
+          "caller": "DispManagerInit",
+          "callee": "EsdCheckInit",
+          "lineNumber": 651
+        },
+        {
+          "caller": "DispManagerInit",
+          "callee": "HdfWorkQueueDestroy",
+          "lineNumber": 653
+        },
+        {
+          "caller": "DispManagerInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 654
+        },
+        {
+          "caller": "DispManagerInit",
+          "callee": "OsalMutexInit",
+          "lineNumber": 657
+        },
+        {
+          "caller": "HdfDispEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 668
+        },
+        {
+          "caller": "HdfDispEntryInit",
+          "callee": "GetPanelManager",
+          "lineNumber": 671
+        },
+        {
+          "caller": "HdfDispEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 673
+        },
+        {
+          "caller": "HdfDispEntryInit",
+          "callee": "DispManagerInit",
+          "lineNumber": 676
+        },
+        {
+          "caller": "HdfDispEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 678
+        },
+        {
+          "caller": "HdfDispEntryInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 681
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 7,
+        "functionCount": 25,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/model/display/driver/hdf_disp.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 175,
+      "nonEmptyLines": 154,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/display/driver/hdf_drm_panel.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 298,
+      "nonEmptyLines": 269,
+      "functions": [
+        {
+          "name": "HdfDrmPanelUnprepare",
+          "startLine": 31,
+          "endLine": 46,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "HdfDrmPanelPrepare",
+          "startLine": 48,
+          "endLine": 63,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "HdfDrmPanelDisable",
+          "startLine": 65,
+          "endLine": 80,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "HdfDrmPanelEnable",
+          "startLine": 82,
+          "endLine": 97,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "HdfDrmPanelGetModes",
+          "startLine": 99,
+          "endLine": 129,
+          "params": [
+            "panel",
+            "connector"
+          ]
+        },
+        {
+          "name": "SuspendStore",
+          "startLine": 139,
+          "endLine": 156,
+          "params": [
+            "dev",
+            "attr",
+            "buf",
+            "count"
+          ]
+        },
+        {
+          "name": "ResumeStore",
+          "startLine": 159,
+          "endLine": 176,
+          "params": [
+            "dev",
+            "attr",
+            "buf",
+            "count"
+          ]
+        },
+        {
+          "name": "BacklightStore",
+          "startLine": 179,
+          "endLine": 201,
+          "params": [
+            "dev",
+            "attr",
+            "buf",
+            "count"
+          ]
+        },
+        {
+          "name": "CreateDrmMode",
+          "startLine": 212,
+          "endLine": 229,
+          "params": [
+            "hdfDrmPanel"
+          ]
+        },
+        {
+          "name": "HdfDrmPanelEntryInit",
+          "startLine": 246,
+          "endLine": 290,
+          "params": [
+            "object"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "drm_panel_funcs",
+          "startLine": 131,
+          "endLine": 131,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "device_attribute",
+          "startLine": 205,
+          "endLine": 205,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 292,
+          "endLine": 292,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "drm_panel_funcs",
+          "line": 131,
+          "isDefault": false
+        },
+        {
+          "name": "device_attribute",
+          "line": 205,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 292,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfDrmPanelUnprepare",
+          "callee": "ToHdfDrmPanel",
+          "lineNumber": 33
+        },
+        {
+          "caller": "HdfDrmPanelUnprepare",
+          "callee": "HDF_LOGD",
+          "lineNumber": 36
+        },
+        {
+          "caller": "HdfDrmPanelUnprepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 38
+        },
+        {
+          "caller": "HdfDrmPanelUnprepare",
+          "callee": "OsalMutexLock",
+          "lineNumber": 41
+        },
+        {
+          "caller": "HdfDrmPanelUnprepare",
+          "callee": "unprepare",
+          "lineNumber": 43
+        },
+        {
+          "caller": "HdfDrmPanelUnprepare",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 44
+        },
+        {
+          "caller": "HdfDrmPanelPrepare",
+          "callee": "ToHdfDrmPanel",
+          "lineNumber": 50
+        },
+        {
+          "caller": "HdfDrmPanelPrepare",
+          "callee": "HDF_LOGD",
+          "lineNumber": 53
+        },
+        {
+          "caller": "HdfDrmPanelPrepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 55
+        },
+        {
+          "caller": "HdfDrmPanelPrepare",
+          "callee": "OsalMutexLock",
+          "lineNumber": 58
+        },
+        {
+          "caller": "HdfDrmPanelPrepare",
+          "callee": "prepare",
+          "lineNumber": 60
+        },
+        {
+          "caller": "HdfDrmPanelPrepare",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 61
+        },
+        {
+          "caller": "HdfDrmPanelDisable",
+          "callee": "ToHdfDrmPanel",
+          "lineNumber": 67
+        },
+        {
+          "caller": "HdfDrmPanelDisable",
+          "callee": "HDF_LOGD",
+          "lineNumber": 70
+        },
+        {
+          "caller": "HdfDrmPanelDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 72
+        },
+        {
+          "caller": "HdfDrmPanelDisable",
+          "callee": "OsalMutexLock",
+          "lineNumber": 75
+        },
+        {
+          "caller": "HdfDrmPanelDisable",
+          "callee": "off",
+          "lineNumber": 77
+        },
+        {
+          "caller": "HdfDrmPanelDisable",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 78
+        },
+        {
+          "caller": "HdfDrmPanelEnable",
+          "callee": "ToHdfDrmPanel",
+          "lineNumber": 84
+        },
+        {
+          "caller": "HdfDrmPanelEnable",
+          "callee": "HDF_LOGD",
+          "lineNumber": 87
+        },
+        {
+          "caller": "HdfDrmPanelEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 89
+        },
+        {
+          "caller": "HdfDrmPanelEnable",
+          "callee": "OsalMutexLock",
+          "lineNumber": 93
+        },
+        {
+          "caller": "HdfDrmPanelEnable",
+          "callee": "on",
+          "lineNumber": 94
+        },
+        {
+          "caller": "HdfDrmPanelEnable",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 95
+        },
+        {
+          "caller": "HdfDrmPanelGetModes",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "HdfDrmPanelGetModes",
+          "callee": "HDF_LOGE",
+          "lineNumber": 110
+        },
+        {
+          "caller": "HdfDrmPanelGetModes",
+          "callee": "HDF_LOGD",
+          "lineNumber": 113
+        },
+        {
+          "caller": "HdfDrmPanelGetModes",
+          "callee": "ToHdfDrmPanel",
+          "lineNumber": 114
+        },
+        {
+          "caller": "HdfDrmPanelGetModes",
+          "callee": "drm_mode_duplicate",
+          "lineNumber": 116
+        },
+        {
+          "caller": "HdfDrmPanelGetModes",
+          "callee": "HDF_LOGE",
+          "lineNumber": 118
+        },
+        {
+          "caller": "HdfDrmPanelGetModes",
+          "callee": "drm_mode_vrefresh",
+          "lineNumber": 120
+        },
+        {
+          "caller": "HdfDrmPanelGetModes",
+          "callee": "drm_mode_set_name",
+          "lineNumber": 123
+        },
+        {
+          "caller": "HdfDrmPanelGetModes",
+          "callee": "drm_mode_probed_add",
+          "lineNumber": 127
+        },
+        {
+          "caller": "SuspendStore",
+          "callee": "dev_get_drvdata",
+          "lineNumber": 143
+        },
+        {
+          "caller": "SuspendStore",
+          "callee": "HdfDrmPanelDisable",
+          "lineNumber": 145
+        },
+        {
+          "caller": "SuspendStore",
+          "callee": "HDF_LOGE",
+          "lineNumber": 147
+        },
+        {
+          "caller": "SuspendStore",
+          "callee": "HdfDrmPanelUnprepare",
+          "lineNumber": 150
+        },
+        {
+          "caller": "SuspendStore",
+          "callee": "HDF_LOGE",
+          "lineNumber": 152
+        },
+        {
+          "caller": "ResumeStore",
+          "callee": "dev_get_drvdata",
+          "lineNumber": 163
+        },
+        {
+          "caller": "ResumeStore",
+          "callee": "HdfDrmPanelPrepare",
+          "lineNumber": 165
+        },
+        {
+          "caller": "ResumeStore",
+          "callee": "HDF_LOGE",
+          "lineNumber": 167
+        },
+        {
+          "caller": "ResumeStore",
+          "callee": "HdfDrmPanelEnable",
+          "lineNumber": 170
+        },
+        {
+          "caller": "ResumeStore",
+          "callee": "HDF_LOGE",
+          "lineNumber": 172
+        },
+        {
+          "caller": "BacklightStore",
+          "callee": "dev_get_drvdata",
+          "lineNumber": 185
+        },
+        {
+          "caller": "BacklightStore",
+          "callee": "kstrtoul",
+          "lineNumber": 187
+        },
+        {
+          "caller": "BacklightStore",
+          "callee": "HDF_LOGI",
+          "lineNumber": 191
+        },
+        {
+          "caller": "BacklightStore",
+          "callee": "OsalMutexLock",
+          "lineNumber": 192
+        },
+        {
+          "caller": "BacklightStore",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 194
+        },
+        {
+          "caller": "BacklightStore",
+          "callee": "UpdateBrightness",
+          "lineNumber": 195
+        },
+        {
+          "caller": "BacklightStore",
+          "callee": "HDF_LOGE",
+          "lineNumber": 197
+        },
+        {
+          "caller": "HdfDrmPanelEntryInit",
+          "callee": "GetDispManager",
+          "lineNumber": 258
+        },
+        {
+          "caller": "HdfDrmPanelEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 260
+        },
+        {
+          "caller": "HdfDrmPanelEntryInit",
+          "callee": "InstanceHdfDrmPanel",
+          "lineNumber": 265
+        },
+        {
+          "caller": "HdfDrmPanelEntryInit",
+          "callee": "drm_panel_init",
+          "lineNumber": 272
+        },
+        {
+          "caller": "HdfDrmPanelEntryInit",
+          "callee": "drm_panel_add",
+          "lineNumber": 273
+        },
+        {
+          "caller": "HdfDrmPanelEntryInit",
+          "callee": "mipi_dsi_attach",
+          "lineNumber": 274
+        },
+        {
+          "caller": "HdfDrmPanelEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 276
+        },
+        {
+          "caller": "HdfDrmPanelEntryInit",
+          "callee": "drm_panel_remove",
+          "lineNumber": 277
+        },
+        {
+          "caller": "HdfDrmPanelEntryInit",
+          "callee": "mipi_dsi_set_drvdata",
+          "lineNumber": 280
+        },
+        {
+          "caller": "HdfDrmPanelEntryInit",
+          "callee": "device_create_file",
+          "lineNumber": 282
+        },
+        {
+          "caller": "HdfDrmPanelEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 283
+        },
+        {
+          "caller": "HdfDrmPanelEntryInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 286
+        },
+        {
+          "caller": "HdfDrmPanelEntryInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 288
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 3,
+        "functionCount": 10,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/model/display/driver/hdf_drm_panel.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 26,
+      "nonEmptyLines": 22,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/display/driver/panel/ili9881_st_5p5.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 684,
+      "nonEmptyLines": 642,
+      "functions": [
+        {
+          "name": "panel_simple_regulator_enable",
+          "startLine": 420,
+          "endLine": 432,
+          "params": []
+        },
+        {
+          "name": "panel_simple_regulator_disable",
+          "startLine": 433,
+          "endLine": 440,
+          "params": []
+        },
+        {
+          "name": "panel_simple_loader_protect",
+          "startLine": 442,
+          "endLine": 452,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "PanelSendCmds",
+          "startLine": 455,
+          "endLine": 472,
+          "params": [
+            "dsi",
+            "cmds",
+            "size"
+          ]
+        },
+        {
+          "name": "PanelOn",
+          "startLine": 474,
+          "endLine": 483,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "PanelOff",
+          "startLine": 485,
+          "endLine": 494,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "PanelPrepare",
+          "startLine": 496,
+          "endLine": 536,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "PanelUnprepare",
+          "startLine": 538,
+          "endLine": 560,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "PanelInit",
+          "startLine": 562,
+          "endLine": 565,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "PanelResInit",
+          "startLine": 590,
+          "endLine": 609,
+          "params": [
+            "panel_dev"
+          ]
+        },
+        {
+          "name": "PanelRequestGpio",
+          "startLine": 611,
+          "endLine": 630,
+          "params": [
+            "panel_dev"
+          ]
+        },
+        {
+          "name": "PanelEntryInit",
+          "startLine": 632,
+          "endLine": 676,
+          "params": [
+            "object"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "DsiCmdDesc",
+          "startLine": 211,
+          "endLine": 211,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "DsiCmdDesc",
+          "startLine": 408,
+          "endLine": 408,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "panel_ili9881_dev",
+          "startLine": 413,
+          "endLine": 413,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "PanelInfo",
+          "startLine": 574,
+          "endLine": 574,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 678,
+          "endLine": 678,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "DsiCmdDesc",
+          "line": 211,
+          "isDefault": false
+        },
+        {
+          "name": "DsiCmdDesc",
+          "line": 408,
+          "isDefault": false
+        },
+        {
+          "name": "panel_ili9881_dev",
+          "line": 413,
+          "isDefault": false
+        },
+        {
+          "name": "panel_simple_loader_protect",
+          "line": 442,
+          "isDefault": false
+        },
+        {
+          "name": "PanelInfo",
+          "line": 574,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 678,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "panel_simple_regulator_enable",
+          "callee": "regulator_enable",
+          "lineNumber": 426
+        },
+        {
+          "caller": "panel_simple_regulator_enable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 428
+        },
+        {
+          "caller": "panel_simple_regulator_disable",
+          "callee": "regulator_disable",
+          "lineNumber": 438
+        },
+        {
+          "caller": "panel_simple_loader_protect",
+          "callee": "panel_simple_regulator_enable",
+          "lineNumber": 446
+        },
+        {
+          "caller": "panel_simple_loader_protect",
+          "callee": "HDF_LOGE",
+          "lineNumber": 448
+        },
+        {
+          "caller": "PanelSendCmds",
+          "callee": "HDF_LOGI",
+          "lineNumber": 460
+        },
+        {
+          "caller": "PanelSendCmds",
+          "callee": "HDF_LOGE",
+          "lineNumber": 462
+        },
+        {
+          "caller": "PanelSendCmds",
+          "callee": "mipi_dsi_dcs_write_buffer",
+          "lineNumber": 466
+        },
+        {
+          "caller": "PanelSendCmds",
+          "callee": "OsalMSleep",
+          "lineNumber": 468
+        },
+        {
+          "caller": "PanelOn",
+          "callee": "ToPanelSimpleDev",
+          "lineNumber": 478
+        },
+        {
+          "caller": "PanelOn",
+          "callee": "OsalMSleep",
+          "lineNumber": 480
+        },
+        {
+          "caller": "PanelOff",
+          "callee": "ToPanelSimpleDev",
+          "lineNumber": 489
+        },
+        {
+          "caller": "PanelOff",
+          "callee": "OsalMSleep",
+          "lineNumber": 491
+        },
+        {
+          "caller": "PanelPrepare",
+          "callee": "ToPanelSimpleDev",
+          "lineNumber": 501
+        },
+        {
+          "caller": "PanelPrepare",
+          "callee": "regulator_enable",
+          "lineNumber": 502
+        },
+        {
+          "caller": "PanelPrepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 504
+        },
+        {
+          "caller": "PanelPrepare",
+          "callee": "gpiod_set_value_cansleep",
+          "lineNumber": 507
+        },
+        {
+          "caller": "PanelPrepare",
+          "callee": "OsalMSleep",
+          "lineNumber": 510
+        },
+        {
+          "caller": "PanelPrepare",
+          "callee": "gpiod_set_value_cansleep",
+          "lineNumber": 513
+        },
+        {
+          "caller": "PanelPrepare",
+          "callee": "OsalMSleep",
+          "lineNumber": 516
+        },
+        {
+          "caller": "PanelPrepare",
+          "callee": "gpiod_set_value_cansleep",
+          "lineNumber": 519
+        },
+        {
+          "caller": "PanelPrepare",
+          "callee": "OsalMSleep",
+          "lineNumber": 522
+        },
+        {
+          "caller": "PanelPrepare",
+          "callee": "PanelSendCmds",
+          "lineNumber": 525
+        },
+        {
+          "caller": "PanelPrepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 528
+        },
+        {
+          "caller": "PanelPrepare",
+          "callee": "OsalMSleep",
+          "lineNumber": 532
+        },
+        {
+          "caller": "PanelUnprepare",
+          "callee": "ToPanelSimpleDev",
+          "lineNumber": 543
+        },
+        {
+          "caller": "PanelUnprepare",
+          "callee": "PanelSendCmds",
+          "lineNumber": 545
+        },
+        {
+          "caller": "PanelUnprepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 548
+        },
+        {
+          "caller": "PanelUnprepare",
+          "callee": "gpiod_set_value_cansleep",
+          "lineNumber": 551
+        },
+        {
+          "caller": "PanelUnprepare",
+          "callee": "gpiod_set_value_cansleep",
+          "lineNumber": 552
+        },
+        {
+          "caller": "PanelUnprepare",
+          "callee": "regulator_disable",
+          "lineNumber": 553
+        },
+        {
+          "caller": "PanelUnprepare",
+          "callee": "OsalMSleep",
+          "lineNumber": 556
+        },
+        {
+          "caller": "PanelRequestGpio",
+          "callee": "devm_gpiod_get_optional",
+          "lineNumber": 614
+        },
+        {
+          "caller": "PanelRequestGpio",
+          "callee": "IS_ERR",
+          "lineNumber": 615
+        },
+        {
+          "caller": "PanelRequestGpio",
+          "callee": "HDF_LOGE",
+          "lineNumber": 616
+        },
+        {
+          "caller": "PanelRequestGpio",
+          "callee": "devm_gpiod_get_optional",
+          "lineNumber": 619
+        },
+        {
+          "caller": "PanelRequestGpio",
+          "callee": "IS_ERR",
+          "lineNumber": 620
+        },
+        {
+          "caller": "PanelRequestGpio",
+          "callee": "HDF_LOGE",
+          "lineNumber": 621
+        },
+        {
+          "caller": "PanelRequestGpio",
+          "callee": "devm_gpiod_get_optional",
+          "lineNumber": 624
+        },
+        {
+          "caller": "PanelRequestGpio",
+          "callee": "IS_ERR",
+          "lineNumber": 625
+        },
+        {
+          "caller": "PanelRequestGpio",
+          "callee": "HDF_LOGE",
+          "lineNumber": 626
+        },
+        {
+          "caller": "PanelEntryInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 637
+        },
+        {
+          "caller": "PanelEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 639
+        },
+        {
+          "caller": "PanelEntryInit",
+          "callee": "of_find_compatible_node",
+          "lineNumber": 643
+        },
+        {
+          "caller": "PanelEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 645
+        },
+        {
+          "caller": "PanelEntryInit",
+          "callee": "of_find_mipi_dsi_device_by_node",
+          "lineNumber": 648
+        },
+        {
+          "caller": "PanelEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 650
+        },
+        {
+          "caller": "PanelEntryInit",
+          "callee": "devm_regulator_get",
+          "lineNumber": 653
+        },
+        {
+          "caller": "PanelEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 655
+        },
+        {
+          "caller": "PanelEntryInit",
+          "callee": "PanelRequestGpio",
+          "lineNumber": 659
+        },
+        {
+          "caller": "PanelEntryInit",
+          "callee": "PanelResInit",
+          "lineNumber": 663
+        },
+        {
+          "caller": "PanelEntryInit",
+          "callee": "RegisterPanel",
+          "lineNumber": 667
+        },
+        {
+          "caller": "PanelEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 668
+        },
+        {
+          "caller": "PanelEntryInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 671
+        },
+        {
+          "caller": "PanelEntryInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 674
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 6,
+        "functionCount": 12,
+        "classCount": 5
+      }
+    },
+    {
+      "path": "framework/model/display/driver/panel/ili9881_st_5p5.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 37,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/display/driver/panel/ili9881c_boe.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 694,
+      "nonEmptyLines": 663,
+      "functions": [
+        {
+          "name": "Ili9881cBoeSendCmds",
+          "startLine": 416,
+          "endLine": 432,
+          "params": [
+            "dsi",
+            "cmds",
+            "size"
+          ]
+        },
+        {
+          "name": "SetGpioState",
+          "startLine": 439,
+          "endLine": 455,
+          "params": [
+            "gpio",
+            "dir",
+            "level",
+            "delay"
+          ]
+        },
+        {
+          "name": "Ili9881cBoePrepare",
+          "startLine": 457,
+          "endLine": 501,
+          "params": [
+            "ili9881cBoeDev"
+          ]
+        },
+        {
+          "name": "Ili9881cBoeUnprepare",
+          "startLine": 503,
+          "endLine": 544,
+          "params": [
+            "ili9881cBoeDev"
+          ]
+        },
+        {
+          "name": "Ili9881cBoeOn",
+          "startLine": 546,
+          "endLine": 565,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "Ili9881cBoeOff",
+          "startLine": 567,
+          "endLine": 586,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "Ili9881cBoeInit",
+          "startLine": 588,
+          "endLine": 591,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "Ili9881cBoeResInit",
+          "startLine": 623,
+          "endLine": 643,
+          "params": [
+            "ili9881cBoeDev"
+          ]
+        },
+        {
+          "name": "Ili9881cBoeEntryInit",
+          "startLine": 645,
+          "endLine": 686,
+          "params": [
+            "object"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "DsiCmdDesc",
+          "startLine": 209,
+          "endLine": 209,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "DsiCmdDesc",
+          "startLine": 408,
+          "endLine": 408,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "PanelInfo",
+          "startLine": 600,
+          "endLine": 600,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "GpioTiming",
+          "startLine": 615,
+          "endLine": 615,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "GpioTiming",
+          "startLine": 621,
+          "endLine": 621,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 688,
+          "endLine": 688,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "DsiCmdDesc",
+          "line": 209,
+          "isDefault": false
+        },
+        {
+          "name": "DsiCmdDesc",
+          "line": 408,
+          "isDefault": false
+        },
+        {
+          "name": "PanelInfo",
+          "line": 600,
+          "isDefault": false
+        },
+        {
+          "name": "GpioTiming",
+          "line": 615,
+          "isDefault": false
+        },
+        {
+          "name": "GpioTiming",
+          "line": 621,
+          "isDefault": false
+        },
+        {
+          "name": "Ili9881cBoeEntryInit",
+          "line": 645,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 688,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Ili9881cBoeSendCmds",
+          "callee": "mipi_dsi_generic_write",
+          "lineNumber": 426
+        },
+        {
+          "caller": "Ili9881cBoeSendCmds",
+          "callee": "OsalMSleep",
+          "lineNumber": 428
+        },
+        {
+          "caller": "SetGpioState",
+          "callee": "GpioSetDir",
+          "lineNumber": 443
+        },
+        {
+          "caller": "SetGpioState",
+          "callee": "HDF_LOGE",
+          "lineNumber": 445
+        },
+        {
+          "caller": "SetGpioState",
+          "callee": "GpioWrite",
+          "lineNumber": 448
+        },
+        {
+          "caller": "SetGpioState",
+          "callee": "HDF_LOGE",
+          "lineNumber": 450
+        },
+        {
+          "caller": "SetGpioState",
+          "callee": "OsalMSleep",
+          "lineNumber": 453
+        },
+        {
+          "caller": "Ili9881cBoePrepare",
+          "callee": "HDF_LOGI",
+          "lineNumber": 464
+        },
+        {
+          "caller": "Ili9881cBoePrepare",
+          "callee": "regulator_enable",
+          "lineNumber": 465
+        },
+        {
+          "caller": "Ili9881cBoePrepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 467
+        },
+        {
+          "caller": "Ili9881cBoePrepare",
+          "callee": "SetGpioState",
+          "lineNumber": 469
+        },
+        {
+          "caller": "Ili9881cBoePrepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 471
+        },
+        {
+          "caller": "Ili9881cBoePrepare",
+          "callee": "SetGpioState",
+          "lineNumber": 474
+        },
+        {
+          "caller": "Ili9881cBoePrepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 476
+        },
+        {
+          "caller": "Ili9881cBoePrepare",
+          "callee": "SetGpioState",
+          "lineNumber": 479
+        },
+        {
+          "caller": "Ili9881cBoePrepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 481
+        },
+        {
+          "caller": "Ili9881cBoePrepare",
+          "callee": "SetGpioState",
+          "lineNumber": 484
+        },
+        {
+          "caller": "Ili9881cBoePrepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 486
+        },
+        {
+          "caller": "Ili9881cBoePrepare",
+          "callee": "GpioSetDir",
+          "lineNumber": 489
+        },
+        {
+          "caller": "Ili9881cBoePrepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 491
+        },
+        {
+          "caller": "Ili9881cBoePrepare",
+          "callee": "GpioWrite",
+          "lineNumber": 497
+        },
+        {
+          "caller": "Ili9881cBoePrepare",
+          "callee": "OsalMSleep",
+          "lineNumber": 498
+        },
+        {
+          "caller": "Ili9881cBoeUnprepare",
+          "callee": "HDF_LOGI",
+          "lineNumber": 510
+        },
+        {
+          "caller": "Ili9881cBoeUnprepare",
+          "callee": "SetGpioState",
+          "lineNumber": 511
+        },
+        {
+          "caller": "Ili9881cBoeUnprepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 513
+        },
+        {
+          "caller": "Ili9881cBoeUnprepare",
+          "callee": "SetGpioState",
+          "lineNumber": 516
+        },
+        {
+          "caller": "Ili9881cBoeUnprepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 518
+        },
+        {
+          "caller": "Ili9881cBoeUnprepare",
+          "callee": "SetGpioState",
+          "lineNumber": 521
+        },
+        {
+          "caller": "Ili9881cBoeUnprepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 523
+        },
+        {
+          "caller": "Ili9881cBoeUnprepare",
+          "callee": "SetGpioState",
+          "lineNumber": 526
+        },
+        {
+          "caller": "Ili9881cBoeUnprepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 528
+        },
+        {
+          "caller": "Ili9881cBoeUnprepare",
+          "callee": "GpioSetDir",
+          "lineNumber": 531
+        },
+        {
+          "caller": "Ili9881cBoeUnprepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 533
+        },
+        {
+          "caller": "Ili9881cBoeUnprepare",
+          "callee": "GpioWrite",
+          "lineNumber": 539
+        },
+        {
+          "caller": "Ili9881cBoeUnprepare",
+          "callee": "OsalMSleep",
+          "lineNumber": 540
+        },
+        {
+          "caller": "Ili9881cBoeUnprepare",
+          "callee": "regulator_disable",
+          "lineNumber": 542
+        },
+        {
+          "caller": "Ili9881cBoeOn",
+          "callee": "HDF_LOGI",
+          "lineNumber": 551
+        },
+        {
+          "caller": "Ili9881cBoeOn",
+          "callee": "ToIli9881cBoeDev",
+          "lineNumber": 552
+        },
+        {
+          "caller": "Ili9881cBoeOn",
+          "callee": "Ili9881cBoePrepare",
+          "lineNumber": 553
+        },
+        {
+          "caller": "Ili9881cBoeOn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 555
+        },
+        {
+          "caller": "Ili9881cBoeOn",
+          "callee": "Ili9881cBoeSendCmds",
+          "lineNumber": 558
+        },
+        {
+          "caller": "Ili9881cBoeOn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 561
+        },
+        {
+          "caller": "Ili9881cBoeOff",
+          "callee": "ToIli9881cBoeDev",
+          "lineNumber": 572
+        },
+        {
+          "caller": "Ili9881cBoeOff",
+          "callee": "HDF_LOGI",
+          "lineNumber": 573
+        },
+        {
+          "caller": "Ili9881cBoeOff",
+          "callee": "Ili9881cBoeSendCmds",
+          "lineNumber": 574
+        },
+        {
+          "caller": "Ili9881cBoeOff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 577
+        },
+        {
+          "caller": "Ili9881cBoeOff",
+          "callee": "Ili9881cBoeUnprepare",
+          "lineNumber": 580
+        },
+        {
+          "caller": "Ili9881cBoeOff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 582
+        },
+        {
+          "caller": "Ili9881cBoeEntryInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 650
+        },
+        {
+          "caller": "Ili9881cBoeEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 652
+        },
+        {
+          "caller": "Ili9881cBoeEntryInit",
+          "callee": "of_find_compatible_node",
+          "lineNumber": 655
+        },
+        {
+          "caller": "Ili9881cBoeEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 657
+        },
+        {
+          "caller": "Ili9881cBoeEntryInit",
+          "callee": "of_find_mipi_dsi_device_by_node",
+          "lineNumber": 660
+        },
+        {
+          "caller": "Ili9881cBoeEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 662
+        },
+        {
+          "caller": "Ili9881cBoeEntryInit",
+          "callee": "devm_regulator_get",
+          "lineNumber": 665
+        },
+        {
+          "caller": "Ili9881cBoeEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 667
+        },
+        {
+          "caller": "Ili9881cBoeEntryInit",
+          "callee": "Ili9881cBoeResInit",
+          "lineNumber": 670
+        },
+        {
+          "caller": "Ili9881cBoeEntryInit",
+          "callee": "GetBacklightDev",
+          "lineNumber": 671
+        },
+        {
+          "caller": "Ili9881cBoeEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 673
+        },
+        {
+          "caller": "Ili9881cBoeEntryInit",
+          "callee": "RegisterPanel",
+          "lineNumber": 678
+        },
+        {
+          "caller": "Ili9881cBoeEntryInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 679
+        },
+        {
+          "caller": "Ili9881cBoeEntryInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 684
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 7,
+        "functionCount": 9,
+        "classCount": 6
+      }
+    },
+    {
+      "path": "framework/model/display/driver/panel/ili9881c_boe.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 46,
+      "nonEmptyLines": 40,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/display/driver/panel/mipi_icn9700.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 329,
+      "nonEmptyLines": 301,
+      "functions": [
+        {
+          "name": "LcdResetOn",
+          "startLine": 102,
+          "endLine": 119,
+          "params": [
+            "icn9700"
+          ]
+        },
+        {
+          "name": "LcdResetOff",
+          "startLine": 121,
+          "endLine": 138,
+          "params": [
+            "icn9700"
+          ]
+        },
+        {
+          "name": "Icn9700Init",
+          "startLine": 156,
+          "endLine": 171,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "Icn9700On",
+          "startLine": 173,
+          "endLine": 208,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "Icn9700Off",
+          "startLine": 210,
+          "endLine": 243,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "Icn9700EsdCheckFunc",
+          "startLine": 245,
+          "endLine": 256,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "Icn9700PanelInit",
+          "startLine": 283,
+          "endLine": 290,
+          "params": [
+            "panel"
+          ]
+        },
+        {
+          "name": "Icn9700EntryInit",
+          "startLine": 292,
+          "endLine": 321,
+          "params": [
+            "object"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "DsiCmdDesc",
+          "startLine": 63,
+          "endLine": 63,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "DsiCmdDesc",
+          "startLine": 90,
+          "endLine": 90,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "Icn9700Dev",
+          "startLine": 95,
+          "endLine": 100,
+          "methods": [],
+          "properties": [
+            "panel",
+            "mipiHandle",
+            "reset_gpio",
+            "reset_delay"
+          ]
+        },
+        {
+          "name": "PanelInfo",
+          "startLine": 259,
+          "endLine": 259,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "PanelEsd",
+          "startLine": 278,
+          "endLine": 278,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 323,
+          "endLine": 323,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "DsiCmdDesc",
+          "line": 63,
+          "isDefault": false
+        },
+        {
+          "name": "DsiCmdDesc",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "Icn9700Dev",
+          "line": 95,
+          "isDefault": false
+        },
+        {
+          "name": "PanelInfo",
+          "line": 259,
+          "isDefault": false
+        },
+        {
+          "name": "PanelEsd",
+          "line": 278,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 323,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "LcdResetOn",
+          "callee": "GpioSetDir",
+          "lineNumber": 106
+        },
+        {
+          "caller": "LcdResetOn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 108
+        },
+        {
+          "caller": "LcdResetOn",
+          "callee": "GpioWrite",
+          "lineNumber": 111
+        },
+        {
+          "caller": "LcdResetOn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 113
+        },
+        {
+          "caller": "LcdResetOn",
+          "callee": "OsalMSleep",
+          "lineNumber": 117
+        },
+        {
+          "caller": "LcdResetOff",
+          "callee": "GpioSetDir",
+          "lineNumber": 125
+        },
+        {
+          "caller": "LcdResetOff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 127
+        },
+        {
+          "caller": "LcdResetOff",
+          "callee": "GpioWrite",
+          "lineNumber": 130
+        },
+        {
+          "caller": "LcdResetOff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 132
+        },
+        {
+          "caller": "LcdResetOff",
+          "callee": "OsalMSleep",
+          "lineNumber": 136
+        },
+        {
+          "caller": "Icn9700Init",
+          "callee": "PanelToIcn9700Dev",
+          "lineNumber": 160
+        },
+        {
+          "caller": "Icn9700Init",
+          "callee": "HDF_LOGE",
+          "lineNumber": 162
+        },
+        {
+          "caller": "Icn9700Init",
+          "callee": "MipiDsiOpen",
+          "lineNumber": 165
+        },
+        {
+          "caller": "Icn9700Init",
+          "callee": "HDF_LOGE",
+          "lineNumber": 167
+        },
+        {
+          "caller": "Icn9700On",
+          "callee": "PanelToIcn9700Dev",
+          "lineNumber": 178
+        },
+        {
+          "caller": "Icn9700On",
+          "callee": "HDF_LOGE",
+          "lineNumber": 180
+        },
+        {
+          "caller": "Icn9700On",
+          "callee": "LcdResetOn",
+          "lineNumber": 184
+        },
+        {
+          "caller": "Icn9700On",
+          "callee": "HDF_LOGE",
+          "lineNumber": 186
+        },
+        {
+          "caller": "Icn9700On",
+          "callee": "HDF_LOGE",
+          "lineNumber": 190
+        },
+        {
+          "caller": "Icn9700On",
+          "callee": "MipiDsiSetLpMode",
+          "lineNumber": 197
+        },
+        {
+          "caller": "Icn9700On",
+          "callee": "MipiDsiTx",
+          "lineNumber": 199
+        },
+        {
+          "caller": "Icn9700On",
+          "callee": "HDF_LOGE",
+          "lineNumber": 201
+        },
+        {
+          "caller": "Icn9700On",
+          "callee": "MipiDsiSetHsMode",
+          "lineNumber": 206
+        },
+        {
+          "caller": "Icn9700Off",
+          "callee": "PanelToIcn9700Dev",
+          "lineNumber": 215
+        },
+        {
+          "caller": "Icn9700Off",
+          "callee": "HDF_LOGE",
+          "lineNumber": 217
+        },
+        {
+          "caller": "Icn9700Off",
+          "callee": "HDF_LOGE",
+          "lineNumber": 221
+        },
+        {
+          "caller": "Icn9700Off",
+          "callee": "MipiDsiSetLpMode",
+          "lineNumber": 228
+        },
+        {
+          "caller": "Icn9700Off",
+          "callee": "MipiDsiTx",
+          "lineNumber": 230
+        },
+        {
+          "caller": "Icn9700Off",
+          "callee": "HDF_LOGE",
+          "lineNumber": 232
+        },
+        {
+          "caller": "Icn9700Off",
+          "callee": "LcdResetOff",
+          "lineNumber": 237
+        },
+        {
+          "caller": "Icn9700Off",
+          "callee": "HDF_LOGE",
+          "lineNumber": 239
+        },
+        {
+          "caller": "Icn9700EsdCheckFunc",
+          "callee": "PanelToIcn9700Dev",
+          "lineNumber": 249
+        },
+        {
+          "caller": "Icn9700EsdCheckFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 251
+        },
+        {
+          "caller": "Icn9700EsdCheckFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 254
+        },
+        {
+          "caller": "Icn9700EntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 297
+        },
+        {
+          "caller": "Icn9700EntryInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 300
+        },
+        {
+          "caller": "Icn9700EntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 302
+        },
+        {
+          "caller": "Icn9700EntryInit",
+          "callee": "Icn9700PanelInit",
+          "lineNumber": 305
+        },
+        {
+          "caller": "Icn9700EntryInit",
+          "callee": "GetBacklightDev",
+          "lineNumber": 310
+        },
+        {
+          "caller": "Icn9700EntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 312
+        },
+        {
+          "caller": "Icn9700EntryInit",
+          "callee": "RegisterPanel",
+          "lineNumber": 315
+        },
+        {
+          "caller": "Icn9700EntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 316
+        },
+        {
+          "caller": "Icn9700EntryInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 319
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 8,
+        "classCount": 6
+      }
+    },
+    {
+      "path": "framework/model/display/driver/panel/ssp_st7789.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 282,
+      "nonEmptyLines": 257,
+      "functions": [
+        {
+          "name": "SpiWrite9Bits",
+          "startLine": 79,
+          "endLine": 91,
+          "params": [
+            "spiHandle",
+            "cmd",
+            "data"
+          ]
+        },
+        {
+          "name": "GetSpiHandle",
+          "startLine": 93,
+          "endLine": 118,
+          "params": []
+        },
+        {
+          "name": "LcdResetOn",
+          "startLine": 120,
+          "endLine": 149,
+          "params": []
+        },
+        {
+          "name": "LcdResetOff",
+          "startLine": 151,
+          "endLine": 168,
+          "params": []
+        },
+        {
+          "name": "St7789Init",
+          "startLine": 170,
+          "endLine": 178,
+          "params": []
+        },
+        {
+          "name": "St7789On",
+          "startLine": 180,
+          "endLine": 207,
+          "params": []
+        },
+        {
+          "name": "St7789Off",
+          "startLine": 209,
+          "endLine": 238,
+          "params": []
+        },
+        {
+          "name": "St7789SetBacklight",
+          "startLine": 240,
+          "endLine": 244,
+          "params": [
+            "level"
+          ]
+        },
+        {
+          "name": "SspSt7789EntryInit",
+          "startLine": 262,
+          "endLine": 274,
+          "params": [
+            "object"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "LcdCmd",
+          "startLine": 21,
+          "endLine": 21,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "LcdCmd",
+          "startLine": 72,
+          "endLine": 72,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "PanelInfo",
+          "startLine": 246,
+          "endLine": 246,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "PanelData",
+          "startLine": 254,
+          "endLine": 254,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 276,
+          "endLine": 276,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "LcdCmd",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "LcdCmd",
+          "line": 72,
+          "isDefault": false
+        },
+        {
+          "name": "PanelInfo",
+          "line": 246,
+          "isDefault": false
+        },
+        {
+          "name": "PanelData",
+          "line": 254,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 276,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SpiWrite9Bits",
+          "callee": "SpiWrite",
+          "lineNumber": 85
+        },
+        {
+          "caller": "SpiWrite9Bits",
+          "callee": "HDF_LOGE",
+          "lineNumber": 87
+        },
+        {
+          "caller": "GetSpiHandle",
+          "callee": "SpiOpen",
+          "lineNumber": 102
+        },
+        {
+          "caller": "GetSpiHandle",
+          "callee": "HDF_LOGE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "GetSpiHandle",
+          "callee": "SpiSetCfg",
+          "lineNumber": 110
+        },
+        {
+          "caller": "GetSpiHandle",
+          "callee": "HDF_LOGE",
+          "lineNumber": 112
+        },
+        {
+          "caller": "GetSpiHandle",
+          "callee": "SpiClose",
+          "lineNumber": 113
+        },
+        {
+          "caller": "GetSpiHandle",
+          "callee": "HDF_LOGI",
+          "lineNumber": 116
+        },
+        {
+          "caller": "LcdResetOn",
+          "callee": "GpioSetDir",
+          "lineNumber": 124
+        },
+        {
+          "caller": "LcdResetOn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 126
+        },
+        {
+          "caller": "LcdResetOn",
+          "callee": "GpioWrite",
+          "lineNumber": 129
+        },
+        {
+          "caller": "LcdResetOn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 131
+        },
+        {
+          "caller": "LcdResetOn",
+          "callee": "GpioWrite",
+          "lineNumber": 134
+        },
+        {
+          "caller": "LcdResetOn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 136
+        },
+        {
+          "caller": "LcdResetOn",
+          "callee": "OsalMSleep",
+          "lineNumber": 140
+        },
+        {
+          "caller": "LcdResetOn",
+          "callee": "GpioWrite",
+          "lineNumber": 141
+        },
+        {
+          "caller": "LcdResetOn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 143
+        },
+        {
+          "caller": "LcdResetOn",
+          "callee": "OsalMSleep",
+          "lineNumber": 147
+        },
+        {
+          "caller": "LcdResetOff",
+          "callee": "GpioSetDir",
+          "lineNumber": 155
+        },
+        {
+          "caller": "LcdResetOff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 157
+        },
+        {
+          "caller": "LcdResetOff",
+          "callee": "GpioWrite",
+          "lineNumber": 160
+        },
+        {
+          "caller": "LcdResetOff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 162
+        },
+        {
+          "caller": "LcdResetOff",
+          "callee": "OsalMSleep",
+          "lineNumber": 166
+        },
+        {
+          "caller": "St7789Init",
+          "callee": "GetSpiHandle",
+          "lineNumber": 172
+        },
+        {
+          "caller": "St7789Init",
+          "callee": "HDF_LOGE",
+          "lineNumber": 174
+        },
+        {
+          "caller": "St7789On",
+          "callee": "LcdResetOn",
+          "lineNumber": 186
+        },
+        {
+          "caller": "St7789On",
+          "callee": "HDF_LOGE",
+          "lineNumber": 188
+        },
+        {
+          "caller": "St7789On",
+          "callee": "HDF_LOGE",
+          "lineNumber": 192
+        },
+        {
+          "caller": "St7789On",
+          "callee": "SpiWrite9Bits",
+          "lineNumber": 197
+        },
+        {
+          "caller": "St7789On",
+          "callee": "HDF_LOGE",
+          "lineNumber": 199
+        },
+        {
+          "caller": "St7789On",
+          "callee": "OsalMSleep",
+          "lineNumber": 203
+        },
+        {
+          "caller": "St7789Off",
+          "callee": "HDF_LOGE",
+          "lineNumber": 215
+        },
+        {
+          "caller": "St7789Off",
+          "callee": "SpiWrite9Bits",
+          "lineNumber": 222
+        },
+        {
+          "caller": "St7789Off",
+          "callee": "HDF_LOGE",
+          "lineNumber": 224
+        },
+        {
+          "caller": "St7789Off",
+          "callee": "OsalMSleep",
+          "lineNumber": 228
+        },
+        {
+          "caller": "St7789Off",
+          "callee": "LcdResetOff",
+          "lineNumber": 232
+        },
+        {
+          "caller": "St7789Off",
+          "callee": "HDF_LOGE",
+          "lineNumber": 234
+        },
+        {
+          "caller": "SspSt7789EntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 265
+        },
+        {
+          "caller": "SspSt7789EntryInit",
+          "callee": "PanelDataRegister",
+          "lineNumber": 268
+        },
+        {
+          "caller": "SspSt7789EntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 269
+        },
+        {
+          "caller": "SspSt7789EntryInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 272
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 5,
+        "functionCount": 9,
+        "classCount": 5
+      }
+    },
+    {
+      "path": "framework/model/display/driver/panel/ssp_st7789.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 23,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/input/driver/input_bus_ops/input_i2c_ops.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 54,
+      "nonEmptyLines": 45,
+      "functions": [
+        {
+          "name": "InputI2cRead",
+          "startLine": 16,
+          "endLine": 37,
+          "params": [
+            "client",
+            "writeBuf",
+            "writeLen",
+            "readBuf",
+            "readLen"
+          ]
+        },
+        {
+          "name": "InputI2cWrite",
+          "startLine": 39,
+          "endLine": 54,
+          "params": [
+            "client",
+            "writeBuf",
+            "len"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "InputI2cRead",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "InputI2cWrite",
+          "line": 39,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "InputI2cRead",
+          "callee": "memset_s",
+          "lineNumber": 20
+        },
+        {
+          "caller": "InputI2cRead",
+          "callee": "I2cTransfer",
+          "lineNumber": 32
+        },
+        {
+          "caller": "InputI2cRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 33
+        },
+        {
+          "caller": "InputI2cWrite",
+          "callee": "memset_s",
+          "lineNumber": 42
+        },
+        {
+          "caller": "InputI2cWrite",
+          "callee": "I2cTransfer",
+          "lineNumber": 49
+        },
+        {
+          "caller": "InputI2cWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/input/driver/input_bus_ops/input_i2c_ops.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 29,
+      "nonEmptyLines": 23,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/input/driver/input_config_parser.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 391,
+      "nonEmptyLines": 363,
+      "functions": [
+        {
+          "name": "ParseInfraredConfig",
+          "startLine": 28,
+          "endLine": 54,
+          "params": [
+            "node",
+            "config"
+          ]
+        },
+        {
+          "name": "ParseKeyConfig",
+          "startLine": 56,
+          "endLine": 84,
+          "params": [
+            "node",
+            "config"
+          ]
+        },
+        {
+          "name": "ParseEncoderConfig",
+          "startLine": 86,
+          "endLine": 111,
+          "params": [
+            "node",
+            "config"
+          ]
+        },
+        {
+          "name": "ParseAttr",
+          "startLine": 113,
+          "endLine": 126,
+          "params": [
+            "parser",
+            "attrNode",
+            "attr"
+          ]
+        },
+        {
+          "name": "ParseBus",
+          "startLine": 128,
+          "endLine": 160,
+          "params": [
+            "parser",
+            "busNode",
+            "bus"
+          ]
+        },
+        {
+          "name": "ParsePins",
+          "startLine": 162,
+          "endLine": 175,
+          "params": [
+            "parser",
+            "pinsNode",
+            "pins"
+          ]
+        },
+        {
+          "name": "ParsePower",
+          "startLine": 177,
+          "endLine": 194,
+          "params": [
+            "parser",
+            "powerNode",
+            "power"
+          ]
+        },
+        {
+          "name": "ParseFeature",
+          "startLine": 196,
+          "endLine": 213,
+          "params": [
+            "parser",
+            "featureNode",
+            "feature"
+          ]
+        },
+        {
+          "name": "ParseTouchBoardConfig",
+          "startLine": 215,
+          "endLine": 251,
+          "params": [
+            "node",
+            "config"
+          ]
+        },
+        {
+          "name": "ParsePowerSequence",
+          "startLine": 253,
+          "endLine": 338,
+          "params": [
+            "parser",
+            "seqNode",
+            "pwrSeq"
+          ]
+        },
+        {
+          "name": "ParseTouchChipConfig",
+          "startLine": 340,
+          "endLine": 391,
+          "params": [
+            "node",
+            "config"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ParseInfraredConfig",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "ParseKeyConfig",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "ParseEncoderConfig",
+          "line": 86,
+          "isDefault": false
+        },
+        {
+          "name": "ParseTouchBoardConfig",
+          "line": 215,
+          "isDefault": false
+        },
+        {
+          "name": "ParseTouchChipConfig",
+          "line": 340,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ParseInfraredConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 33
+        },
+        {
+          "caller": "ParseInfraredConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 37
+        },
+        {
+          "caller": "ParseInfraredConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 39
+        },
+        {
+          "caller": "ParseInfraredConfig",
+          "callee": "GetString",
+          "lineNumber": 44
+        },
+        {
+          "caller": "ParseInfraredConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 45
+        },
+        {
+          "caller": "ParseInfraredConfig",
+          "callee": "GetUint8",
+          "lineNumber": 46
+        },
+        {
+          "caller": "ParseInfraredConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 47
+        },
+        {
+          "caller": "ParseInfraredConfig",
+          "callee": "GetUint16",
+          "lineNumber": 48
+        },
+        {
+          "caller": "ParseInfraredConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 49
+        },
+        {
+          "caller": "ParseInfraredConfig",
+          "callee": "GetUint16",
+          "lineNumber": 50
+        },
+        {
+          "caller": "ParseInfraredConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 51
+        },
+        {
+          "caller": "ParseKeyConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 61
+        },
+        {
+          "caller": "ParseKeyConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 65
+        },
+        {
+          "caller": "ParseKeyConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 67
+        },
+        {
+          "caller": "ParseKeyConfig",
+          "callee": "GetString",
+          "lineNumber": 72
+        },
+        {
+          "caller": "ParseKeyConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 73
+        },
+        {
+          "caller": "ParseKeyConfig",
+          "callee": "GetUint8",
+          "lineNumber": 74
+        },
+        {
+          "caller": "ParseKeyConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 75
+        },
+        {
+          "caller": "ParseKeyConfig",
+          "callee": "GetUint16",
+          "lineNumber": 76
+        },
+        {
+          "caller": "ParseKeyConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 77
+        },
+        {
+          "caller": "ParseKeyConfig",
+          "callee": "GetUint16",
+          "lineNumber": 78
+        },
+        {
+          "caller": "ParseKeyConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 79
+        },
+        {
+          "caller": "ParseKeyConfig",
+          "callee": "GetUint32",
+          "lineNumber": 80
+        },
+        {
+          "caller": "ParseKeyConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 81
+        },
+        {
+          "caller": "ParseEncoderConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 89
+        },
+        {
+          "caller": "ParseEncoderConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 94
+        },
+        {
+          "caller": "ParseEncoderConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 96
+        },
+        {
+          "caller": "ParseEncoderConfig",
+          "callee": "GetUint8",
+          "lineNumber": 101
+        },
+        {
+          "caller": "ParseEncoderConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 102
+        },
+        {
+          "caller": "ParseEncoderConfig",
+          "callee": "GetUint16",
+          "lineNumber": 103
+        },
+        {
+          "caller": "ParseEncoderConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 104
+        },
+        {
+          "caller": "ParseEncoderConfig",
+          "callee": "GetUint16",
+          "lineNumber": 105
+        },
+        {
+          "caller": "ParseEncoderConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 106
+        },
+        {
+          "caller": "ParseEncoderConfig",
+          "callee": "GetUint16",
+          "lineNumber": 107
+        },
+        {
+          "caller": "ParseEncoderConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 108
+        },
+        {
+          "caller": "ParseAttr",
+          "callee": "GetUint8",
+          "lineNumber": 117
+        },
+        {
+          "caller": "ParseAttr",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 118
+        },
+        {
+          "caller": "ParseAttr",
+          "callee": "GetString",
+          "lineNumber": 119
+        },
+        {
+          "caller": "ParseAttr",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 120
+        },
+        {
+          "caller": "ParseAttr",
+          "callee": "GetUint32",
+          "lineNumber": 121
+        },
+        {
+          "caller": "ParseAttr",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 122
+        },
+        {
+          "caller": "ParseAttr",
+          "callee": "GetUint32",
+          "lineNumber": 123
+        },
+        {
+          "caller": "ParseAttr",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 124
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "GetUint8",
+          "lineNumber": 131
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 132
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "GetUint8",
+          "lineNumber": 135
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 136
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "GetUint16",
+          "lineNumber": 137
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 138
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "GetUint16",
+          "lineNumber": 139
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 140
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "GetUint32Array",
+          "lineNumber": 141
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 142
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "GetUint32Array",
+          "lineNumber": 143
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 144
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "GetUint8",
+          "lineNumber": 146
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 147
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "GetUint16",
+          "lineNumber": 148
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 149
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "GetUint16",
+          "lineNumber": 150
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 151
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "GetUint16",
+          "lineNumber": 152
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 153
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "GetUint16",
+          "lineNumber": 154
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 155
+        },
+        {
+          "caller": "ParseBus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 157
+        },
+        {
+          "caller": "ParsePins",
+          "callee": "GetUint16",
+          "lineNumber": 166
+        },
+        {
+          "caller": "ParsePins",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 167
+        },
+        {
+          "caller": "ParsePins",
+          "callee": "GetUint16",
+          "lineNumber": 168
+        },
+        {
+          "caller": "ParsePins",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 169
+        },
+        {
+          "caller": "ParsePins",
+          "callee": "GetUint32Array",
+          "lineNumber": 170
+        },
+        {
+          "caller": "ParsePins",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 171
+        },
+        {
+          "caller": "ParsePins",
+          "callee": "GetUint32Array",
+          "lineNumber": 172
+        },
+        {
+          "caller": "ParsePins",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 173
+        },
+        {
+          "caller": "ParsePower",
+          "callee": "GetUint16",
+          "lineNumber": 181
+        },
+        {
+          "caller": "ParsePower",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 182
+        },
+        {
+          "caller": "ParsePower",
+          "callee": "GetUint16",
+          "lineNumber": 183
+        },
+        {
+          "caller": "ParsePower",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 184
+        },
+        {
+          "caller": "ParsePower",
+          "callee": "GetUint32",
+          "lineNumber": 185
+        },
+        {
+          "caller": "ParsePower",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 186
+        },
+        {
+          "caller": "ParsePower",
+          "callee": "GetUint16",
+          "lineNumber": 187
+        },
+        {
+          "caller": "ParsePower",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 188
+        },
+        {
+          "caller": "ParsePower",
+          "callee": "GetUint16",
+          "lineNumber": 189
+        },
+        {
+          "caller": "ParsePower",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 190
+        },
+        {
+          "caller": "ParsePower",
+          "callee": "GetUint32",
+          "lineNumber": 191
+        },
+        {
+          "caller": "ParsePower",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 192
+        },
+        {
+          "caller": "ParseFeature",
+          "callee": "GetUint8",
+          "lineNumber": 200
+        },
+        {
+          "caller": "ParseFeature",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 201
+        },
+        {
+          "caller": "ParseFeature",
+          "callee": "GetUint8",
+          "lineNumber": 202
+        },
+        {
+          "caller": "ParseFeature",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 203
+        },
+        {
+          "caller": "ParseFeature",
+          "callee": "GetUint8",
+          "lineNumber": 204
+        },
+        {
+          "caller": "ParseFeature",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 205
+        },
+        {
+          "caller": "ParseFeature",
+          "callee": "GetUint8",
+          "lineNumber": 206
+        },
+        {
+          "caller": "ParseFeature",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 207
+        },
+        {
+          "caller": "ParseFeature",
+          "callee": "GetUint8",
+          "lineNumber": 208
+        },
+        {
+          "caller": "ParseFeature",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 209
+        },
+        {
+          "caller": "ParseFeature",
+          "callee": "GetUint8",
+          "lineNumber": 210
+        },
+        {
+          "caller": "ParseFeature",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 211
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 221
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 224
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 226
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 230
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 231
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 232
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 233
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 234
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 236
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "ParseAttr",
+          "lineNumber": 240
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 241
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "ParseBus",
+          "lineNumber": 242
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 243
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "ParsePins",
+          "lineNumber": 244
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 245
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "ParsePower",
+          "lineNumber": 246
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 247
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "ParseFeature",
+          "lineNumber": 248
+        },
+        {
+          "caller": "ParseTouchBoardConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 249
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "GetElemNum",
+          "lineNumber": 257
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "HDF_LOGE",
+          "lineNumber": 259
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 264
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "memset_s",
+          "lineNumber": 268
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "GetUint32Array",
+          "lineNumber": 269
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 270
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "GetElemNum",
+          "lineNumber": 271
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "HDF_LOGE",
+          "lineNumber": 273
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "OsalMemFree",
+          "lineNumber": 274
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 280
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "OsalMemFree",
+          "lineNumber": 282
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "memset_s",
+          "lineNumber": 286
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "GetUint32Array",
+          "lineNumber": 287
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 288
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "GetElemNum",
+          "lineNumber": 289
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "HDF_LOGE",
+          "lineNumber": 291
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "OsalMemFree",
+          "lineNumber": 292
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "OsalMemFree",
+          "lineNumber": 294
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 300
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "OsalMemFree",
+          "lineNumber": 302
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "OsalMemFree",
+          "lineNumber": 304
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "memset_s",
+          "lineNumber": 308
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "GetUint32Array",
+          "lineNumber": 309
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 310
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "GetElemNum",
+          "lineNumber": 311
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "HDF_LOGE",
+          "lineNumber": 313
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "OsalMemFree",
+          "lineNumber": 314
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "OsalMemFree",
+          "lineNumber": 316
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "OsalMemFree",
+          "lineNumber": 318
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 324
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "OsalMemFree",
+          "lineNumber": 326
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "OsalMemFree",
+          "lineNumber": 328
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "OsalMemFree",
+          "lineNumber": 330
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "memset_s",
+          "lineNumber": 334
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "GetUint32Array",
+          "lineNumber": 335
+        },
+        {
+          "caller": "ParsePowerSequence",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 336
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 345
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 348
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 350
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "GetString",
+          "lineNumber": 355
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 356
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "GetString",
+          "lineNumber": 357
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 358
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "GetString",
+          "lineNumber": 359
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 360
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "GetUint16",
+          "lineNumber": 361
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 362
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "GetUint8",
+          "lineNumber": 363
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 364
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "GetUint16",
+          "lineNumber": 366
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 367
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "GetUint32",
+          "lineNumber": 368
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 369
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "GetUint32",
+          "lineNumber": 370
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 371
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "GetUint16",
+          "lineNumber": 373
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 374
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "GetUint8",
+          "lineNumber": 375
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 376
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "GetUint8",
+          "lineNumber": 377
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 378
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "GetUint32",
+          "lineNumber": 379
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 380
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 382
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 384
+        },
+        {
+          "caller": "ParseTouchChipConfig",
+          "callee": "ParsePowerSequence",
+          "lineNumber": 387
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 5,
+        "functionCount": 11,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/input/driver/input_config.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 165,
+      "nonEmptyLines": 142,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/input/driver/touchscreen/touch_ft5406.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 375,
+      "nonEmptyLines": 314,
+      "functions": [
+        {
+          "name": "ChipInit",
+          "startLine": 21,
+          "endLine": 25,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ChipResume",
+          "startLine": 27,
+          "endLine": 31,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ChipSuspend",
+          "startLine": 33,
+          "endLine": 37,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ChipDetect",
+          "startLine": 39,
+          "endLine": 69,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ParsePointData",
+          "startLine": 71,
+          "endLine": 113,
+          "params": [
+            "device",
+            "frame",
+            "pointNum"
+          ]
+        },
+        {
+          "name": "ChipDataHandle",
+          "startLine": 115,
+          "endLine": 162,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "UpdateFirmware",
+          "startLine": 164,
+          "endLine": 167,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "SetAbility",
+          "startLine": 169,
+          "endLine": 191,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ChipTimer",
+          "startLine": 203,
+          "endLine": 209,
+          "params": [
+            "t"
+          ]
+        },
+        {
+          "name": "ChipWorkPoll",
+          "startLine": 211,
+          "endLine": 240,
+          "params": [
+            "work"
+          ]
+        },
+        {
+          "name": "FreeChipConfig",
+          "startLine": 242,
+          "endLine": 261,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "HdfFocalChipInit",
+          "startLine": 291,
+          "endLine": 348,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HdfFocalChipRelease",
+          "startLine": 350,
+          "endLine": 366,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "TouchChipOps",
+          "startLine": 193,
+          "endLine": 193,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 368,
+          "endLine": 368,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "TouchChipOps",
+          "line": 193,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 368,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ChipDetect",
+          "callee": "InputI2cRead",
+          "lineNumber": 50
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "CHIP_CHECK_RETURN",
+          "lineNumber": 51
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "InputI2cRead",
+          "lineNumber": 54
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "CHIP_CHECK_RETURN",
+          "lineNumber": 55
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "InputI2cRead",
+          "lineNumber": 58
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "CHIP_CHECK_RETURN",
+          "lineNumber": 59
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "HDF_LOGI",
+          "lineNumber": 61
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "ChipInit",
+          "lineNumber": 64
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "ChipResume",
+          "lineNumber": 65
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "ChipSuspend",
+          "lineNumber": 66
+        },
+        {
+          "caller": "ParsePointData",
+          "callee": "InputI2cRead",
+          "lineNumber": 84
+        },
+        {
+          "caller": "ParsePointData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 86
+        },
+        {
+          "caller": "ParsePointData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 107
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "InputI2cRead",
+          "lineNumber": 125
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "CHECK_RETURN_VALUE",
+          "lineNumber": 126
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "OsalMutexLock",
+          "lineNumber": 128
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "memset_s",
+          "lineNumber": 129
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 142
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "ParsePointData",
+          "lineNumber": 153
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "HDF_LOGE",
+          "lineNumber": 155
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 156
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 160
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 171
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 172
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 173
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 173
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 174
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 174
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 175
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 176
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 176
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 177
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 177
+        },
+        {
+          "caller": "ChipTimer",
+          "callee": "from_timer",
+          "lineNumber": 205
+        },
+        {
+          "caller": "ChipTimer",
+          "callee": "schedule_work",
+          "lineNumber": 207
+        },
+        {
+          "caller": "ChipTimer",
+          "callee": "mod_timer",
+          "lineNumber": 208
+        },
+        {
+          "caller": "ChipTimer",
+          "callee": "msecs_to_jiffies",
+          "lineNumber": 208
+        },
+        {
+          "caller": "ChipWorkPoll",
+          "callee": "container_of",
+          "lineNumber": 213
+        },
+        {
+          "caller": "ChipWorkPoll",
+          "callee": "ChipDataHandle",
+          "lineNumber": 220
+        },
+        {
+          "caller": "ChipWorkPoll",
+          "callee": "OsalMutexLock",
+          "lineNumber": 222
+        },
+        {
+          "caller": "ChipWorkPoll",
+          "callee": "input_report_abs",
+          "lineNumber": 225
+        },
+        {
+          "caller": "ChipWorkPoll",
+          "callee": "input_report_abs",
+          "lineNumber": 226
+        },
+        {
+          "caller": "ChipWorkPoll",
+          "callee": "input_report_abs",
+          "lineNumber": 227
+        },
+        {
+          "caller": "ChipWorkPoll",
+          "callee": "input_mt_sync",
+          "lineNumber": 228
+        },
+        {
+          "caller": "ChipWorkPoll",
+          "callee": "input_report_key",
+          "lineNumber": 233
+        },
+        {
+          "caller": "ChipWorkPoll",
+          "callee": "input_report_key",
+          "lineNumber": 235
+        },
+        {
+          "caller": "ChipWorkPoll",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 237
+        },
+        {
+          "caller": "ChipWorkPoll",
+          "callee": "input_sync",
+          "lineNumber": 238
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 245
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 249
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 253
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 257
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 260
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 297
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "ChipConfigInstance",
+          "lineNumber": 301
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 303
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "ChipDeviceInstance",
+          "lineNumber": 307
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 309
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "FreeChipConfig",
+          "lineNumber": 310
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "RegisterTouchChipDevice",
+          "lineNumber": 320
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 321
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 322
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "FreeChipConfig",
+          "lineNumber": 323
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 327
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 329
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 330
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "FreeChipConfig",
+          "lineNumber": 331
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "memset_s",
+          "lineNumber": 335
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "INIT_WORK",
+          "lineNumber": 341
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "timer_setup",
+          "lineNumber": 342
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "msecs_to_jiffies",
+          "lineNumber": 343
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "add_timer",
+          "lineNumber": 344
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 346
+        },
+        {
+          "caller": "HdfFocalChipRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 352
+        },
+        {
+          "caller": "HdfFocalChipRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 355
+        },
+        {
+          "caller": "HdfFocalChipRelease",
+          "callee": "del_timer_sync",
+          "lineNumber": 359
+        },
+        {
+          "caller": "HdfFocalChipRelease",
+          "callee": "cancel_work_sync",
+          "lineNumber": 360
+        },
+        {
+          "caller": "HdfFocalChipRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 362
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 13,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/model/input/driver/touchscreen/touch_ft5406.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 58,
+      "nonEmptyLines": 47,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

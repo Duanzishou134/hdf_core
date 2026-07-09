@@ -1,0 +1,7213 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/src/platform_driver_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 78,
+      "nonEmptyLines": 73,
+      "functions": [
+        {
+          "name": "DoAllPlatformTest",
+          "startLine": 37,
+          "endLine": 41,
+          "params": []
+        },
+        {
+          "name": "PlatformTestBind",
+          "startLine": 42,
+          "endLine": 54,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PlatformTestInit",
+          "startLine": 55,
+          "endLine": 61,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PlatformTestRelease",
+          "startLine": 63,
+          "endLine": 69,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 71,
+          "endLine": 71,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfDriverEntry",
+          "line": 71,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DoAllPlatformTest",
+          "callee": "PlatformManagerTestExecuteAll",
+          "lineNumber": 39
+        },
+        {
+          "caller": "DoAllPlatformTest",
+          "callee": "PlatformDeviceTestExecuteAll",
+          "lineNumber": 40
+        },
+        {
+          "caller": "PlatformTestBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 44
+        },
+        {
+          "caller": "PlatformTestBind",
+          "callee": "PLAT_LOGE",
+          "lineNumber": 48
+        },
+        {
+          "caller": "PlatformTestBind",
+          "callee": "PLAT_LOGE",
+          "lineNumber": 52
+        },
+        {
+          "caller": "PlatformTestInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 57
+        },
+        {
+          "caller": "PlatformTestInit",
+          "callee": "DoAllPlatformTest",
+          "lineNumber": 59
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/src/platform_manager_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 314,
+      "nonEmptyLines": 266,
+      "functions": [
+        {
+          "name": "PlatformManagerTestCreateDevices",
+          "startLine": 44,
+          "endLine": 75,
+          "params": []
+        },
+        {
+          "name": "PlatformManagerTestDestroyDevices",
+          "startLine": 77,
+          "endLine": 86,
+          "params": []
+        },
+        {
+          "name": "PlatformManagerTestAddAndDel",
+          "startLine": 88,
+          "endLine": 152,
+          "params": [
+            "manager"
+          ]
+        },
+        {
+          "name": "PlatformManagerTestGetDevice",
+          "startLine": 154,
+          "endLine": 211,
+          "params": [
+            "manager"
+          ]
+        },
+        {
+          "name": "PlatformManagerTestReliability",
+          "startLine": 213,
+          "endLine": 240,
+          "params": [
+            "manager"
+          ]
+        },
+        {
+          "name": "PlatformManagerTestExecute",
+          "startLine": 253,
+          "endLine": 299,
+          "params": [
+            "cmd"
+          ]
+        },
+        {
+          "name": "PlatformManagerTestExecuteAll",
+          "startLine": 301,
+          "endLine": 314,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "PlatformDevice",
+          "startLine": 42,
+          "endLine": 42,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "PlatformManagerTestEntry",
+          "startLine": 242,
+          "endLine": 245,
+          "methods": [
+            "(*func)"
+          ],
+          "properties": [
+            "cmd"
+          ]
+        },
+        {
+          "name": "PlatformManagerTestEntry",
+          "startLine": 247,
+          "endLine": 247,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "PlatformDevice",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "(*func)",
+          "line": 244,
+          "isDefault": false
+        },
+        {
+          "name": "PlatformManagerTestEntry",
+          "line": 242,
+          "isDefault": false
+        },
+        {
+          "name": "PlatformManagerTestEntry",
+          "line": 247,
+          "isDefault": false
+        },
+        {
+          "name": "PlatformManagerTestExecute",
+          "line": 253,
+          "isDefault": false
+        },
+        {
+          "name": "PlatformManagerTestExecuteAll",
+          "line": 301,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PlatformManagerTestCreateDevices",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 51
+        },
+        {
+          "caller": "PlatformManagerTestCreateDevices",
+          "callee": "PlatformDeviceInit",
+          "lineNumber": 57
+        },
+        {
+          "caller": "PlatformManagerTestCreateDevices",
+          "callee": "OsalMemFree",
+          "lineNumber": 59
+        },
+        {
+          "caller": "PlatformManagerTestCreateDevices",
+          "callee": "PlatformDeviceUninit",
+          "lineNumber": 69
+        },
+        {
+          "caller": "PlatformManagerTestCreateDevices",
+          "callee": "OsalMemFree",
+          "lineNumber": 70
+        },
+        {
+          "caller": "PlatformManagerTestDestroyDevices",
+          "callee": "PlatformDeviceUninit",
+          "lineNumber": 82
+        },
+        {
+          "caller": "PlatformManagerTestDestroyDevices",
+          "callee": "OsalMemFree",
+          "lineNumber": 83
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 102
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "PlatformDeviceRefCount",
+          "lineNumber": 105
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "PlatformManagerAddDevice",
+          "lineNumber": 106
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 107
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "PlatformDeviceRefCount",
+          "lineNumber": 108
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 110
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "PlatformManagerAddDevice",
+          "lineNumber": 114
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 115
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "PlatformManagerGetDeviceByNumber",
+          "lineNumber": 118
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 119
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "PlatformDevicePut",
+          "lineNumber": 120
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "PlatformManagerGetDeviceByNumber",
+          "lineNumber": 123
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 124
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "PlatformDevicePut",
+          "lineNumber": 125
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "PlatformManagerAddDevice",
+          "lineNumber": 131
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "CHECK_NE_RETURN",
+          "lineNumber": 132
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "PlatformManagerAddDevice",
+          "lineNumber": 137
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "CHECK_NE_RETURN",
+          "lineNumber": 138
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "PlatformDeviceRefCount",
+          "lineNumber": 140
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "PlatformManagerDelDevice",
+          "lineNumber": 141
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "PlatformDeviceRefCount",
+          "lineNumber": 142
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 144
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "PlatformManagerGetDeviceByNumber",
+          "lineNumber": 147
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 148
+        },
+        {
+          "caller": "PlatformManagerTestAddAndDel",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 150
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 167
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "PlatformManagerAddDevice",
+          "lineNumber": 170
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 171
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "PlatformManagerAddDevice",
+          "lineNumber": 173
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 174
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "PlatformManagerAddDevice",
+          "lineNumber": 176
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 177
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "PlatformDeviceRefCount",
+          "lineNumber": 179
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "PlatformManagerGetDeviceByNumber",
+          "lineNumber": 181
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 182
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "PlatformDeviceRefCount",
+          "lineNumber": 184
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 186
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "PlatformDeviceRefCount",
+          "lineNumber": 188
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "PlatformDevicePut",
+          "lineNumber": 189
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "PlatformDeviceRefCount",
+          "lineNumber": 190
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 192
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "PlatformDeviceRefCount",
+          "lineNumber": 194
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "PlatformManagerGetDeviceByName",
+          "lineNumber": 196
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 198
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "PlatformDeviceRefCount",
+          "lineNumber": 199
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 201
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "PlatformDeviceRefCount",
+          "lineNumber": 203
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "PlatformDevicePut",
+          "lineNumber": 204
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "PlatformDeviceRefCount",
+          "lineNumber": 205
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 207
+        },
+        {
+          "caller": "PlatformManagerTestGetDevice",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 209
+        },
+        {
+          "caller": "PlatformManagerTestReliability",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 219
+        },
+        {
+          "caller": "PlatformManagerTestReliability",
+          "callee": "PlatformManagerAddDevice",
+          "lineNumber": 221
+        },
+        {
+          "caller": "PlatformManagerTestReliability",
+          "callee": "CHECK_NE_RETURN",
+          "lineNumber": 222
+        },
+        {
+          "caller": "PlatformManagerTestReliability",
+          "callee": "PlatformManagerAddDevice",
+          "lineNumber": 225
+        },
+        {
+          "caller": "PlatformManagerTestReliability",
+          "callee": "CHECK_NE_RETURN",
+          "lineNumber": 226
+        },
+        {
+          "caller": "PlatformManagerTestReliability",
+          "callee": "PlatformManagerAddDevice",
+          "lineNumber": 229
+        },
+        {
+          "caller": "PlatformManagerTestReliability",
+          "callee": "PlatformManagerAddDevice",
+          "lineNumber": 230
+        },
+        {
+          "caller": "PlatformManagerTestReliability",
+          "callee": "PlatformManagerGetDeviceByNumber",
+          "lineNumber": 233
+        },
+        {
+          "caller": "PlatformManagerTestReliability",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 234
+        },
+        {
+          "caller": "PlatformManagerTestReliability",
+          "callee": "PlatformManagerGetDeviceByName",
+          "lineNumber": 235
+        },
+        {
+          "caller": "PlatformManagerTestReliability",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 236
+        },
+        {
+          "caller": "PlatformManagerTestReliability",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 238
+        },
+        {
+          "caller": "PlatformManagerTestExecute",
+          "callee": "PLAT_LOGE",
+          "lineNumber": 261
+        },
+        {
+          "caller": "PlatformManagerTestExecute",
+          "callee": "PLAT_LOGE",
+          "lineNumber": 263
+        },
+        {
+          "caller": "PlatformManagerTestExecute",
+          "callee": "PLAT_LOGE",
+          "lineNumber": 276
+        },
+        {
+          "caller": "PlatformManagerTestExecute",
+          "callee": "PlatformManagerCreate",
+          "lineNumber": 280
+        },
+        {
+          "caller": "PlatformManagerTestExecute",
+          "callee": "PLAT_LOGE",
+          "lineNumber": 282
+        },
+        {
+          "caller": "PlatformManagerTestExecute",
+          "callee": "PlatformManagerTestCreateDevices",
+          "lineNumber": 286
+        },
+        {
+          "caller": "PlatformManagerTestExecute",
+          "callee": "PLAT_LOGE",
+          "lineNumber": 288
+        },
+        {
+          "caller": "PlatformManagerTestExecute",
+          "callee": "PlatformManagerDestroy",
+          "lineNumber": 289
+        },
+        {
+          "caller": "PlatformManagerTestExecute",
+          "callee": "func",
+          "lineNumber": 293
+        },
+        {
+          "caller": "PlatformManagerTestExecute",
+          "callee": "PlatformManagerDestroy",
+          "lineNumber": 294
+        },
+        {
+          "caller": "PlatformManagerTestExecute",
+          "callee": "PlatformManagerTestDestroyDevices",
+          "lineNumber": 295
+        },
+        {
+          "caller": "PlatformManagerTestExecute",
+          "callee": "PLAT_LOGE",
+          "lineNumber": 297
+        },
+        {
+          "caller": "PlatformManagerTestExecuteAll",
+          "callee": "PlatformManagerTestExecute",
+          "lineNumber": 307
+        },
+        {
+          "caller": "PlatformManagerTestExecuteAll",
+          "callee": "PLAT_LOGE",
+          "lineNumber": 311
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 7,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "adapter/platform/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 19,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/platform/can/can_virtual.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 367,
+      "nonEmptyLines": 303,
+      "functions": [
+        {
+          "name": "VirtualReadConfigFromHcs",
+          "startLine": 42,
+          "endLine": 80,
+          "params": [
+            "virtualCan"
+          ]
+        },
+        {
+          "name": "VirtualCanMsgLoopBack",
+          "startLine": 82,
+          "endLine": 93,
+          "params": [
+            "virtualCan",
+            "msg"
+          ]
+        },
+        {
+          "name": "VirtualCanSendMsg",
+          "startLine": 95,
+          "endLine": 115,
+          "params": [
+            "cntlr",
+            "msg"
+          ]
+        },
+        {
+          "name": "VirtualCanSetBitRate",
+          "startLine": 153,
+          "endLine": 176,
+          "params": [
+            "virtualCan",
+            "speed"
+          ]
+        },
+        {
+          "name": "VirtualCanSetMode",
+          "startLine": 178,
+          "endLine": 186,
+          "params": [
+            "virtualCan",
+            "mode"
+          ]
+        },
+        {
+          "name": "VirtualCanSetCfg",
+          "startLine": 188,
+          "endLine": 214,
+          "params": [
+            "cntlr",
+            "cfg"
+          ]
+        },
+        {
+          "name": "VirtualCanGetCfg",
+          "startLine": 216,
+          "endLine": 229,
+          "params": [
+            "cntlr",
+            "cfg"
+          ]
+        },
+        {
+          "name": "HdfVirtualCanBind",
+          "startLine": 241,
+          "endLine": 244,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "VirtualCanSetDefault",
+          "startLine": 246,
+          "endLine": 251,
+          "params": [
+            "virtualCan"
+          ]
+        },
+        {
+          "name": "VirtualCanInit",
+          "startLine": 253,
+          "endLine": 282,
+          "params": [
+            "virtualCan"
+          ]
+        },
+        {
+          "name": "HdfVirtualCanInit",
+          "startLine": 284,
+          "endLine": 324,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "VirtualCanDeinit",
+          "startLine": 326,
+          "endLine": 330,
+          "params": [
+            "virtualCan"
+          ]
+        },
+        {
+          "name": "HdfVirtualCanRelease",
+          "startLine": 332,
+          "endLine": 352,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "VirtualCanCntlr",
+          "startLine": 19,
+          "endLine": 28,
+          "methods": [],
+          "properties": [
+            "cntlr",
+            "workMode",
+            "bitRate",
+            "syncJumpWidth",
+            "timeSeg1",
+            "timeSeg2",
+            "prescaler",
+            "busState"
+          ]
+        },
+        {
+          "name": "VirtualSpeedConfigMap",
+          "startLine": 117,
+          "endLine": 123,
+          "methods": [],
+          "properties": [
+            "speed",
+            "sjw",
+            "tsg1",
+            "tsg2",
+            "prescaler"
+          ]
+        },
+        {
+          "name": "VirtualSpeedConfigMap",
+          "startLine": 141,
+          "endLine": 141,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "CanCntlrMethod",
+          "startLine": 231,
+          "endLine": 231,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 354,
+          "endLine": 354,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "VirtualCanCntlr",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualSpeedConfigMap",
+          "line": 117,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualSpeedConfigMap",
+          "line": 141,
+          "isDefault": false
+        },
+        {
+          "name": "CanCntlrMethod",
+          "line": 231,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 354,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "VirtualReadConfigFromHcs",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 46
+        },
+        {
+          "caller": "VirtualReadConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 49
+        },
+        {
+          "caller": "VirtualReadConfigFromHcs",
+          "callee": "PlatformDeviceGetDrs",
+          "lineNumber": 53
+        },
+        {
+          "caller": "VirtualReadConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 55
+        },
+        {
+          "caller": "VirtualReadConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 60
+        },
+        {
+          "caller": "VirtualReadConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 64
+        },
+        {
+          "caller": "VirtualReadConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 65
+        },
+        {
+          "caller": "VirtualReadConfigFromHcs",
+          "callee": "GetUint8",
+          "lineNumber": 70
+        },
+        {
+          "caller": "VirtualReadConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 71
+        },
+        {
+          "caller": "VirtualReadConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 75
+        },
+        {
+          "caller": "VirtualReadConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 76
+        },
+        {
+          "caller": "VirtualCanMsgLoopBack",
+          "callee": "HDF_LOGI",
+          "lineNumber": 86
+        },
+        {
+          "caller": "VirtualCanMsgLoopBack",
+          "callee": "HDF_LOGI",
+          "lineNumber": 91
+        },
+        {
+          "caller": "VirtualCanMsgLoopBack",
+          "callee": "CanCntlrOnNewMsgIrqSafe",
+          "lineNumber": 92
+        },
+        {
+          "caller": "VirtualCanSendMsg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 109
+        },
+        {
+          "caller": "VirtualCanSendMsg",
+          "callee": "VirtualCanMsgLoopBack",
+          "lineNumber": 114
+        },
+        {
+          "caller": "VirtualCanSetBitRate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 165
+        },
+        {
+          "caller": "VirtualCanSetCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 195
+        },
+        {
+          "caller": "VirtualCanSetCfg",
+          "callee": "VirtualCanSetBitRate",
+          "lineNumber": 200
+        },
+        {
+          "caller": "VirtualCanSetCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 202
+        },
+        {
+          "caller": "VirtualCanSetCfg",
+          "callee": "VirtualCanSetMode",
+          "lineNumber": 206
+        },
+        {
+          "caller": "VirtualCanSetCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 208
+        },
+        {
+          "caller": "VirtualCanGetCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 222
+        },
+        {
+          "caller": "HdfVirtualCanBind",
+          "callee": "CanServiceBind",
+          "lineNumber": 243
+        },
+        {
+          "caller": "VirtualCanInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 257
+        },
+        {
+          "caller": "VirtualCanInit",
+          "callee": "VirtualCanSetDefault",
+          "lineNumber": 262
+        },
+        {
+          "caller": "VirtualCanInit",
+          "callee": "VirtualReadConfigFromHcs",
+          "lineNumber": 264
+        },
+        {
+          "caller": "VirtualCanInit",
+          "callee": "HDF_LOGW",
+          "lineNumber": 266
+        },
+        {
+          "caller": "VirtualCanInit",
+          "callee": "VirtualCanSetBitRate",
+          "lineNumber": 269
+        },
+        {
+          "caller": "VirtualCanInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 271
+        },
+        {
+          "caller": "VirtualCanInit",
+          "callee": "VirtualCanSetMode",
+          "lineNumber": 275
+        },
+        {
+          "caller": "VirtualCanInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 277
+        },
+        {
+          "caller": "HdfVirtualCanInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 289
+        },
+        {
+          "caller": "HdfVirtualCanInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 291
+        },
+        {
+          "caller": "HdfVirtualCanInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 295
+        },
+        {
+          "caller": "HdfVirtualCanInit",
+          "callee": "VirtualCanInit",
+          "lineNumber": 301
+        },
+        {
+          "caller": "HdfVirtualCanInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 303
+        },
+        {
+          "caller": "HdfVirtualCanInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 304
+        },
+        {
+          "caller": "HdfVirtualCanInit",
+          "callee": "CanCntlrAdd",
+          "lineNumber": 311
+        },
+        {
+          "caller": "HdfVirtualCanInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 313
+        },
+        {
+          "caller": "HdfVirtualCanInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 314
+        },
+        {
+          "caller": "HdfVirtualCanInit",
+          "callee": "CanCntlrSetHdfDev",
+          "lineNumber": 318
+        },
+        {
+          "caller": "HdfVirtualCanInit",
+          "callee": "HDF_LOGW",
+          "lineNumber": 320
+        },
+        {
+          "caller": "HdfVirtualCanRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 336
+        },
+        {
+          "caller": "HdfVirtualCanRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 338
+        },
+        {
+          "caller": "HdfVirtualCanRelease",
+          "callee": "CanCntlrFromHdfDev",
+          "lineNumber": 342
+        },
+        {
+          "caller": "HdfVirtualCanRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 344
+        },
+        {
+          "caller": "HdfVirtualCanRelease",
+          "callee": "CanServiceRelease",
+          "lineNumber": 348
+        },
+        {
+          "caller": "HdfVirtualCanRelease",
+          "callee": "CanCntlrDel",
+          "lineNumber": 349
+        },
+        {
+          "caller": "HdfVirtualCanRelease",
+          "callee": "VirtualCanDeinit",
+          "lineNumber": 350
+        },
+        {
+          "caller": "HdfVirtualCanRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 351
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 13,
+        "classCount": 5
+      }
+    },
+    {
+      "path": "adapter/platform/gpio/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 33,
+      "nonEmptyLines": 29,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/platform/gpio/gpio_asr.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 481,
+      "nonEmptyLines": 411,
+      "functions": [
+        {
+          "name": "OemGpioIrqHdl",
+          "startLine": 78,
+          "endLine": 93,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "GpioDispatch",
+          "startLine": 96,
+          "endLine": 104,
+          "params": [
+            "client",
+            "cmdId",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "GpioDevWrite",
+          "startLine": 107,
+          "endLine": 124,
+          "params": [
+            "cntlr",
+            "gpio",
+            "val"
+          ]
+        },
+        {
+          "name": "GpioDevRead",
+          "startLine": 126,
+          "endLine": 142,
+          "params": [
+            "cntlr",
+            "gpio",
+            "val"
+          ]
+        },
+        {
+          "name": "GpioDevSetDir",
+          "startLine": 144,
+          "endLine": 161,
+          "params": [
+            "cntlr",
+            "gpio",
+            "dir"
+          ]
+        },
+        {
+          "name": "GpioDevGetDir",
+          "startLine": 163,
+          "endLine": 178,
+          "params": [
+            "cntlr",
+            "gpio",
+            "dir"
+          ]
+        },
+        {
+          "name": "GpioDevSetIrq",
+          "startLine": 180,
+          "endLine": 200,
+          "params": [
+            "cntlr",
+            "gpio",
+            "mode"
+          ]
+        },
+        {
+          "name": "GpioDevUnSetIrq",
+          "startLine": 202,
+          "endLine": 213,
+          "params": [
+            "cntlr",
+            "gpio"
+          ]
+        },
+        {
+          "name": "GpioDevEnableIrq",
+          "startLine": 215,
+          "endLine": 231,
+          "params": [
+            "cntlr",
+            "gpio"
+          ]
+        },
+        {
+          "name": "GpioDevDisableIrq",
+          "startLine": 233,
+          "endLine": 245,
+          "params": [
+            "cntlr",
+            "gpio"
+          ]
+        },
+        {
+          "name": "InitGpioDevice",
+          "startLine": 261,
+          "endLine": 278,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "GpioResource",
+          "startLine": 48,
+          "endLine": 56,
+          "methods": [],
+          "properties": [
+            "pin",
+            "realPin",
+            "config",
+            "pinNum",
+            "type",
+            "code",
+            "physBase"
+          ]
+        },
+        {
+          "name": "GpioDevice",
+          "startLine": 63,
+          "endLine": 66,
+          "methods": [],
+          "properties": [
+            "dev",
+            "resource"
+          ]
+        },
+        {
+          "name": "GpioCntlr",
+          "startLine": 68,
+          "endLine": 68,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "OemGpioIrqHandler",
+          "startLine": 69,
+          "endLine": 73,
+          "methods": [],
+          "properties": [
+            "port",
+            "func",
+            "arg"
+          ]
+        },
+        {
+          "name": "GpioMethod",
+          "startLine": 247,
+          "endLine": 247,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "GpioResource",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "GpioDevice",
+          "line": 63,
+          "isDefault": false
+        },
+        {
+          "name": "GpioCntlr",
+          "line": 68,
+          "isDefault": false
+        },
+        {
+          "name": "OemGpioIrqHandler",
+          "line": 69,
+          "isDefault": false
+        },
+        {
+          "name": "GpioDispatch",
+          "line": 96,
+          "isDefault": false
+        },
+        {
+          "name": "GpioMethod",
+          "line": 247,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OemGpioIrqHdl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 83
+        },
+        {
+          "caller": "OemGpioIrqHdl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 89
+        },
+        {
+          "caller": "OemGpioIrqHdl",
+          "callee": "GpioCntlrIrqCallback",
+          "lineNumber": 92
+        },
+        {
+          "caller": "GpioDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 100
+        },
+        {
+          "caller": "GpioDevWrite",
+          "callee": "asr_gpio_output_high",
+          "lineNumber": 114
+        },
+        {
+          "caller": "GpioDevWrite",
+          "callee": "asr_gpio_output_low",
+          "lineNumber": 116
+        },
+        {
+          "caller": "GpioDevWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "GpioDevRead",
+          "callee": "asr_gpio_input_get",
+          "lineNumber": 135
+        },
+        {
+          "caller": "GpioDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 137
+        },
+        {
+          "caller": "GpioDevSetDir",
+          "callee": "asr_gpio_init",
+          "lineNumber": 154
+        },
+        {
+          "caller": "GpioDevSetDir",
+          "callee": "HDF_LOGE",
+          "lineNumber": 156
+        },
+        {
+          "caller": "GpioDevGetDir",
+          "callee": "HDF_LOGE",
+          "lineNumber": 172
+        },
+        {
+          "caller": "GpioDevSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 185
+        },
+        {
+          "caller": "GpioDevSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 187
+        },
+        {
+          "caller": "GpioDevSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 195
+        },
+        {
+          "caller": "GpioDevUnSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 208
+        },
+        {
+          "caller": "GpioDevEnableIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 221
+        },
+        {
+          "caller": "GpioDevEnableIrq",
+          "callee": "asr_gpio_init",
+          "lineNumber": 226
+        },
+        {
+          "caller": "GpioDevEnableIrq",
+          "callee": "asr_gpio_enable_irq",
+          "lineNumber": 227
+        },
+        {
+          "caller": "GpioDevEnableIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 228
+        },
+        {
+          "caller": "GpioDevDisableIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 239
+        },
+        {
+          "caller": "GpioDevDisableIrq",
+          "callee": "asr_gpio_disable_irq",
+          "lineNumber": 242
+        },
+        {
+          "caller": "InitGpioDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 266
+        },
+        {
+          "caller": "InitGpioDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 270
+        },
+        {
+          "caller": "InitGpioDevice",
+          "callee": "asr_gpio_init",
+          "lineNumber": 271
+        },
+        {
+          "caller": "InitGpioDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 273
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 287
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 292
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_PROP",
+          "lineNumber": 295
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 296
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_NODE",
+          "lineNumber": 296
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 297
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_NODE",
+          "lineNumber": 297
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 298
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_NODE",
+          "lineNumber": 298
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "InitGpioDevice",
+          "lineNumber": 311
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 313
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 329
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 334
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 337
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 339
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 343
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 344
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "GetUint32ArrayElem",
+          "lineNumber": 349
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 350
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "GetUint32ArrayElem",
+          "lineNumber": 354
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 355
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "GetUint32ArrayElem",
+          "lineNumber": 359
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 360
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "InitGpioDevice",
+          "lineNumber": 371
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 373
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 424
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "PlatformDeviceBind",
+          "lineNumber": 428
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 430
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "GpioCntlrFromHdfDev",
+          "lineNumber": 434
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 436
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "AttachGpioDevice",
+          "lineNumber": 440
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 442
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "GpioCntlrAdd",
+          "lineNumber": 447
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 449
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 460
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "GpioCntlrFromHdfDev",
+          "lineNumber": 464
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 466
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 470
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 11,
+        "classCount": 5
+      }
+    },
+    {
+      "path": "adapter/platform/gpio/gpio_bes.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 494,
+      "nonEmptyLines": 424,
+      "functions": [
+        {
+          "name": "OemGpioIrqHdl",
+          "startLine": 77,
+          "endLine": 89,
+          "params": [
+            "pin"
+          ]
+        },
+        {
+          "name": "GpioDispatch",
+          "startLine": 92,
+          "endLine": 100,
+          "params": [
+            "client",
+            "cmdId",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "InitGpioDevice",
+          "startLine": 139,
+          "endLine": 162,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "GpioResource",
+          "startLine": 45,
+          "endLine": 53,
+          "methods": [],
+          "properties": [
+            "pin",
+            "realPin",
+            "config",
+            "pinNum",
+            "type",
+            "code",
+            "physBase"
+          ]
+        },
+        {
+          "name": "GpioDevice",
+          "startLine": 60,
+          "endLine": 64,
+          "methods": [],
+          "properties": [
+            "port",
+            "resource",
+            "config"
+          ]
+        },
+        {
+          "name": "GpioCntlr",
+          "startLine": 71,
+          "endLine": 71,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HAL_GPIO_IRQ_CFG_T",
+          "startLine": 75,
+          "endLine": 75,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 107,
+          "endLine": 107,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "GpioMethod",
+          "startLine": 125,
+          "endLine": 125,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "GpioResource",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "GpioDevice",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "GpioCntlr",
+          "line": 71,
+          "isDefault": false
+        },
+        {
+          "name": "HAL_GPIO_IRQ_CFG_T",
+          "line": 75,
+          "isDefault": false
+        },
+        {
+          "name": "GpioDispatch",
+          "line": 92,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 107,
+          "isDefault": false
+        },
+        {
+          "name": "GpioMethod",
+          "line": 125,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OemGpioIrqHdl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 80
+        },
+        {
+          "caller": "OemGpioIrqHdl",
+          "callee": "GpioCntlrIrqCallback",
+          "lineNumber": 85
+        },
+        {
+          "caller": "GpioDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 96
+        },
+        {
+          "caller": "InitGpioDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 143
+        },
+        {
+          "caller": "InitGpioDevice",
+          "callee": "hal_iomux_init",
+          "lineNumber": 159
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 171
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 176
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_PROP",
+          "lineNumber": 179
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 180
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_NODE",
+          "lineNumber": 180
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 181
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_NODE",
+          "lineNumber": 181
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 182
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_NODE",
+          "lineNumber": 182
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "InitGpioDevice",
+          "lineNumber": 194
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 196
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 212
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 217
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 220
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 222
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 226
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 227
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "GetUint32ArrayElem",
+          "lineNumber": 232
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 233
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "GetUint32ArrayElem",
+          "lineNumber": 237
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 238
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "GetUint32ArrayElem",
+          "lineNumber": 242
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 243
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "InitGpioDevice",
+          "lineNumber": 253
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 255
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 303
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "PlatformDeviceBind",
+          "lineNumber": 307
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 309
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "GpioCntlrFromHdfDev",
+          "lineNumber": 313
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 315
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "AttachGpioDevice",
+          "lineNumber": 319
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 321
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "GpioCntlrAdd",
+          "lineNumber": 326
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 328
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 339
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "GpioCntlrFromHdfDev",
+          "lineNumber": 343
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 345
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 350
+        },
+        {
+          "caller": "GpioDevWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 360
+        },
+        {
+          "caller": "GpioDevWrite",
+          "callee": "hal_gpio_pin_set_dir",
+          "lineNumber": 364
+        },
+        {
+          "caller": "GpioDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 375
+        },
+        {
+          "caller": "GpioDevRead",
+          "callee": "hal_gpio_pin_get_val",
+          "lineNumber": 379
+        },
+        {
+          "caller": "GpioDevSetDir",
+          "callee": "HDF_LOGE",
+          "lineNumber": 390
+        },
+        {
+          "caller": "GpioDevSetDir",
+          "callee": "hal_gpio_pin_set_dir",
+          "lineNumber": 394
+        },
+        {
+          "caller": "GpioDevGetDir",
+          "callee": "HDF_LOGE",
+          "lineNumber": 405
+        },
+        {
+          "caller": "GpioDevGetDir",
+          "callee": "hal_gpio_pin_get_dir",
+          "lineNumber": 409
+        },
+        {
+          "caller": "GpioDevSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 420
+        },
+        {
+          "caller": "GpioDevSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 429
+        },
+        {
+          "caller": "GpioDevUnSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 443
+        },
+        {
+          "caller": "GpioDevEnableIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 456
+        },
+        {
+          "caller": "GpioDevEnableIrq",
+          "callee": "hal_gpio_pin_set_dir",
+          "lineNumber": 460
+        },
+        {
+          "caller": "GpioDevEnableIrq",
+          "callee": "hal_gpio_setup_irq",
+          "lineNumber": 469
+        },
+        {
+          "caller": "GpioDevDisableIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 479
+        },
+        {
+          "caller": "GpioDevDisableIrq",
+          "callee": "hal_gpio_setup_irq",
+          "lineNumber": 491
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 3,
+        "classCount": 6
+      }
+    },
+    {
+      "path": "adapter/platform/gpio/gpio_gr5xx.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 445,
+      "nonEmptyLines": 376,
+      "functions": [
+        {
+          "name": "GpioDevPinMap",
+          "startLine": 39,
+          "endLine": 51,
+          "params": [
+            "id",
+            "pin"
+          ]
+        },
+        {
+          "name": "PortConfigInit",
+          "startLine": 53,
+          "endLine": 62,
+          "params": []
+        },
+        {
+          "name": "GpioDevSetDir",
+          "startLine": 64,
+          "endLine": 94,
+          "params": [
+            "cntlr",
+            "gpio",
+            "dir"
+          ]
+        },
+        {
+          "name": "GpioDevGetDir",
+          "startLine": 96,
+          "endLine": 107,
+          "params": [
+            "cntlr",
+            "gpio",
+            "dir"
+          ]
+        },
+        {
+          "name": "GpioDevWrite",
+          "startLine": 109,
+          "endLine": 128,
+          "params": [
+            "cntlr",
+            "gpio",
+            "val"
+          ]
+        },
+        {
+          "name": "GpioDevRead",
+          "startLine": 130,
+          "endLine": 155,
+          "params": [
+            "cntlr",
+            "gpio",
+            "val"
+          ]
+        },
+        {
+          "name": "GetPinIndex",
+          "startLine": 157,
+          "endLine": 165,
+          "params": [
+            "pin"
+          ]
+        },
+        {
+          "name": "GR5xxGpioIrqHdl",
+          "startLine": 167,
+          "endLine": 185,
+          "params": [
+            "event"
+          ]
+        },
+        {
+          "name": "GpioDevEnableIrq",
+          "startLine": 187,
+          "endLine": 209,
+          "params": [
+            "cntlr",
+            "gpio"
+          ]
+        },
+        {
+          "name": "GpioDevDisableIrq",
+          "startLine": 211,
+          "endLine": 233,
+          "params": [
+            "cntlr",
+            "gpio"
+          ]
+        },
+        {
+          "name": "GpioDevSetIrq",
+          "startLine": 235,
+          "endLine": 271,
+          "params": [
+            "cntlr",
+            "gpio",
+            "mode"
+          ]
+        },
+        {
+          "name": "GpioDevUnSetIrq",
+          "startLine": 273,
+          "endLine": 296,
+          "params": [
+            "cntlr",
+            "gpio"
+          ]
+        },
+        {
+          "name": "GetGpioResourceData",
+          "startLine": 312,
+          "endLine": 330,
+          "params": [
+            "node",
+            "resName",
+            "index"
+          ]
+        },
+        {
+          "name": "GetGpioDeviceResource",
+          "startLine": 332,
+          "endLine": 380,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "GpioDriverBind",
+          "startLine": 382,
+          "endLine": 386,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "GpioDriverInit",
+          "startLine": 388,
+          "endLine": 416,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "GpioDriverRelease",
+          "startLine": 418,
+          "endLine": 435,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Gr5xxGpioPortConfig",
+          "startLine": 30,
+          "endLine": 34,
+          "methods": [],
+          "properties": [
+            "mode",
+            "pull",
+            "handleMode"
+          ]
+        },
+        {
+          "name": "GpioCntlr",
+          "startLine": 36,
+          "endLine": 36,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "Gr5xxGpioPortConfig",
+          "startLine": 37,
+          "endLine": 37,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "GpioMethod",
+          "startLine": 298,
+          "endLine": 298,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 437,
+          "endLine": 437,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "Gr5xxGpioPortConfig",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "GpioCntlr",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "Gr5xxGpioPortConfig",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "GpioMethod",
+          "line": 298,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 437,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GpioDevSetDir",
+          "callee": "HDF_LOGE",
+          "lineNumber": 72
+        },
+        {
+          "caller": "GpioDevSetDir",
+          "callee": "GpioDevPinMap",
+          "lineNumber": 76
+        },
+        {
+          "caller": "GpioDevSetDir",
+          "callee": "app_io_init",
+          "lineNumber": 89
+        },
+        {
+          "caller": "GpioDevGetDir",
+          "callee": "HDF_LOGE",
+          "lineNumber": 100
+        },
+        {
+          "caller": "GpioDevWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 116
+        },
+        {
+          "caller": "GpioDevWrite",
+          "callee": "GpioDevPinMap",
+          "lineNumber": 120
+        },
+        {
+          "caller": "GpioDevWrite",
+          "callee": "app_io_write_pin",
+          "lineNumber": 122
+        },
+        {
+          "caller": "GpioDevWrite",
+          "callee": "app_io_write_pin",
+          "lineNumber": 124
+        },
+        {
+          "caller": "GpioDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 138
+        },
+        {
+          "caller": "GpioDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 143
+        },
+        {
+          "caller": "GpioDevRead",
+          "callee": "GpioDevPinMap",
+          "lineNumber": 146
+        },
+        {
+          "caller": "GpioDevRead",
+          "callee": "app_io_read_pin",
+          "lineNumber": 147
+        },
+        {
+          "caller": "GR5xxGpioIrqHdl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 172
+        },
+        {
+          "caller": "GR5xxGpioIrqHdl",
+          "callee": "GetPinIndex",
+          "lineNumber": 177
+        },
+        {
+          "caller": "GR5xxGpioIrqHdl",
+          "callee": "GetPinIndex",
+          "lineNumber": 179
+        },
+        {
+          "caller": "GR5xxGpioIrqHdl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 181
+        },
+        {
+          "caller": "GR5xxGpioIrqHdl",
+          "callee": "GpioCntlrIrqCallback",
+          "lineNumber": 184
+        },
+        {
+          "caller": "GpioDevEnableIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 195
+        },
+        {
+          "caller": "GpioDevEnableIrq",
+          "callee": "GpioDevPinMap",
+          "lineNumber": 199
+        },
+        {
+          "caller": "GpioDevEnableIrq",
+          "callee": "app_gpiote_init",
+          "lineNumber": 206
+        },
+        {
+          "caller": "GpioDevDisableIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 219
+        },
+        {
+          "caller": "GpioDevDisableIrq",
+          "callee": "GpioDevPinMap",
+          "lineNumber": 223
+        },
+        {
+          "caller": "GpioDevDisableIrq",
+          "callee": "app_gpiote_init",
+          "lineNumber": 230
+        },
+        {
+          "caller": "GpioDevSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 242
+        },
+        {
+          "caller": "GpioDevSetIrq",
+          "callee": "GpioDevPinMap",
+          "lineNumber": 246
+        },
+        {
+          "caller": "GpioDevSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 248
+        },
+        {
+          "caller": "GpioDevSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 266
+        },
+        {
+          "caller": "GpioDevUnSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 281
+        },
+        {
+          "caller": "GpioDevUnSetIrq",
+          "callee": "GpioDevPinMap",
+          "lineNumber": 285
+        },
+        {
+          "caller": "GpioDevUnSetIrq",
+          "callee": "app_gpiote_init",
+          "lineNumber": 293
+        },
+        {
+          "caller": "GetGpioResourceData",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 316
+        },
+        {
+          "caller": "GetGpioResourceData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 319
+        },
+        {
+          "caller": "GetGpioResourceData",
+          "callee": "GetUint16ArrayElem",
+          "lineNumber": 323
+        },
+        {
+          "caller": "GetGpioResourceData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 325
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 341
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 345
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 347
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "GetUint16",
+          "lineNumber": 350
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 352
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 356
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "GetGpioResourceData",
+          "lineNumber": 360
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "GetGpioResourceData",
+          "lineNumber": 361
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "GetGpioResourceData",
+          "lineNumber": 362
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 364
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 368
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 372
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 394
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "PortConfigInit",
+          "lineNumber": 398
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "GetGpioDeviceResource",
+          "lineNumber": 399
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 401
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "PlatformDeviceBind",
+          "lineNumber": 408
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "GpioCntlrAdd",
+          "lineNumber": 409
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 411
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 423
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "GpioCntlrFromHdfDev",
+          "lineNumber": 427
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 429
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "app_gpiote_deinit",
+          "lineNumber": 433
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "GpioCntlrRemove",
+          "lineNumber": 434
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 17,
+        "classCount": 5
+      }
+    },
+    {
+      "path": "adapter/platform/gpio/gpio_stm32f4xx.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 602,
+      "nonEmptyLines": 521,
+      "functions": [
+        {
+          "name": "OemGpioIrqHdl",
+          "startLine": 108,
+          "endLine": 112,
+          "params": [
+            "pin"
+          ]
+        },
+        {
+          "name": "InitGpioClock",
+          "startLine": 152,
+          "endLine": 185,
+          "params": [
+            "group"
+          ]
+        },
+        {
+          "name": "InitGpioDevice",
+          "startLine": 187,
+          "endLine": 217,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "GpioCntlr",
+          "startLine": 104,
+          "endLine": 104,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 119,
+          "endLine": 119,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "GpioMethod",
+          "startLine": 138,
+          "endLine": 138,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "GpioCntlr",
+          "line": 104,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 119,
+          "isDefault": false
+        },
+        {
+          "name": "GpioMethod",
+          "line": 138,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OemGpioIrqHdl",
+          "callee": "GpioCntlrIrqCallback",
+          "lineNumber": 110
+        },
+        {
+          "caller": "InitGpioClock",
+          "callee": "LL_AHB1_GRP1_EnableClock",
+          "lineNumber": 156
+        },
+        {
+          "caller": "InitGpioClock",
+          "callee": "LL_AHB1_GRP1_EnableClock",
+          "lineNumber": 159
+        },
+        {
+          "caller": "InitGpioClock",
+          "callee": "LL_AHB1_GRP1_EnableClock",
+          "lineNumber": 162
+        },
+        {
+          "caller": "InitGpioClock",
+          "callee": "LL_AHB1_GRP1_EnableClock",
+          "lineNumber": 165
+        },
+        {
+          "caller": "InitGpioClock",
+          "callee": "LL_AHB1_GRP1_EnableClock",
+          "lineNumber": 168
+        },
+        {
+          "caller": "InitGpioClock",
+          "callee": "LL_AHB1_GRP1_EnableClock",
+          "lineNumber": 171
+        },
+        {
+          "caller": "InitGpioClock",
+          "callee": "LL_AHB1_GRP1_EnableClock",
+          "lineNumber": 174
+        },
+        {
+          "caller": "InitGpioClock",
+          "callee": "LL_AHB1_GRP1_EnableClock",
+          "lineNumber": 177
+        },
+        {
+          "caller": "InitGpioClock",
+          "callee": "LL_AHB1_GRP1_EnableClock",
+          "lineNumber": 180
+        },
+        {
+          "caller": "InitGpioDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 191
+        },
+        {
+          "caller": "InitGpioDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 196
+        },
+        {
+          "caller": "InitGpioDevice",
+          "callee": "InitGpioClock",
+          "lineNumber": 201
+        },
+        {
+          "caller": "InitGpioDevice",
+          "callee": "LL_GPIO_ResetOutputPin",
+          "lineNumber": 205
+        },
+        {
+          "caller": "InitGpioDevice",
+          "callee": "LL_GPIO_Init",
+          "lineNumber": 214
+        },
+        {
+          "caller": "GpioParseHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 226
+        },
+        {
+          "caller": "GpioParseHcs",
+          "callee": "GetUint32",
+          "lineNumber": 230
+        },
+        {
+          "caller": "GpioParseHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 231
+        },
+        {
+          "caller": "GpioParseHcs",
+          "callee": "GetUint32ArrayElem",
+          "lineNumber": 236
+        },
+        {
+          "caller": "GpioParseHcs",
+          "callee": "GetUint32ArrayElem",
+          "lineNumber": 240
+        },
+        {
+          "caller": "GpioParseHcs",
+          "callee": "GetUint32ArrayElem",
+          "lineNumber": 244
+        },
+        {
+          "caller": "GpioParseHcs",
+          "callee": "GetUint32ArrayElem",
+          "lineNumber": 248
+        },
+        {
+          "caller": "GpioParseHcs",
+          "callee": "GetUint32ArrayElem",
+          "lineNumber": 252
+        },
+        {
+          "caller": "GpioParseHcs",
+          "callee": "GetUint32ArrayElem",
+          "lineNumber": 256
+        },
+        {
+          "caller": "GpioParseHcs",
+          "callee": "GetUint32ArrayElem",
+          "lineNumber": 260
+        },
+        {
+          "caller": "GpioParseHcs",
+          "callee": "GetUint32ArrayElem",
+          "lineNumber": 264
+        },
+        {
+          "caller": "GpioParseHcs",
+          "callee": "InitGpioDevice",
+          "lineNumber": 272
+        },
+        {
+          "caller": "GpioParseHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 273
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 288
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 293
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_PROP",
+          "lineNumber": 296
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 297
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_NODE",
+          "lineNumber": 297
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 298
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_NODE",
+          "lineNumber": 298
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 299
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_NODE",
+          "lineNumber": 299
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 300
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_NODE",
+          "lineNumber": 300
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 301
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_NODE",
+          "lineNumber": 301
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 302
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_NODE",
+          "lineNumber": 302
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 303
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_NODE",
+          "lineNumber": 303
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 304
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HCS_NODE",
+          "lineNumber": 304
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "InitGpioDevice",
+          "lineNumber": 318
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 319
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 331
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 335
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 337
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "GpioParseHcs",
+          "lineNumber": 341
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 342
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 391
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "PlatformDeviceBind",
+          "lineNumber": 395
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 397
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "GpioCntlrFromHdfDev",
+          "lineNumber": 401
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 403
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "AttachGpioDevice",
+          "lineNumber": 407
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 409
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "GpioCntlrAdd",
+          "lineNumber": 414
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 416
+        },
+        {
+          "caller": "GpioDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 426
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 438
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "GpioCntlrFromHdfDev",
+          "lineNumber": 442
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 444
+        },
+        {
+          "caller": "GpioDevWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 458
+        },
+        {
+          "caller": "GpioDevWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 461
+        },
+        {
+          "caller": "GpioDevWrite",
+          "callee": "LL_GPIO_SetOutputPin",
+          "lineNumber": 464
+        },
+        {
+          "caller": "GpioDevWrite",
+          "callee": "LL_GPIO_ResetOutputPin",
+          "lineNumber": 466
+        },
+        {
+          "caller": "GpioDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 479
+        },
+        {
+          "caller": "GpioDevRead",
+          "callee": "LL_GPIO_ReadInputPin",
+          "lineNumber": 484
+        },
+        {
+          "caller": "GpioDevSetDir",
+          "callee": "HDF_LOGE",
+          "lineNumber": 496
+        },
+        {
+          "caller": "GpioDevSetDir",
+          "callee": "LL_GPIO_SetPinMode",
+          "lineNumber": 500
+        },
+        {
+          "caller": "GpioDevGetDir",
+          "callee": "HDF_LOGE",
+          "lineNumber": 512
+        },
+        {
+          "caller": "GpioDevGetDir",
+          "callee": "LL_GPIO_GetPinMode",
+          "lineNumber": 516
+        },
+        {
+          "caller": "GpioDevSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 528
+        },
+        {
+          "caller": "GpioDevSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 537
+        },
+        {
+          "caller": "GpioDevUnSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 550
+        },
+        {
+          "caller": "GpioDevEnableIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 564
+        },
+        {
+          "caller": "GpioDevEnableIrq",
+          "callee": "LL_SETUP_EXTI",
+          "lineNumber": 576
+        },
+        {
+          "caller": "GpioDevDisableIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 588
+        },
+        {
+          "caller": "GpioDevDisableIrq",
+          "callee": "LL_SETUP_EXTI",
+          "lineNumber": 599
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "adapter/platform/gpio/gpio_wm.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 394,
+      "nonEmptyLines": 333,
+      "functions": [
+        {
+          "name": "GpioIrqHdl",
+          "startLine": 69,
+          "endLine": 80,
+          "params": []
+        },
+        {
+          "name": "GpioDispatch",
+          "startLine": 83,
+          "endLine": 91,
+          "params": [
+            "client",
+            "cmdId",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "GpioDevWrite",
+          "startLine": 117,
+          "endLine": 130,
+          "params": [
+            "cntlr",
+            "gpio",
+            "val"
+          ]
+        },
+        {
+          "name": "GpioDevRead",
+          "startLine": 132,
+          "endLine": 147,
+          "params": [
+            "cntlr",
+            "gpio",
+            "val"
+          ]
+        },
+        {
+          "name": "GpioDevSetDir",
+          "startLine": 149,
+          "endLine": 175,
+          "params": [
+            "cntlr",
+            "gpio",
+            "dir"
+          ]
+        },
+        {
+          "name": "GpioDevSetIrq",
+          "startLine": 177,
+          "endLine": 210,
+          "params": [
+            "cntlr",
+            "gpio",
+            "mode"
+          ]
+        },
+        {
+          "name": "GpioDevUnSetIrq",
+          "startLine": 212,
+          "endLine": 223,
+          "params": [
+            "cntlr",
+            "gpio"
+          ]
+        },
+        {
+          "name": "GpioDevEnableIrq",
+          "startLine": 225,
+          "endLine": 239,
+          "params": [
+            "cntlr",
+            "gpio"
+          ]
+        },
+        {
+          "name": "GpioDevDisableIrq",
+          "startLine": 241,
+          "endLine": 254,
+          "params": [
+            "cntlr",
+            "gpio"
+          ]
+        },
+        {
+          "name": "GetGpioDeviceResource",
+          "startLine": 256,
+          "endLine": 294,
+          "params": [
+            "device",
+            "resourceNode"
+          ]
+        },
+        {
+          "name": "AttachGpioDevice",
+          "startLine": 296,
+          "endLine": 321,
+          "params": [
+            "gpioCntlr",
+            "device"
+          ]
+        },
+        {
+          "name": "GpioDriverInit",
+          "startLine": 323,
+          "endLine": 352,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "GpioDriverBind",
+          "startLine": 354,
+          "endLine": 365,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "GpioDriverRelease",
+          "startLine": 367,
+          "endLine": 384,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "GpioResource",
+          "startLine": 45,
+          "endLine": 50,
+          "methods": [],
+          "properties": [
+            "groupNum",
+            "realPin",
+            "config",
+            "pinNum"
+          ]
+        },
+        {
+          "name": "GpioDevice",
+          "startLine": 52,
+          "endLine": 56,
+          "methods": [],
+          "properties": [
+            "port",
+            "resource",
+            "config"
+          ]
+        },
+        {
+          "name": "GpioCntlr",
+          "startLine": 60,
+          "endLine": 60,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "wmGpioIrqHandler",
+          "startLine": 61,
+          "endLine": 63,
+          "methods": [],
+          "properties": [
+            "port"
+          ]
+        },
+        {
+          "name": "wmGpioIrqHandler",
+          "startLine": 66,
+          "endLine": 66,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "GpioMethod",
+          "startLine": 102,
+          "endLine": 102,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 387,
+          "endLine": 387,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "GpioResource",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "GpioDevice",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "GpioCntlr",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "wmGpioIrqHandler",
+          "line": 61,
+          "isDefault": false
+        },
+        {
+          "name": "wmGpioIrqHandler",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "GpioDispatch",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "GpioMethod",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 387,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GpioIrqHdl",
+          "callee": "tls_get_gpio_irq_status",
+          "lineNumber": 74
+        },
+        {
+          "caller": "GpioIrqHdl",
+          "callee": "GpioCntlrIrqCallback",
+          "lineNumber": 76
+        },
+        {
+          "caller": "GpioDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 87
+        },
+        {
+          "caller": "GpioDevWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 123
+        },
+        {
+          "caller": "GpioDevWrite",
+          "callee": "tls_gpio_write",
+          "lineNumber": 128
+        },
+        {
+          "caller": "GpioDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 139
+        },
+        {
+          "caller": "GpioDevRead",
+          "callee": "tls_gpio_read",
+          "lineNumber": 144
+        },
+        {
+          "caller": "GpioDevSetDir",
+          "callee": "HDF_LOGE",
+          "lineNumber": 155
+        },
+        {
+          "caller": "GpioDevSetDir",
+          "callee": "HDF_LOGE",
+          "lineNumber": 168
+        },
+        {
+          "caller": "GpioDevSetDir",
+          "callee": "tls_gpio_cfg",
+          "lineNumber": 172
+        },
+        {
+          "caller": "GpioDevSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 183
+        },
+        {
+          "caller": "GpioDevSetIrq",
+          "callee": "tls_gpio_isr_register",
+          "lineNumber": 189
+        },
+        {
+          "caller": "GpioDevSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 205
+        },
+        {
+          "caller": "GpioDevUnSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 218
+        },
+        {
+          "caller": "GpioDevEnableIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 231
+        },
+        {
+          "caller": "GpioDevEnableIrq",
+          "callee": "tls_gpio_irq_enable",
+          "lineNumber": 237
+        },
+        {
+          "caller": "GpioDevDisableIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 247
+        },
+        {
+          "caller": "GpioDevDisableIrq",
+          "callee": "tls_gpio_irq_disable",
+          "lineNumber": 252
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 262
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 267
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 270
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 272
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 276
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 277
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 281
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 282
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "GetUint32ArrayElem",
+          "lineNumber": 287
+        },
+        {
+          "caller": "GetGpioDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 288
+        },
+        {
+          "caller": "AttachGpioDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 302
+        },
+        {
+          "caller": "AttachGpioDevice",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 306
+        },
+        {
+          "caller": "AttachGpioDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 308
+        },
+        {
+          "caller": "AttachGpioDevice",
+          "callee": "GetGpioDeviceResource",
+          "lineNumber": 312
+        },
+        {
+          "caller": "AttachGpioDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 314
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 329
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "GpioCntlrFromHdfDev",
+          "lineNumber": 333
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 335
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "AttachGpioDevice",
+          "lineNumber": 339
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 341
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "GpioCntlrAdd",
+          "lineNumber": 346
+        },
+        {
+          "caller": "GpioDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 348
+        },
+        {
+          "caller": "GpioDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 357
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 372
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "GpioCntlrFromHdfDev",
+          "lineNumber": 376
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 378
+        },
+        {
+          "caller": "GpioDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 383
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 14,
+        "classCount": 7
+      }
+    },
+    {
+      "path": "adapter/platform/i2c/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 27,
+      "nonEmptyLines": 23,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/platform/i2c/i2c_bes.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 414,
+      "nonEmptyLines": 375,
+      "functions": [
+        {
+          "name": "I2cDeviceIomuxInit",
+          "startLine": 51,
+          "endLine": 83,
+          "params": [
+            "i2cId",
+            "resource"
+          ]
+        },
+        {
+          "name": "InitI2cDevice",
+          "startLine": 85,
+          "endLine": 133,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "AttachI2cDevice",
+          "startLine": 239,
+          "endLine": 287,
+          "params": [
+            "host",
+            "device"
+          ]
+        },
+        {
+          "name": "i2cDriverInit",
+          "startLine": 289,
+          "endLine": 318,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "i2cDriverBind",
+          "startLine": 320,
+          "endLine": 327,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "i2cDriverRelease",
+          "startLine": 329,
+          "endLine": 351,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "i2c_transfer",
+          "startLine": 353,
+          "endLine": 402,
+          "params": [
+            "device",
+            "msgs",
+            "count"
+          ]
+        },
+        {
+          "name": "i2cHostTransfer",
+          "startLine": 404,
+          "endLine": 414,
+          "params": [
+            "cntlr",
+            "msgs",
+            "count"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 33,
+          "endLine": 33,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "I2cMethod",
+          "startLine": 47,
+          "endLine": 47,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfDriverEntry",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "I2cMethod",
+          "line": 47,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "I2cDeviceIomuxInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 54
+        },
+        {
+          "caller": "I2cDeviceIomuxInit",
+          "callee": "hal_iomux_init",
+          "lineNumber": 82
+        },
+        {
+          "caller": "I2cDeviceIomuxInit",
+          "callee": "ARRAY_SIZE",
+          "lineNumber": 82
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 98
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 111
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "OsalMutexInit",
+          "lineNumber": 115
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 116
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "OsalMutexLock",
+          "lineNumber": 120
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 121
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "I2cDeviceIomuxInit",
+          "lineNumber": 125
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "hal_i2c_open",
+          "lineNumber": 127
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "HDF_LOGD",
+          "lineNumber": 129
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 131
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 161
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HCS_NODE_EXISTS",
+          "lineNumber": 165
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HCS_FOREACH_CHILD_VARGS",
+          "lineNumber": 166
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 169
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 181
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 186
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 189
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 191
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 195
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 196
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 200
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 201
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 206
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 207
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 212
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 213
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 217
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 218
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 222
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 223
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 227
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 228
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 232
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 233
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 246
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 249
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 251
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "memset_s",
+          "lineNumber": 254
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "GetI2cDeviceResource",
+          "lineNumber": 256
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "GetI2cDeviceResource",
+          "lineNumber": 258
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 261
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 266
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 271
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "InitI2cDevice",
+          "lineNumber": 286
+        },
+        {
+          "caller": "i2cDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 294
+        },
+        {
+          "caller": "i2cDriverInit",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 298
+        },
+        {
+          "caller": "i2cDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 300
+        },
+        {
+          "caller": "i2cDriverInit",
+          "callee": "memset_s",
+          "lineNumber": 303
+        },
+        {
+          "caller": "i2cDriverInit",
+          "callee": "AttachI2cDevice",
+          "lineNumber": 306
+        },
+        {
+          "caller": "i2cDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 308
+        },
+        {
+          "caller": "i2cDriverInit",
+          "callee": "i2cDriverRelease",
+          "lineNumber": 309
+        },
+        {
+          "caller": "i2cDriverInit",
+          "callee": "I2cCntlrAdd",
+          "lineNumber": 312
+        },
+        {
+          "caller": "i2cDriverInit",
+          "callee": "i2cDriverRelease",
+          "lineNumber": 314
+        },
+        {
+          "caller": "i2cDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 323
+        },
+        {
+          "caller": "i2cDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 335
+        },
+        {
+          "caller": "i2cDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 340
+        },
+        {
+          "caller": "i2cDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 345
+        },
+        {
+          "caller": "i2cDriverRelease",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 348
+        },
+        {
+          "caller": "i2cDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 349
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 360
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 366
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "OsalMutexLock",
+          "lineNumber": 369
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 370
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "hal_i2c_task_recv",
+          "lineNumber": 376
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 378
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 379
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "hal_i2c_task_recv",
+          "lineNumber": 385
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 387
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 388
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "hal_i2c_task_send",
+          "lineNumber": 392
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 394
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 395
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 400
+        },
+        {
+          "caller": "i2cHostTransfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 409
+        },
+        {
+          "caller": "i2cHostTransfer",
+          "callee": "i2c_transfer",
+          "lineNumber": 413
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 8,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "adapter/platform/i2c/i2c_bes.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 49,
+      "nonEmptyLines": 43,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/platform/i2c/i2c_stm32f4xx.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 390,
+      "nonEmptyLines": 333,
+      "functions": [
+        {
+          "name": "AttachI2cDevice",
+          "startLine": 138,
+          "endLine": 167,
+          "params": [
+            "host",
+            "device"
+          ]
+        },
+        {
+          "name": "I2cDataTransfer",
+          "startLine": 169,
+          "endLine": 199,
+          "params": [
+            "cntlr",
+            "msgs",
+            "count"
+          ]
+        },
+        {
+          "name": "I2cDriverBind",
+          "startLine": 201,
+          "endLine": 208,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "I2cDriverInit",
+          "startLine": 210,
+          "endLine": 243,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "I2cDriverRelease",
+          "startLine": 245,
+          "endLine": 265,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "EnableLLI2cClock",
+          "startLine": 287,
+          "endLine": 302,
+          "params": [
+            "i2cx"
+          ]
+        },
+        {
+          "name": "HdfI2cInit",
+          "startLine": 304,
+          "endLine": 326,
+          "params": [
+            "i2cx",
+            "i2cRate",
+            "addr"
+          ]
+        },
+        {
+          "name": "HdfI2cWrite",
+          "startLine": 328,
+          "endLine": 357,
+          "params": [
+            "i2cx",
+            "devAddr",
+            "buf",
+            "len"
+          ]
+        },
+        {
+          "name": "HdfI2cRead",
+          "startLine": 359,
+          "endLine": 390,
+          "params": [
+            "i2cx",
+            "devAddr",
+            "buf",
+            "len"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "RealI2cResource",
+          "startLine": 34,
+          "endLine": 40,
+          "methods": [],
+          "properties": [
+            "port",
+            "devMode",
+            "devAddr",
+            "speed",
+            "mutex"
+          ]
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 53,
+          "endLine": 53,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "I2cMethod",
+          "startLine": 62,
+          "endLine": 62,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "RealI2cResource",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 53,
+          "isDefault": false
+        },
+        {
+          "name": "I2cMethod",
+          "line": 62,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HCS_NODE_HAS_PROP",
+          "lineNumber": 88
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HCS_FOREACH_CHILD_VARGS",
+          "lineNumber": 89
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HdfI2cInit",
+          "lineNumber": 94
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 102
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 106
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 108
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "GetUint8",
+          "lineNumber": 112
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 113
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "GetUint8",
+          "lineNumber": 117
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 118
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 122
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 123
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 127
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 128
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HdfI2cInit",
+          "lineNumber": 132
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 143
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 147
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 149
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "memset_s",
+          "lineNumber": 152
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "GetI2cDeviceResource",
+          "lineNumber": 154
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "GetI2cDeviceResource",
+          "lineNumber": 156
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 159
+        },
+        {
+          "caller": "I2cDataTransfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 172
+        },
+        {
+          "caller": "I2cDataTransfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 177
+        },
+        {
+          "caller": "I2cDataTransfer",
+          "callee": "OsalMutexLock",
+          "lineNumber": 183
+        },
+        {
+          "caller": "I2cDataTransfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 184
+        },
+        {
+          "caller": "I2cDataTransfer",
+          "callee": "HdfI2cRead",
+          "lineNumber": 191
+        },
+        {
+          "caller": "I2cDataTransfer",
+          "callee": "HdfI2cWrite",
+          "lineNumber": 193
+        },
+        {
+          "caller": "I2cDataTransfer",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 196
+        },
+        {
+          "caller": "I2cDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 204
+        },
+        {
+          "caller": "I2cDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 215
+        },
+        {
+          "caller": "I2cDriverInit",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 219
+        },
+        {
+          "caller": "I2cDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 221
+        },
+        {
+          "caller": "I2cDriverInit",
+          "callee": "memset_s",
+          "lineNumber": 225
+        },
+        {
+          "caller": "I2cDriverInit",
+          "callee": "AttachI2cDevice",
+          "lineNumber": 229
+        },
+        {
+          "caller": "I2cDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 231
+        },
+        {
+          "caller": "I2cDriverInit",
+          "callee": "I2cDriverRelease",
+          "lineNumber": 232
+        },
+        {
+          "caller": "I2cDriverInit",
+          "callee": "I2cCntlrAdd",
+          "lineNumber": 236
+        },
+        {
+          "caller": "I2cDriverInit",
+          "callee": "I2cDriverRelease",
+          "lineNumber": 238
+        },
+        {
+          "caller": "I2cDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 248
+        },
+        {
+          "caller": "I2cDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 254
+        },
+        {
+          "caller": "I2cDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 259
+        },
+        {
+          "caller": "I2cDriverRelease",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 262
+        },
+        {
+          "caller": "I2cDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 263
+        },
+        {
+          "caller": "EnableLLI2cClock",
+          "callee": "LL_APB1_GRP1_EnableClock",
+          "lineNumber": 290
+        },
+        {
+          "caller": "EnableLLI2cClock",
+          "callee": "LL_APB1_GRP1_EnableClock",
+          "lineNumber": 293
+        },
+        {
+          "caller": "EnableLLI2cClock",
+          "callee": "LL_APB1_GRP1_EnableClock",
+          "lineNumber": 296
+        },
+        {
+          "caller": "EnableLLI2cClock",
+          "callee": "printf",
+          "lineNumber": 299
+        },
+        {
+          "caller": "HdfI2cInit",
+          "callee": "GetLLI2cHandlerMatch",
+          "lineNumber": 307
+        },
+        {
+          "caller": "HdfI2cInit",
+          "callee": "EnableLLI2cClock",
+          "lineNumber": 312
+        },
+        {
+          "caller": "HdfI2cInit",
+          "callee": "LL_I2C_DisableOwnAddress2",
+          "lineNumber": 313
+        },
+        {
+          "caller": "HdfI2cInit",
+          "callee": "LL_I2C_DisableGeneralCall",
+          "lineNumber": 314
+        },
+        {
+          "caller": "HdfI2cInit",
+          "callee": "LL_I2C_EnableClockStretching",
+          "lineNumber": 315
+        },
+        {
+          "caller": "HdfI2cInit",
+          "callee": "LL_I2C_Init",
+          "lineNumber": 322
+        },
+        {
+          "caller": "HdfI2cInit",
+          "callee": "LL_I2C_SetOwnAddress2",
+          "lineNumber": 323
+        },
+        {
+          "caller": "HdfI2cWrite",
+          "callee": "printf",
+          "lineNumber": 331
+        },
+        {
+          "caller": "HdfI2cWrite",
+          "callee": "GetLLI2cHandlerMatch",
+          "lineNumber": 335
+        },
+        {
+          "caller": "HdfI2cWrite",
+          "callee": "LL_I2C_IsActiveFlag_BUSY",
+          "lineNumber": 340
+        },
+        {
+          "caller": "HdfI2cWrite",
+          "callee": "LL_I2C_GenerateStartCondition",
+          "lineNumber": 342
+        },
+        {
+          "caller": "HdfI2cWrite",
+          "callee": "LL_I2C_IsActiveFlag_SB",
+          "lineNumber": 343
+        },
+        {
+          "caller": "HdfI2cWrite",
+          "callee": "LL_I2C_TransmitData8",
+          "lineNumber": 345
+        },
+        {
+          "caller": "HdfI2cWrite",
+          "callee": "LL_I2C_IsActiveFlag_TXE",
+          "lineNumber": 346
+        },
+        {
+          "caller": "HdfI2cWrite",
+          "callee": "LL_I2C_ClearFlag_ADDR",
+          "lineNumber": 348
+        },
+        {
+          "caller": "HdfI2cWrite",
+          "callee": "LL_I2C_IsActiveFlag_TXE",
+          "lineNumber": 349
+        },
+        {
+          "caller": "HdfI2cWrite",
+          "callee": "LL_I2C_TransmitData8",
+          "lineNumber": 352
+        },
+        {
+          "caller": "HdfI2cWrite",
+          "callee": "LL_I2C_IsActiveFlag_TXE",
+          "lineNumber": 353
+        },
+        {
+          "caller": "HdfI2cWrite",
+          "callee": "LL_I2C_GenerateStopCondition",
+          "lineNumber": 356
+        },
+        {
+          "caller": "HdfI2cRead",
+          "callee": "printf",
+          "lineNumber": 362
+        },
+        {
+          "caller": "HdfI2cRead",
+          "callee": "GetLLI2cHandlerMatch",
+          "lineNumber": 366
+        },
+        {
+          "caller": "HdfI2cRead",
+          "callee": "LL_I2C_IsActiveFlag_BUSY",
+          "lineNumber": 371
+        },
+        {
+          "caller": "HdfI2cRead",
+          "callee": "LL_I2C_GenerateStartCondition",
+          "lineNumber": 373
+        },
+        {
+          "caller": "HdfI2cRead",
+          "callee": "LL_I2C_IsActiveFlag_SB",
+          "lineNumber": 374
+        },
+        {
+          "caller": "HdfI2cRead",
+          "callee": "LL_I2C_TransmitData8",
+          "lineNumber": 376
+        },
+        {
+          "caller": "HdfI2cRead",
+          "callee": "LL_I2C_IsActiveFlag_ADDR",
+          "lineNumber": 377
+        },
+        {
+          "caller": "HdfI2cRead",
+          "callee": "LL_I2C_IsActiveFlag_MSL",
+          "lineNumber": 377
+        },
+        {
+          "caller": "HdfI2cRead",
+          "callee": "LL_I2C_IsActiveFlag_BUSY",
+          "lineNumber": 378
+        },
+        {
+          "caller": "HdfI2cRead",
+          "callee": "LL_I2C_AcknowledgeNextData",
+          "lineNumber": 382
+        },
+        {
+          "caller": "HdfI2cRead",
+          "callee": "LL_I2C_AcknowledgeNextData",
+          "lineNumber": 384
+        },
+        {
+          "caller": "HdfI2cRead",
+          "callee": "LL_I2C_IsActiveFlag_RXNE",
+          "lineNumber": 386
+        },
+        {
+          "caller": "HdfI2cRead",
+          "callee": "LL_I2C_ReceiveData8",
+          "lineNumber": 387
+        },
+        {
+          "caller": "HdfI2cRead",
+          "callee": "LL_I2C_GenerateStopCondition",
+          "lineNumber": 389
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 9,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "adapter/platform/i2c/i2c_wm.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 338,
+      "nonEmptyLines": 297,
+      "functions": [
+        {
+          "name": "InitI2cDevice",
+          "startLine": 62,
+          "endLine": 102,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HostRestI2cDevice",
+          "startLine": 104,
+          "endLine": 126,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "GetI2cDeviceResource",
+          "startLine": 128,
+          "endLine": 172,
+          "params": [
+            "device",
+            "resourceNode"
+          ]
+        },
+        {
+          "name": "AttachI2cDevice",
+          "startLine": 174,
+          "endLine": 205,
+          "params": [
+            "host",
+            "device"
+          ]
+        },
+        {
+          "name": "i2cDriverInit",
+          "startLine": 207,
+          "endLine": 236,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "i2cDriverBind",
+          "startLine": 238,
+          "endLine": 245,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "i2cDriverRelease",
+          "startLine": 247,
+          "endLine": 269,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "i2c_send",
+          "startLine": 271,
+          "endLine": 300,
+          "params": [
+            "msg"
+          ]
+        },
+        {
+          "name": "i2c_transfer",
+          "startLine": 302,
+          "endLine": 326,
+          "params": [
+            "device",
+            "msgs",
+            "count"
+          ]
+        },
+        {
+          "name": "i2cHostTransfer",
+          "startLine": 328,
+          "endLine": 338,
+          "params": [
+            "cntlr",
+            "msgs",
+            "count"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "I2cResource",
+          "startLine": 23,
+          "endLine": 28,
+          "methods": [],
+          "properties": [
+            "port",
+            "sclPin",
+            "sdaPin",
+            "speed"
+          ]
+        },
+        {
+          "name": "I2cDevice",
+          "startLine": 30,
+          "endLine": 36,
+          "methods": [],
+          "properties": [
+            "devAddr",
+            "addressWidth",
+            "mutex",
+            "port",
+            "resource"
+          ]
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 44,
+          "endLine": 44,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "I2cMethod",
+          "startLine": 58,
+          "endLine": 58,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "I2cResource",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "I2cDevice",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "I2cMethod",
+          "line": 58,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "InitI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 68
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 76
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "OsalMutexInit",
+          "lineNumber": 80
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 81
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "OsalMutexLock",
+          "lineNumber": 85
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 86
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "wm_i2c_scl_config",
+          "lineNumber": 91
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "wm_i2c_sda_config",
+          "lineNumber": 92
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 94
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 95
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "tls_i2c_init",
+          "lineNumber": 99
+        },
+        {
+          "caller": "InitI2cDevice",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 100
+        },
+        {
+          "caller": "HostRestI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 110
+        },
+        {
+          "caller": "HostRestI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 115
+        },
+        {
+          "caller": "HostRestI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 121
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 135
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 140
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 143
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 145
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 149
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 150
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 154
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 155
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 160
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 161
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 166
+        },
+        {
+          "caller": "GetI2cDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 167
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 181
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 184
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 186
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "memset_s",
+          "lineNumber": 189
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "GetI2cDeviceResource",
+          "lineNumber": 190
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 192
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 197
+        },
+        {
+          "caller": "AttachI2cDevice",
+          "callee": "InitI2cDevice",
+          "lineNumber": 204
+        },
+        {
+          "caller": "i2cDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 212
+        },
+        {
+          "caller": "i2cDriverInit",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 216
+        },
+        {
+          "caller": "i2cDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 218
+        },
+        {
+          "caller": "i2cDriverInit",
+          "callee": "memset_s",
+          "lineNumber": 221
+        },
+        {
+          "caller": "i2cDriverInit",
+          "callee": "AttachI2cDevice",
+          "lineNumber": 224
+        },
+        {
+          "caller": "i2cDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 226
+        },
+        {
+          "caller": "i2cDriverInit",
+          "callee": "i2cDriverRelease",
+          "lineNumber": 227
+        },
+        {
+          "caller": "i2cDriverInit",
+          "callee": "I2cCntlrAdd",
+          "lineNumber": 230
+        },
+        {
+          "caller": "i2cDriverInit",
+          "callee": "i2cDriverRelease",
+          "lineNumber": 232
+        },
+        {
+          "caller": "i2cDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 241
+        },
+        {
+          "caller": "i2cDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 253
+        },
+        {
+          "caller": "i2cDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 258
+        },
+        {
+          "caller": "i2cDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 263
+        },
+        {
+          "caller": "i2cDriverRelease",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 266
+        },
+        {
+          "caller": "i2cDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 267
+        },
+        {
+          "caller": "i2c_send",
+          "callee": "tls_i2c_read_byte",
+          "lineNumber": 286
+        },
+        {
+          "caller": "i2c_send",
+          "callee": "tls_i2c_write_byte",
+          "lineNumber": 294
+        },
+        {
+          "caller": "i2c_send",
+          "callee": "tls_i2c_wait_ack",
+          "lineNumber": 296
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 308
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 313
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "OsalMutexLock",
+          "lineNumber": 316
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 317
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "i2c_send",
+          "lineNumber": 322
+        },
+        {
+          "caller": "i2c_transfer",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 324
+        },
+        {
+          "caller": "i2cHostTransfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 333
+        },
+        {
+          "caller": "i2cHostTransfer",
+          "callee": "i2c_transfer",
+          "lineNumber": 337
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 10,
+        "classCount": 4
+      }
+    },
+    {
+      "path": "adapter/platform/mipi_dsi/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 17,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/platform/mipi_dsi/mipi_drm_imx8mm.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 209,
+      "nonEmptyLines": 182,
+      "functions": [
+        {
+          "name": "MipiDsiAdapterSetConfig",
+          "startLine": 35,
+          "endLine": 39,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MipiDsiAdapterAttach",
+          "startLine": 42,
+          "endLine": 75,
+          "params": [
+            "cntlr",
+            "name"
+          ]
+        },
+        {
+          "name": "MipiDsiAdapterSetCmd",
+          "startLine": 78,
+          "endLine": 135,
+          "params": [
+            "cntlr",
+            "cmd"
+          ]
+        },
+        {
+          "name": "MipiDsiAdapterBind",
+          "startLine": 153,
+          "endLine": 173,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "MipiDsiAdapterInit",
+          "startLine": 175,
+          "endLine": 181,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "MipiDsiAdapterRelease",
+          "startLine": 183,
+          "endLine": 200,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "MipiDsiCntlr",
+          "startLine": 137,
+          "endLine": 137,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "MipiDsiCntlrMethod",
+          "startLine": 141,
+          "endLine": 141,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 202,
+          "endLine": 202,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "MipiDsiCntlr",
+          "line": 137,
+          "isDefault": false
+        },
+        {
+          "name": "MipiDsiCntlrMethod",
+          "line": 141,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 202,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MipiDsiAdapterAttach",
+          "callee": "HDF_LOGE",
+          "lineNumber": 49
+        },
+        {
+          "caller": "MipiDsiAdapterAttach",
+          "callee": "HDF_LOGE",
+          "lineNumber": 53
+        },
+        {
+          "caller": "MipiDsiAdapterAttach",
+          "callee": "of_find_compatible_node",
+          "lineNumber": 57
+        },
+        {
+          "caller": "MipiDsiAdapterAttach",
+          "callee": "HDF_LOGE",
+          "lineNumber": 59
+        },
+        {
+          "caller": "MipiDsiAdapterAttach",
+          "callee": "of_find_mipi_dsi_device_by_node",
+          "lineNumber": 62
+        },
+        {
+          "caller": "MipiDsiAdapterAttach",
+          "callee": "HDF_LOGE",
+          "lineNumber": 64
+        },
+        {
+          "caller": "MipiDsiAdapterAttach",
+          "callee": "mipi_dsi_attach",
+          "lineNumber": 67
+        },
+        {
+          "caller": "MipiDsiAdapterAttach",
+          "callee": "HDF_LOGE",
+          "lineNumber": 69
+        },
+        {
+          "caller": "MipiDsiAdapterSetCmd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "MipiDsiAdapterSetCmd",
+          "callee": "GetLinuxPanel",
+          "lineNumber": 87
+        },
+        {
+          "caller": "MipiDsiAdapterSetCmd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 89
+        },
+        {
+          "caller": "MipiDsiAdapterSetCmd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 94
+        },
+        {
+          "caller": "MipiDsiAdapterSetCmd",
+          "callee": "hdf_drm_mode_to_videomode",
+          "lineNumber": 98
+        },
+        {
+          "caller": "MipiDsiAdapterSetCmd",
+          "callee": "mipi_dsi_generic_write",
+          "lineNumber": 102
+        },
+        {
+          "caller": "MipiDsiAdapterSetCmd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "MipiDsiAdapterSetCmd",
+          "callee": "mipi_dsi_dcs_write_buffer",
+          "lineNumber": 110
+        },
+        {
+          "caller": "MipiDsiAdapterSetCmd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 111
+        },
+        {
+          "caller": "MipiDsiAdapterSetCmd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 114
+        },
+        {
+          "caller": "MipiDsiAdapterSetCmd",
+          "callee": "mipi_dsi_dcs_write",
+          "lineNumber": 121
+        },
+        {
+          "caller": "MipiDsiAdapterSetCmd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 122
+        },
+        {
+          "caller": "MipiDsiAdapterSetCmd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 125
+        },
+        {
+          "caller": "MipiDsiAdapterSetCmd",
+          "callee": "OsalMDelay",
+          "lineNumber": 131
+        },
+        {
+          "caller": "MipiDsiAdapterBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 158
+        },
+        {
+          "caller": "MipiDsiAdapterBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 162
+        },
+        {
+          "caller": "MipiDsiAdapterBind",
+          "callee": "MipiDsiRegisterCntlr",
+          "lineNumber": 165
+        },
+        {
+          "caller": "MipiDsiAdapterBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 167
+        },
+        {
+          "caller": "MipiDsiAdapterBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 170
+        },
+        {
+          "caller": "MipiDsiAdapterInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 179
+        },
+        {
+          "caller": "MipiDsiAdapterRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 188
+        },
+        {
+          "caller": "MipiDsiAdapterRelease",
+          "callee": "MipiDsiCntlrFromDevice",
+          "lineNumber": 191
+        },
+        {
+          "caller": "MipiDsiAdapterRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 193
+        },
+        {
+          "caller": "MipiDsiAdapterRelease",
+          "callee": "MipiDsiUnregisterCntlr",
+          "lineNumber": 196
+        },
+        {
+          "caller": "MipiDsiAdapterRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 199
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 6,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "adapter/platform/pwm/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 27,
+      "nonEmptyLines": 23,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/platform/pwm/pwm_bes.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 341,
+      "nonEmptyLines": 289,
+      "functions": [
+        {
+          "name": "InitPwmDevice",
+          "startLine": 59,
+          "endLine": 85,
+          "params": [
+            "host"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PwmMethod",
+          "startLine": 53,
+          "endLine": 53,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "PwmMethod",
+          "line": 53,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "InitPwmDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 65
+        },
+        {
+          "caller": "InitPwmDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 71
+        },
+        {
+          "caller": "InitPwmDevice",
+          "callee": "hal_iomux_init",
+          "lineNumber": 82
+        },
+        {
+          "caller": "InitPwmDevice",
+          "callee": "ARRAY_SIZE",
+          "lineNumber": 82
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HCS_NODE_EXISTS",
+          "lineNumber": 108
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HCS_FOREACH_CHILD_VARGS",
+          "lineNumber": 109
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 112
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 124
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 130
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 134
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 136
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 140
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 141
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 146
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 147
+        },
+        {
+          "caller": "PwmDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 209
+        },
+        {
+          "caller": "PwmDriverBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 215
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 226
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 230
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 234
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "AttachPwmDevice",
+          "lineNumber": 238
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 240
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "PwmDeviceAdd",
+          "lineNumber": 245
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "PwmDeviceRemove",
+          "lineNumber": 247
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 248
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 252
+        },
+        {
+          "caller": "PwmDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 261
+        },
+        {
+          "caller": "PwmDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 268
+        },
+        {
+          "caller": "PwmDriverRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 274
+        },
+        {
+          "caller": "PwmDevSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 285
+        },
+        {
+          "caller": "PwmDevSetConfig",
+          "callee": "PwmGetPriv",
+          "lineNumber": 289
+        },
+        {
+          "caller": "PwmDevSetConfig",
+          "callee": "hal_pwm_enable",
+          "lineNumber": 302
+        },
+        {
+          "caller": "PwmDevSetConfig",
+          "callee": "hal_pwm_disable",
+          "lineNumber": 304
+        },
+        {
+          "caller": "PwmDevOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 313
+        },
+        {
+          "caller": "PwmDevClose",
+          "callee": "HDF_LOGE",
+          "lineNumber": 326
+        },
+        {
+          "caller": "PwmDevClose",
+          "callee": "PwmGetPriv",
+          "lineNumber": 330
+        },
+        {
+          "caller": "PwmDevClose",
+          "callee": "HDF_LOGE",
+          "lineNumber": 332
+        },
+        {
+          "caller": "PwmDevClose",
+          "callee": "hal_pwm_disable",
+          "lineNumber": 338
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/platform/pwm/pwm_bes.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 38,
+      "nonEmptyLines": 32,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/platform/pwm/pwm_stm32f4xx.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 592,
+      "nonEmptyLines": 517,
+      "functions": [
+        {
+          "name": "InitPwmClock",
+          "startLine": 147,
+          "endLine": 195,
+          "params": [
+            "tim"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PwmMethod",
+          "startLine": 141,
+          "endLine": 141,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "PwmMethod",
+          "line": 141,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "InitPwmClock",
+          "callee": "LL_APB2_GRP1_EnableClock",
+          "lineNumber": 151
+        },
+        {
+          "caller": "InitPwmClock",
+          "callee": "LL_APB1_GRP1_EnableClock",
+          "lineNumber": 154
+        },
+        {
+          "caller": "InitPwmClock",
+          "callee": "LL_APB1_GRP1_EnableClock",
+          "lineNumber": 157
+        },
+        {
+          "caller": "InitPwmClock",
+          "callee": "LL_APB1_GRP1_EnableClock",
+          "lineNumber": 160
+        },
+        {
+          "caller": "InitPwmClock",
+          "callee": "LL_APB1_GRP1_EnableClock",
+          "lineNumber": 163
+        },
+        {
+          "caller": "InitPwmClock",
+          "callee": "LL_APB1_GRP1_EnableClock",
+          "lineNumber": 166
+        },
+        {
+          "caller": "InitPwmClock",
+          "callee": "LL_APB1_GRP1_EnableClock",
+          "lineNumber": 169
+        },
+        {
+          "caller": "InitPwmClock",
+          "callee": "LL_APB2_GRP1_EnableClock",
+          "lineNumber": 172
+        },
+        {
+          "caller": "InitPwmClock",
+          "callee": "LL_APB2_GRP1_EnableClock",
+          "lineNumber": 175
+        },
+        {
+          "caller": "InitPwmClock",
+          "callee": "LL_APB2_GRP1_EnableClock",
+          "lineNumber": 178
+        },
+        {
+          "caller": "InitPwmClock",
+          "callee": "LL_APB2_GRP1_EnableClock",
+          "lineNumber": 181
+        },
+        {
+          "caller": "InitPwmClock",
+          "callee": "LL_APB1_GRP1_EnableClock",
+          "lineNumber": 184
+        },
+        {
+          "caller": "InitPwmClock",
+          "callee": "LL_APB1_GRP1_EnableClock",
+          "lineNumber": 187
+        },
+        {
+          "caller": "InitPwmClock",
+          "callee": "LL_APB1_GRP1_EnableClock",
+          "lineNumber": 190
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 217
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HCS_NODE_HAS_PROP",
+          "lineNumber": 221
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HCS_FOREACH_CHILD_VARGS",
+          "lineNumber": 222
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 225
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 237
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 243
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 247
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 249
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "GetUint8",
+          "lineNumber": 253
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 254
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 259
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "GetUint8",
+          "lineNumber": 263
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 264
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 268
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 269
+        },
+        {
+          "caller": "PwmDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 326
+        },
+        {
+          "caller": "PwmDriverBind",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 330
+        },
+        {
+          "caller": "PwmDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 332
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 347
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 353
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "AttachPwmDevice",
+          "lineNumber": 357
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 359
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "PwmDeviceAdd",
+          "lineNumber": 364
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "PwmDeviceRemove",
+          "lineNumber": 366
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 367
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 368
+        },
+        {
+          "caller": "PwmDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 380
+        },
+        {
+          "caller": "PwmDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 387
+        },
+        {
+          "caller": "PwmDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 388
+        },
+        {
+          "caller": "InitPwmFreqAndPeriod",
+          "callee": "HDF_LOGE",
+          "lineNumber": 402
+        },
+        {
+          "caller": "InitPwmFreqAndPeriod",
+          "callee": "HDF_LOGE",
+          "lineNumber": 414
+        },
+        {
+          "caller": "InitPwmFreqAndPeriod",
+          "callee": "HDF_LOGE",
+          "lineNumber": 423
+        },
+        {
+          "caller": "InitPwmFreqAndPeriod",
+          "callee": "HDF_LOGE",
+          "lineNumber": 430
+        },
+        {
+          "caller": "InitTimPwm",
+          "callee": "HDF_LOGE",
+          "lineNumber": 444
+        },
+        {
+          "caller": "InitTimPwm",
+          "callee": "LL_TIM_Init",
+          "lineNumber": 452
+        },
+        {
+          "caller": "InitTimPwm",
+          "callee": "LL_TIM_EnableARRPreload",
+          "lineNumber": 453
+        },
+        {
+          "caller": "InitTimPwm",
+          "callee": "LL_TIM_SetClockSource",
+          "lineNumber": 454
+        },
+        {
+          "caller": "InitTimPwm",
+          "callee": "LL_TIM_SetTriggerOutput",
+          "lineNumber": 455
+        },
+        {
+          "caller": "InitTimPwm",
+          "callee": "LL_TIM_DisableMasterSlaveMode",
+          "lineNumber": 456
+        },
+        {
+          "caller": "InitTimPwm",
+          "callee": "LL_TIM_OC_Init",
+          "lineNumber": 468
+        },
+        {
+          "caller": "InitTimPwm",
+          "callee": "LL_TIM_OC_DisableFast",
+          "lineNumber": 469
+        },
+        {
+          "caller": "InitTimPwm",
+          "callee": "LL_TIM_BDTR_Init",
+          "lineNumber": 480
+        },
+        {
+          "caller": "InitTimPwm",
+          "callee": "NVIC_SetPriority",
+          "lineNumber": 483
+        },
+        {
+          "caller": "InitTimPwm",
+          "callee": "NVIC_EncodePriority",
+          "lineNumber": 483
+        },
+        {
+          "caller": "InitTimPwm",
+          "callee": "NVIC_GetPriorityGrouping",
+          "lineNumber": 483
+        },
+        {
+          "caller": "InitTimPwm",
+          "callee": "NVIC_EnableIRQ",
+          "lineNumber": 484
+        },
+        {
+          "caller": "InitTimPwm",
+          "callee": "LL_TIM_EnableAutomaticOutput",
+          "lineNumber": 487
+        },
+        {
+          "caller": "InitTimPwm",
+          "callee": "LL_TIM_GenerateEvent_UPDATE",
+          "lineNumber": 488
+        },
+        {
+          "caller": "InitTimPwm",
+          "callee": "LL_TIM_EnableCounter",
+          "lineNumber": 490
+        },
+        {
+          "caller": "InitTimPwm",
+          "callee": "LL_TIM_CC_EnableChannel",
+          "lineNumber": 491
+        },
+        {
+          "caller": "InitTimPwm",
+          "callee": "LL_TIM_OC_EnablePreload",
+          "lineNumber": 492
+        },
+        {
+          "caller": "DeInitTimPwm",
+          "callee": "LL_TIM_DeInit",
+          "lineNumber": 499
+        },
+        {
+          "caller": "DeInitTimPwm",
+          "callee": "LL_TIM_OC_DisableClear",
+          "lineNumber": 500
+        },
+        {
+          "caller": "DeInitTimPwm",
+          "callee": "NVIC_DisableIRQ",
+          "lineNumber": 501
+        },
+        {
+          "caller": "DeInitTimPwm",
+          "callee": "LL_TIM_DisableCounter",
+          "lineNumber": 503
+        },
+        {
+          "caller": "DeInitTimPwm",
+          "callee": "LL_TIM_CC_DisableChannel",
+          "lineNumber": 504
+        },
+        {
+          "caller": "DeInitTimPwm",
+          "callee": "LL_TIM_OC_DisablePreload",
+          "lineNumber": 505
+        },
+        {
+          "caller": "DeInitTimPwm",
+          "callee": "LL_TIM_DisableAutomaticOutput",
+          "lineNumber": 508
+        },
+        {
+          "caller": "PwmDevSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 523
+        },
+        {
+          "caller": "PwmDevSetConfig",
+          "callee": "PwmGetPriv",
+          "lineNumber": 527
+        },
+        {
+          "caller": "PwmDevSetConfig",
+          "callee": "InitPwmFreqAndPeriod",
+          "lineNumber": 546
+        },
+        {
+          "caller": "PwmDevSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 547
+        },
+        {
+          "caller": "PwmDevSetConfig",
+          "callee": "InitPwmClock",
+          "lineNumber": 551
+        },
+        {
+          "caller": "PwmDevSetConfig",
+          "callee": "InitTimPwm",
+          "lineNumber": 552
+        },
+        {
+          "caller": "PwmDevSetConfig",
+          "callee": "DeInitTimPwm",
+          "lineNumber": 554
+        },
+        {
+          "caller": "PwmDevOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 563
+        },
+        {
+          "caller": "PwmDevClose",
+          "callee": "HDF_LOGE",
+          "lineNumber": 576
+        },
+        {
+          "caller": "PwmDevClose",
+          "callee": "PwmGetPriv",
+          "lineNumber": 579
+        },
+        {
+          "caller": "PwmDevClose",
+          "callee": "HDF_LOGE",
+          "lineNumber": 581
+        },
+        {
+          "caller": "PwmDevClose",
+          "callee": "LL_TIM_DeInit",
+          "lineNumber": 587
+        },
+        {
+          "caller": "PwmDevClose",
+          "callee": "LL_TIM_OC_DisableClear",
+          "lineNumber": 588
+        },
+        {
+          "caller": "PwmDevClose",
+          "callee": "NVIC_DisableIRQ",
+          "lineNumber": 589
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/platform/pwm/pwm_wm.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 212,
+      "nonEmptyLines": 174,
+      "functions": [
+        {
+          "name": "PwmDevSetConfig",
+          "startLine": 35,
+          "endLine": 62,
+          "params": [
+            "pwm",
+            "config"
+          ]
+        },
+        {
+          "name": "GetPwmDeviceResource",
+          "startLine": 64,
+          "endLine": 97,
+          "params": [
+            "device",
+            "resourceNode"
+          ]
+        },
+        {
+          "name": "AttachPwmDevice",
+          "startLine": 99,
+          "endLine": 123,
+          "params": [
+            "host",
+            "device"
+          ]
+        },
+        {
+          "name": "PwmDriverBind",
+          "startLine": 125,
+          "endLine": 139,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PwmDriverInit",
+          "startLine": 141,
+          "endLine": 177,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PwmDriverRelease",
+          "startLine": 179,
+          "endLine": 200,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PwmResource",
+          "startLine": 17,
+          "endLine": 20,
+          "methods": [],
+          "properties": [
+            "channel",
+            "freq"
+          ]
+        },
+        {
+          "name": "PwmDevice",
+          "startLine": 22,
+          "endLine": 27,
+          "methods": [],
+          "properties": [
+            "ioService",
+            "pwmCfg",
+            "cfg",
+            "resource"
+          ]
+        },
+        {
+          "name": "PwmMethod",
+          "startLine": 31,
+          "endLine": 31,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 203,
+          "endLine": 203,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "PwmResource",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "PwmDevice",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "PwmMethod",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 203,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PwmDevSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 42
+        },
+        {
+          "caller": "PwmDevSetConfig",
+          "callee": "PwmGetPriv",
+          "lineNumber": 46
+        },
+        {
+          "caller": "PwmDevSetConfig",
+          "callee": "tls_pwm_init",
+          "lineNumber": 58
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 70
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 76
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 80
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 82
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 86
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 87
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 91
+        },
+        {
+          "caller": "GetPwmDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "AttachPwmDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "AttachPwmDevice",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 108
+        },
+        {
+          "caller": "AttachPwmDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 110
+        },
+        {
+          "caller": "AttachPwmDevice",
+          "callee": "GetPwmDeviceResource",
+          "lineNumber": 114
+        },
+        {
+          "caller": "AttachPwmDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 116
+        },
+        {
+          "caller": "PwmDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 130
+        },
+        {
+          "caller": "PwmDriverBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 136
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 147
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 151
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 153
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 155
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "AttachPwmDevice",
+          "lineNumber": 159
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 161
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 162
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "PwmDeviceAdd",
+          "lineNumber": 167
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "PwmDeviceRemove",
+          "lineNumber": 169
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 170
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 171
+        },
+        {
+          "caller": "PwmDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 175
+        },
+        {
+          "caller": "PwmDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 184
+        },
+        {
+          "caller": "PwmDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 191
+        },
+        {
+          "caller": "PwmDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 192
+        },
+        {
+          "caller": "PwmDriverRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 198
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 6,
+        "classCount": 4
+      }
+    },
+    {
+      "path": "adapter/platform/spi/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 27,
+      "nonEmptyLines": 23,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/platform/spi/spi_bes.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 826,
+      "nonEmptyLines": 736,
+      "functions": [
+        {
+          "name": "Spi0DmaIrq",
+          "startLine": 93,
+          "endLine": 100,
+          "params": [
+            "error"
+          ]
+        },
+        {
+          "name": "Spi1DmaIrq",
+          "startLine": 102,
+          "endLine": 109,
+          "params": [
+            "error"
+          ]
+        },
+        {
+          "name": "SpiIomuxInit",
+          "startLine": 111,
+          "endLine": 160,
+          "params": [
+            "spiDevice"
+          ]
+        },
+        {
+          "name": "SpiDevCfgInit",
+          "startLine": 162,
+          "endLine": 202,
+          "params": [
+            "spiDevCfg",
+            "resource"
+          ]
+        },
+        {
+          "name": "HalSpiSend",
+          "startLine": 218,
+          "endLine": 262,
+          "params": [
+            "spiDevice",
+            "data",
+            "size",
+            "timeOut"
+          ]
+        },
+        {
+          "name": "HalSpiRecv",
+          "startLine": 279,
+          "endLine": 333,
+          "params": [
+            "spiDevice",
+            "data",
+            "size",
+            "timeOut"
+          ]
+        },
+        {
+          "name": "HalSpiSendRecv",
+          "startLine": 338,
+          "endLine": 375,
+          "params": [
+            "spiDevice",
+            "txData",
+            "txSize",
+            "rxData",
+            "rxSize"
+          ]
+        },
+        {
+          "name": "InitSpiDevice",
+          "startLine": 377,
+          "endLine": 419,
+          "params": [
+            "spiDevice"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SPI_CTX_OBJ_T",
+          "startLine": 37,
+          "endLine": 37,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HAL_IOMUX_PIN_FUNCTION_MAP",
+          "startLine": 86,
+          "endLine": 86,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SPI_CTX_OBJ_T",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "HAL_IOMUX_PIN_FUNCTION_MAP",
+          "line": 86,
+          "isDefault": false
+        },
+        {
+          "name": "Spi0DmaIrq",
+          "line": 93,
+          "isDefault": false
+        },
+        {
+          "name": "Spi1DmaIrq",
+          "line": 102,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Spi0DmaIrq",
+          "callee": "OsalSemPost",
+          "lineNumber": 96
+        },
+        {
+          "caller": "Spi0DmaIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 97
+        },
+        {
+          "caller": "Spi1DmaIrq",
+          "callee": "OsalSemPost",
+          "lineNumber": 105
+        },
+        {
+          "caller": "Spi1DmaIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "SpiIomuxInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 116
+        },
+        {
+          "caller": "SpiIomuxInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "SpiIomuxInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 125
+        },
+        {
+          "caller": "SpiIomuxInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 130
+        },
+        {
+          "caller": "SpiIomuxInit",
+          "callee": "hal_iomux_set_io_drv",
+          "lineNumber": 154
+        },
+        {
+          "caller": "SpiIomuxInit",
+          "callee": "hal_iomux_set_io_drv",
+          "lineNumber": 155
+        },
+        {
+          "caller": "SpiIomuxInit",
+          "callee": "hal_iomux_set_io_drv",
+          "lineNumber": 156
+        },
+        {
+          "caller": "SpiIomuxInit",
+          "callee": "hal_iomux_set_io_drv",
+          "lineNumber": 157
+        },
+        {
+          "caller": "SpiIomuxInit",
+          "callee": "hal_iomux_init",
+          "lineNumber": 159
+        },
+        {
+          "caller": "SpiIomuxInit",
+          "callee": "ARRAY_SIZE",
+          "lineNumber": 159
+        },
+        {
+          "caller": "SpiDevCfgInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 165
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "HDF_LOGE",
+          "lineNumber": 227
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "HDF_LOGE",
+          "lineNumber": 234
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "OsalMutexLock",
+          "lineNumber": 237
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "HDF_LOGE",
+          "lineNumber": 239
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "hal_cache_sync_all",
+          "lineNumber": 243
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "SpiDmaSend",
+          "lineNumber": 246
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "OsalSemWait",
+          "lineNumber": 247
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "HDF_LOGE",
+          "lineNumber": 248
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "SpiSend",
+          "lineNumber": 252
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "HDF_LOGE",
+          "lineNumber": 256
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 260
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 290
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 297
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "OsalMutexLock",
+          "lineNumber": 302
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 304
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "hal_cache_sync_all",
+          "lineNumber": 308
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "SpiDmaRecv",
+          "lineNumber": 313
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "OsalSemWait",
+          "lineNumber": 314
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 315
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "SpiRecv",
+          "lineNumber": 319
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 326
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 331
+        },
+        {
+          "caller": "HalSpiSendRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 347
+        },
+        {
+          "caller": "HalSpiSendRecv",
+          "callee": "OsalMutexLock",
+          "lineNumber": 352
+        },
+        {
+          "caller": "HalSpiSendRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 354
+        },
+        {
+          "caller": "HalSpiSendRecv",
+          "callee": "hal_cache_sync_all",
+          "lineNumber": 358
+        },
+        {
+          "caller": "HalSpiSendRecv",
+          "callee": "SpiDmaRecv",
+          "lineNumber": 361
+        },
+        {
+          "caller": "HalSpiSendRecv",
+          "callee": "OsalSemWait",
+          "lineNumber": 362
+        },
+        {
+          "caller": "HalSpiSendRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 363
+        },
+        {
+          "caller": "HalSpiSendRecv",
+          "callee": "SpiRecv",
+          "lineNumber": 367
+        },
+        {
+          "caller": "HalSpiSendRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 370
+        },
+        {
+          "caller": "HalSpiSendRecv",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 373
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 385
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "SpiIomuxInit",
+          "lineNumber": 393
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "SpiDevCfgInit",
+          "lineNumber": 394
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 396
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "hal_gpio_pin_set_dir",
+          "lineNumber": 402
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "OsalSemInit",
+          "lineNumber": 406
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 407
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "OsalMutexInit",
+          "lineNumber": 413
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 414
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 453
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HCS_NODE_EXISTS",
+          "lineNumber": 457
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HCS_FOREACH_CHILD_VARGS",
+          "lineNumber": 458
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 462
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 475
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 480
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 483
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 485
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 489
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 490
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 495
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 496
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 500
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 501
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 505
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 506
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 510
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 511
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 515
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 516
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 520
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 521
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 525
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 526
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 533
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 534
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 540
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 541
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 548
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 549
+        },
+        {
+          "caller": "SpiDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 628
+        },
+        {
+          "caller": "SpiDriverBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 631
+        },
+        {
+          "caller": "SpiDriverBind",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 632
+        },
+        {
+          "caller": "SpiDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 634
+        },
+        {
+          "caller": "SpiDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 649
+        },
+        {
+          "caller": "SpiDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 653
+        },
+        {
+          "caller": "SpiDriverInit",
+          "callee": "SpiCntlrFromDevice",
+          "lineNumber": 654
+        },
+        {
+          "caller": "SpiDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 656
+        },
+        {
+          "caller": "SpiDriverInit",
+          "callee": "AttachSpiDevice",
+          "lineNumber": 660
+        },
+        {
+          "caller": "SpiDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 662
+        },
+        {
+          "caller": "SpiDriverRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 676
+        },
+        {
+          "caller": "SpiDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 679
+        },
+        {
+          "caller": "SpiDriverRelease",
+          "callee": "SpiCntlrFromDevice",
+          "lineNumber": 683
+        },
+        {
+          "caller": "SpiDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 685
+        },
+        {
+          "caller": "SpiDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 690
+        },
+        {
+          "caller": "SpiDevOpen",
+          "callee": "HDF_LOGI",
+          "lineNumber": 696
+        },
+        {
+          "caller": "SpiDevOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 703
+        },
+        {
+          "caller": "SpiDevOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 710
+        },
+        {
+          "caller": "SpiDevOpen",
+          "callee": "SpiOpen",
+          "lineNumber": 713
+        },
+        {
+          "caller": "SpiDevOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 715
+        },
+        {
+          "caller": "SpiDevClose",
+          "callee": "HDF_LOGE",
+          "lineNumber": 729
+        },
+        {
+          "caller": "SpiDevClose",
+          "callee": "HDF_LOGE",
+          "lineNumber": 736
+        },
+        {
+          "caller": "SpiDevClose",
+          "callee": "SpiClose",
+          "lineNumber": 739
+        },
+        {
+          "caller": "SpiDevClose",
+          "callee": "HDF_LOGE",
+          "lineNumber": 741
+        },
+        {
+          "caller": "SpiDevGetCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 752
+        },
+        {
+          "caller": "SpiDevSetCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 770
+        },
+        {
+          "caller": "SpiDevSetCfg",
+          "callee": "InitSpiDevice",
+          "lineNumber": 783
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 794
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "hal_gpio_pin_set_dir",
+          "lineNumber": 803
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "HalSpiSend",
+          "lineNumber": 807
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "HalSpiRecv",
+          "lineNumber": 810
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "HalSpiSendRecv",
+          "lineNumber": 813
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "hal_gpio_pin_set_dir",
+          "lineNumber": 818
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 821
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "DelayUs",
+          "lineNumber": 823
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 8,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "adapter/platform/spi/spi_bes.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 78,
+      "nonEmptyLines": 68,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

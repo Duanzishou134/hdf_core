@@ -1,0 +1,151 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/sample/platform/uart/dispatch/hello_uart_dispatch.c",
+      "type": "file",
+      "name": "hello_uart_dispatch.c",
+      "filePath": "framework/sample/platform/uart/dispatch/hello_uart_dispatch.c",
+      "summary": "UART示例分发程序，演示如何使用HDF UART接口实现简单的\"Hello UART\"串口通信示例。",
+      "tags": [
+        "sample",
+        "uart",
+        "example",
+        "demo"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/sample/platform/uart/dispatch/hello_uart_dispatch.c:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "framework/sample/platform/uart/dispatch/hello_uart_dispatch.c",
+      "lineRange": [
+        17,
+        34
+      ],
+      "summary": "程序主入口函数，解析命令行参数并调度各功能阶段（预处理、解析、代码生成）的执行流程。",
+      "tags": [
+        "entry-point",
+        "main"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/sample/platform/uart/dispatch/uart_if.c",
+      "type": "file",
+      "name": "uart_if.c",
+      "filePath": "framework/sample/platform/uart/dispatch/uart_if.c",
+      "summary": "UART接口示例实现，封装UART的打开、配置、读写操作，演示HDF UART API的标准用法。",
+      "tags": [
+        "sample",
+        "uart",
+        "api-interface",
+        "example"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/sample/platform/uart/dispatch/uart_if.c:UartWrite",
+      "type": "function",
+      "name": "UartWrite",
+      "filePath": "framework/sample/platform/uart/dispatch/uart_if.c",
+      "lineRange": [
+        54,
+        83
+      ],
+      "summary": "数据写入函数，向硬件设备或总线接口写入数据或命令。",
+      "tags": [
+        "data-write",
+        "io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/sample/platform/uart/dispatch/uart_if.c:UartClose",
+      "type": "function",
+      "name": "UartClose",
+      "filePath": "framework/sample/platform/uart/dispatch/uart_if.c",
+      "lineRange": [
+        85,
+        96
+      ],
+      "summary": "UartClose函数的实现，属于HDF驱动框架的业务逻辑组成部分。",
+      "tags": [
+        "helper",
+        "internal"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/sample/platform/uart/dispatch/uart_if.h",
+      "type": "file",
+      "name": "uart_if.h",
+      "filePath": "framework/sample/platform/uart/dispatch/uart_if.h",
+      "summary": "UART示例接口头文件，声明示例UART操作的函数原型和数据结构。",
+      "tags": [
+        "sample",
+        "uart",
+        "header"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/sample/platform/uart/dispatch/hello_uart_dispatch.c",
+      "target": "function:framework/sample/platform/uart/dispatch/hello_uart_dispatch.c:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/sample/platform/uart/dispatch/hello_uart_dispatch.c",
+      "target": "function:framework/sample/platform/uart/dispatch/hello_uart_dispatch.c:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/sample/platform/uart/dispatch/hello_uart_dispatch.c",
+      "target": "file:framework/sample/platform/uart/dispatch/uart_if.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/sample/platform/uart/dispatch/uart_if.c",
+      "target": "function:framework/sample/platform/uart/dispatch/uart_if.c:UartWrite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/sample/platform/uart/dispatch/uart_if.c",
+      "target": "function:framework/sample/platform/uart/dispatch/uart_if.c:UartWrite",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/sample/platform/uart/dispatch/uart_if.c",
+      "target": "function:framework/sample/platform/uart/dispatch/uart_if.c:UartClose",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/sample/platform/uart/dispatch/uart_if.c",
+      "target": "function:framework/sample/platform/uart/dispatch/uart_if.c:UartClose",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/sample/platform/uart/dispatch/uart_if.c",
+      "target": "file:framework/sample/platform/uart/dispatch/uart_if.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

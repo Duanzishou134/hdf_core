@@ -1,0 +1,648 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/test/unittest/platform/common/adc_driver_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 129,
+      "nonEmptyLines": 109,
+      "functions": [
+        {
+          "name": "AdcTestDispatch",
+          "startLine": 19,
+          "endLine": 39,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "AdcTestReadConfig",
+          "startLine": 41,
+          "endLine": 83,
+          "params": [
+            "config",
+            "node"
+          ]
+        },
+        {
+          "name": "AdcTestBind",
+          "startLine": 85,
+          "endLine": 104,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "AdcTestInit",
+          "startLine": 106,
+          "endLine": 111,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "AdcTestRelease",
+          "startLine": 113,
+          "endLine": 120,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AdcTestConfig",
+          "startLine": 17,
+          "endLine": 17,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 122,
+          "endLine": 122,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "AdcTestConfig",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 122,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AdcTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 26
+        },
+        {
+          "caller": "AdcTestDispatch",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 29
+        },
+        {
+          "caller": "AdcTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 30
+        },
+        {
+          "caller": "AdcTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 34
+        },
+        {
+          "caller": "AdcTestReadConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 46
+        },
+        {
+          "caller": "AdcTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 48
+        },
+        {
+          "caller": "AdcTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 52
+        },
+        {
+          "caller": "AdcTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 54
+        },
+        {
+          "caller": "AdcTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 58
+        },
+        {
+          "caller": "AdcTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 60
+        },
+        {
+          "caller": "AdcTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 64
+        },
+        {
+          "caller": "AdcTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 66
+        },
+        {
+          "caller": "AdcTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 70
+        },
+        {
+          "caller": "AdcTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 72
+        },
+        {
+          "caller": "AdcTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 76
+        },
+        {
+          "caller": "AdcTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 78
+        },
+        {
+          "caller": "AdcTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 91
+        },
+        {
+          "caller": "AdcTestBind",
+          "callee": "AdcTestReadConfig",
+          "lineNumber": 95
+        },
+        {
+          "caller": "AdcTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 97
+        },
+        {
+          "caller": "AdcTestBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 102
+        },
+        {
+          "caller": "AdcTestInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 109
+        },
+        {
+          "caller": "AdcTestRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 118
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 5,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/adc_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 320,
+      "nonEmptyLines": 278,
+      "functions": [
+        {
+          "name": "AdcTestGetConfig",
+          "startLine": 27,
+          "endLine": 79,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "AdcTestRead",
+          "startLine": 106,
+          "endLine": 131,
+          "params": []
+        },
+        {
+          "name": "AdcTestThreadFunc",
+          "startLine": 133,
+          "endLine": 160,
+          "params": [
+            "param"
+          ]
+        },
+        {
+          "name": "AdcTestStartThread",
+          "startLine": 162,
+          "endLine": 201,
+          "params": [
+            "thread1",
+            "thread2",
+            "count1",
+            "count2"
+          ]
+        },
+        {
+          "name": "AdcTestMultiThread",
+          "startLine": 203,
+          "endLine": 232,
+          "params": []
+        },
+        {
+          "name": "AdcTestReliability",
+          "startLine": 234,
+          "endLine": 252,
+          "params": []
+        },
+        {
+          "name": "AdcIfPerformanceTest",
+          "startLine": 254,
+          "endLine": 283,
+          "params": []
+        },
+        {
+          "name": "AdcTestExecute",
+          "startLine": 298,
+          "endLine": 320,
+          "params": [
+            "cmd"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AdcTestEntry",
+          "startLine": 285,
+          "endLine": 289,
+          "methods": [
+            "(*func)"
+          ],
+          "properties": [
+            "cmd",
+            "name"
+          ]
+        },
+        {
+          "name": "AdcTestEntry",
+          "startLine": 291,
+          "endLine": 291,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "(*func)",
+          "line": 287,
+          "isDefault": false
+        },
+        {
+          "name": "AdcTestEntry",
+          "line": 285,
+          "isDefault": false
+        },
+        {
+          "name": "AdcTestEntry",
+          "line": 291,
+          "isDefault": false
+        },
+        {
+          "name": "AdcTestExecute",
+          "line": 298,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AdcTestGetConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 35
+        },
+        {
+          "caller": "AdcTestGetConfig",
+          "callee": "HdfIoServiceBind",
+          "lineNumber": 36
+        },
+        {
+          "caller": "AdcTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 38
+        },
+        {
+          "caller": "AdcTestGetConfig",
+          "callee": "HdfSbufObtain",
+          "lineNumber": 43
+        },
+        {
+          "caller": "AdcTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 45
+        },
+        {
+          "caller": "AdcTestGetConfig",
+          "callee": "Dispatch",
+          "lineNumber": 50
+        },
+        {
+          "caller": "AdcTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 52
+        },
+        {
+          "caller": "AdcTestGetConfig",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 56
+        },
+        {
+          "caller": "AdcTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "AdcTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 63
+        },
+        {
+          "caller": "AdcTestGetConfig",
+          "callee": "memcpy_s",
+          "lineNumber": 68
+        },
+        {
+          "caller": "AdcTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 69
+        },
+        {
+          "caller": "AdcTestGetConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 73
+        },
+        {
+          "caller": "AdcTestGetConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 76
+        },
+        {
+          "caller": "AdcTestGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 77
+        },
+        {
+          "caller": "AdcTestRead",
+          "callee": "HDF_LOGI",
+          "lineNumber": 113
+        },
+        {
+          "caller": "AdcTestRead",
+          "callee": "AdcTesterGet",
+          "lineNumber": 114
+        },
+        {
+          "caller": "AdcTestRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 116
+        },
+        {
+          "caller": "AdcTestRead",
+          "callee": "AdcRead",
+          "lineNumber": 121
+        },
+        {
+          "caller": "AdcTestRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 123
+        },
+        {
+          "caller": "AdcTestRead",
+          "callee": "HDF_LOGI",
+          "lineNumber": 127
+        },
+        {
+          "caller": "AdcTestRead",
+          "callee": "HDF_LOGI",
+          "lineNumber": 129
+        },
+        {
+          "caller": "AdcTestThreadFunc",
+          "callee": "HDF_LOGI",
+          "lineNumber": 140
+        },
+        {
+          "caller": "AdcTestThreadFunc",
+          "callee": "AdcTesterGet",
+          "lineNumber": 141
+        },
+        {
+          "caller": "AdcTestThreadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 143
+        },
+        {
+          "caller": "AdcTestThreadFunc",
+          "callee": "AdcRead",
+          "lineNumber": 149
+        },
+        {
+          "caller": "AdcTestThreadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 151
+        },
+        {
+          "caller": "AdcTestThreadFunc",
+          "callee": "HDF_LOGI",
+          "lineNumber": 158
+        },
+        {
+          "caller": "AdcTestStartThread",
+          "callee": "memset_s",
+          "lineNumber": 170
+        },
+        {
+          "caller": "AdcTestStartThread",
+          "callee": "memset_s",
+          "lineNumber": 171
+        },
+        {
+          "caller": "AdcTestStartThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 172
+        },
+        {
+          "caller": "AdcTestStartThread",
+          "callee": "OsalThreadStart",
+          "lineNumber": 181
+        },
+        {
+          "caller": "AdcTestStartThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 183
+        },
+        {
+          "caller": "AdcTestStartThread",
+          "callee": "OsalThreadStart",
+          "lineNumber": 187
+        },
+        {
+          "caller": "AdcTestStartThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 189
+        },
+        {
+          "caller": "AdcTestStartThread",
+          "callee": "HDF_LOGD",
+          "lineNumber": 193
+        },
+        {
+          "caller": "AdcTestStartThread",
+          "callee": "OsalMSleep",
+          "lineNumber": 194
+        },
+        {
+          "caller": "AdcTestMultiThread",
+          "callee": "OsalThreadCreate",
+          "lineNumber": 211
+        },
+        {
+          "caller": "AdcTestMultiThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 213
+        },
+        {
+          "caller": "AdcTestMultiThread",
+          "callee": "OsalThreadCreate",
+          "lineNumber": 217
+        },
+        {
+          "caller": "AdcTestMultiThread",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 219
+        },
+        {
+          "caller": "AdcTestMultiThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 220
+        },
+        {
+          "caller": "AdcTestMultiThread",
+          "callee": "AdcTestStartThread",
+          "lineNumber": 224
+        },
+        {
+          "caller": "AdcTestMultiThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 226
+        },
+        {
+          "caller": "AdcTestMultiThread",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 229
+        },
+        {
+          "caller": "AdcTestMultiThread",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 230
+        },
+        {
+          "caller": "AdcTestReliability",
+          "callee": "HDF_LOGI",
+          "lineNumber": 239
+        },
+        {
+          "caller": "AdcTestReliability",
+          "callee": "AdcTesterGet",
+          "lineNumber": 240
+        },
+        {
+          "caller": "AdcTestReliability",
+          "callee": "AdcRead",
+          "lineNumber": 245
+        },
+        {
+          "caller": "AdcTestReliability",
+          "callee": "AdcRead",
+          "lineNumber": 247
+        },
+        {
+          "caller": "AdcTestReliability",
+          "callee": "AdcRead",
+          "lineNumber": 249
+        },
+        {
+          "caller": "AdcTestReliability",
+          "callee": "HDF_LOGI",
+          "lineNumber": 250
+        },
+        {
+          "caller": "AdcIfPerformanceTest",
+          "callee": "AdcTesterGet",
+          "lineNumber": 267
+        },
+        {
+          "caller": "AdcIfPerformanceTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 269
+        },
+        {
+          "caller": "AdcIfPerformanceTest",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 273
+        },
+        {
+          "caller": "AdcIfPerformanceTest",
+          "callee": "AdcRead",
+          "lineNumber": 274
+        },
+        {
+          "caller": "AdcIfPerformanceTest",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 276
+        },
+        {
+          "caller": "AdcIfPerformanceTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 278
+        },
+        {
+          "caller": "AdcTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 304
+        },
+        {
+          "caller": "AdcTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 306
+        },
+        {
+          "caller": "AdcTestExecute",
+          "callee": "func",
+          "lineNumber": 314
+        },
+        {
+          "caller": "AdcTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 318
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 8,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/adc_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 49,
+      "nonEmptyLines": 40,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,1650 @@
+{
+  "nodes": [
+    {
+      "id": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "type": "service",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/linux/platform/spi/Makefile",
+      "summary": "SPI平台驱动的Makefile构建脚本。",
+      "tags": [
+        "构建系统",
+        "makefile",
+        "spi驱动"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "type": "file",
+      "name": "spi_adapter.c",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "summary": "SPI适配器驱动，实现HDF SPI控制器到Linux SPI子系统的适配，支持消息传输和配置管理。",
+      "tags": [
+        "适配器",
+        "spi",
+        "linux驱动"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:HdfSpiModeToLinuxMode",
+      "type": "function",
+      "name": "HdfSpiModeToLinuxMode",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        40,
+        50
+      ],
+      "summary": "驱动函数，实现核心业务逻辑。",
+      "tags": [
+        "驱动函数",
+        "业务逻辑"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:LinuxSpiModeToHdfMode",
+      "type": "function",
+      "name": "LinuxSpiModeToHdfMode",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        52,
+        62
+      ],
+      "summary": "驱动函数，实现核心业务逻辑。",
+      "tags": [
+        "驱动函数",
+        "业务逻辑"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterSetCfg",
+      "type": "function",
+      "name": "SpiAdapterSetCfg",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        81,
+        109
+      ],
+      "summary": "属性设置函数，配置设备参数和选项。",
+      "tags": [
+        "配置",
+        "属性设置"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterGetCfg",
+      "type": "function",
+      "name": "SpiAdapterGetCfg",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        111,
+        127
+      ],
+      "summary": "属性获取函数，读取设备参数和状态。",
+      "tags": [
+        "属性获取",
+        "查询"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterIsDefaultTransferOneMessage",
+      "type": "function",
+      "name": "SpiAdapterIsDefaultTransferOneMessage",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        129,
+        149
+      ],
+      "summary": "数据传输函数，执行设备数据收发操作。",
+      "tags": [
+        "数据传输",
+        "收发"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterTransferOneMsg",
+      "type": "function",
+      "name": "SpiAdapterTransferOneMsg",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        151,
+        187
+      ],
+      "summary": "数据传输函数，执行设备数据收发操作。",
+      "tags": [
+        "数据传输",
+        "收发"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterTransferDefault",
+      "type": "function",
+      "name": "SpiAdapterTransferDefault",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        189,
+        207
+      ],
+      "summary": "数据传输函数，执行设备数据收发操作。",
+      "tags": [
+        "数据传输",
+        "收发"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterTransferDifferent",
+      "type": "function",
+      "name": "SpiAdapterTransferDifferent",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        209,
+        258
+      ],
+      "summary": "数据传输函数，执行设备数据收发操作。",
+      "tags": [
+        "数据传输",
+        "收发"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiDevInit",
+      "type": "function",
+      "name": "SpiDevInit",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        268,
+        275
+      ],
+      "summary": "HDF驱动初始化函数，完成驱动资源的配置和启动。",
+      "tags": [
+        "初始化",
+        "生命周期"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiFindDeviceFromBus",
+      "type": "function",
+      "name": "SpiFindDeviceFromBus",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        292,
+        330
+      ],
+      "summary": "驱动函数，实现核心业务逻辑。",
+      "tags": [
+        "驱动函数",
+        "业务逻辑"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterOpen",
+      "type": "function",
+      "name": "SpiAdapterOpen",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        332,
+        353
+      ],
+      "summary": "设备打开函数，获取设备资源并准备操作。",
+      "tags": [
+        "设备操作",
+        "打开"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterClose",
+      "type": "function",
+      "name": "SpiAdapterClose",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        355,
+        378
+      ],
+      "summary": "设备关闭函数，释放设备资源。",
+      "tags": [
+        "设备操作",
+        "关闭"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterTransferOneDummy",
+      "type": "function",
+      "name": "SpiAdapterTransferOneDummy",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        387,
+        394
+      ],
+      "summary": "数据传输函数，执行设备数据收发操作。",
+      "tags": [
+        "数据传输",
+        "收发"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterRegisterDummyController",
+      "type": "function",
+      "name": "SpiAdapterRegisterDummyController",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        401,
+        438
+      ],
+      "summary": "注册函数，将设备或服务注册到框架中。",
+      "tags": [
+        "注册",
+        "框架集成"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiGetBaseCfgFromHcs",
+      "type": "function",
+      "name": "SpiGetBaseCfgFromHcs",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        440,
+        457
+      ],
+      "summary": "属性获取函数，读取设备参数和状态。",
+      "tags": [
+        "属性获取",
+        "查询"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiCntlrInit",
+      "type": "function",
+      "name": "SpiCntlrInit",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        459,
+        476
+      ],
+      "summary": "HDF驱动初始化函数，完成驱动资源的配置和启动。",
+      "tags": [
+        "初始化",
+        "生命周期"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:HdfSpiDeviceBind",
+      "type": "function",
+      "name": "HdfSpiDeviceBind",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        478,
+        493
+      ],
+      "summary": "HDF驱动绑定函数，负责创建和初始化驱动控制器实例。",
+      "tags": [
+        "驱动绑定",
+        "生命周期"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:HdfSpiDeviceInit",
+      "type": "function",
+      "name": "HdfSpiDeviceInit",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        495,
+        517
+      ],
+      "summary": "HDF驱动初始化函数，完成驱动资源的配置和启动。",
+      "tags": [
+        "初始化",
+        "生命周期"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:HdfSpiDeviceRelease",
+      "type": "function",
+      "name": "HdfSpiDeviceRelease",
+      "filePath": "adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "lineRange": [
+        519,
+        541
+      ],
+      "summary": "HDF驱动释放函数，负责清理驱动资源和销毁控制器实例。",
+      "tags": [
+        "释放",
+        "生命周期"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "type": "service",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/linux/platform/uart/Makefile",
+      "summary": "UART平台驱动的Makefile构建脚本。",
+      "tags": [
+        "构建系统",
+        "makefile",
+        "uart驱动"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "type": "file",
+      "name": "uart_adapter.c",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "summary": "UART适配器驱动，通过文件IO方式适配Linux串口，支持波特率/属性/传输模式配置。",
+      "tags": [
+        "适配器",
+        "uart",
+        "linux驱动",
+        "串口"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterInit",
+      "type": "function",
+      "name": "UartAdapterInit",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        40,
+        72
+      ],
+      "summary": "HDF驱动初始化函数，完成驱动资源的配置和启动。",
+      "tags": [
+        "初始化",
+        "生命周期"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterDeInit",
+      "type": "function",
+      "name": "UartAdapterDeInit",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        74,
+        99
+      ],
+      "summary": "HDF驱动初始化函数，完成驱动资源的配置和启动。",
+      "tags": [
+        "初始化",
+        "生命周期"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterRead",
+      "type": "function",
+      "name": "UartAdapterRead",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        101,
+        136
+      ],
+      "summary": "设备读取函数，从设备读取数据。",
+      "tags": [
+        "设备操作",
+        "读取"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterWrite",
+      "type": "function",
+      "name": "UartAdapterWrite",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        138,
+        170
+      ],
+      "summary": "设备写入函数，向设备写入数据。",
+      "tags": [
+        "设备操作",
+        "写入"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterIoctlInner",
+      "type": "function",
+      "name": "UartAdapterIoctlInner",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        172,
+        194
+      ],
+      "summary": "设备IO控制函数，处理设备的控制命令。",
+      "tags": [
+        "设备操作",
+        "io控制"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:CflagToBaudRate",
+      "type": "function",
+      "name": "CflagToBaudRate",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        196,
+        245
+      ],
+      "summary": "驱动函数，实现核心业务逻辑。",
+      "tags": [
+        "驱动函数",
+        "业务逻辑"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterGetBaud",
+      "type": "function",
+      "name": "UartAdapterGetBaud",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        247,
+        267
+      ],
+      "summary": "属性获取函数，读取设备参数和状态。",
+      "tags": [
+        "属性获取",
+        "查询"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:BaudRateToCflag",
+      "type": "function",
+      "name": "BaudRateToCflag",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        269,
+        317
+      ],
+      "summary": "驱动函数，实现核心业务逻辑。",
+      "tags": [
+        "驱动函数",
+        "业务逻辑"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterSetBaud",
+      "type": "function",
+      "name": "UartAdapterSetBaud",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        319,
+        355
+      ],
+      "summary": "属性设置函数，配置设备参数和选项。",
+      "tags": [
+        "配置",
+        "属性设置"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:CSToAttr",
+      "type": "function",
+      "name": "CSToAttr",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        357,
+        372
+      ],
+      "summary": "驱动函数，实现核心业务逻辑。",
+      "tags": [
+        "驱动函数",
+        "业务逻辑"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:AttrToCs",
+      "type": "function",
+      "name": "AttrToCs",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        374,
+        388
+      ],
+      "summary": "驱动函数，实现核心业务逻辑。",
+      "tags": [
+        "驱动函数",
+        "业务逻辑"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:PariTyToAttr",
+      "type": "function",
+      "name": "PariTyToAttr",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        390,
+        399
+      ],
+      "summary": "驱动函数，实现核心业务逻辑。",
+      "tags": [
+        "驱动函数",
+        "业务逻辑"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:StopBitToAttr",
+      "type": "function",
+      "name": "StopBitToAttr",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        401,
+        408
+      ],
+      "summary": "停止函数，停止设备或服务功能。",
+      "tags": [
+        "停止",
+        "去激活"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:CtsRtsToAttr",
+      "type": "function",
+      "name": "CtsRtsToAttr",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        410,
+        416
+      ],
+      "summary": "驱动函数，实现核心业务逻辑。",
+      "tags": [
+        "驱动函数",
+        "业务逻辑"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterGetAttribute",
+      "type": "function",
+      "name": "UartAdapterGetAttribute",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        418,
+        444
+      ],
+      "summary": "属性获取函数，读取设备参数和状态。",
+      "tags": [
+        "属性获取",
+        "查询"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterSetAttribute",
+      "type": "function",
+      "name": "UartAdapterSetAttribute",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        446,
+        489
+      ],
+      "summary": "属性设置函数，配置设备参数和选项。",
+      "tags": [
+        "配置",
+        "属性设置"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterSetTransMode",
+      "type": "function",
+      "name": "UartAdapterSetTransMode",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        491,
+        496
+      ],
+      "summary": "数据传输函数，执行设备数据收发操作。",
+      "tags": [
+        "数据传输",
+        "收发"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:HdfUartBind",
+      "type": "function",
+      "name": "HdfUartBind",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        510,
+        518
+      ],
+      "summary": "HDF驱动绑定函数，负责创建和初始化驱动控制器实例。",
+      "tags": [
+        "驱动绑定",
+        "生命周期"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:HdfUartInit",
+      "type": "function",
+      "name": "HdfUartInit",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        520,
+        563
+      ],
+      "summary": "HDF驱动初始化函数，完成驱动资源的配置和启动。",
+      "tags": [
+        "初始化",
+        "生命周期"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:HdfUartRelease",
+      "type": "function",
+      "name": "HdfUartRelease",
+      "filePath": "adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "lineRange": [
+        565,
+        576
+      ],
+      "summary": "HDF驱动释放函数，负责清理驱动资源和销毁控制器实例。",
+      "tags": [
+        "释放",
+        "生命周期"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "service:adapter/khdf/linux/platform/watchdog/Makefile",
+      "type": "service",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/linux/platform/watchdog/Makefile",
+      "summary": "Watchdog平台驱动的Makefile构建脚本。",
+      "tags": [
+        "构建系统",
+        "makefile",
+        "watchdog"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "type": "file",
+      "name": "watchdog_adapter.c",
+      "filePath": "adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "summary": "Watchdog适配器驱动，封装Linux Watchdog接口，支持启动/停止/喂狗/超时管理。",
+      "tags": [
+        "适配器",
+        "watchdog",
+        "linux驱动"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterIoctlInner",
+      "type": "function",
+      "name": "WdtAdapterIoctlInner",
+      "filePath": "adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "lineRange": [
+        37,
+        53
+      ],
+      "summary": "设备IO控制函数，处理设备的控制命令。",
+      "tags": [
+        "设备操作",
+        "io控制"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtOpenFile",
+      "type": "function",
+      "name": "WdtOpenFile",
+      "filePath": "adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "lineRange": [
+        55,
+        91
+      ],
+      "summary": "设备打开函数，获取设备资源并准备操作。",
+      "tags": [
+        "设备操作",
+        "打开"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterClose",
+      "type": "function",
+      "name": "WdtAdapterClose",
+      "filePath": "adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "lineRange": [
+        93,
+        111
+      ],
+      "summary": "设备关闭函数，释放设备资源。",
+      "tags": [
+        "设备操作",
+        "关闭"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterStart",
+      "type": "function",
+      "name": "WdtAdapterStart",
+      "filePath": "adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "lineRange": [
+        113,
+        132
+      ],
+      "summary": "启动函数，激活设备或服务功能。",
+      "tags": [
+        "启动",
+        "激活"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterStop",
+      "type": "function",
+      "name": "WdtAdapterStop",
+      "filePath": "adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "lineRange": [
+        134,
+        153
+      ],
+      "summary": "停止函数，停止设备或服务功能。",
+      "tags": [
+        "停止",
+        "去激活"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterFeed",
+      "type": "function",
+      "name": "WdtAdapterFeed",
+      "filePath": "adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "lineRange": [
+        155,
+        173
+      ],
+      "summary": "适配器函数，将HDF接口适配到具体平台实现。",
+      "tags": [
+        "适配器",
+        "平台适配"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterGetStatus",
+      "type": "function",
+      "name": "WdtAdapterGetStatus",
+      "filePath": "adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "lineRange": [
+        198,
+        220
+      ],
+      "summary": "属性获取函数，读取设备参数和状态。",
+      "tags": [
+        "属性获取",
+        "查询"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterSetTimeout",
+      "type": "function",
+      "name": "WdtAdapterSetTimeout",
+      "filePath": "adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "lineRange": [
+        222,
+        238
+      ],
+      "summary": "属性设置函数，配置设备参数和选项。",
+      "tags": [
+        "配置",
+        "属性设置"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterGetTimeout",
+      "type": "function",
+      "name": "WdtAdapterGetTimeout",
+      "filePath": "adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "lineRange": [
+        240,
+        256
+      ],
+      "summary": "属性获取函数，读取设备参数和状态。",
+      "tags": [
+        "属性获取",
+        "查询"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:HdfWdtBind",
+      "type": "function",
+      "name": "HdfWdtBind",
+      "filePath": "adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "lineRange": [
+        269,
+        306
+      ],
+      "summary": "HDF驱动绑定函数，负责创建和初始化驱动控制器实例。",
+      "tags": [
+        "驱动绑定",
+        "生命周期"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:HdfWdtInit",
+      "type": "function",
+      "name": "HdfWdtInit",
+      "filePath": "adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "lineRange": [
+        308,
+        312
+      ],
+      "summary": "HDF驱动初始化函数，完成驱动资源的配置和启动。",
+      "tags": [
+        "初始化",
+        "生命周期"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:HdfWdtRelease",
+      "type": "function",
+      "name": "HdfWdtRelease",
+      "filePath": "adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "lineRange": [
+        314,
+        330
+      ],
+      "summary": "HDF驱动释放函数，负责清理驱动资源和销毁控制器实例。",
+      "tags": [
+        "释放",
+        "生命周期"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/test/Kconfig",
+      "type": "file",
+      "name": "Kconfig",
+      "filePath": "adapter/khdf/linux/test/Kconfig",
+      "summary": "Linux平台Kconfig配置文件，定义HDF驱动各子系统的编译开关及依赖关系。",
+      "tags": [
+        "内核配置",
+        "kconfig",
+        "linux",
+        "编译开关"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:HdfSpiModeToLinuxMode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:LinuxSpiModeToHdfMode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterSetCfg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterGetCfg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterIsDefaultTransferOneMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterTransferOneMsg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterTransferDefault",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterTransferDifferent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiDevInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiFindDeviceFromBus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterOpen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterClose",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterTransferOneDummy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterRegisterDummyController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiGetBaseCfgFromHcs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiCntlrInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:HdfSpiDeviceBind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:HdfSpiDeviceInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:HdfSpiDeviceRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterDeInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterRead",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterWrite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterIoctlInner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:CflagToBaudRate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterGetBaud",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:BaudRateToCflag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterSetBaud",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:CSToAttr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:AttrToCs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:PariTyToAttr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:StopBitToAttr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:CtsRtsToAttr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterGetAttribute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterSetAttribute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterSetTransMode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:HdfUartBind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:HdfUartInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:HdfUartRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterIoctlInner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtOpenFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterClose",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterStop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterFeed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterGetStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterSetTimeout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterGetTimeout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:HdfWdtBind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:HdfWdtInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:HdfWdtRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "file:adapter/khdf/linux/platform/spi/spi_adapter.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "file:adapter/khdf/linux/platform/uart/uart_adapter.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/watchdog/Makefile",
+      "target": "file:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:HdfSpiModeToLinuxMode",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:LinuxSpiModeToHdfMode",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterSetCfg",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterGetCfg",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterIsDefaultTransferOneMessage",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterTransferOneMsg",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterTransferDefault",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterTransferDifferent",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiDevInit",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiFindDeviceFromBus",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterOpen",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterClose",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterTransferOneDummy",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiAdapterRegisterDummyController",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiGetBaseCfgFromHcs",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:SpiCntlrInit",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:HdfSpiDeviceBind",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:HdfSpiDeviceInit",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/spi/Makefile",
+      "target": "function:adapter/khdf/linux/platform/spi/spi_adapter.c:HdfSpiDeviceRelease",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterInit",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterDeInit",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterRead",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterWrite",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterIoctlInner",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:CflagToBaudRate",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterGetBaud",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:BaudRateToCflag",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterSetBaud",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:CSToAttr",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:AttrToCs",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:PariTyToAttr",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:StopBitToAttr",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:CtsRtsToAttr",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterGetAttribute",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterSetAttribute",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:UartAdapterSetTransMode",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:HdfUartBind",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:HdfUartInit",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/uart/Makefile",
+      "target": "function:adapter/khdf/linux/platform/uart/uart_adapter.c:HdfUartRelease",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/watchdog/Makefile",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterIoctlInner",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/watchdog/Makefile",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtOpenFile",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/watchdog/Makefile",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterClose",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/watchdog/Makefile",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterStart",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/watchdog/Makefile",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterStop",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/watchdog/Makefile",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterFeed",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/watchdog/Makefile",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterGetStatus",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/watchdog/Makefile",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterSetTimeout",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/watchdog/Makefile",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:WdtAdapterGetTimeout",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/watchdog/Makefile",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:HdfWdtBind",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/watchdog/Makefile",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:HdfWdtInit",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/watchdog/Makefile",
+      "target": "function:adapter/khdf/linux/platform/watchdog/watchdog_adapter.c:HdfWdtRelease",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

@@ -1,0 +1,914 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/test/unittest/platform/common/spi_driver_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 145,
+      "nonEmptyLines": 126,
+      "functions": [
+        {
+          "name": "SpiTestDispatch",
+          "startLine": 21,
+          "endLine": 46,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "SpiTestInitFromHcs",
+          "startLine": 48,
+          "endLine": 91,
+          "params": [
+            "config",
+            "node"
+          ]
+        },
+        {
+          "name": "SpiTestBind",
+          "startLine": 93,
+          "endLine": 119,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "SpiTestInit",
+          "startLine": 121,
+          "endLine": 125,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "SpiTestRelease",
+          "startLine": 127,
+          "endLine": 136,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SpiTestConfig",
+          "startLine": 19,
+          "endLine": 19,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 138,
+          "endLine": 138,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SpiTestConfig",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 138,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SpiTestDispatch",
+          "callee": "HDF_LOGD",
+          "lineNumber": 25
+        },
+        {
+          "caller": "SpiTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 27
+        },
+        {
+          "caller": "SpiTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 32
+        },
+        {
+          "caller": "SpiTestDispatch",
+          "callee": "HDF_LOGD",
+          "lineNumber": 35
+        },
+        {
+          "caller": "SpiTestDispatch",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 36
+        },
+        {
+          "caller": "SpiTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "SpiTestDispatch",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 40
+        },
+        {
+          "caller": "SpiTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 41
+        },
+        {
+          "caller": "SpiTestInitFromHcs",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 53
+        },
+        {
+          "caller": "SpiTestInitFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 55
+        },
+        {
+          "caller": "SpiTestInitFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 59
+        },
+        {
+          "caller": "SpiTestInitFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 62
+        },
+        {
+          "caller": "SpiTestInitFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 64
+        },
+        {
+          "caller": "SpiTestInitFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 67
+        },
+        {
+          "caller": "SpiTestInitFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 69
+        },
+        {
+          "caller": "SpiTestInitFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 72
+        },
+        {
+          "caller": "SpiTestInitFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 74
+        },
+        {
+          "caller": "SpiTestInitFromHcs",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 77
+        },
+        {
+          "caller": "SpiTestInitFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 79
+        },
+        {
+          "caller": "SpiTestInitFromHcs",
+          "callee": "GetUint8Array",
+          "lineNumber": 83
+        },
+        {
+          "caller": "SpiTestInitFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 85
+        },
+        {
+          "caller": "SpiTestInitFromHcs",
+          "callee": "OsalMemFree",
+          "lineNumber": 86
+        },
+        {
+          "caller": "SpiTestBind",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 98
+        },
+        {
+          "caller": "SpiTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 100
+        },
+        {
+          "caller": "SpiTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 105
+        },
+        {
+          "caller": "SpiTestBind",
+          "callee": "SpiTestInitFromHcs",
+          "lineNumber": 109
+        },
+        {
+          "caller": "SpiTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 111
+        },
+        {
+          "caller": "SpiTestRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 130
+        },
+        {
+          "caller": "SpiTestRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 133
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 5,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/spi_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 558,
+      "nonEmptyLines": 474,
+      "functions": [
+        {
+          "name": "SpiTestGetConfig",
+          "startLine": 25,
+          "endLine": 102,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "SpiTesterPut",
+          "startLine": 135,
+          "endLine": 151,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "SpiCmpMemByBits",
+          "startLine": 168,
+          "endLine": 197,
+          "params": [
+            "wbuf",
+            "rbuf",
+            "len",
+            "bits"
+          ]
+        },
+        {
+          "name": "SpiDoTransferTest",
+          "startLine": 199,
+          "endLine": 234,
+          "params": [
+            "tester",
+            "cfg",
+            "msg"
+          ]
+        },
+        {
+          "name": "SpiTransferTest",
+          "startLine": 236,
+          "endLine": 265,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "SpiMultiTransferTest",
+          "startLine": 272,
+          "endLine": 310,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "SpiSetDmaIntMsg",
+          "startLine": 319,
+          "endLine": 349,
+          "params": [
+            "msg",
+            "len"
+          ]
+        },
+        {
+          "name": "SpiUnsetDmaIntMsg",
+          "startLine": 351,
+          "endLine": 359,
+          "params": [
+            "msg"
+          ]
+        },
+        {
+          "name": "SpiDmaTransferTest",
+          "startLine": 361,
+          "endLine": 397,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "SpiIntTransferTest",
+          "startLine": 399,
+          "endLine": 432,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "SpiReliabilityTest",
+          "startLine": 434,
+          "endLine": 451,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "SpiTestAll",
+          "startLine": 453,
+          "endLine": 480,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "SpiIfPerformanceTest",
+          "startLine": 482,
+          "endLine": 509,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "SpiTestExecute",
+          "startLine": 527,
+          "endLine": 558,
+          "params": [
+            "cmd"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SpiCfg",
+          "startLine": 158,
+          "endLine": 158,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "SpiTestFunc",
+          "startLine": 511,
+          "endLine": 515,
+          "methods": [
+            "(*func)"
+          ],
+          "properties": [
+            "cmd",
+            "name"
+          ]
+        },
+        {
+          "name": "SpiTestFunc",
+          "startLine": 517,
+          "endLine": 517,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SpiCfg",
+          "line": 158,
+          "isDefault": false
+        },
+        {
+          "name": "(*func)",
+          "line": 513,
+          "isDefault": false
+        },
+        {
+          "name": "SpiTestFunc",
+          "line": 511,
+          "isDefault": false
+        },
+        {
+          "name": "SpiTestFunc",
+          "line": 517,
+          "isDefault": false
+        },
+        {
+          "name": "SpiTestExecute",
+          "line": 527,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "HdfIoServiceBind",
+          "lineNumber": 34
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 36
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 41
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 43
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "Dispatch",
+          "lineNumber": 48
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 54
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 55
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 61
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "memcpy_s",
+          "lineNumber": 66
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 67
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 72
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 73
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 79
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 85
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 87
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "memcpy_s",
+          "lineNumber": 92
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 93
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 99
+        },
+        {
+          "caller": "SpiTestGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 100
+        },
+        {
+          "caller": "SpiTesterPut",
+          "callee": "HDF_LOGE",
+          "lineNumber": 138
+        },
+        {
+          "caller": "SpiTesterPut",
+          "callee": "SpiClose",
+          "lineNumber": 141
+        },
+        {
+          "caller": "SpiTesterPut",
+          "callee": "OsalMemFree",
+          "lineNumber": 143
+        },
+        {
+          "caller": "SpiTesterPut",
+          "callee": "OsalMemFree",
+          "lineNumber": 147
+        },
+        {
+          "caller": "SpiCmpMemByBits",
+          "callee": "HDF_LOGE",
+          "lineNumber": 189
+        },
+        {
+          "caller": "SpiCmpMemByBits",
+          "callee": "HDF_LOGD",
+          "lineNumber": 195
+        },
+        {
+          "caller": "SpiDoTransferTest",
+          "callee": "SpiSetCfg",
+          "lineNumber": 203
+        },
+        {
+          "caller": "SpiDoTransferTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 205
+        },
+        {
+          "caller": "SpiDoTransferTest",
+          "callee": "SpiTransfer",
+          "lineNumber": 209
+        },
+        {
+          "caller": "SpiDoTransferTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 211
+        },
+        {
+          "caller": "SpiDoTransferTest",
+          "callee": "SpiCmpMemByBits",
+          "lineNumber": 215
+        },
+        {
+          "caller": "SpiDoTransferTest",
+          "callee": "SpiWrite",
+          "lineNumber": 220
+        },
+        {
+          "caller": "SpiDoTransferTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 222
+        },
+        {
+          "caller": "SpiDoTransferTest",
+          "callee": "SpiRead",
+          "lineNumber": 226
+        },
+        {
+          "caller": "SpiDoTransferTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 228
+        },
+        {
+          "caller": "SpiDoTransferTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 232
+        },
+        {
+          "caller": "SpiTransferTest",
+          "callee": "SpiDoTransferTest",
+          "lineNumber": 251
+        },
+        {
+          "caller": "SpiTransferTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 253
+        },
+        {
+          "caller": "SpiTransferTest",
+          "callee": "SpiDoTransferTest",
+          "lineNumber": 258
+        },
+        {
+          "caller": "SpiTransferTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 260
+        },
+        {
+          "caller": "SpiMultiTransferTest",
+          "callee": "SpiSetCfg",
+          "lineNumber": 297
+        },
+        {
+          "caller": "SpiMultiTransferTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 299
+        },
+        {
+          "caller": "SpiMultiTransferTest",
+          "callee": "SpiTransfer",
+          "lineNumber": 303
+        },
+        {
+          "caller": "SpiMultiTransferTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 305
+        },
+        {
+          "caller": "SpiSetDmaIntMsg",
+          "callee": "OsalMemAllocAlign",
+          "lineNumber": 327
+        },
+        {
+          "caller": "SpiSetDmaIntMsg",
+          "callee": "OsalMemAllocAlign",
+          "lineNumber": 331
+        },
+        {
+          "caller": "SpiSetDmaIntMsg",
+          "callee": "OsalMemFree",
+          "lineNumber": 333
+        },
+        {
+          "caller": "SpiUnsetDmaIntMsg",
+          "callee": "OsalMemFree",
+          "lineNumber": 354
+        },
+        {
+          "caller": "SpiUnsetDmaIntMsg",
+          "callee": "OsalMemFree",
+          "lineNumber": 355
+        },
+        {
+          "caller": "SpiDmaTransferTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 370
+        },
+        {
+          "caller": "SpiDmaTransferTest",
+          "callee": "SpiSetDmaIntMsg",
+          "lineNumber": 374
+        },
+        {
+          "caller": "SpiDmaTransferTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 376
+        },
+        {
+          "caller": "SpiDmaTransferTest",
+          "callee": "SpiDoTransferTest",
+          "lineNumber": 380
+        },
+        {
+          "caller": "SpiDmaTransferTest",
+          "callee": "SpiUnsetDmaIntMsg",
+          "lineNumber": 382
+        },
+        {
+          "caller": "SpiDmaTransferTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 383
+        },
+        {
+          "caller": "SpiDmaTransferTest",
+          "callee": "SpiDoTransferTest",
+          "lineNumber": 388
+        },
+        {
+          "caller": "SpiDmaTransferTest",
+          "callee": "SpiUnsetDmaIntMsg",
+          "lineNumber": 390
+        },
+        {
+          "caller": "SpiDmaTransferTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 391
+        },
+        {
+          "caller": "SpiDmaTransferTest",
+          "callee": "SpiUnsetDmaIntMsg",
+          "lineNumber": 395
+        },
+        {
+          "caller": "SpiIntTransferTest",
+          "callee": "SpiSetDmaIntMsg",
+          "lineNumber": 407
+        },
+        {
+          "caller": "SpiIntTransferTest",
+          "callee": "SpiSetDmaIntMsg",
+          "lineNumber": 409
+        },
+        {
+          "caller": "SpiIntTransferTest",
+          "callee": "SpiDoTransferTest",
+          "lineNumber": 415
+        },
+        {
+          "caller": "SpiIntTransferTest",
+          "callee": "SpiUnsetDmaIntMsg",
+          "lineNumber": 417
+        },
+        {
+          "caller": "SpiIntTransferTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 418
+        },
+        {
+          "caller": "SpiIntTransferTest",
+          "callee": "SpiDoTransferTest",
+          "lineNumber": 423
+        },
+        {
+          "caller": "SpiIntTransferTest",
+          "callee": "SpiUnsetDmaIntMsg",
+          "lineNumber": 425
+        },
+        {
+          "caller": "SpiIntTransferTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 426
+        },
+        {
+          "caller": "SpiIntTransferTest",
+          "callee": "SpiUnsetDmaIntMsg",
+          "lineNumber": 430
+        },
+        {
+          "caller": "SpiReliabilityTest",
+          "callee": "SpiSetCfg",
+          "lineNumber": 439
+        },
+        {
+          "caller": "SpiReliabilityTest",
+          "callee": "SpiSetCfg",
+          "lineNumber": 440
+        },
+        {
+          "caller": "SpiReliabilityTest",
+          "callee": "SpiTransfer",
+          "lineNumber": 441
+        },
+        {
+          "caller": "SpiReliabilityTest",
+          "callee": "SpiTransfer",
+          "lineNumber": 442
+        },
+        {
+          "caller": "SpiReliabilityTest",
+          "callee": "SpiWrite",
+          "lineNumber": 443
+        },
+        {
+          "caller": "SpiReliabilityTest",
+          "callee": "SpiWrite",
+          "lineNumber": 444
+        },
+        {
+          "caller": "SpiReliabilityTest",
+          "callee": "SpiRead",
+          "lineNumber": 445
+        },
+        {
+          "caller": "SpiReliabilityTest",
+          "callee": "SpiRead",
+          "lineNumber": 446
+        },
+        {
+          "caller": "SpiReliabilityTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 449
+        },
+        {
+          "caller": "SpiTestAll",
+          "callee": "SpiTransferTest",
+          "lineNumber": 458
+        },
+        {
+          "caller": "SpiTestAll",
+          "callee": "SpiDmaTransferTest",
+          "lineNumber": 463
+        },
+        {
+          "caller": "SpiTestAll",
+          "callee": "SpiIntTransferTest",
+          "lineNumber": 468
+        },
+        {
+          "caller": "SpiTestAll",
+          "callee": "SpiReliabilityTest",
+          "lineNumber": 473
+        },
+        {
+          "caller": "SpiTestAll",
+          "callee": "HDF_LOGE",
+          "lineNumber": 478
+        },
+        {
+          "caller": "SpiIfPerformanceTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 487
+        },
+        {
+          "caller": "SpiIfPerformanceTest",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 498
+        },
+        {
+          "caller": "SpiIfPerformanceTest",
+          "callee": "SpiGetCfg",
+          "lineNumber": 499
+        },
+        {
+          "caller": "SpiIfPerformanceTest",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 500
+        },
+        {
+          "caller": "SpiIfPerformanceTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 504
+        },
+        {
+          "caller": "SpiTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 533
+        },
+        {
+          "caller": "SpiTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 535
+        },
+        {
+          "caller": "SpiTestExecute",
+          "callee": "SpiTesterGet",
+          "lineNumber": 540
+        },
+        {
+          "caller": "SpiTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 542
+        },
+        {
+          "caller": "SpiTestExecute",
+          "callee": "func",
+          "lineNumber": 551
+        },
+        {
+          "caller": "SpiTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 555
+        },
+        {
+          "caller": "SpiTestExecute",
+          "callee": "SpiTesterPut",
+          "lineNumber": 556
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 5,
+        "functionCount": 14,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/spi_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 55,
+      "nonEmptyLines": 46,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

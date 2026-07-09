@@ -1,0 +1,224 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/support/platform/src/pcie/pcie_dispatch.c",
+      "type": "file",
+      "name": "pcie_dispatch.c",
+      "filePath": "framework/support/platform/src/pcie/pcie_dispatch.c",
+      "summary": "HDF平台PCI Express总线驱动的分发层，处理用户态IO请求到核心层的命令路由。",
+      "tags": [
+        "调度层",
+        "PCIe",
+        "C语言"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/support/platform/src/pcie/pcie_dispatch.c:PcieCmdRead",
+      "type": "function",
+      "name": "PcieCmdRead",
+      "filePath": "framework/support/platform/src/pcie/pcie_dispatch.c",
+      "lineRange": [
+        32,
+        77
+      ],
+      "summary": "PCI Express总线数据读取函数。",
+      "tags": [
+        "数据读取"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/pcie/pcie_dispatch.c:PcieCmdWrite",
+      "type": "function",
+      "name": "PcieCmdWrite",
+      "filePath": "framework/support/platform/src/pcie/pcie_dispatch.c",
+      "lineRange": [
+        79,
+        108
+      ],
+      "summary": "PCI Express总线数据写入函数。",
+      "tags": [
+        "数据写入"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/pcie/pcie_dispatch.c:PcieIoDmaCb",
+      "type": "function",
+      "name": "PcieIoDmaCb",
+      "filePath": "framework/support/platform/src/pcie/pcie_dispatch.c",
+      "lineRange": [
+        110,
+        145
+      ],
+      "summary": "PCI Express总线内部辅助函数。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/pcie/pcie_dispatch.c:DmaToDevice",
+      "type": "function",
+      "name": "DmaToDevice",
+      "filePath": "framework/support/platform/src/pcie/pcie_dispatch.c",
+      "lineRange": [
+        147,
+        161
+      ],
+      "summary": "PCI Express总线内部辅助函数。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/pcie/pcie_dispatch.c:DeviceToDma",
+      "type": "function",
+      "name": "DeviceToDma",
+      "filePath": "framework/support/platform/src/pcie/pcie_dispatch.c",
+      "lineRange": [
+        163,
+        177
+      ],
+      "summary": "PCI Express总线内部辅助函数。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/pcie/pcie_dispatch.c:PcieCmdDmaMap",
+      "type": "function",
+      "name": "PcieCmdDmaMap",
+      "filePath": "framework/support/platform/src/pcie/pcie_dispatch.c",
+      "lineRange": [
+        179,
+        210
+      ],
+      "summary": "PCI Express总线内部辅助函数。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/pcie/pcie_dispatch.c:PcieCmdDmaUnmap",
+      "type": "function",
+      "name": "PcieCmdDmaUnmap",
+      "filePath": "framework/support/platform/src/pcie/pcie_dispatch.c",
+      "lineRange": [
+        212,
+        227
+      ],
+      "summary": "PCI Express总线内部辅助函数。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/pcie/pcie_dispatch.c:PcieIoCallback",
+      "type": "function",
+      "name": "PcieIoCallback",
+      "filePath": "framework/support/platform/src/pcie/pcie_dispatch.c",
+      "lineRange": [
+        229,
+        254
+      ],
+      "summary": "PCI Express总线内部辅助函数。",
+      "tags": [
+        "回调函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/support/platform/src/pcie/pcie_dispatch.c:PcieIoDispatch",
+      "type": "function",
+      "name": "PcieIoDispatch",
+      "filePath": "framework/support/platform/src/pcie/pcie_dispatch.c",
+      "lineRange": [
+        267,
+        301
+      ],
+      "summary": "导出给Dispatch层的调度函数，根据命令码分发到对应处理函数。",
+      "tags": [
+        "调度分发"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/support/platform/src/pcie/pcie_dispatch.c",
+      "target": "function:framework/support/platform/src/pcie/pcie_dispatch.c:PcieCmdRead",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/pcie/pcie_dispatch.c",
+      "target": "function:framework/support/platform/src/pcie/pcie_dispatch.c:PcieCmdWrite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/pcie/pcie_dispatch.c",
+      "target": "function:framework/support/platform/src/pcie/pcie_dispatch.c:PcieIoDmaCb",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/pcie/pcie_dispatch.c",
+      "target": "function:framework/support/platform/src/pcie/pcie_dispatch.c:DmaToDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/pcie/pcie_dispatch.c",
+      "target": "function:framework/support/platform/src/pcie/pcie_dispatch.c:DeviceToDma",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/pcie/pcie_dispatch.c",
+      "target": "function:framework/support/platform/src/pcie/pcie_dispatch.c:PcieCmdDmaMap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/pcie/pcie_dispatch.c",
+      "target": "function:framework/support/platform/src/pcie/pcie_dispatch.c:PcieCmdDmaUnmap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/pcie/pcie_dispatch.c",
+      "target": "function:framework/support/platform/src/pcie/pcie_dispatch.c:PcieIoCallback",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/pcie/pcie_dispatch.c",
+      "target": "function:framework/support/platform/src/pcie/pcie_dispatch.c:PcieIoDispatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/pcie/pcie_dispatch.c",
+      "target": "function:framework/support/platform/src/pcie/pcie_dispatch.c:PcieIoDispatch",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/sample/platform/uart/dispatch/hello_uart_dispatch.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 28,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 17,
+          "endLine": 34,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "UartOpen",
+          "lineNumber": 21
+        },
+        {
+          "caller": "main",
+          "callee": "HDF_LOGE",
+          "lineNumber": 23
+        },
+        {
+          "caller": "main",
+          "callee": "UartWrite",
+          "lineNumber": 27
+        },
+        {
+          "caller": "main",
+          "callee": "strlen",
+          "lineNumber": 27
+        },
+        {
+          "caller": "main",
+          "callee": "HDF_LOGE",
+          "lineNumber": 29
+        },
+        {
+          "caller": "main",
+          "callee": "UartClose",
+          "lineNumber": 32
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/sample/platform/uart/dispatch/uart_if.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 96,
+      "nonEmptyLines": 83,
+      "functions": [
+        {
+          "name": "UartWrite",
+          "startLine": 54,
+          "endLine": 83,
+          "params": [
+            "handle",
+            "data",
+            "size"
+          ]
+        },
+        {
+          "name": "UartClose",
+          "startLine": 85,
+          "endLine": 96,
+          "params": [
+            "handle"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "UartWrite",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "UartClose",
+          "line": 85,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "UartWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 60
+        },
+        {
+          "caller": "UartWrite",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 64
+        },
+        {
+          "caller": "UartWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 66
+        },
+        {
+          "caller": "UartWrite",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 70
+        },
+        {
+          "caller": "UartWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 71
+        },
+        {
+          "caller": "UartWrite",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 72
+        },
+        {
+          "caller": "UartWrite",
+          "callee": "Dispatch",
+          "lineNumber": 77
+        },
+        {
+          "caller": "UartWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 79
+        },
+        {
+          "caller": "UartWrite",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 81
+        },
+        {
+          "caller": "UartClose",
+          "callee": "HDF_LOGE",
+          "lineNumber": 90
+        },
+        {
+          "caller": "UartClose",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 94
+        },
+        {
+          "caller": "UartClose",
+          "callee": "OsalMemFree",
+          "lineNumber": 95
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/sample/platform/uart/dispatch/uart_if.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 27,
+      "nonEmptyLines": 20,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

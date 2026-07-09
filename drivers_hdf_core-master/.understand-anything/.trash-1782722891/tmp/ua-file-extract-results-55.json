@@ -1,0 +1,837 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "adapter/khdf/liteos/model/misc/light/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 39,
+      "nonEmptyLines": 35,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/model/misc/light/Kconfig",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 33,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/model/misc/light/Makefile",
+      "language": "makefile",
+      "fileCategory": "infra",
+      "totalLines": 39,
+      "nonEmptyLines": 33,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "stepCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/model/misc/vibrator/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 53,
+      "nonEmptyLines": 48,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/model/misc/vibrator/Kconfig",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 41,
+      "nonEmptyLines": 39,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/model/misc/vibrator/Makefile",
+      "language": "makefile",
+      "fileCategory": "infra",
+      "totalLines": 47,
+      "nonEmptyLines": 40,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "stepCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/model/network/ethernet/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 42,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/model/network/ethernet/Kconfig",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 33,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/model/network/ethernet/Makefile",
+      "language": "makefile",
+      "fileCategory": "infra",
+      "totalLines": 40,
+      "nonEmptyLines": 36,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "stepCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/model/network/wifi/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 77,
+      "nonEmptyLines": 73,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/model/network/wifi/bus/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 51,
+      "nonEmptyLines": 48,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/model/network/wifi/bus/Kconfig",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 61,
+      "nonEmptyLines": 56,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/model/network/wifi/Kconfig",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 35,
+      "nonEmptyLines": 34,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/model/network/wifi/Makefile",
+      "language": "makefile",
+      "fileCategory": "infra",
+      "totalLines": 109,
+      "nonEmptyLines": 95,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "stepCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/model/network/wifi/platform/src/hdf_wlan_queue.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 100,
+      "nonEmptyLines": 93,
+      "functions": [
+        {
+          "name": "DestroyQueue",
+          "startLine": 56,
+          "endLine": 67,
+          "params": [
+            "queue"
+          ]
+        },
+        {
+          "name": "PushQueue",
+          "startLine": 86,
+          "endLine": 100,
+          "params": [
+            "queue",
+            "context"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DestroyQueue",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "PushQueue",
+          "line": 86,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DestroyQueue",
+          "callee": "LOS_QueueDelete",
+          "lineNumber": 62
+        },
+        {
+          "caller": "DestroyQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 64
+        },
+        {
+          "caller": "DestroyQueue",
+          "callee": "OsalMemFree",
+          "lineNumber": 66
+        },
+        {
+          "caller": "PushQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 89
+        },
+        {
+          "caller": "PushQueue",
+          "callee": "LOS_QueueWriteCopy",
+          "lineNumber": 94
+        },
+        {
+          "caller": "PushQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 96
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/model/sensor/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 115,
+      "nonEmptyLines": 105,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/model/sensor/Kconfig",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 119,
+      "nonEmptyLines": 117,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/model/sensor/Makefile",
+      "language": "makefile",
+      "fileCategory": "infra",
+      "totalLines": 90,
+      "nonEmptyLines": 77,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "stepCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/model/storage/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 85,
+      "nonEmptyLines": 75,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/model/storage/include/mmc/mmc_block_lite.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 36,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/model/storage/include/mtd/mtd_legacy_lite.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 90,
+      "nonEmptyLines": 78,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/model/storage/Kconfig",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 41,
+      "nonEmptyLines": 39,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/model/storage/Makefile",
+      "language": "makefile",
+      "fileCategory": "infra",
+      "totalLines": 66,
+      "nonEmptyLines": 58,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "stepCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/model/storage/src/mmc/mmc_block_lite.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 367,
+      "nonEmptyLines": 316,
+      "functions": [
+        {
+          "name": "LiteosBlockOpen",
+          "startLine": 80,
+          "endLine": 84,
+          "params": [
+            "vnode"
+          ]
+        },
+        {
+          "name": "LiteosBlockClose",
+          "startLine": 86,
+          "endLine": 90,
+          "params": [
+            "vnode"
+          ]
+        },
+        {
+          "name": "LiteosBlockRead",
+          "startLine": 92,
+          "endLine": 115,
+          "params": [
+            "vnode",
+            "buf",
+            "secStart",
+            "nSecs"
+          ]
+        },
+        {
+          "name": "LiteosBlockWrite",
+          "startLine": 117,
+          "endLine": 140,
+          "params": [
+            "vnode",
+            "buf",
+            "secStart",
+            "nSecs"
+          ]
+        },
+        {
+          "name": "LiteosBlockGeometry",
+          "startLine": 142,
+          "endLine": 165,
+          "params": [
+            "vnode",
+            "geometry"
+          ]
+        },
+        {
+          "name": "LiteosBlockSaveGeometry",
+          "startLine": 167,
+          "endLine": 193,
+          "params": [
+            "vnode",
+            "arg"
+          ]
+        },
+        {
+          "name": "MmcBlockGetAuSize",
+          "startLine": 195,
+          "endLine": 214,
+          "params": [
+            "mb",
+            "auSize"
+          ]
+        },
+        {
+          "name": "LiteosBlockIoctl",
+          "startLine": 216,
+          "endLine": 270,
+          "params": [
+            "vnode",
+            "cmd",
+            "arg"
+          ]
+        },
+        {
+          "name": "MmcBlockOsInit",
+          "startLine": 288,
+          "endLine": 329,
+          "params": [
+            "mmcDevice"
+          ]
+        },
+        {
+          "name": "MmcBlockOsUninit",
+          "startLine": 331,
+          "endLine": 348,
+          "params": [
+            "mmcDevice"
+          ]
+        },
+        {
+          "name": "StorageBlockMmcErase",
+          "startLine": 358,
+          "endLine": 367,
+          "params": [
+            "diskId",
+            "secStart",
+            "secNr"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "RtDeviceBlkGeometry",
+          "startLine": 54,
+          "endLine": 58,
+          "methods": [],
+          "properties": [
+            "sectorCount",
+            "bytesPerSector",
+            "blockSize"
+          ]
+        },
+        {
+          "name": "disk_divide_info",
+          "startLine": 60,
+          "endLine": 60,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "block_operations",
+          "startLine": 272,
+          "endLine": 272,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "MmcBlock",
+          "startLine": 286,
+          "endLine": 286,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "RtDeviceBlkGeometry",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "disk_divide_info",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "block_operations",
+          "line": 272,
+          "isDefault": false
+        },
+        {
+          "name": "MmcBlock",
+          "line": 286,
+          "isDefault": false
+        },
+        {
+          "name": "MmcBlockOsInit",
+          "line": 288,
+          "isDefault": false
+        },
+        {
+          "name": "MmcBlockOsUninit",
+          "line": 331,
+          "isDefault": false
+        },
+        {
+          "name": "StorageBlockMmcErase",
+          "line": 358,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "LiteosBlockRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 99
+        },
+        {
+          "caller": "LiteosBlockRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "LiteosBlockRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 110
+        },
+        {
+          "caller": "LiteosBlockRead",
+          "callee": "MmcDeviceRead",
+          "lineNumber": 114
+        },
+        {
+          "caller": "LiteosBlockWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 124
+        },
+        {
+          "caller": "LiteosBlockWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 131
+        },
+        {
+          "caller": "LiteosBlockWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 135
+        },
+        {
+          "caller": "LiteosBlockWrite",
+          "callee": "MmcDeviceWrite",
+          "lineNumber": 139
+        },
+        {
+          "caller": "LiteosBlockGeometry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 147
+        },
+        {
+          "caller": "LiteosBlockGeometry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 152
+        },
+        {
+          "caller": "LiteosBlockGeometry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 156
+        },
+        {
+          "caller": "LiteosBlockSaveGeometry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 174
+        },
+        {
+          "caller": "LiteosBlockSaveGeometry",
+          "callee": "LiteosBlockGeometry",
+          "lineNumber": 178
+        },
+        {
+          "caller": "LiteosBlockSaveGeometry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 180
+        },
+        {
+          "caller": "LiteosBlockSaveGeometry",
+          "callee": "LOS_CopyFromKernel",
+          "lineNumber": 186
+        },
+        {
+          "caller": "LiteosBlockSaveGeometry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 189
+        },
+        {
+          "caller": "MmcBlockGetAuSize",
+          "callee": "HDF_LOGE",
+          "lineNumber": 201
+        },
+        {
+          "caller": "MmcBlockGetAuSize",
+          "callee": "HDF_LOGE",
+          "lineNumber": 207
+        },
+        {
+          "caller": "LiteosBlockIoctl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 225
+        },
+        {
+          "caller": "LiteosBlockIoctl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 231
+        },
+        {
+          "caller": "LiteosBlockIoctl",
+          "callee": "LiteosBlockSaveGeometry",
+          "lineNumber": 237
+        },
+        {
+          "caller": "LiteosBlockIoctl",
+          "callee": "MmcDeviceIsPresent",
+          "lineNumber": 240
+        },
+        {
+          "caller": "LiteosBlockIoctl",
+          "callee": "LOS_CopyFromKernel",
+          "lineNumber": 241
+        },
+        {
+          "caller": "LiteosBlockIoctl",
+          "callee": "MmcBlockGetAuSize",
+          "lineNumber": 247
+        },
+        {
+          "caller": "LiteosBlockIoctl",
+          "callee": "LOS_CopyFromKernel",
+          "lineNumber": 250
+        },
+        {
+          "caller": "LiteosBlockIoctl",
+          "callee": "LOS_CopyFromKernel",
+          "lineNumber": 258
+        },
+        {
+          "caller": "MmcBlockOsInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 296
+        },
+        {
+          "caller": "MmcBlockOsInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 302
+        },
+        {
+          "caller": "MmcBlockOsInit",
+          "callee": "los_alloc_diskid_byname",
+          "lineNumber": 306
+        },
+        {
+          "caller": "MmcBlockOsInit",
+          "callee": "los_disk_init",
+          "lineNumber": 312
+        },
+        {
+          "caller": "MmcBlockOsInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 314
+        },
+        {
+          "caller": "MmcBlockOsInit",
+          "callee": "get_disk",
+          "lineNumber": 318
+        },
+        {
+          "caller": "MmcBlockOsInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 320
+        },
+        {
+          "caller": "MmcBlockOsUninit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 337
+        },
+        {
+          "caller": "MmcBlockOsUninit",
+          "callee": "los_get_diskid_byname",
+          "lineNumber": 342
+        },
+        {
+          "caller": "MmcBlockOsUninit",
+          "callee": "los_disk_deinit",
+          "lineNumber": 343
+        },
+        {
+          "caller": "StorageBlockMmcErase",
+          "callee": "MmcBlockFromDiskId",
+          "lineNumber": 362
+        },
+        {
+          "caller": "StorageBlockMmcErase",
+          "callee": "MmcDeviceErase",
+          "lineNumber": 366
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 11,
+        "classCount": 4
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/model/storage/src/mtd/mtd_block_lite.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 148,
+      "nonEmptyLines": 130,
+      "functions": [
+        {
+          "name": "LiteosMtdBlockOpen",
+          "startLine": 39,
+          "endLine": 43,
+          "params": [
+            "vnode"
+          ]
+        },
+        {
+          "name": "LiteosMtdBlockClose",
+          "startLine": 45,
+          "endLine": 49,
+          "params": [
+            "vnode"
+          ]
+        },
+        {
+          "name": "LiteosMtdBlockRead",
+          "startLine": 51,
+          "endLine": 59,
+          "params": [
+            "vnode",
+            "buf",
+            "secStart",
+            "nSecs"
+          ]
+        },
+        {
+          "name": "LiteosMtdBlockWrite",
+          "startLine": 61,
+          "endLine": 69,
+          "params": [
+            "vnode",
+            "buf",
+            "secStart",
+            "nSecs"
+          ]
+        },
+        {
+          "name": "LiteosMtdBlockGeometry",
+          "startLine": 71,
+          "endLine": 76,
+          "params": [
+            "vnode",
+            "geometry"
+          ]
+        },
+        {
+          "name": "LiteosMtdBlockIoctl",
+          "startLine": 78,
+          "endLine": 84,
+          "params": [
+            "vnode",
+            "cmd",
+            "arg"
+          ]
+        },
+        {
+          "name": "MtdBlockOsInit",
+          "startLine": 117,
+          "endLine": 142,
+          "params": [
+            "mtdDevice"
+          ]
+        },
+        {
+          "name": "MtdBlockOsUninit",
+          "startLine": 144,
+          "endLine": 147,
+          "params": [
+            "mtdDevice"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "block_operations",
+          "startLine": 86,
+          "endLine": 86,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "block_operations",
+          "startLine": 96,
+          "endLine": 96,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "block_operations",
+          "line": 86,
+          "isDefault": false
+        },
+        {
+          "name": "block_operations",
+          "line": 96,
+          "isDefault": false
+        },
+        {
+          "name": "MtdBlockOsInit",
+          "line": 117,
+          "isDefault": false
+        },
+        {
+          "name": "MtdBlockOsUninit",
+          "line": 144,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MtdBlockOsInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 123
+        },
+        {
+          "caller": "MtdBlockOsInit",
+          "callee": "register_blockdriver",
+          "lineNumber": 135
+        },
+        {
+          "caller": "MtdBlockOsInit",
+          "callee": "GetDevNandOps",
+          "lineNumber": 135
+        },
+        {
+          "caller": "MtdBlockOsInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 137
+        },
+        {
+          "caller": "MtdBlockOsInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 140
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 8,
+        "classCount": 2
+      }
+    }
+  ]
+}

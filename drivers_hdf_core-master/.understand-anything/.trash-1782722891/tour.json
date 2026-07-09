@@ -1,0 +1,148 @@
+[
+  {
+    "order": 1,
+    "title": "项目概览：HDF驱动子系统",
+    "description": "从项目顶级README开始，了解OpenHarmony HDF（Hardware Driver Foundation）驱动子系统的整体定位与核心能力。HDF提供统一的驱动框架、配置管理、通用驱动模型和硬件驱动接口，实现'一次开发、多系统部署'的跨平台目标。该文档概述了驱动框架的核心架构、目录结构以及Audio、Display、Input、WLAN等驱动模型的使用指南。随后的framework子目录README进一步细化各驱动模型的具体说明。",
+    "nodeIds": [
+      "document:README.md",
+      "document:README_zh.md",
+      "document:framework/README.md",
+      "document:framework/README_zh.md"
+    ]
+  },
+  {
+    "order": 2,
+    "title": "核心基础：Shared共享接口层",
+    "description": "framework/core/shared定义了HDF框架的架构契约——面向对象风格的服务接口基类。devmgr_service_if.h、devsvc_manager_if.h等头文件以虚方法声明了设备管理器、设备服务管理器等核心组件必须实现的抽象接口。hdf_object_manager.h提供对象的统一注册和生命周期管理机制，hdf_service_info.h定义设备服务发布的元数据结构，hdf_attribute_manager.h封装设备属性配置的读写接口。这些共享接口使得host（驱动宿主）和manager（设备管理器）可以在不同内核上独立实现，是实现跨平台的关键。",
+    "nodeIds": [
+      "file:framework/core/shared/include/devmgr_service_if.h",
+      "file:framework/core/shared/include/hdf_object_manager.h",
+      "file:framework/core/shared/include/hdf_service_info.h",
+      "file:framework/core/shared/include/hdf_attribute_manager.h",
+      "file:framework/core/shared/include/hdf_service_record.h"
+    ],
+    "languageLesson": "HDF采用面向对象C语言风格设计，以结构体嵌套函数指针表实现多态。每个服务接口都是一个包含析构函数（Destroy）的基类结构体，具体实现通过'继承'基类并填充自己的操作函数表来提供多态行为——这种模式在Linux内核和嵌入式系统中广泛使用，避免了C++的运行时开销。"
+  },
+  {
+    "order": 3,
+    "title": "设备管理器（Manager）：驱动编排中枢",
+    "description": "framework/core/manager是实现设备生命周期管理的核心服务。DevMgrService（devmgr_service.h/.c）负责设备的热插拔检测、驱动加载调度和设备节点管理。DevSvcManager（devsvc_manager.h/.c）管理设备发布的服务注册与发现。hdf_driver_installer.h定义了驱动的动态安装和注册机制。devmgr_service_start.c在系统启动时初始化Manager服务并启动IPC监听。Manager是整个HDF框架的'大脑'——它决定哪个驱动在哪个Host中运行，并协调驱动之间的服务依赖关系。",
+    "nodeIds": [
+      "file:framework/core/manager/include/devmgr_service.h",
+      "file:framework/core/manager/include/devsvc_manager.h",
+      "file:framework/core/manager/include/hdf_driver_installer.h",
+      "file:framework/core/manager/src/devmgr_service.c",
+      "file:framework/core/common/src/devmgr_service_start.c"
+    ]
+  },
+  {
+    "order": 4,
+    "title": "驱动宿主（Host）：驱动运行容器",
+    "description": "framework/core/host是驱动实例的实际运行环境。DevHostService（devhost_service.h/.c）管理驱动宿主的生命周期，负责驱动模块的动态加载（hdf_driver_loader.h/.c）和设备身份令牌（hdf_device_token.h）的创建与验证。hdf_service_observer.h实现观察者模式，用于服务状态变更的事件通知；hdf_power_manager.h管理设备电源状态的转换和PM任务队列调度。Host与Manager通过IPC通信：Manager分配设备到Host，Host上报设备和服务状态。了解Host和Manager的协作关系是理解HDF运行时行为的关键。",
+    "nodeIds": [
+      "file:framework/core/host/include/devhost_service.h",
+      "file:framework/core/host/include/hdf_driver_loader.h",
+      "file:framework/core/host/include/hdf_device_token.h",
+      "file:framework/core/host/include/hdf_service_observer.h",
+      "file:framework/core/host/src/devhost_service.c"
+    ]
+  },
+  {
+    "order": 5,
+    "title": "配置系统：HCS配置语言与hc-gen编译器",
+    "description": "HDF的驱动配置使用自研的HCS（HDF Configuration Source）语言描述，由hc-gen编译器处理。hc-gen的AST层（ast.h/.cpp）定义了ConfigNode、ConfigTerm、ConfigArray等节点类型，支持节点引用、复制和继承展开。bytecode_gen.cpp将AST编译为紧凑的二进制字节码（HCB格式），供内核态运行时高效解析。hc-gen支持多种编译模式：二进制编译（默认）、文本编译、宏生成和反编译。框架运行时通过hdf_attribute.c加载HCS配置树并按路径查询设备属性，实现配置驱动的设备初始化。",
+    "nodeIds": [
+      "file:framework/tools/hc-gen/src/main.cpp",
+      "file:framework/tools/hc-gen/src/ast.h",
+      "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "file:framework/tools/hc-gen/src/bytecode_gen.h",
+      "file:framework/core/common/src/hdf_attribute.c"
+    ],
+    "languageLesson": "HCS配置语言支持模板（template）和节点继承——一个设备节点可以基于模板创建并通过'copy'或'include'复用其他节点的属性，这与面向对象中的继承和组合概念相似。二进制字节码格式（HCB）将配置树序列化为紧凑的二进制表示，包含操作码（OPCODE）、数据类型标记和引用索引，比原始HCS文本小数十倍，适合嵌入式环境。"
+  },
+  {
+    "order": 6,
+    "title": "平台支撑层：GPIO、I2C、SPI、UART等硬件抽象",
+    "description": "framework/support/platform为常见的外设总线（GPIO、I2C、SPI、UART、PWM、ADC、DAC、RTC、Watchdog、Regulator等）提供统一的HDF驱动接口。以gpio_core.h/.c为例，它定义了GPIO引脚的方向设置、电平读写和中断配置的标准接口；i2c_core.h定义了I2C总线的传输消息结构和时序配置接口。这些平台驱动接口是上层驱动模型的基础——例如Display模型通过SPI和GPIO控制LCD面板，Sensor模型通过I2C/SPI读取传感器数据。这一步展示了HDF如何将异构硬件抽象为统一接口。",
+    "nodeIds": [
+      "file:framework/support/platform/include/gpio/gpio_core.h",
+      "file:framework/support/platform/include/i2c/i2c_core.h",
+      "file:framework/support/platform/include/spi/spi_core.h",
+      "file:framework/support/platform/include/uart/uart_core.h",
+      "file:framework/support/platform/src/gpio/gpio_core.c"
+    ]
+  },
+  {
+    "order": 7,
+    "title": "驱动模型（上）：Audio音频、Display显示、Input输入",
+    "description": "framework/model包含HDF提供的通用驱动框架模型。Audio模型（audio_core.c）管理音频驱动全局初始化和设备树解析，通过Codec/DAI/DSP/DMA四类接口抽象不同音频硬件。Display模型（hdf_disp.c/.h）提供面板注册、背光控制、电源管理和ESD检测恢复功能，支持MIPI DSI/LCD等多种显示接口。Input模型（hdf_input_device_manager.c/.h）实现输入设备的统一管理，包括设备注册/注销、事件缓冲队列和HID适配，支持触摸屏、键盘、编码器、红外等多种输入设备。这些模型建立在平台支撑层之上，遵循统一的HDF驱动模型接口规范。",
+    "nodeIds": [
+      "file:framework/model/audio/core/src/audio_core.c",
+      "file:framework/model/display/driver/hdf_disp.c",
+      "file:framework/model/display/driver/hdf_disp.h",
+      "file:framework/model/input/driver/hdf_input_device_manager.c",
+      "file:framework/model/input/driver/hdf_input_device_manager.h"
+    ]
+  },
+  {
+    "order": 8,
+    "title": "驱动模型（下）：网络/WiFi、传感器、存储、USB",
+    "description": "WiFi模型（wifi_base.c）是HDF中最大的驱动模块之一（超过1800行），涵盖芯片初始化、AP/STA模式切换、功率管理和特性协商。网络设备模型（net_device.c）提供统一的网络设备收发、地址设置和DHCP控制。Sensor模型（sensor_device_manager.c）管理多种传感器（加速度计、陀螺仪、环境光、气压计等）的注册、数据采集和命令路由。Storage模型支持eMMC/SD/SDIO协议栈。USB模型提供即插即用管理和DDK驱动加载机制。这些模型共同覆盖了嵌入式设备的主要外设类别，体现了HDF'一次开发'的设计理念。",
+    "nodeIds": [
+      "file:framework/model/network/wifi/core/module/wifi_base.c",
+      "file:framework/model/network/common/netdevice/net_device.c",
+      "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "file:framework/model/storage/include/mmc/mmc_protocol.h",
+      "file:framework/model/usb/src/usb_ddk_pnp_loader.c"
+    ]
+  },
+  {
+    "order": 9,
+    "title": "HDI与IDL：硬件驱动接口代码生成",
+    "description": "hdi-gen（Hardware Driver Interface Generator）是将IDL（接口定义语言）文件编译为C/C++/Java驱动代码的工具。parser.cpp将Token流解析为包含接口定义、方法签名和类型的AST。ast_type.cpp/.h定义了所有IDL类型的虚函数及序列化/反序列化接口。c_client_proxy_code_emitter.cpp生成C语言客户端代理代码，负责IPC调用、参数序列化和服务发现。hdi-gen的完整流程是：IDL文件 -> 预处理 -> 词法/语法解析 -> AST构建 -> 代码生成，最终产出Client Proxy（客户端代理）、Service Stub（服务端桩）、以及Parcel序列化代码，使不同进程/核间的驱动调用通过IPC透明化。",
+    "nodeIds": [
+      "file:framework/tools/hdi-gen/main.cpp",
+      "file:framework/tools/hdi-gen/parser/parser.cpp",
+      "file:framework/tools/hdi-gen/ast/ast_type.cpp",
+      "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp"
+    ],
+    "languageLesson": "IDL（Interface Definition Language）是一种描述接口契约的领域特定语言（DSL），类似于Android的AIDL或gRPC的Protobuf。hdi-gen的代码生成采用Emitter模式——每种语言（C/C++/Java）对应一个CodeEmitter子类，负责生成该语言版本的类型声明、序列化代码和IPC代理。这种设计使添加新语言支持只需实现新的Emitter即可。"
+  },
+  {
+    "order": 10,
+    "title": "内核适配层：KHDF（Linux/LiteOS）",
+    "description": "adapter/khdf/是HDF框架的内核适配层（KHDF），将HDF的抽象接口映射到具体内核的实现。Linux适配器（adapter/khdf/linux/）通过Makefile构建系统将HDF编译为Linux内核模块，patch_hdf.sh脚本将HDF代码注入Linux内核源码树。协议实现（gpio_adapter.c、i2c_adapter.c等）将各自的平台驱动接口适配到Linux内核的GPIOLIB/I2C等子系统。OSAL（操作系统抽象层，osal_workqueue.c）提供线程、工作队列、互斥锁、定时器等操作系统服务的统一封装。LiteOS和LiteOS-M适配器为资源受限的轻量级物联网系统提供精简实现。KHDF是HDF'多系统部署'能力的关键实现。",
+    "nodeIds": [
+      "file:adapter/khdf/linux/patch_hdf.sh",
+      "file:adapter/khdf/linux/platform/gpio/gpio_adapter.c",
+      "file:adapter/khdf/linux/osal/src/osal_workqueue.c",
+      "file:adapter/khdf/linux/Makefile",
+      "document:adapter/khdf/linux/README_zh.md"
+    ]
+  },
+  {
+    "order": 11,
+    "title": "用户态适配：UHDF与UHDF2",
+    "description": "UHDF（User-mode HDF）将HDF驱动框架扩展到用户态。UHDF2是最新一代用户态框架，adapter/uhdf2/提供了完整的用户态驱动开发能力。示例驱动sample_driver.cpp演示了标准的驱动注册和回调实现模式，sample_hdi.h以IDL风格定义服务接口。hcs_dm_parser.c负责将HCB二进制配置解析为内部设备管理结构。UHDF2适用于不需要内核态权限的驱动场景（如外设驱动），通过用户态IPC（RPC）与内核态HDF通信，形成'Kernel HDF + User HDF'的分层架构，降低了驱动开发的内核依赖门槛。",
+    "nodeIds": [
+      "file:adapter/uhdf2/host/test/unittest/sample_driver/sample_driver.cpp",
+      "file:adapter/uhdf2/host/test/unittest/sample_driver/sample_hdi.h",
+      "file:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c",
+      "document:adapter/uhdf2/README_zh.md",
+      "document:adapter/uhdf/README_zh.md"
+    ]
+  },
+  {
+    "order": 12,
+    "title": "开发工具链与生态系统",
+    "description": "HDF提供完整的开发工具链支撑驱动开发全流程。hdf_dev_eco_tool（main.py）是一个Python命令行工具，通过守护进程模式提供vendor/module/driver/config的增删改查操作，hdf_command_error_code.py定义统一错误码，hdf_utils.py提供路径解析、模板渲染、构建文件解析等公共工具，hdf_tool_settings.py管理全局配置。hdf_dbg（hdf_dbg.cpp）是HDF调试工具，支持用户态和内核态的设备与服务信息查询、HDI接口参数注入调试。bundle.json是OpenHarmony的Bundle描述文件，定义HDF子系统的元数据、依赖项和API声明。",
+    "nodeIds": [
+      "file:framework/tools/hdf_dev_eco_tool/main.py",
+      "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_tool_commands.py",
+      "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py",
+      "file:framework/tools/hdf_dbg/hdf_dbg.cpp",
+      "config:bundle.json"
+    ],
+    "languageLesson": "hdf_dev_eco_tool采用Python的命令行守护进程架构——main.py启动一个持久化服务进程（Daemon），客户端通过命令行参数触发不同Handler执行。Handler采用命令模式（Command Pattern）：每个子命令（add/delete/get/set）有独立的Handler类，继承HdfCommandHandlerBase基类，通过hdf_tool_commands.py注册到命令路由表。这种设计使新增命令只需添加一个Handler文件即可。"
+  }
+]

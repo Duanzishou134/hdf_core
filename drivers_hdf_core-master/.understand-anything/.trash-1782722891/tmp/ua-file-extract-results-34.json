@@ -1,0 +1,876 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/test/unittest/platform/common/timer_driver_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 121,
+      "nonEmptyLines": 102,
+      "functions": [
+        {
+          "name": "TimerTestDispatch",
+          "startLine": 19,
+          "endLine": 38,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "TimerTestReadConfig",
+          "startLine": 40,
+          "endLine": 76,
+          "params": [
+            "config",
+            "node"
+          ]
+        },
+        {
+          "name": "TimerTestBind",
+          "startLine": 78,
+          "endLine": 97,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "TimerTestInit",
+          "startLine": 99,
+          "endLine": 103,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "TimerTestRelease",
+          "startLine": 105,
+          "endLine": 112,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "TimerTestConfig",
+          "startLine": 17,
+          "endLine": 17,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 114,
+          "endLine": 114,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "TimerTestConfig",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 114,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "TimerTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 25
+        },
+        {
+          "caller": "TimerTestDispatch",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 28
+        },
+        {
+          "caller": "TimerTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 29
+        },
+        {
+          "caller": "TimerTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 33
+        },
+        {
+          "caller": "TimerTestReadConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 45
+        },
+        {
+          "caller": "TimerTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 47
+        },
+        {
+          "caller": "TimerTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 51
+        },
+        {
+          "caller": "TimerTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 55
+        },
+        {
+          "caller": "TimerTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "TimerTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 61
+        },
+        {
+          "caller": "TimerTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 63
+        },
+        {
+          "caller": "TimerTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 67
+        },
+        {
+          "caller": "TimerTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 69
+        },
+        {
+          "caller": "TimerTestReadConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 73
+        },
+        {
+          "caller": "TimerTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "TimerTestBind",
+          "callee": "TimerTestReadConfig",
+          "lineNumber": 88
+        },
+        {
+          "caller": "TimerTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 90
+        },
+        {
+          "caller": "TimerTestRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 110
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 5,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/timer_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 464,
+      "nonEmptyLines": 391,
+      "functions": [
+        {
+          "name": "TimerTestcaseCb",
+          "startLine": 29,
+          "endLine": 39,
+          "params": [
+            "number"
+          ]
+        },
+        {
+          "name": "TimerTestcaseOnceCb",
+          "startLine": 41,
+          "endLine": 46,
+          "params": [
+            "number"
+          ]
+        },
+        {
+          "name": "TimerSetTest",
+          "startLine": 48,
+          "endLine": 57,
+          "params": [
+            "test"
+          ]
+        },
+        {
+          "name": "TimerSetOnceTest",
+          "startLine": 59,
+          "endLine": 68,
+          "params": [
+            "test"
+          ]
+        },
+        {
+          "name": "TimerGetTest",
+          "startLine": 70,
+          "endLine": 87,
+          "params": [
+            "test"
+          ]
+        },
+        {
+          "name": "TimerStartTest",
+          "startLine": 89,
+          "endLine": 98,
+          "params": [
+            "test"
+          ]
+        },
+        {
+          "name": "TimerStopTest",
+          "startLine": 100,
+          "endLine": 109,
+          "params": [
+            "test"
+          ]
+        },
+        {
+          "name": "TimerOnceTestThreadFunc",
+          "startLine": 111,
+          "endLine": 132,
+          "params": [
+            "param"
+          ]
+        },
+        {
+          "name": "TimerPeriodTestThreadFunc",
+          "startLine": 134,
+          "endLine": 155,
+          "params": [
+            "param"
+          ]
+        },
+        {
+          "name": "TimerTestStartThread",
+          "startLine": 157,
+          "endLine": 195,
+          "params": [
+            "thread1",
+            "thread2"
+          ]
+        },
+        {
+          "name": "TimerTestCreateThread",
+          "startLine": 197,
+          "endLine": 215,
+          "params": [
+            "thread1",
+            "thread2",
+            "handle1",
+            "handle2"
+          ]
+        },
+        {
+          "name": "MultiThreadSourceRecycle",
+          "startLine": 217,
+          "endLine": 240,
+          "params": [
+            "thread1",
+            "thread2",
+            "handle1",
+            "handle2"
+          ]
+        },
+        {
+          "name": "TimerTestMultiThread",
+          "startLine": 242,
+          "endLine": 287,
+          "params": [
+            "test"
+          ]
+        },
+        {
+          "name": "TimerTestReliability",
+          "startLine": 289,
+          "endLine": 300,
+          "params": [
+            "test"
+          ]
+        },
+        {
+          "name": "TimerTestGetConfig",
+          "startLine": 302,
+          "endLine": 360,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "TimerIfPerformanceTest",
+          "startLine": 386,
+          "endLine": 415,
+          "params": [
+            "test"
+          ]
+        },
+        {
+          "name": "TimerTestExecute",
+          "startLine": 428,
+          "endLine": 464,
+          "params": [
+            "cmd"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "TimerTestFunc",
+          "startLine": 24,
+          "endLine": 27,
+          "methods": [
+            "(*Func)"
+          ],
+          "properties": [
+            "type"
+          ]
+        },
+        {
+          "name": "TimerTestFunc",
+          "startLine": 417,
+          "endLine": 417,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "(*Func)",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "TimerTestFunc",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "TimerTestFunc",
+          "line": 417,
+          "isDefault": false
+        },
+        {
+          "name": "TimerTestExecute",
+          "line": 428,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "TimerTestcaseCb",
+          "callee": "HDF_LOGD",
+          "lineNumber": 34
+        },
+        {
+          "caller": "TimerTestcaseOnceCb",
+          "callee": "HDF_LOGD",
+          "lineNumber": 43
+        },
+        {
+          "caller": "TimerSetTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 51
+        },
+        {
+          "caller": "TimerSetTest",
+          "callee": "HwTimerSet",
+          "lineNumber": 55
+        },
+        {
+          "caller": "TimerSetOnceTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 62
+        },
+        {
+          "caller": "TimerSetOnceTest",
+          "callee": "HwTimerSetOnce",
+          "lineNumber": 66
+        },
+        {
+          "caller": "TimerGetTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 73
+        },
+        {
+          "caller": "TimerGetTest",
+          "callee": "HwTimerGet",
+          "lineNumber": 80
+        },
+        {
+          "caller": "TimerGetTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 81
+        },
+        {
+          "caller": "TimerGetTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 85
+        },
+        {
+          "caller": "TimerStartTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "TimerStartTest",
+          "callee": "HwTimerStart",
+          "lineNumber": 96
+        },
+        {
+          "caller": "TimerStopTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "TimerStopTest",
+          "callee": "HwTimerStop",
+          "lineNumber": 107
+        },
+        {
+          "caller": "TimerOnceTestThreadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 116
+        },
+        {
+          "caller": "TimerOnceTestThreadFunc",
+          "callee": "HwTimerSetOnce",
+          "lineNumber": 121
+        },
+        {
+          "caller": "TimerOnceTestThreadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 122
+        },
+        {
+          "caller": "TimerOnceTestThreadFunc",
+          "callee": "HwTimerStart",
+          "lineNumber": 126
+        },
+        {
+          "caller": "TimerOnceTestThreadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 127
+        },
+        {
+          "caller": "TimerPeriodTestThreadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 139
+        },
+        {
+          "caller": "TimerPeriodTestThreadFunc",
+          "callee": "HwTimerSet",
+          "lineNumber": 144
+        },
+        {
+          "caller": "TimerPeriodTestThreadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 145
+        },
+        {
+          "caller": "TimerPeriodTestThreadFunc",
+          "callee": "HwTimerStart",
+          "lineNumber": 149
+        },
+        {
+          "caller": "TimerPeriodTestThreadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 150
+        },
+        {
+          "caller": "TimerTestStartThread",
+          "callee": "memset_s",
+          "lineNumber": 164
+        },
+        {
+          "caller": "TimerTestStartThread",
+          "callee": "memset_s",
+          "lineNumber": 165
+        },
+        {
+          "caller": "TimerTestStartThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 166
+        },
+        {
+          "caller": "TimerTestStartThread",
+          "callee": "OsalThreadStart",
+          "lineNumber": 175
+        },
+        {
+          "caller": "TimerTestStartThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 177
+        },
+        {
+          "caller": "TimerTestStartThread",
+          "callee": "OsalThreadStart",
+          "lineNumber": 181
+        },
+        {
+          "caller": "TimerTestStartThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 183
+        },
+        {
+          "caller": "TimerTestStartThread",
+          "callee": "HDF_LOGD",
+          "lineNumber": 187
+        },
+        {
+          "caller": "TimerTestStartThread",
+          "callee": "OsalSleep",
+          "lineNumber": 188
+        },
+        {
+          "caller": "TimerTestCreateThread",
+          "callee": "OsalThreadCreate",
+          "lineNumber": 202
+        },
+        {
+          "caller": "TimerTestCreateThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 204
+        },
+        {
+          "caller": "TimerTestCreateThread",
+          "callee": "OsalThreadCreate",
+          "lineNumber": 208
+        },
+        {
+          "caller": "TimerTestCreateThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 210
+        },
+        {
+          "caller": "MultiThreadSourceRecycle",
+          "callee": "HwTimerClose",
+          "lineNumber": 221
+        },
+        {
+          "caller": "MultiThreadSourceRecycle",
+          "callee": "HwTimerClose",
+          "lineNumber": 226
+        },
+        {
+          "caller": "MultiThreadSourceRecycle",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 231
+        },
+        {
+          "caller": "MultiThreadSourceRecycle",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 235
+        },
+        {
+          "caller": "TimerTestMultiThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 253
+        },
+        {
+          "caller": "TimerTestMultiThread",
+          "callee": "HwTimerOpen",
+          "lineNumber": 257
+        },
+        {
+          "caller": "TimerTestMultiThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 259
+        },
+        {
+          "caller": "TimerTestMultiThread",
+          "callee": "MultiThreadSourceRecycle",
+          "lineNumber": 260
+        },
+        {
+          "caller": "TimerTestMultiThread",
+          "callee": "HwTimerOpen",
+          "lineNumber": 264
+        },
+        {
+          "caller": "TimerTestMultiThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 266
+        },
+        {
+          "caller": "TimerTestMultiThread",
+          "callee": "MultiThreadSourceRecycle",
+          "lineNumber": 267
+        },
+        {
+          "caller": "TimerTestMultiThread",
+          "callee": "TimerTestCreateThread",
+          "lineNumber": 271
+        },
+        {
+          "caller": "TimerTestMultiThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 273
+        },
+        {
+          "caller": "TimerTestMultiThread",
+          "callee": "MultiThreadSourceRecycle",
+          "lineNumber": 274
+        },
+        {
+          "caller": "TimerTestMultiThread",
+          "callee": "TimerTestStartThread",
+          "lineNumber": 278
+        },
+        {
+          "caller": "TimerTestMultiThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 280
+        },
+        {
+          "caller": "TimerTestMultiThread",
+          "callee": "MultiThreadSourceRecycle",
+          "lineNumber": 281
+        },
+        {
+          "caller": "TimerTestMultiThread",
+          "callee": "MultiThreadSourceRecycle",
+          "lineNumber": 285
+        },
+        {
+          "caller": "TimerTestReliability",
+          "callee": "HDF_LOGE",
+          "lineNumber": 292
+        },
+        {
+          "caller": "TimerTestReliability",
+          "callee": "HwTimerSet",
+          "lineNumber": 296
+        },
+        {
+          "caller": "TimerTestReliability",
+          "callee": "HwTimerSetOnce",
+          "lineNumber": 297
+        },
+        {
+          "caller": "TimerTestReliability",
+          "callee": "HwTimerStart",
+          "lineNumber": 298
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 311
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HdfIoServiceBind",
+          "lineNumber": 315
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 317
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HdfSbufObtain",
+          "lineNumber": 321
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 323
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 324
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "Dispatch",
+          "lineNumber": 328
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 330
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 331
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 332
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 336
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 337
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 338
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 339
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 344
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 345
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 346
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "memcpy_s",
+          "lineNumber": 350
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 351
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 352
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 353
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 357
+        },
+        {
+          "caller": "TimerTestGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 358
+        },
+        {
+          "caller": "TimerIfPerformanceTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 391
+        },
+        {
+          "caller": "TimerIfPerformanceTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 404
+        },
+        {
+          "caller": "TimerIfPerformanceTest",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 407
+        },
+        {
+          "caller": "TimerIfPerformanceTest",
+          "callee": "HwTimerGet",
+          "lineNumber": 408
+        },
+        {
+          "caller": "TimerIfPerformanceTest",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 409
+        },
+        {
+          "caller": "TimerIfPerformanceTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 412
+        },
+        {
+          "caller": "TimerTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 434
+        },
+        {
+          "caller": "TimerTestExecute",
+          "callee": "TimerTestGet",
+          "lineNumber": 438
+        },
+        {
+          "caller": "TimerTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 440
+        },
+        {
+          "caller": "TimerTestExecute",
+          "callee": "HwTimerOpen",
+          "lineNumber": 445
+        },
+        {
+          "caller": "TimerTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 447
+        },
+        {
+          "caller": "TimerTestExecute",
+          "callee": "Func",
+          "lineNumber": 454
+        },
+        {
+          "caller": "TimerTestExecute",
+          "callee": "HwTimerClose",
+          "lineNumber": 460
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 17,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/timer_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 59,
+      "nonEmptyLines": 48,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

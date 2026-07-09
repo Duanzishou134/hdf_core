@@ -1,0 +1,1194 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "type": "file",
+      "name": "decompile.cpp",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "summary": "HCS字节码反编译模块实现，从二进制字节码文件读取并重建AST树，支持按操作码类型重建节点、数组、数字对象、字符串对象和节点引用对象。",
+      "tags": [
+        "decompiler",
+        "deserialization",
+        "binary-parser",
+        "ast-reconstruction"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/src/decompile.h",
+      "type": "file",
+      "name": "decompile.h",
+      "filePath": "framework/tools/hc-gen/src/decompile.h",
+      "summary": "HCS字节码反编译头文件，声明Decompile类和文件读取、对齐、字节码验证及AST重建接口。",
+      "tags": [
+        "decompiler",
+        "interface",
+        "deserialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "type": "file",
+      "name": "decompile_gen.cpp",
+      "filePath": "framework/tools/hc-gen/src/decompile_gen.cpp",
+      "summary": "HCS反编译输出生成器实现，将反编译重建的AST树重新生成为HCS文本格式，支持数组类型打印、基础类型输出及引用路径追溯。",
+      "tags": [
+        "code-generation",
+        "text-output",
+        "formatting"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/src/decompile_gen.h",
+      "type": "file",
+      "name": "decompile_gen.h",
+      "filePath": "framework/tools/hc-gen/src/decompile_gen.h",
+      "summary": "HCS反编译输出生成器头文件，声明DecompileGen类及其文本输出接口。",
+      "tags": [
+        "interface",
+        "code-generation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:Decompile",
+      "type": "function",
+      "name": "Decompile",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        17,
+        17
+      ],
+      "summary": "Decompile类构造函数，初始化反编译器。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:InitDecompileFile",
+      "type": "function",
+      "name": "InitDecompileFile",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        19,
+        27
+      ],
+      "summary": "InitDecompileFile函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:ReadFile",
+      "type": "function",
+      "name": "ReadFile",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        29,
+        36
+      ],
+      "summary": "ReadFile函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:SetAlign",
+      "type": "function",
+      "name": "SetAlign",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        38,
+        41
+      ],
+      "summary": "SetAlign函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:VerifyDecompileFile",
+      "type": "function",
+      "name": "VerifyDecompileFile",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        43,
+        62
+      ],
+      "summary": "验证字节码文件的头部信息和版本号是否正确。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:ReadUint32",
+      "type": "function",
+      "name": "ReadUint32",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        64,
+        67
+      ],
+      "summary": "ReadUint32函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:ReadUint8",
+      "type": "function",
+      "name": "ReadUint8",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        69,
+        80
+      ],
+      "summary": "从字节码文件读取并对齐读取uint8类型的值。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:ReadUint16",
+      "type": "function",
+      "name": "ReadUint16",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        82,
+        93
+      ],
+      "summary": "从字节码文件读取并对齐读取uint16类型的值。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:ReadUint64",
+      "type": "function",
+      "name": "ReadUint64",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        95,
+        98
+      ],
+      "summary": "ReadUint64函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:ReadString",
+      "type": "function",
+      "name": "ReadString",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        100,
+        121
+      ],
+      "summary": "从字节码文件读取字符串，包括长度前缀和内容。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:GetNextByteCode",
+      "type": "function",
+      "name": "GetNextByteCode",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        123,
+        133
+      ],
+      "summary": "读取下一个字节码操作码，处理字节对齐。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildNode",
+      "type": "function",
+      "name": "RebuildNode",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        135,
+        171
+      ],
+      "summary": "根据字节码操作码重建ConfigNode AST节点。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildTerm",
+      "type": "function",
+      "name": "RebuildTerm",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        173,
+        188
+      ],
+      "summary": "根据字节码操作码重建ConfigTerm AST属性节点。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildNodeRefObject",
+      "type": "function",
+      "name": "RebuildNodeRefObject",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        190,
+        198
+      ],
+      "summary": "RebuildNodeRefObject函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildNumberObject",
+      "type": "function",
+      "name": "RebuildNumberObject",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        200,
+        230
+      ],
+      "summary": "根据数值类型（uint8/uint16/uint32/uint64）重建数字AST对象。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildArray",
+      "type": "function",
+      "name": "RebuildArray",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        232,
+        253
+      ],
+      "summary": "根据字节码操作码重建ConfigArray AST数组节点。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildStringObject",
+      "type": "function",
+      "name": "RebuildStringObject",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        255,
+        262
+      ],
+      "summary": "根据字节码操作码重建字符串AST对象。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildObject",
+      "type": "function",
+      "name": "RebuildObject",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        264,
+        287
+      ],
+      "summary": "根据操作码类型分发到对应的重建方法（节点/属性/数组/数字/字符串/引用）。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildAst",
+      "type": "function",
+      "name": "RebuildAst",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        289,
+        304
+      ],
+      "summary": "执行AST重建的主流程，循环读取字节码并重建AST对象。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile.cpp:DoDecompile",
+      "type": "function",
+      "name": "DoDecompile",
+      "filePath": "framework/tools/hc-gen/src/decompile.cpp",
+      "lineRange": [
+        306,
+        329
+      ],
+      "summary": "执行反编译的主流程，初始化文件、验证文件头、重建AST并输出结果。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile_gen.cpp:DecompileGen",
+      "type": "function",
+      "name": "DecompileGen",
+      "filePath": "framework/tools/hc-gen/src/decompile_gen.cpp",
+      "lineRange": [
+        16,
+        23
+      ],
+      "summary": "DecompileGen类构造函数，初始化反编译输出生成器。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile_gen.cpp:Init",
+      "type": "function",
+      "name": "Init",
+      "filePath": "framework/tools/hc-gen/src/decompile_gen.cpp",
+      "lineRange": [
+        25,
+        33
+      ],
+      "summary": "Init函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile_gen.cpp:WriteFile",
+      "type": "function",
+      "name": "WriteFile",
+      "filePath": "framework/tools/hc-gen/src/decompile_gen.cpp",
+      "lineRange": [
+        35,
+        38
+      ],
+      "summary": "WriteFile函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile_gen.cpp:GetNodeRefPath",
+      "type": "function",
+      "name": "GetNodeRefPath",
+      "filePath": "framework/tools/hc-gen/src/decompile_gen.cpp",
+      "lineRange": [
+        40,
+        72
+      ],
+      "summary": "从AST根节点遍历获取指定hash值的节点的完整引用路径。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile_gen.cpp:PrintArrayType",
+      "type": "function",
+      "name": "PrintArrayType",
+      "filePath": "framework/tools/hc-gen/src/decompile_gen.cpp",
+      "lineRange": [
+        74,
+        92
+      ],
+      "summary": "打印数组类型的定义，输出数组元素类型信息。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile_gen.cpp:PrintBaseType",
+      "type": "function",
+      "name": "PrintBaseType",
+      "filePath": "framework/tools/hc-gen/src/decompile_gen.cpp",
+      "lineRange": [
+        94,
+        124
+      ],
+      "summary": "打印基础类型的值，包括数字、字符串和引用路径。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile_gen.cpp:OutPutWalk",
+      "type": "function",
+      "name": "OutPutWalk",
+      "filePath": "framework/tools/hc-gen/src/decompile_gen.cpp",
+      "lineRange": [
+        126,
+        159
+      ],
+      "summary": "AST遍历回调，按节点类型分别输出节点定义、属性和值。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile_gen.cpp:CloseBrace",
+      "type": "function",
+      "name": "CloseBrace",
+      "filePath": "framework/tools/hc-gen/src/decompile_gen.cpp",
+      "lineRange": [
+        161,
+        173
+      ],
+      "summary": "输出闭合大括号，根据AST树的层级正确关闭代码块。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/decompile_gen.cpp:OutPut",
+      "type": "function",
+      "name": "OutPut",
+      "filePath": "framework/tools/hc-gen/src/decompile_gen.cpp",
+      "lineRange": [
+        175,
+        192
+      ],
+      "summary": "OutPut函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:Decompile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:Decompile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:InitDecompileFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:InitDecompileFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:ReadFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:ReadFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:SetAlign",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:SetAlign",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:VerifyDecompileFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:VerifyDecompileFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:ReadUint32",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:ReadUint32",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:ReadUint8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:ReadUint8",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:ReadUint16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:ReadUint16",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:ReadUint64",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:ReadUint64",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:ReadString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:ReadString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:GetNextByteCode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:GetNextByteCode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildTerm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildTerm",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildNodeRefObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildNodeRefObject",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildNumberObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildNumberObject",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildArray",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildStringObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildStringObject",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildObject",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildAst",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildAst",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:DoDecompile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile.cpp:DoDecompile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:DecompileGen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:DecompileGen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:Init",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:Init",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:WriteFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:WriteFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:GetNodeRefPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:GetNodeRefPath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:PrintArrayType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:PrintArrayType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:PrintBaseType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:PrintBaseType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:OutPutWalk",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:OutPutWalk",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:CloseBrace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:CloseBrace",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:OutPut",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:OutPut",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "file:framework/tools/hc-gen/src/decompile.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "file:framework/tools/hc-gen/src/ast.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "file:framework/tools/hc-gen/src/logger.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "file:framework/tools/hc-gen/src/option.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.h",
+      "target": "file:framework/tools/hc-gen/src/ast.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/decompile_gen.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/ast.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/option.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/decompile.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/macro_gen.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/bytecode_gen.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/text_gen.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.h",
+      "target": "file:framework/tools/hc-gen/src/ast.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile.cpp",
+      "target": "file:framework/tools/hc-gen/src/decompile.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/decompile_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/decompile_gen.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildNode",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetSize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildNode",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetHash",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildNode",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:AddChild",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildArray",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:AddChild",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile.cpp:RebuildAst",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Dump",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile.cpp:DoDecompile",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetOutputName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile.cpp:DoDecompile",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetSourceName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile.cpp:DoDecompile",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetSourceNameBase",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile.cpp:DoDecompile",
+      "target": "function:framework/tools/hc-gen/src/decompile_gen.cpp:OutPut",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile_gen.cpp:GetNodeRefPath",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetAstRoot",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile_gen.cpp:GetNodeRefPath",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Child",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile_gen.cpp:GetNodeRefPath",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Type",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile_gen.cpp:GetNodeRefPath",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Next",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile_gen.cpp:GetNodeRefPath",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetHash",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile_gen.cpp:GetNodeRefPath",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetSize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile_gen.cpp:PrintArrayType",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Child",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile_gen.cpp:PrintArrayType",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Next",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile_gen.cpp:PrintBaseType",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Type",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile_gen.cpp:PrintBaseType",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IntegerValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile_gen.cpp:OutPutWalk",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Type",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile_gen.cpp:OutPutWalk",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Child",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile_gen.cpp:CloseBrace",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Type",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/decompile_gen.cpp:CloseBrace",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetAstRoot",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

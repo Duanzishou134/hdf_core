@@ -1,0 +1,338 @@
+{
+  "nodes": [
+    {
+      "id": "30_include_order/case.hcs",
+      "path": "framework/tools/hc-gen/test/30_include_order/case.hcs",
+      "type": "file",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "include-order", "test-fixture"],
+      "summary": "HCS 配置文件测试用例，验证 include 顺序处理：通过 #include 引入 base1.hcs 和 base2.hcs，在 root 节点下定义 foo 子节点并设置 term1=3，测试编译器对多文件包含的顺序解析能力"
+    },
+    {
+      "id": "30_include_order/golden_binary_compile_result.txt",
+      "path": "framework/tools/hc-gen/test/30_include_order/golden_binary_compile_result.txt",
+      "type": "document",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "include-order", "compile-result", "test-fixture"],
+      "summary": "include_order 测试用例的二进制编译预期结果：编译退出码为 0，控制台无任何输出，表示二进制模式编译成功"
+    },
+    {
+      "id": "30_include_order/golden_text_compile_result.txt",
+      "path": "framework/tools/hc-gen/test/30_include_order/golden_text_compile_result.txt",
+      "type": "document",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "include-order", "compile-result", "test-fixture"],
+      "summary": "include_order 测试用例的文本编译预期结果：编译退出码为 0，控制台无任何输出，表示文本模式编译成功"
+    },
+    {
+      "id": "30_include_order/golden.c.gen",
+      "path": "framework/tools/hc-gen/test/30_include_order/golden.c.gen",
+      "type": "file",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "include-order", "golden-file", "c-codegen", "test-fixture"],
+      "summary": "include_order 测试用例的 C 代码生成黄金文件：自动生成的 HDF 配置 C 代码，定义 g_hdfConfigTestModuleRoot 结构体（含 module 字段和 foo.term/term1），提供 HdfGetTestModuleConfigRoot 访问函数"
+    },
+    {
+      "id": "30_include_order/golden.d.hcs",
+      "path": "framework/tools/hc-gen/test/30_include_order/golden.d.hcs",
+      "type": "file",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "include-order", "golden-file", "hcs-decompile", "test-fixture"],
+      "summary": "include_order 测试用例的反编译 HCS 黄金文件：HDF 反编译输出，展示 root 节点含 module=\"test\" 和 foo 子节点（term=0x2, term1=0x3），验证 include 合并后的完整配置结构"
+    },
+    {
+      "id": "30_include_order/golden.h.gen",
+      "path": "framework/tools/hc-gen/test/30_include_order/golden.h.gen",
+      "type": "file",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "include-order", "golden-file", "h-codegen", "test-fixture"],
+      "summary": "include_order 测试用例的 C 头文件生成黄金文件：自动生成的头文件，定义 HdfConfigTestFoo 和 HdfConfigTestRoot 结构体，包含 include guard 和 HdfGetTestModuleConfigRoot 函数声明"
+    },
+    {
+      "id": "30_include_order/golden.hcb",
+      "path": "framework/tools/hc-gen/test/30_include_order/golden.hcb",
+      "type": "file",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "include-order", "golden-file", "binary-hcb", "test-fixture"],
+      "summary": "include_order 测试用例的二进制 HCB 黄金文件：空文件，用作二进制编译输出的基准对比文件"
+    },
+    {
+      "id": "31_node_duplicate_name/case.hcs",
+      "path": "framework/tools/hc-gen/test/31_node_duplicate_name/case.hcs",
+      "type": "file",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "node-duplicate-name", "test-fixture"],
+      "summary": "HCS 配置文件测试用例，验证节点重名检测：在 root 下定义 foo 子节点（term1=3），同时在 bar 子树中再次定义 foo 子节点（term1=2），用于测试编译器对重复节点名称的检测能力"
+    },
+    {
+      "id": "31_node_duplicate_name/golden_binary_compile_result.txt",
+      "path": "framework/tools/hc-gen/test/31_node_duplicate_name/golden_binary_compile_result.txt",
+      "type": "document",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "node-duplicate-name", "compile-result", "test-fixture"],
+      "summary": "node_duplicate_name 测试用例的二进制编译预期结果：编译退出码为 0，二进制模式允许同名节点存在（不视为错误），控制台无输出"
+    },
+    {
+      "id": "31_node_duplicate_name/golden_text_compile_result.txt",
+      "path": "framework/tools/hc-gen/test/31_node_duplicate_name/golden_text_compile_result.txt",
+      "type": "document",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "node-duplicate-name", "compile-result", "test-fixture"],
+      "summary": "node_duplicate_name 测试用例的文本编译预期结果：编译退出码为 1，报错信息指出第 8 行与第 3 行存在重复节点名，文本模式下不允许重复节点名以避免结构重定义"
+    },
+    {
+      "id": "31_node_duplicate_name/golden.d.hcs",
+      "path": "framework/tools/hc-gen/test/31_node_duplicate_name/golden.d.hcs",
+      "type": "file",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "node-duplicate-name", "golden-file", "hcs-decompile", "test-fixture"],
+      "summary": "node_duplicate_name 测试用例的反编译 HCS 黄金文件：二进制编译后反编译输出，展示 root 节点含 module=\"test\"、foo 节点（term1=0x3）和 bar.foo 节点（term1=0x2），二进制模式保留了重复节点名结构"
+    },
+    {
+      "id": "31_node_duplicate_name/golden.hcb",
+      "path": "framework/tools/hc-gen/test/31_node_duplicate_name/golden.hcb",
+      "type": "file",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "node-duplicate-name", "golden-file", "binary-hcb", "test-fixture"],
+      "summary": "node_duplicate_name 测试用例的二进制 HCB 黄金文件：空文件，用作二进制编译输出的基准对比文件"
+    },
+    {
+      "id": "32_large_hsl/case.hcs",
+      "path": "framework/tools/hc-gen/test/32_large_hsl/case.hcs",
+      "type": "file",
+      "complexity": "complex",
+      "tags": ["test", "hcs-config", "large-hsl", "large-file", "test-fixture"],
+      "summary": "大规模 HSL 配置文件测试用例（约 1007 行）：定义 module=\"test\"，在 root.foo 下包含大量 term0-term999 整型属性字段，测试编译器对大规模配置文件的解析、编译和处理能力"
+    },
+    {
+      "id": "32_large_hsl/golden_binary_compile_result.txt",
+      "path": "framework/tools/hc-gen/test/32_large_hsl/golden_binary_compile_result.txt",
+      "type": "document",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "large-hsl", "compile-result", "test-fixture"],
+      "summary": "large_hsl 测试用例的二进制编译预期结果：编译退出码为 0，控制台无任何输出，验证大规模配置文件的二进制编译成功"
+    },
+    {
+      "id": "32_large_hsl/golden_text_compile_result.txt",
+      "path": "framework/tools/hc-gen/test/32_large_hsl/golden_text_compile_result.txt",
+      "type": "document",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "large-hsl", "compile-result", "test-fixture"],
+      "summary": "large_hsl 测试用例的文本编译预期结果：编译退出码为 0，控制台无任何输出，验证大规模配置文件的文本编译成功"
+    },
+    {
+      "id": "32_large_hsl/golden.c.gen",
+      "path": "framework/tools/hc-gen/test/32_large_hsl/golden.c.gen",
+      "type": "file",
+      "complexity": "complex",
+      "tags": ["test", "hcs-config", "large-hsl", "large-file", "golden-file", "c-codegen", "test-fixture"],
+      "summary": "大规模 HSL 的 C 代码生成黄金文件（约 1018 行）：自动生成的大规模 HDF 配置 C 代码，定义 g_hdfConfigTestModuleRoot 结构体，包含 foo 下 1000 个 term 字段的十六进制初始化值，提供访问函数"
+    },
+    {
+      "id": "32_large_hsl/golden.d.hcs",
+      "path": "framework/tools/hc-gen/test/32_large_hsl/golden.d.hcs",
+      "type": "file",
+      "complexity": "complex",
+      "tags": ["test", "hcs-config", "large-hsl", "large-file", "golden-file", "hcs-decompile", "test-fixture"],
+      "summary": "大规模 HSL 的反编译 HCS 黄金文件（约 1011 行）：二进制编译后反编译输出的大规模配置，展示 root 节点含 module=\"test\" 和 foo 下 1000 个 term 字段的十六进制值，验证大规模配置的反编译正确性"
+    },
+    {
+      "id": "32_large_hsl/golden.h.gen",
+      "path": "framework/tools/hc-gen/test/32_large_hsl/golden.h.gen",
+      "type": "file",
+      "complexity": "complex",
+      "tags": ["test", "hcs-config", "large-hsl", "large-file", "golden-file", "h-codegen", "test-fixture"],
+      "summary": "大规模 HSL 的 C 头文件生成黄金文件（约 1024 行）：自动生成的大规模头文件，定义 HdfConfigTestFoo 结构体（含 1000 个 uint8_t/uint16_t 类型 term 字段）和 HdfConfigTestRoot 结构体，包含函数声明"
+    },
+    {
+      "id": "32_large_hsl/golden.hcb",
+      "path": "framework/tools/hc-gen/test/32_large_hsl/golden.hcb",
+      "type": "file",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "large-hsl", "golden-file", "binary-hcb", "test-fixture"],
+      "summary": "大规模 HSL 测试用例的二进制 HCB 黄金文件：空文件，用作大规模配置文件二进制编译输出的基准对比文件"
+    },
+    {
+      "id": "33_miss_module_name_ei/case.hcs",
+      "path": "framework/tools/hc-gen/test/33_miss_module_name_ei/case.hcs",
+      "type": "file",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "miss-module-name", "error-input", "test-fixture"],
+      "summary": "错误输入测试用例：定义 root 节点及其空子节点 foo，但缺少必需的 module 属性，用于验证编译器在根节点缺少模块名称属性时的错误检测和报错能力"
+    },
+    {
+      "id": "33_miss_module_name_ei/golden_binary_compile_result.txt",
+      "path": "framework/tools/hc-gen/test/33_miss_module_name_ei/golden_binary_compile_result.txt",
+      "type": "document",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "miss-module-name", "error-input", "compile-result", "test-fixture"],
+      "summary": "miss_module_name 错误输入测试用例的二进制编译预期结果：编译退出码为 1，报错提示根节点缺少 module 属性，验证错误输入在二进制模式下的检测行为"
+    },
+    {
+      "id": "33_miss_module_name_ei/golden_text_compile_result.txt",
+      "path": "framework/tools/hc-gen/test/33_miss_module_name_ei/golden_text_compile_result.txt",
+      "type": "document",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "miss-module-name", "error-input", "compile-result", "test-fixture"],
+      "summary": "miss_module_name 错误输入测试用例的文本编译预期结果：编译退出码为 1，报错提示根节点缺少 module 属性，验证错误输入在文本模式下的检测行为"
+    },
+    {
+      "id": "34_template/case.hcs",
+      "path": "framework/tools/hc-gen/test/34_template/case.hcs",
+      "type": "file",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "template", "test-fixture"],
+      "summary": "HCS 模板功能测试用例（37 行）：定义 FooBase 模板（含 term1/term2/term3/attr.term4），通过 fooSub 和 fooSub1 演示模板继承与属性覆盖，同时包含引用（&root.foo）、数组（array_oct）和注释行等 HCS 语法特性"
+    },
+    {
+      "id": "34_template/golden_binary_compile_result.txt",
+      "path": "framework/tools/hc-gen/test/34_template/golden_binary_compile_result.txt",
+      "type": "document",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "template", "compile-result", "test-fixture"],
+      "summary": "template 测试用例的二进制编译预期结果：编译退出码为 0，控制台无任何输出，验证模板功能的二进制编译成功"
+    },
+    {
+      "id": "34_template/golden_text_compile_result.txt",
+      "path": "framework/tools/hc-gen/test/34_template/golden_text_compile_result.txt",
+      "type": "document",
+      "complexity": "simple",
+      "tags": ["test", "hcs-config", "template", "compile-result", "test-fixture"],
+      "summary": "template 测试用例的文本编译预期结果：编译退出码为 0，控制台无任何输出，验证模板功能的文本编译成功"
+    }
+  ],
+  "edges": [
+    {
+      "source": "30_include_order/golden_binary_compile_result.txt",
+      "target": "30_include_order/case.hcs",
+      "type": "documents",
+      "weight": 0.5
+    },
+    {
+      "source": "30_include_order/golden_text_compile_result.txt",
+      "target": "30_include_order/case.hcs",
+      "type": "documents",
+      "weight": 0.5
+    },
+    {
+      "source": "30_include_order/golden.c.gen",
+      "target": "30_include_order/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "30_include_order/golden.d.hcs",
+      "target": "30_include_order/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "30_include_order/golden.h.gen",
+      "target": "30_include_order/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "30_include_order/golden.hcb",
+      "target": "30_include_order/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "30_include_order/case.hcs",
+      "target": "30_include_order/base1.hcs",
+      "type": "depends_on",
+      "weight": 1.0
+    },
+    {
+      "source": "30_include_order/case.hcs",
+      "target": "30_include_order/base2.hcs",
+      "type": "depends_on",
+      "weight": 1.0
+    },
+    {
+      "source": "31_node_duplicate_name/golden_binary_compile_result.txt",
+      "target": "31_node_duplicate_name/case.hcs",
+      "type": "documents",
+      "weight": 0.5
+    },
+    {
+      "source": "31_node_duplicate_name/golden_text_compile_result.txt",
+      "target": "31_node_duplicate_name/case.hcs",
+      "type": "documents",
+      "weight": 0.5
+    },
+    {
+      "source": "31_node_duplicate_name/golden.d.hcs",
+      "target": "31_node_duplicate_name/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "31_node_duplicate_name/golden.hcb",
+      "target": "31_node_duplicate_name/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "32_large_hsl/golden_binary_compile_result.txt",
+      "target": "32_large_hsl/case.hcs",
+      "type": "documents",
+      "weight": 0.5
+    },
+    {
+      "source": "32_large_hsl/golden_text_compile_result.txt",
+      "target": "32_large_hsl/case.hcs",
+      "type": "documents",
+      "weight": 0.5
+    },
+    {
+      "source": "32_large_hsl/golden.c.gen",
+      "target": "32_large_hsl/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "32_large_hsl/golden.d.hcs",
+      "target": "32_large_hsl/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "32_large_hsl/golden.h.gen",
+      "target": "32_large_hsl/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "32_large_hsl/golden.hcb",
+      "target": "32_large_hsl/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "33_miss_module_name_ei/golden_binary_compile_result.txt",
+      "target": "33_miss_module_name_ei/case.hcs",
+      "type": "documents",
+      "weight": 0.5
+    },
+    {
+      "source": "33_miss_module_name_ei/golden_text_compile_result.txt",
+      "target": "33_miss_module_name_ei/case.hcs",
+      "type": "documents",
+      "weight": 0.5
+    },
+    {
+      "source": "34_template/golden_binary_compile_result.txt",
+      "target": "34_template/case.hcs",
+      "type": "documents",
+      "weight": 0.5
+    },
+    {
+      "source": "34_template/golden_text_compile_result.txt",
+      "target": "34_template/case.hcs",
+      "type": "documents",
+      "weight": 0.5
+    }
+  ]
+}

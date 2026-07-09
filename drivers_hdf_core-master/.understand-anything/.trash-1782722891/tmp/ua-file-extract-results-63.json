@@ -1,0 +1,4376 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 265,
+      "nonEmptyLines": 231,
+      "functions": [
+        {
+          "name": "DeviceManagerProxy",
+          "startLine": 50,
+          "endLine": 50,
+          "params": [
+            "impl"
+          ]
+        },
+        {
+          "name": "~DeviceManagerProxy",
+          "startLine": 51,
+          "endLine": 51,
+          "params": []
+        },
+        {
+          "name": "LoadDevice",
+          "startLine": 61,
+          "endLine": 85,
+          "params": [
+            "serviceName"
+          ]
+        },
+        {
+          "name": "UnloadDevice",
+          "startLine": 87,
+          "endLine": 111,
+          "params": [
+            "serviceName"
+          ]
+        },
+        {
+          "name": "HdfDevMgrDbgFillDeviceInfo",
+          "startLine": 113,
+          "endLine": 159,
+          "params": [
+            "hostInfos",
+            "reply"
+          ]
+        },
+        {
+          "name": "ListAllDevice",
+          "startLine": 161,
+          "endLine": 188,
+          "params": [
+            "deviceInfos"
+          ]
+        },
+        {
+          "name": "HdfDevMgrFillPidList",
+          "startLine": 190,
+          "endLine": 213,
+          "params": [
+            "pidList",
+            "reply"
+          ]
+        },
+        {
+          "name": "ListAllHost",
+          "startLine": 215,
+          "endLine": 243,
+          "params": [
+            "pidList"
+          ]
+        },
+        {
+          "name": "Get",
+          "startLine": 245,
+          "endLine": 261,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "DeviceManagerProxy",
+          "startLine": 48,
+          "endLine": 59,
+          "methods": [
+            "DeviceManagerProxy",
+            "~DeviceManagerProxy",
+            "LoadDevice",
+            "UnloadDevice",
+            "ListAllDevice",
+            "ListAllHost"
+          ],
+          "properties": [
+            "delegator_"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DeviceManagerProxy",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "~DeviceManagerProxy",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "LoadDevice",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "UnloadDevice",
+          "line": 53,
+          "isDefault": false
+        },
+        {
+          "name": "ListAllDevice",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "ListAllHost",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceManagerProxy",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "LoadDevice",
+          "line": 61,
+          "isDefault": false
+        },
+        {
+          "name": "UnloadDevice",
+          "line": 87,
+          "isDefault": false
+        },
+        {
+          "name": "ListAllDevice",
+          "line": 161,
+          "isDefault": false
+        },
+        {
+          "name": "ListAllHost",
+          "line": 215,
+          "isDefault": false
+        },
+        {
+          "name": "Get",
+          "line": 245,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "LoadDevice",
+          "callee": "HDF_LOGI",
+          "lineNumber": 66
+        },
+        {
+          "caller": "LoadDevice",
+          "callee": "data",
+          "lineNumber": 66
+        },
+        {
+          "caller": "LoadDevice",
+          "callee": "WriteInterfaceToken",
+          "lineNumber": 67
+        },
+        {
+          "caller": "LoadDevice",
+          "callee": "GetDescriptor",
+          "lineNumber": 67
+        },
+        {
+          "caller": "LoadDevice",
+          "callee": "WriteCString",
+          "lineNumber": 70
+        },
+        {
+          "caller": "LoadDevice",
+          "callee": "data",
+          "lineNumber": 70
+        },
+        {
+          "caller": "LoadDevice",
+          "callee": "Remote",
+          "lineNumber": 75
+        },
+        {
+          "caller": "LoadDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 76
+        },
+        {
+          "caller": "LoadDevice",
+          "callee": "SendRequest",
+          "lineNumber": 79
+        },
+        {
+          "caller": "LoadDevice",
+          "callee": "Remote",
+          "lineNumber": 79
+        },
+        {
+          "caller": "LoadDevice",
+          "callee": "unlock",
+          "lineNumber": 80
+        },
+        {
+          "caller": "LoadDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 82
+        },
+        {
+          "caller": "UnloadDevice",
+          "callee": "HDF_LOGI",
+          "lineNumber": 92
+        },
+        {
+          "caller": "UnloadDevice",
+          "callee": "data",
+          "lineNumber": 92
+        },
+        {
+          "caller": "UnloadDevice",
+          "callee": "WriteInterfaceToken",
+          "lineNumber": 93
+        },
+        {
+          "caller": "UnloadDevice",
+          "callee": "DeviceManagerProxy::GetDescriptor",
+          "lineNumber": 93
+        },
+        {
+          "caller": "UnloadDevice",
+          "callee": "WriteCString",
+          "lineNumber": 96
+        },
+        {
+          "caller": "UnloadDevice",
+          "callee": "data",
+          "lineNumber": 96
+        },
+        {
+          "caller": "UnloadDevice",
+          "callee": "Remote",
+          "lineNumber": 101
+        },
+        {
+          "caller": "UnloadDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 102
+        },
+        {
+          "caller": "UnloadDevice",
+          "callee": "SendRequest",
+          "lineNumber": 105
+        },
+        {
+          "caller": "UnloadDevice",
+          "callee": "Remote",
+          "lineNumber": 105
+        },
+        {
+          "caller": "UnloadDevice",
+          "callee": "unlock",
+          "lineNumber": 106
+        },
+        {
+          "caller": "UnloadDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 108
+        },
+        {
+          "caller": "HdfDevMgrDbgFillDeviceInfo",
+          "callee": "ReadCString",
+          "lineNumber": 119
+        },
+        {
+          "caller": "HdfDevMgrDbgFillDeviceInfo",
+          "callee": "ReadUint32",
+          "lineNumber": 124
+        },
+        {
+          "caller": "HdfDevMgrDbgFillDeviceInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 125
+        },
+        {
+          "caller": "HdfDevMgrDbgFillDeviceInfo",
+          "callee": "ReadUint32",
+          "lineNumber": 129
+        },
+        {
+          "caller": "HdfDevMgrDbgFillDeviceInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 130
+        },
+        {
+          "caller": "HdfDevMgrDbgFillDeviceInfo",
+          "callee": "max_size",
+          "lineNumber": 134
+        },
+        {
+          "caller": "HdfDevMgrDbgFillDeviceInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 135
+        },
+        {
+          "caller": "HdfDevMgrDbgFillDeviceInfo",
+          "callee": "GetReadableBytes",
+          "lineNumber": 140
+        },
+        {
+          "caller": "HdfDevMgrDbgFillDeviceInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 141
+        },
+        {
+          "caller": "HdfDevMgrDbgFillDeviceInfo",
+          "callee": "ReadCString",
+          "lineNumber": 145
+        },
+        {
+          "caller": "HdfDevMgrDbgFillDeviceInfo",
+          "callee": "ReadUint32",
+          "lineNumber": 147
+        },
+        {
+          "caller": "HdfDevMgrDbgFillDeviceInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 148
+        },
+        {
+          "caller": "HdfDevMgrDbgFillDeviceInfo",
+          "callee": "ReadCString",
+          "lineNumber": 152
+        },
+        {
+          "caller": "HdfDevMgrDbgFillDeviceInfo",
+          "callee": "push_back",
+          "lineNumber": 154
+        },
+        {
+          "caller": "HdfDevMgrDbgFillDeviceInfo",
+          "callee": "push_back",
+          "lineNumber": 156
+        },
+        {
+          "caller": "ListAllDevice",
+          "callee": "WriteInterfaceToken",
+          "lineNumber": 166
+        },
+        {
+          "caller": "ListAllDevice",
+          "callee": "GetDescriptor",
+          "lineNumber": 166
+        },
+        {
+          "caller": "ListAllDevice",
+          "callee": "Remote",
+          "lineNumber": 172
+        },
+        {
+          "caller": "ListAllDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 173
+        },
+        {
+          "caller": "ListAllDevice",
+          "callee": "SendRequest",
+          "lineNumber": 176
+        },
+        {
+          "caller": "ListAllDevice",
+          "callee": "Remote",
+          "lineNumber": 176
+        },
+        {
+          "caller": "ListAllDevice",
+          "callee": "unlock",
+          "lineNumber": 177
+        },
+        {
+          "caller": "ListAllDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 179
+        },
+        {
+          "caller": "ListAllDevice",
+          "callee": "HdfDevMgrDbgFillDeviceInfo",
+          "lineNumber": 183
+        },
+        {
+          "caller": "ListAllDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 184
+        },
+        {
+          "caller": "HdfDevMgrFillPidList",
+          "callee": "ReadUint32",
+          "lineNumber": 193
+        },
+        {
+          "caller": "HdfDevMgrFillPidList",
+          "callee": "HDF_LOGE",
+          "lineNumber": 194
+        },
+        {
+          "caller": "HdfDevMgrFillPidList",
+          "callee": "HDF_LOGE",
+          "lineNumber": 199
+        },
+        {
+          "caller": "HdfDevMgrFillPidList",
+          "callee": "ReadInt32",
+          "lineNumber": 205
+        },
+        {
+          "caller": "HdfDevMgrFillPidList",
+          "callee": "HDF_LOGE",
+          "lineNumber": 206
+        },
+        {
+          "caller": "HdfDevMgrFillPidList",
+          "callee": "push_back",
+          "lineNumber": 209
+        },
+        {
+          "caller": "ListAllHost",
+          "callee": "WriteInterfaceToken",
+          "lineNumber": 219
+        },
+        {
+          "caller": "ListAllHost",
+          "callee": "GetDescriptor",
+          "lineNumber": 219
+        },
+        {
+          "caller": "ListAllHost",
+          "callee": "Remote",
+          "lineNumber": 225
+        },
+        {
+          "caller": "ListAllHost",
+          "callee": "HDF_LOGE",
+          "lineNumber": 226
+        },
+        {
+          "caller": "ListAllHost",
+          "callee": "SendRequest",
+          "lineNumber": 229
+        },
+        {
+          "caller": "ListAllHost",
+          "callee": "Remote",
+          "lineNumber": 229
+        },
+        {
+          "caller": "ListAllHost",
+          "callee": "static_cast<uint32_t>",
+          "lineNumber": 230
+        },
+        {
+          "caller": "ListAllHost",
+          "callee": "unlock",
+          "lineNumber": 231
+        },
+        {
+          "caller": "ListAllHost",
+          "callee": "HDF_LOGE",
+          "lineNumber": 233
+        },
+        {
+          "caller": "ListAllHost",
+          "callee": "HdfDevMgrFillPidList",
+          "lineNumber": 237
+        },
+        {
+          "caller": "ListAllHost",
+          "callee": "HDF_LOGE",
+          "lineNumber": 239
+        },
+        {
+          "caller": "Get",
+          "callee": "ServiceManager::V1_0::IServiceManager::Get",
+          "lineNumber": 247
+        },
+        {
+          "caller": "Get",
+          "callee": "HDF_LOGE",
+          "lineNumber": 249
+        },
+        {
+          "caller": "Get",
+          "callee": "GetService",
+          "lineNumber": 254
+        },
+        {
+          "caller": "Get",
+          "callee": "hdi_facecast<IDeviceManager>",
+          "lineNumber": 256
+        },
+        {
+          "caller": "Get",
+          "callee": "HDF_LOGE",
+          "lineNumber": 259
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 12,
+        "functionCount": 9,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 255,
+      "nonEmptyLines": 224,
+      "functions": [
+        {
+          "name": "ServiceManagerProxy",
+          "startLine": 42,
+          "endLine": 42,
+          "params": [
+            "impl"
+          ]
+        },
+        {
+          "name": "~ServiceManagerProxy",
+          "startLine": 43,
+          "endLine": 43,
+          "params": []
+        },
+        {
+          "name": "Get",
+          "startLine": 55,
+          "endLine": 71,
+          "params": []
+        },
+        {
+          "name": "RegisterServiceStatusListener",
+          "startLine": 73,
+          "endLine": 97,
+          "params": [
+            "listener",
+            "deviceClass"
+          ]
+        },
+        {
+          "name": "UnregisterServiceStatusListener",
+          "startLine": 99,
+          "endLine": 122,
+          "params": [
+            "listener"
+          ]
+        },
+        {
+          "name": "GetService",
+          "startLine": 124,
+          "endLine": 152,
+          "params": [
+            "serviceName"
+          ]
+        },
+        {
+          "name": "HdfDevMgrDbgFillServiceInfo",
+          "startLine": 154,
+          "endLine": 168,
+          "params": [
+            "serviceInfos",
+            "reply"
+          ]
+        },
+        {
+          "name": "ListAllService",
+          "startLine": 170,
+          "endLine": 195,
+          "params": [
+            "serviceInfos"
+          ]
+        },
+        {
+          "name": "ListServiceByInterfaceDesc",
+          "startLine": 197,
+          "endLine": 251,
+          "params": [
+            "serviceNames",
+            "interfaceDesc"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ServiceManagerProxy",
+          "startLine": 40,
+          "endLine": 53,
+          "methods": [
+            "ServiceManagerProxy",
+            "~ServiceManagerProxy",
+            "GetService",
+            "ListAllService",
+            "RegisterServiceStatusListener",
+            "UnregisterServiceStatusListener",
+            "ListServiceByInterfaceDesc"
+          ],
+          "properties": [
+            "delegator_"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ServiceManagerProxy",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "~ServiceManagerProxy",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "GetService",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "ListAllService",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "RegisterServiceStatusListener",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "UnregisterServiceStatusListener",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "ListServiceByInterfaceDesc",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "ServiceManagerProxy",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "Get",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "RegisterServiceStatusListener",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "UnregisterServiceStatusListener",
+          "line": 99,
+          "isDefault": false
+        },
+        {
+          "name": "GetService",
+          "line": 124,
+          "isDefault": false
+        },
+        {
+          "name": "ListAllService",
+          "line": 170,
+          "isDefault": false
+        },
+        {
+          "name": "ListServiceByInterfaceDesc",
+          "line": 197,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Get",
+          "callee": "GetSystemAbilityManager",
+          "lineNumber": 57
+        },
+        {
+          "caller": "Get",
+          "callee": "SystemAbilityManagerClient::GetInstance",
+          "lineNumber": 57
+        },
+        {
+          "caller": "Get",
+          "callee": "HDF_LOGE",
+          "lineNumber": 59
+        },
+        {
+          "caller": "Get",
+          "callee": "GetSystemAbility",
+          "lineNumber": 64
+        },
+        {
+          "caller": "Get",
+          "callee": "HDF_LOGE",
+          "lineNumber": 69
+        },
+        {
+          "caller": "RegisterServiceStatusListener",
+          "callee": "WriteInterfaceToken",
+          "lineNumber": 80
+        },
+        {
+          "caller": "RegisterServiceStatusListener",
+          "callee": "GetDescriptor",
+          "lineNumber": 80
+        },
+        {
+          "caller": "RegisterServiceStatusListener",
+          "callee": "WriteUint16",
+          "lineNumber": 80
+        },
+        {
+          "caller": "RegisterServiceStatusListener",
+          "callee": "WriteRemoteObject",
+          "lineNumber": 81
+        },
+        {
+          "caller": "RegisterServiceStatusListener",
+          "callee": "AsObject",
+          "lineNumber": 81
+        },
+        {
+          "caller": "RegisterServiceStatusListener",
+          "callee": "Remote",
+          "lineNumber": 86
+        },
+        {
+          "caller": "RegisterServiceStatusListener",
+          "callee": "HDF_LOGE",
+          "lineNumber": 87
+        },
+        {
+          "caller": "RegisterServiceStatusListener",
+          "callee": "SendRequest",
+          "lineNumber": 90
+        },
+        {
+          "caller": "RegisterServiceStatusListener",
+          "callee": "Remote",
+          "lineNumber": 90
+        },
+        {
+          "caller": "RegisterServiceStatusListener",
+          "callee": "static_cast<uint32_t>",
+          "lineNumber": 91
+        },
+        {
+          "caller": "RegisterServiceStatusListener",
+          "callee": "unlock",
+          "lineNumber": 92
+        },
+        {
+          "caller": "RegisterServiceStatusListener",
+          "callee": "HDF_LOGE",
+          "lineNumber": 94
+        },
+        {
+          "caller": "UnregisterServiceStatusListener",
+          "callee": "WriteInterfaceToken",
+          "lineNumber": 105
+        },
+        {
+          "caller": "UnregisterServiceStatusListener",
+          "callee": "GetDescriptor",
+          "lineNumber": 105
+        },
+        {
+          "caller": "UnregisterServiceStatusListener",
+          "callee": "WriteRemoteObject",
+          "lineNumber": 105
+        },
+        {
+          "caller": "UnregisterServiceStatusListener",
+          "callee": "AsObject",
+          "lineNumber": 105
+        },
+        {
+          "caller": "UnregisterServiceStatusListener",
+          "callee": "Remote",
+          "lineNumber": 110
+        },
+        {
+          "caller": "UnregisterServiceStatusListener",
+          "callee": "HDF_LOGE",
+          "lineNumber": 111
+        },
+        {
+          "caller": "UnregisterServiceStatusListener",
+          "callee": "SendRequest",
+          "lineNumber": 114
+        },
+        {
+          "caller": "UnregisterServiceStatusListener",
+          "callee": "Remote",
+          "lineNumber": 114
+        },
+        {
+          "caller": "UnregisterServiceStatusListener",
+          "callee": "static_cast<uint32_t>",
+          "lineNumber": 115
+        },
+        {
+          "caller": "UnregisterServiceStatusListener",
+          "callee": "unlock",
+          "lineNumber": 117
+        },
+        {
+          "caller": "UnregisterServiceStatusListener",
+          "callee": "HDF_LOGE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "GetService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 127
+        },
+        {
+          "caller": "GetService",
+          "callee": "WriteInterfaceToken",
+          "lineNumber": 133
+        },
+        {
+          "caller": "GetService",
+          "callee": "GetDescriptor",
+          "lineNumber": 133
+        },
+        {
+          "caller": "GetService",
+          "callee": "WriteCString",
+          "lineNumber": 133
+        },
+        {
+          "caller": "GetService",
+          "callee": "Remote",
+          "lineNumber": 139
+        },
+        {
+          "caller": "GetService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 140
+        },
+        {
+          "caller": "GetService",
+          "callee": "SendRequest",
+          "lineNumber": 143
+        },
+        {
+          "caller": "GetService",
+          "callee": "Remote",
+          "lineNumber": 143
+        },
+        {
+          "caller": "GetService",
+          "callee": "static_cast<uint32_t>",
+          "lineNumber": 144
+        },
+        {
+          "caller": "GetService",
+          "callee": "unlock",
+          "lineNumber": 145
+        },
+        {
+          "caller": "GetService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 147
+        },
+        {
+          "caller": "GetService",
+          "callee": "HDF_LOGD",
+          "lineNumber": 150
+        },
+        {
+          "caller": "GetService",
+          "callee": "ReadRemoteObject",
+          "lineNumber": 151
+        },
+        {
+          "caller": "HdfDevMgrDbgFillServiceInfo",
+          "callee": "ReadCString",
+          "lineNumber": 158
+        },
+        {
+          "caller": "HdfDevMgrDbgFillServiceInfo",
+          "callee": "ReadUint16",
+          "lineNumber": 163
+        },
+        {
+          "caller": "HdfDevMgrDbgFillServiceInfo",
+          "callee": "ReadUint32",
+          "lineNumber": 164
+        },
+        {
+          "caller": "HdfDevMgrDbgFillServiceInfo",
+          "callee": "push_back",
+          "lineNumber": 165
+        },
+        {
+          "caller": "ListAllService",
+          "callee": "WriteInterfaceToken",
+          "lineNumber": 174
+        },
+        {
+          "caller": "ListAllService",
+          "callee": "GetDescriptor",
+          "lineNumber": 174
+        },
+        {
+          "caller": "ListAllService",
+          "callee": "Remote",
+          "lineNumber": 180
+        },
+        {
+          "caller": "ListAllService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 181
+        },
+        {
+          "caller": "ListAllService",
+          "callee": "SendRequest",
+          "lineNumber": 184
+        },
+        {
+          "caller": "ListAllService",
+          "callee": "Remote",
+          "lineNumber": 184
+        },
+        {
+          "caller": "ListAllService",
+          "callee": "static_cast<uint32_t>",
+          "lineNumber": 185
+        },
+        {
+          "caller": "ListAllService",
+          "callee": "unlock",
+          "lineNumber": 186
+        },
+        {
+          "caller": "ListAllService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 188
+        },
+        {
+          "caller": "ListAllService",
+          "callee": "HdfDevMgrDbgFillServiceInfo",
+          "lineNumber": 191
+        },
+        {
+          "caller": "ListAllService",
+          "callee": "HDF_LOGD",
+          "lineNumber": 193
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "strlen",
+          "lineNumber": 202
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 203
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "WriteInterfaceToken",
+          "lineNumber": 206
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "GetDescriptor",
+          "lineNumber": 206
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "WriteCString",
+          "lineNumber": 206
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "Remote",
+          "lineNumber": 212
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 213
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "SendRequest",
+          "lineNumber": 216
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "Remote",
+          "lineNumber": 216
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "static_cast<uint32_t>",
+          "lineNumber": 217
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "unlock",
+          "lineNumber": 219
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 221
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "ReadUint32",
+          "lineNumber": 226
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 227
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "max_size",
+          "lineNumber": 231
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 232
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "GetReadableBytes",
+          "lineNumber": 237
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 238
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "ReadCString",
+          "lineNumber": 242
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "push_back",
+          "lineNumber": 246
+        },
+        {
+          "caller": "ListServiceByInterfaceDesc",
+          "callee": "HDF_LOGD",
+          "lineNumber": 249
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 14,
+        "functionCount": 9,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 275,
+      "nonEmptyLines": 247,
+      "functions": [
+        {
+          "name": "NativeBuffer",
+          "startLine": 26,
+          "endLine": 26,
+          "params": []
+        },
+        {
+          "name": "~NativeBuffer",
+          "startLine": 28,
+          "endLine": 31,
+          "params": []
+        },
+        {
+          "name": "NativeBuffer",
+          "startLine": 33,
+          "endLine": 36,
+          "params": [
+            "handle"
+          ]
+        },
+        {
+          "name": "NativeBuffer",
+          "startLine": 38,
+          "endLine": 44,
+          "params": [
+            "other"
+          ]
+        },
+        {
+          "name": "NativeBuffer",
+          "startLine": 46,
+          "endLine": 52,
+          "params": [
+            "other"
+          ]
+        },
+        {
+          "name": "Marshalling",
+          "startLine": 76,
+          "endLine": 113,
+          "params": [
+            "parcel"
+          ]
+        },
+        {
+          "name": "Unmarshalling",
+          "startLine": 115,
+          "endLine": 122,
+          "params": [
+            "parcel"
+          ]
+        },
+        {
+          "name": "SetBufferHandle",
+          "startLine": 140,
+          "endLine": 146,
+          "params": [
+            "handle",
+            "isOwner",
+            "destructor"
+          ]
+        },
+        {
+          "name": "DestroyBuffer",
+          "startLine": 148,
+          "endLine": 158,
+          "params": []
+        },
+        {
+          "name": "Dump",
+          "startLine": 165,
+          "endLine": 196,
+          "params": []
+        },
+        {
+          "name": "ExtractFromParcel",
+          "startLine": 198,
+          "endLine": 237,
+          "params": [
+            "parcel"
+          ]
+        },
+        {
+          "name": "WriteReserveData",
+          "startLine": 239,
+          "endLine": 254,
+          "params": [
+            "messageParcel",
+            "handle"
+          ]
+        },
+        {
+          "name": "ReadReserveData",
+          "startLine": 256,
+          "endLine": 272,
+          "params": [
+            "messageParcel",
+            "handle"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "NativeBuffer",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "~NativeBuffer",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "NativeBuffer",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "NativeBuffer",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "NativeBuffer",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "Marshalling",
+          "line": 76,
+          "isDefault": false
+        },
+        {
+          "name": "Unmarshalling",
+          "line": 115,
+          "isDefault": false
+        },
+        {
+          "name": "SetBufferHandle",
+          "line": 140,
+          "isDefault": false
+        },
+        {
+          "name": "DestroyBuffer",
+          "line": 148,
+          "isDefault": false
+        },
+        {
+          "name": "Dump",
+          "line": 165,
+          "isDefault": false
+        },
+        {
+          "name": "ExtractFromParcel",
+          "line": 198,
+          "isDefault": false
+        },
+        {
+          "name": "WriteReserveData",
+          "line": 239,
+          "isDefault": false
+        },
+        {
+          "name": "ReadReserveData",
+          "line": 256,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "~NativeBuffer",
+          "callee": "DestroyBuffer",
+          "lineNumber": 30
+        },
+        {
+          "caller": "NativeBuffer",
+          "callee": "CloneNativeBufferHandle",
+          "lineNumber": 35
+        },
+        {
+          "caller": "NativeBuffer",
+          "callee": "CloneNativeBufferHandle",
+          "lineNumber": 43
+        },
+        {
+          "caller": "Marshalling",
+          "callee": "static_cast<MessageParcel &>",
+          "lineNumber": 78
+        },
+        {
+          "caller": "Marshalling",
+          "callee": "WriteBool",
+          "lineNumber": 80
+        },
+        {
+          "caller": "Marshalling",
+          "callee": "HDF_LOGI",
+          "lineNumber": 81
+        },
+        {
+          "caller": "Marshalling",
+          "callee": "HDF_LOGD",
+          "lineNumber": 86
+        },
+        {
+          "caller": "Marshalling",
+          "callee": "WriteUint32",
+          "lineNumber": 90
+        },
+        {
+          "caller": "Marshalling",
+          "callee": "WriteUint32",
+          "lineNumber": 90
+        },
+        {
+          "caller": "Marshalling",
+          "callee": "WriteInt32",
+          "lineNumber": 91
+        },
+        {
+          "caller": "Marshalling",
+          "callee": "WriteInt32",
+          "lineNumber": 91
+        },
+        {
+          "caller": "Marshalling",
+          "callee": "WriteInt32",
+          "lineNumber": 92
+        },
+        {
+          "caller": "Marshalling",
+          "callee": "WriteInt32",
+          "lineNumber": 92
+        },
+        {
+          "caller": "Marshalling",
+          "callee": "WriteInt32",
+          "lineNumber": 93
+        },
+        {
+          "caller": "Marshalling",
+          "callee": "WriteUint64",
+          "lineNumber": 93
+        },
+        {
+          "caller": "Marshalling",
+          "callee": "HDF_LOGE",
+          "lineNumber": 94
+        },
+        {
+          "caller": "Marshalling",
+          "callee": "WriteBool",
+          "lineNumber": 99
+        },
+        {
+          "caller": "Marshalling",
+          "callee": "HDF_LOGE",
+          "lineNumber": 100
+        },
+        {
+          "caller": "Marshalling",
+          "callee": "WriteFileDescriptor",
+          "lineNumber": 103
+        },
+        {
+          "caller": "Marshalling",
+          "callee": "HDF_LOGE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "Marshalling",
+          "callee": "WriteReserveData",
+          "lineNumber": 108
+        },
+        {
+          "caller": "Unmarshalling",
+          "callee": "ExtractFromParcel",
+          "lineNumber": 118
+        },
+        {
+          "caller": "SetBufferHandle",
+          "callee": "DestroyBuffer",
+          "lineNumber": 142
+        },
+        {
+          "caller": "DestroyBuffer",
+          "callee": "FreeNativeBufferHandle",
+          "lineNumber": 152
+        },
+        {
+          "caller": "DestroyBuffer",
+          "callee": "bufferDestructor_",
+          "lineNumber": 154
+        },
+        {
+          "caller": "Dump",
+          "callee": "str",
+          "lineNumber": 171
+        },
+        {
+          "caller": "Dump",
+          "callee": "str",
+          "lineNumber": 195
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "static_cast<MessageParcel &>",
+          "lineNumber": 200
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "ReadBool",
+          "lineNumber": 201
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "HDF_LOGD",
+          "lineNumber": 202
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "ReadUint32",
+          "lineNumber": 207
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "ReadUint32",
+          "lineNumber": 207
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 208
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "AllocateNativeBufferHandle",
+          "lineNumber": 211
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 212
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "ReadInt32",
+          "lineNumber": 216
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "ReadInt32",
+          "lineNumber": 216
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "ReadInt32",
+          "lineNumber": 217
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "ReadInt32",
+          "lineNumber": 217
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "ReadInt32",
+          "lineNumber": 218
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "ReadUint64",
+          "lineNumber": 218
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "ReadBool",
+          "lineNumber": 219
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 220
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "ReadFileDescriptor",
+          "lineNumber": 224
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "DestroyBuffer",
+          "lineNumber": 226
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 227
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "ReadReserveData",
+          "lineNumber": 232
+        },
+        {
+          "caller": "ExtractFromParcel",
+          "callee": "DestroyBuffer",
+          "lineNumber": 233
+        },
+        {
+          "caller": "WriteReserveData",
+          "callee": "WriteFileDescriptor",
+          "lineNumber": 242
+        },
+        {
+          "caller": "WriteReserveData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 243
+        },
+        {
+          "caller": "WriteReserveData",
+          "callee": "WriteInt32",
+          "lineNumber": 248
+        },
+        {
+          "caller": "WriteReserveData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 249
+        },
+        {
+          "caller": "ReadReserveData",
+          "callee": "ReadFileDescriptor",
+          "lineNumber": 259
+        },
+        {
+          "caller": "ReadReserveData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 261
+        },
+        {
+          "caller": "ReadReserveData",
+          "callee": "ReadInt32",
+          "lineNumber": 266
+        },
+        {
+          "caller": "ReadReserveData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 267
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 13,
+        "functionCount": 13,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/uhdf2/hdi/src/object_collector.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 102,
+      "nonEmptyLines": 90,
+      "functions": [
+        {
+          "name": "ConstructorRegister",
+          "startLine": 32,
+          "endLine": 40,
+          "params": [
+            "interfaceName",
+            "constructor"
+          ]
+        },
+        {
+          "name": "ConstructorUnRegister",
+          "startLine": 42,
+          "endLine": 46,
+          "params": [
+            "interfaceName"
+          ]
+        },
+        {
+          "name": "NewObjectLocked",
+          "startLine": 48,
+          "endLine": 60,
+          "params": [
+            "interface",
+            "interfaceName"
+          ]
+        },
+        {
+          "name": "NewObject",
+          "startLine": 62,
+          "endLine": 67,
+          "params": [
+            "interface",
+            "interfaceName"
+          ]
+        },
+        {
+          "name": "GetOrNewObject",
+          "startLine": 69,
+          "endLine": 91,
+          "params": [
+            "interface",
+            "interfaceName"
+          ]
+        },
+        {
+          "name": "RemoveObject",
+          "startLine": 93,
+          "endLine": 102,
+          "params": [
+            "interface"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ConstructorRegister",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "ConstructorUnRegister",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "NewObjectLocked",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "NewObject",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "GetOrNewObject",
+          "line": 69,
+          "isDefault": false
+        },
+        {
+          "name": "RemoveObject",
+          "line": 93,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ConstructorRegister",
+          "callee": "empty",
+          "lineNumber": 34
+        },
+        {
+          "caller": "ConstructorRegister",
+          "callee": "emplace",
+          "lineNumber": 38
+        },
+        {
+          "caller": "ConstructorRegister",
+          "callee": "std::move",
+          "lineNumber": 38
+        },
+        {
+          "caller": "ConstructorUnRegister",
+          "callee": "erase",
+          "lineNumber": 45
+        },
+        {
+          "caller": "NewObjectLocked",
+          "callee": "find",
+          "lineNumber": 54
+        },
+        {
+          "caller": "NewObjectLocked",
+          "callee": "end",
+          "lineNumber": 55
+        },
+        {
+          "caller": "NewObjectLocked",
+          "callee": "second",
+          "lineNumber": 56
+        },
+        {
+          "caller": "NewObject",
+          "callee": "NewObjectLocked",
+          "lineNumber": 66
+        },
+        {
+          "caller": "GetOrNewObject",
+          "callee": "find",
+          "lineNumber": 78
+        },
+        {
+          "caller": "GetOrNewObject",
+          "callee": "GetRefPtr",
+          "lineNumber": 78
+        },
+        {
+          "caller": "GetOrNewObject",
+          "callee": "end",
+          "lineNumber": 79
+        },
+        {
+          "caller": "GetOrNewObject",
+          "callee": "GetSptrRefCount",
+          "lineNumber": 80
+        },
+        {
+          "caller": "GetOrNewObject",
+          "callee": "unlock",
+          "lineNumber": 82
+        },
+        {
+          "caller": "GetOrNewObject",
+          "callee": "std::this_thread::yield",
+          "lineNumber": 83
+        },
+        {
+          "caller": "GetOrNewObject",
+          "callee": "GetRefPtr",
+          "lineNumber": 86
+        },
+        {
+          "caller": "GetOrNewObject",
+          "callee": "NewObjectLocked",
+          "lineNumber": 88
+        },
+        {
+          "caller": "GetOrNewObject",
+          "callee": "GetRefPtr",
+          "lineNumber": 89
+        },
+        {
+          "caller": "RemoveObject",
+          "callee": "find",
+          "lineNumber": 96
+        },
+        {
+          "caller": "RemoveObject",
+          "callee": "GetRefPtr",
+          "lineNumber": 96
+        },
+        {
+          "caller": "RemoveObject",
+          "callee": "end",
+          "lineNumber": 97
+        },
+        {
+          "caller": "RemoveObject",
+          "callee": "erase",
+          "lineNumber": 100
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 6,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/uhdf2/hdi/src/servmgr_client.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 276,
+      "nonEmptyLines": 246,
+      "functions": [
+        {
+          "name": "ServiceManagerHdiCall",
+          "startLine": 33,
+          "endLine": 42,
+          "params": [
+            "servMgrClient",
+            "id",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "HdiServiceSetUnMarshalling",
+          "startLine": 61,
+          "endLine": 72,
+          "params": [
+            "buf",
+            "serviceSet"
+          ]
+        },
+        {
+          "name": "HDIServMgrRegisterServiceStatusListener",
+          "startLine": 157,
+          "endLine": 183,
+          "params": [
+            "self",
+            "listener",
+            "deviceClass"
+          ]
+        },
+        {
+          "name": "HDIServMgrUnregisterServiceStatusListener",
+          "startLine": 185,
+          "endLine": 209,
+          "params": [
+            "self",
+            "listener"
+          ]
+        },
+        {
+          "name": "HDIServiceManagerConstruct",
+          "startLine": 211,
+          "endLine": 217,
+          "params": [
+            "inst"
+          ]
+        },
+        {
+          "name": "HDIServiceManagerRelease",
+          "startLine": 245,
+          "endLine": 253,
+          "params": [
+            "servmgr"
+          ]
+        },
+        {
+          "name": "HdiServiceSetRelease",
+          "startLine": 255,
+          "endLine": 276,
+          "params": [
+            "serviceSet"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HDIServiceManagerClient",
+          "startLine": 27,
+          "endLine": 30,
+          "methods": [],
+          "properties": [
+            "iservmgr",
+            "remote"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HDIServiceManagerClient",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "HDIServMgrRegisterServiceStatusListener",
+          "line": 157,
+          "isDefault": false
+        },
+        {
+          "name": "HDIServMgrUnregisterServiceStatusListener",
+          "line": 185,
+          "isDefault": false
+        },
+        {
+          "name": "HDIServiceManagerConstruct",
+          "line": 211,
+          "isDefault": false
+        },
+        {
+          "name": "HDIServiceManagerRelease",
+          "line": 245,
+          "isDefault": false
+        },
+        {
+          "name": "HdiServiceSetRelease",
+          "line": 255,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ServiceManagerHdiCall",
+          "callee": "Dispatch",
+          "lineNumber": 41
+        },
+        {
+          "caller": "HdiServiceSetUnMarshalling",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 64
+        },
+        {
+          "caller": "HdiServiceSetUnMarshalling",
+          "callee": "HdfStringCopy",
+          "lineNumber": 68
+        },
+        {
+          "caller": "HDIServMgrRegisterServiceStatusListener",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 163
+        },
+        {
+          "caller": "HDIServMgrRegisterServiceStatusListener",
+          "callee": "HdfSbufTypedObtain",
+          "lineNumber": 165
+        },
+        {
+          "caller": "HDIServMgrRegisterServiceStatusListener",
+          "callee": "HdfRemoteServiceWriteInterfaceToken",
+          "lineNumber": 170
+        },
+        {
+          "caller": "HDIServMgrRegisterServiceStatusListener",
+          "callee": "HdfSbufWriteUint16",
+          "lineNumber": 171
+        },
+        {
+          "caller": "HDIServMgrRegisterServiceStatusListener",
+          "callee": "ServiceStatusListenerMarshalling",
+          "lineNumber": 172
+        },
+        {
+          "caller": "HDIServMgrRegisterServiceStatusListener",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 173
+        },
+        {
+          "caller": "HDIServMgrRegisterServiceStatusListener",
+          "callee": "ServiceManagerHdiCall",
+          "lineNumber": 177
+        },
+        {
+          "caller": "HDIServMgrRegisterServiceStatusListener",
+          "callee": "HDF_LOGE",
+          "lineNumber": 179
+        },
+        {
+          "caller": "HDIServMgrRegisterServiceStatusListener",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 181
+        },
+        {
+          "caller": "HDIServMgrUnregisterServiceStatusListener",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 191
+        },
+        {
+          "caller": "HDIServMgrUnregisterServiceStatusListener",
+          "callee": "HdfSbufTypedObtain",
+          "lineNumber": 192
+        },
+        {
+          "caller": "HDIServMgrUnregisterServiceStatusListener",
+          "callee": "HdfRemoteServiceWriteInterfaceToken",
+          "lineNumber": 197
+        },
+        {
+          "caller": "HDIServMgrUnregisterServiceStatusListener",
+          "callee": "ServiceStatusListenerMarshalling",
+          "lineNumber": 198
+        },
+        {
+          "caller": "HDIServMgrUnregisterServiceStatusListener",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 199
+        },
+        {
+          "caller": "HDIServMgrUnregisterServiceStatusListener",
+          "callee": "ServiceManagerHdiCall",
+          "lineNumber": 203
+        },
+        {
+          "caller": "HDIServMgrUnregisterServiceStatusListener",
+          "callee": "HDF_LOGE",
+          "lineNumber": 205
+        },
+        {
+          "caller": "HDIServMgrUnregisterServiceStatusListener",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 207
+        },
+        {
+          "caller": "HDIServiceManagerRelease",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 250
+        },
+        {
+          "caller": "HDIServiceManagerRelease",
+          "callee": "HdfRemoteServiceRecycle",
+          "lineNumber": 251
+        },
+        {
+          "caller": "HDIServiceManagerRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 252
+        },
+        {
+          "caller": "HdiServiceSetRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 261
+        },
+        {
+          "caller": "HdiServiceSetRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 267
+        },
+        {
+          "caller": "HdiServiceSetRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 271
+        },
+        {
+          "caller": "HdiServiceSetRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 274
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/uhdf2/hdi/src/servstat_listener_stub.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 67,
+      "nonEmptyLines": 59,
+      "functions": [
+        {
+          "name": "OnRemoteRequest",
+          "startLine": 26,
+          "endLine": 34,
+          "params": [
+            "code",
+            "data",
+            "reply",
+            "option"
+          ]
+        },
+        {
+          "name": "ServStatListenerStubOnReceive",
+          "startLine": 36,
+          "endLine": 63,
+          "params": [
+            "data",
+            "reply",
+            "option"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "OnRemoteRequest",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "ServStatListenerStubOnReceive",
+          "line": 36,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OnRemoteRequest",
+          "callee": "ServStatListenerStubOnReceive",
+          "lineNumber": 30
+        },
+        {
+          "caller": "ServStatListenerStubOnReceive",
+          "callee": "ReadInterfaceToken",
+          "lineNumber": 40
+        },
+        {
+          "caller": "ServStatListenerStubOnReceive",
+          "callee": "GetDescriptor",
+          "lineNumber": 40
+        },
+        {
+          "caller": "ServStatListenerStubOnReceive",
+          "callee": "HDF_LOGE",
+          "lineNumber": 41
+        },
+        {
+          "caller": "ServStatListenerStubOnReceive",
+          "callee": "ReadCString",
+          "lineNumber": 45
+        },
+        {
+          "caller": "ServStatListenerStubOnReceive",
+          "callee": "empty",
+          "lineNumber": 47
+        },
+        {
+          "caller": "ServStatListenerStubOnReceive",
+          "callee": "HDF_LOGE",
+          "lineNumber": 48
+        },
+        {
+          "caller": "ServStatListenerStubOnReceive",
+          "callee": "ReadUint16",
+          "lineNumber": 52
+        },
+        {
+          "caller": "ServStatListenerStubOnReceive",
+          "callee": "ReadUint16",
+          "lineNumber": 52
+        },
+        {
+          "caller": "ServStatListenerStubOnReceive",
+          "callee": "HDF_LOGE",
+          "lineNumber": 53
+        },
+        {
+          "caller": "ServStatListenerStubOnReceive",
+          "callee": "ReadCString",
+          "lineNumber": 57
+        },
+        {
+          "caller": "ServStatListenerStubOnReceive",
+          "callee": "HDF_LOGD",
+          "lineNumber": 60
+        },
+        {
+          "caller": "ServStatListenerStubOnReceive",
+          "callee": "c_str",
+          "lineNumber": 60
+        },
+        {
+          "caller": "ServStatListenerStubOnReceive",
+          "callee": "OnReceive",
+          "lineNumber": 61
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/uhdf2/hdi/src/servstat_listener.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 102,
+      "nonEmptyLines": 90,
+      "functions": [
+        {
+          "name": "ServstatListenerStubRemoteDispatch",
+          "startLine": 30,
+          "endLine": 54,
+          "params": [
+            "remote",
+            "cmdid",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "ServiceStatusListenerMarshalling",
+          "startLine": 56,
+          "endLine": 67,
+          "params": [
+            "listener",
+            "buf"
+          ]
+        },
+        {
+          "name": "HdiServiceStatusListenerFree",
+          "startLine": 93,
+          "endLine": 102,
+          "params": [
+            "listener"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ServstatListenerStub",
+          "startLine": 25,
+          "endLine": 28,
+          "methods": [],
+          "properties": [
+            "listener",
+            "remote"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ServstatListenerStub",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "ServstatListenerStubRemoteDispatch",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "ServiceStatusListenerMarshalling",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "HdiServiceStatusListenerFree",
+          "line": 93,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ServstatListenerStubRemoteDispatch",
+          "callee": "HdfRemoteServiceCheckInterfaceToken",
+          "lineNumber": 40
+        },
+        {
+          "caller": "ServstatListenerStubRemoteDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 41
+        },
+        {
+          "caller": "ServstatListenerStubRemoteDispatch",
+          "callee": "ServiceStatusUnMarshalling",
+          "lineNumber": 44
+        },
+        {
+          "caller": "ServstatListenerStubRemoteDispatch",
+          "callee": "HDF_LOGI",
+          "lineNumber": 47
+        },
+        {
+          "caller": "ServstatListenerStubRemoteDispatch",
+          "callee": "callback",
+          "lineNumber": 50
+        },
+        {
+          "caller": "ServiceStatusListenerMarshalling",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 62
+        },
+        {
+          "caller": "ServiceStatusListenerMarshalling",
+          "callee": "HdfSbufWriteRemoteService",
+          "lineNumber": 66
+        },
+        {
+          "caller": "HdiServiceStatusListenerFree",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 99
+        },
+        {
+          "caller": "HdiServiceStatusListenerFree",
+          "callee": "HdfRemoteServiceRecycle",
+          "lineNumber": 100
+        },
+        {
+          "caller": "HdiServiceStatusListenerFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 101
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/uhdf2/hdi/src/stub_collector.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 112,
+      "nonEmptyLines": 97,
+      "functions": [
+        {
+          "name": "StubConstructorRegister",
+          "startLine": 26,
+          "endLine": 39,
+          "params": [
+            "ifDesc",
+            "constructor"
+          ]
+        },
+        {
+          "name": "StubConstructorUnregister",
+          "startLine": 41,
+          "endLine": 50,
+          "params": [
+            "ifDesc",
+            "constructor"
+          ]
+        },
+        {
+          "name": "StubCollectorRemoveObject",
+          "startLine": 89,
+          "endLine": 112,
+          "params": [
+            "ifDesc",
+            "servPtr"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "StubConstructorRegister",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "StubConstructorUnregister",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "StubCollectorRemoveObject",
+          "line": 89,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "StubConstructorRegister",
+          "callee": "find",
+          "lineNumber": 33
+        },
+        {
+          "caller": "StubConstructorRegister",
+          "callee": "end",
+          "lineNumber": 33
+        },
+        {
+          "caller": "StubConstructorRegister",
+          "callee": "HDF_LOGE",
+          "lineNumber": 34
+        },
+        {
+          "caller": "StubConstructorRegister",
+          "callee": "emplace",
+          "lineNumber": 37
+        },
+        {
+          "caller": "StubConstructorRegister",
+          "callee": "std::make_pair",
+          "lineNumber": 37
+        },
+        {
+          "caller": "StubConstructorUnregister",
+          "callee": "erase",
+          "lineNumber": 48
+        },
+        {
+          "caller": "StubCollectorRemoveObject",
+          "callee": "find",
+          "lineNumber": 96
+        },
+        {
+          "caller": "StubCollectorRemoveObject",
+          "callee": "end",
+          "lineNumber": 97
+        },
+        {
+          "caller": "StubCollectorRemoveObject",
+          "callee": "find",
+          "lineNumber": 101
+        },
+        {
+          "caller": "StubCollectorRemoveObject",
+          "callee": "end",
+          "lineNumber": 102
+        },
+        {
+          "caller": "StubCollectorRemoveObject",
+          "callee": "HDF_LOGE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "StubCollectorRemoveObject",
+          "callee": "destructor",
+          "lineNumber": 108
+        },
+        {
+          "caller": "StubCollectorRemoveObject",
+          "callee": "erase",
+          "lineNumber": 111
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/uhdf2/hdi/test/buffer_handle/buffer_handle_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 493,
+      "nonEmptyLines": 425,
+      "functions": [
+        {
+          "name": "SetUpTestCase",
+          "startLine": 32,
+          "endLine": 32,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 33,
+          "endLine": 33,
+          "params": []
+        },
+        {
+          "name": "BufferHandleDump",
+          "startLine": 67,
+          "endLine": 97,
+          "params": [
+            "handle"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "BufferHandleTest",
+          "startLine": 30,
+          "endLine": 40,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "BufferHandleDump",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": [
+            "CreateBufferHandle"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetUpTestCase",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "BufferHandleDump",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "BufferHandleTest",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "BufferHandleDump",
+          "line": 67,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BufferHandleDump",
+          "callee": "str",
+          "lineNumber": 73
+        },
+        {
+          "caller": "BufferHandleDump",
+          "callee": "str",
+          "lineNumber": 96
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/uhdf2/hdi/test/buffer_handle/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 56,
+      "nonEmptyLines": 45,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/hdi/test/buffer_handle/native_buffer_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 387,
+      "nonEmptyLines": 318,
+      "functions": [
+        {
+          "name": "SetUpTestCase",
+          "startLine": 33,
+          "endLine": 33,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 34,
+          "endLine": 34,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "NativeBufferTest",
+          "startLine": 31,
+          "endLine": 40,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": [
+            "CreateBufferHandle"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetUpTestCase",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "NativeBufferTest",
+          "line": 31,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/uhdf2/hdi/test/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 89,
+      "nonEmptyLines": 76,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/hdi/test/object_collector/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 28,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/hdi/test/object_collector/object_collector_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 55,
+      "nonEmptyLines": 47,
+      "functions": [
+        {
+          "name": "SetUpTestCase",
+          "startLine": 35,
+          "endLine": 35,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 36,
+          "endLine": 36,
+          "params": []
+        },
+        {
+          "name": "TestRemove",
+          "startLine": 41,
+          "endLine": 44,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "TestService",
+          "startLine": 26,
+          "endLine": 27,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "ObjectCollectorTest",
+          "startLine": 33,
+          "endLine": 40,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "TestService",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "SetUpTestCase",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "ObjectCollectorTest",
+          "line": 33,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "TestRemove",
+          "callee": "RemoveObject",
+          "lineNumber": 43
+        },
+        {
+          "caller": "TestRemove",
+          "callee": "HDI::ObjectCollector::GetInstance",
+          "lineNumber": 43
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 3,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "adapter/uhdf2/hdi/test/servmgr/service_manager_hdi_c_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 831,
+      "nonEmptyLines": 686,
+      "functions": [
+        {
+          "name": "SetUpTestCase",
+          "startLine": 55,
+          "endLine": 63,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 64,
+          "endLine": 72,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfServiceMangerHdiCTest",
+          "startLine": 53,
+          "endLine": 75,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetUpTestCase",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 64,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 74,
+          "isDefault": false
+        },
+        {
+          "name": "HdfServiceMangerHdiCTest",
+          "line": 53,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SetUpTestCase",
+          "callee": "HDIDeviceManagerGet",
+          "lineNumber": 58
+        },
+        {
+          "caller": "SetUpTestCase",
+          "callee": "LoadDevice",
+          "lineNumber": 60
+        },
+        {
+          "caller": "TearDownTestCase",
+          "callee": "HDIDeviceManagerGet",
+          "lineNumber": 67
+        },
+        {
+          "caller": "TearDownTestCase",
+          "callee": "UnloadDevice",
+          "lineNumber": 69
+        },
+        {
+          "caller": "ServiceManagerTestCallbackDispatch",
+          "callee": "HDF_LOGI",
+          "lineNumber": 119
+        },
+        {
+          "caller": "ServiceManagerTestCallbackDispatch",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 120
+        },
+        {
+          "caller": "TestOnServiceStatusReceived",
+          "callee": "static_cast<struct ServiceStatusData *>",
+          "lineNumber": 361
+        },
+        {
+          "caller": "TestOnServiceStatusReceived",
+          "callee": "strcmp",
+          "lineNumber": 365
+        },
+        {
+          "caller": "TestOnServiceStatusReceived",
+          "callee": "HDF_LOGI",
+          "lineNumber": 372
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/uhdf2/hdi/test/servmgr/service_manager_hdi_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 1059,
+      "nonEmptyLines": 912,
+      "functions": [
+        {
+          "name": "SetUpTestCase",
+          "startLine": 70,
+          "endLine": 79,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 80,
+          "endLine": 89,
+          "params": []
+        },
+        {
+          "name": "ServStatListener",
+          "startLine": 295,
+          "endLine": 295,
+          "params": [
+            "callback"
+          ]
+        },
+        {
+          "name": "~ServStatListener",
+          "startLine": 296,
+          "endLine": 296,
+          "params": []
+        },
+        {
+          "name": "OnReceive",
+          "startLine": 297,
+          "endLine": 300,
+          "params": [
+            "status"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfServiceMangerHdiTest",
+          "startLine": 68,
+          "endLine": 95,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "TestServiceListenerStop",
+            "TestSampleService",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": []
+        },
+        {
+          "name": "ServStatListener",
+          "startLine": 292,
+          "endLine": 304,
+          "methods": [
+            "ServStatListener",
+            "~ServStatListener",
+            "OnReceive"
+          ],
+          "properties": [
+            "callback_"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetUpTestCase",
+          "line": 70,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 80,
+          "isDefault": false
+        },
+        {
+          "name": "TestServiceListenerStop",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "TestSampleService",
+          "line": 91,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 93,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 94,
+          "isDefault": false
+        },
+        {
+          "name": "HdfServiceMangerHdiTest",
+          "line": 68,
+          "isDefault": false
+        },
+        {
+          "name": "ServStatListener",
+          "line": 295,
+          "isDefault": false
+        },
+        {
+          "name": "~ServStatListener",
+          "line": 296,
+          "isDefault": false
+        },
+        {
+          "name": "OnReceive",
+          "line": 297,
+          "isDefault": false
+        },
+        {
+          "name": "ServStatListener",
+          "line": 292,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SetUpTestCase",
+          "callee": "IDeviceManager::Get",
+          "lineNumber": 73
+        },
+        {
+          "caller": "SetUpTestCase",
+          "callee": "HDF_LOGI",
+          "lineNumber": 75
+        },
+        {
+          "caller": "SetUpTestCase",
+          "callee": "LoadDevice",
+          "lineNumber": 76
+        },
+        {
+          "caller": "TearDownTestCase",
+          "callee": "IDeviceManager::Get",
+          "lineNumber": 83
+        },
+        {
+          "caller": "TearDownTestCase",
+          "callee": "HDF_LOGI",
+          "lineNumber": 85
+        },
+        {
+          "caller": "TearDownTestCase",
+          "callee": "UnloadDevice",
+          "lineNumber": 86
+        },
+        {
+          "caller": "OnRemoteRequest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 131
+        },
+        {
+          "caller": "OnRemoteRequest",
+          "callee": "ReadInt32",
+          "lineNumber": 132
+        },
+        {
+          "caller": "ServStatListener",
+          "callee": "std::move",
+          "lineNumber": 295
+        },
+        {
+          "caller": "OnReceive",
+          "callee": "callback_",
+          "lineNumber": 299
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "ServStatListener::StatusCallback",
+          "lineNumber": 318
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "HDF_LOGI",
+          "lineNumber": 319
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "std::string",
+          "lineNumber": 320
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "RegisterServiceStatusListener",
+          "lineNumber": 328
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "ASSERT_EQ",
+          "lineNumber": 329
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "LoadDevice",
+          "lineNumber": 331
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "ASSERT_EQ",
+          "lineNumber": 332
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "OsalMSleep",
+          "lineNumber": 336
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "ASSERT_TRUE",
+          "lineNumber": 339
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "ASSERT_EQ",
+          "lineNumber": 340
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "ASSERT_EQ",
+          "lineNumber": 341
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "std::string",
+          "lineNumber": 341
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "ASSERT_EQ",
+          "lineNumber": 342
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "UnloadDevice",
+          "lineNumber": 345
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "ASSERT_EQ",
+          "lineNumber": 346
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "OsalMSleep",
+          "lineNumber": 350
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "ASSERT_TRUE",
+          "lineNumber": 353
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "ASSERT_EQ",
+          "lineNumber": 354
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "ASSERT_EQ",
+          "lineNumber": 355
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "std::string",
+          "lineNumber": 355
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "ASSERT_EQ",
+          "lineNumber": 356
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "UnregisterServiceStatusListener",
+          "lineNumber": 358
+        },
+        {
+          "caller": "TestServiceListenerStop",
+          "callee": "ASSERT_EQ",
+          "lineNumber": 359
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "ServStatListener::StatusCallback",
+          "lineNumber": 389
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "std::string",
+          "lineNumber": 390
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "HDF_LOGI",
+          "lineNumber": 392
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "RegisterServiceStatusListener",
+          "lineNumber": 400
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "ASSERT_EQ",
+          "lineNumber": 401
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "OsalMSleep",
+          "lineNumber": 403
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "WriteInterfaceToken",
+          "lineNumber": 407
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "ASSERT_EQ",
+          "lineNumber": 408
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "WriteCString",
+          "lineNumber": 410
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "data",
+          "lineNumber": 410
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "SendRequest",
+          "lineNumber": 412
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "ASSERT_EQ",
+          "lineNumber": 413
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "OsalMSleep",
+          "lineNumber": 417
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "ASSERT_TRUE",
+          "lineNumber": 420
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "ASSERT_EQ",
+          "lineNumber": 421
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "ASSERT_EQ",
+          "lineNumber": 422
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "UnloadDevice",
+          "lineNumber": 423
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "ASSERT_EQ",
+          "lineNumber": 424
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "UnregisterServiceStatusListener",
+          "lineNumber": 426
+        },
+        {
+          "caller": "TestSampleService",
+          "callee": "ASSERT_EQ",
+          "lineNumber": 427
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 11,
+        "functionCount": 5,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "adapter/uhdf2/hdi/test/smq_test/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 38,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/hdi/test/smq_test/smq_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 363,
+      "nonEmptyLines": 314,
+      "functions": [
+        {
+          "name": "SetUpTestCase",
+          "startLine": 192,
+          "endLine": 201,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 203,
+          "endLine": 212,
+          "params": []
+        },
+        {
+          "name": "MapMemZone",
+          "startLine": 324,
+          "endLine": 347,
+          "params": [
+            "zoneType"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SmqTest",
+          "startLine": 190,
+          "endLine": 216,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetUpTestCase",
+          "line": 192,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 203,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 214,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 215,
+          "isDefault": false
+        },
+        {
+          "name": "SmqTest",
+          "line": 190,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Split",
+          "callee": "empty",
+          "lineNumber": 61
+        },
+        {
+          "caller": "Split",
+          "callee": "empty",
+          "lineNumber": 65
+        },
+        {
+          "caller": "Split",
+          "callee": "push_back",
+          "lineNumber": 66
+        },
+        {
+          "caller": "Split",
+          "callee": "find",
+          "lineNumber": 71
+        },
+        {
+          "caller": "Split",
+          "callee": "substr",
+          "lineNumber": 73
+        },
+        {
+          "caller": "Split",
+          "callee": "empty",
+          "lineNumber": 74
+        },
+        {
+          "caller": "Split",
+          "callee": "push_back",
+          "lineNumber": 75
+        },
+        {
+          "caller": "Split",
+          "callee": "size",
+          "lineNumber": 77
+        },
+        {
+          "caller": "Split",
+          "callee": "find",
+          "lineNumber": 78
+        },
+        {
+          "caller": "Split",
+          "callee": "size",
+          "lineNumber": 81
+        },
+        {
+          "caller": "Split",
+          "callee": "substr",
+          "lineNumber": 82
+        },
+        {
+          "caller": "Split",
+          "callee": "push_back",
+          "lineNumber": 83
+        },
+        {
+          "caller": "QueryPidOfHostName",
+          "callee": "empty",
+          "lineNumber": 90
+        },
+        {
+          "caller": "QueryPidOfHostName",
+          "callee": "popen",
+          "lineNumber": 98
+        },
+        {
+          "caller": "QueryPidOfHostName",
+          "callee": "c_str",
+          "lineNumber": 98
+        },
+        {
+          "caller": "QueryPidOfHostName",
+          "callee": "str",
+          "lineNumber": 98
+        },
+        {
+          "caller": "QueryPidOfHostName",
+          "callee": "HDF_LOGE",
+          "lineNumber": 100
+        },
+        {
+          "caller": "QueryPidOfHostName",
+          "callee": "c_str",
+          "lineNumber": 100
+        },
+        {
+          "caller": "QueryPidOfHostName",
+          "callee": "str",
+          "lineNumber": 100
+        },
+        {
+          "caller": "QueryPidOfHostName",
+          "callee": "HDF_LOGD",
+          "lineNumber": 104
+        },
+        {
+          "caller": "QueryPidOfHostName",
+          "callee": "c_str",
+          "lineNumber": 104
+        },
+        {
+          "caller": "QueryPidOfHostName",
+          "callee": "str",
+          "lineNumber": 104
+        },
+        {
+          "caller": "QueryPidOfHostName",
+          "callee": "fread",
+          "lineNumber": 106
+        },
+        {
+          "caller": "QueryPidOfHostName",
+          "callee": "pclose",
+          "lineNumber": 107
+        },
+        {
+          "caller": "QueryPidOfHostName",
+          "callee": "strlen",
+          "lineNumber": 110
+        },
+        {
+          "caller": "QueryPidOfHostName",
+          "callee": "std::all_of",
+          "lineNumber": 114
+        },
+        {
+          "caller": "QueryPidOfHostName",
+          "callee": "begin",
+          "lineNumber": 114
+        },
+        {
+          "caller": "QueryPidOfHostName",
+          "callee": "end",
+          "lineNumber": 114
+        },
+        {
+          "caller": "QueryPidOfHostName",
+          "callee": "std::stoi",
+          "lineNumber": 117
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "HDF_LOGE",
+          "lineNumber": 124
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "popen",
+          "lineNumber": 131
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "c_str",
+          "lineNumber": 131
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "str",
+          "lineNumber": 131
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "HDF_LOGE",
+          "lineNumber": 133
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "c_str",
+          "lineNumber": 133
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "str",
+          "lineNumber": 133
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "fileno",
+          "lineNumber": 137
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "HDF_LOGD",
+          "lineNumber": 138
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "c_str",
+          "lineNumber": 138
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "str",
+          "lineNumber": 138
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "fread",
+          "lineNumber": 140
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "pclose",
+          "lineNumber": 141
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "Split",
+          "lineNumber": 143
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "std::all_of",
+          "lineNumber": 145
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "begin",
+          "lineNumber": 145
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "end",
+          "lineNumber": 145
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "std::stoi",
+          "lineNumber": 148
+        },
+        {
+          "caller": "QueryOpendFdsByHostPid",
+          "callee": "insert",
+          "lineNumber": 152
+        },
+        {
+          "caller": "QueryOpenedFdsByHostName",
+          "callee": "QueryPidOfHostName",
+          "lineNumber": 160
+        },
+        {
+          "caller": "QueryOpenedFdsByHostName",
+          "callee": "QueryOpendFdsByHostPid",
+          "lineNumber": 164
+        },
+        {
+          "caller": "QueryOpenedFdsOfCurrentHost",
+          "callee": "getpid",
+          "lineNumber": 173
+        },
+        {
+          "caller": "QueryOpenedFdsOfCurrentHost",
+          "callee": "QueryOpendFdsByHostPid",
+          "lineNumber": 174
+        },
+        {
+          "caller": "SetUpTestCase",
+          "callee": "IDeviceManager::Get",
+          "lineNumber": 195
+        },
+        {
+          "caller": "SetUpTestCase",
+          "callee": "HDF_LOGI",
+          "lineNumber": 197
+        },
+        {
+          "caller": "SetUpTestCase",
+          "callee": "LoadDevice",
+          "lineNumber": 198
+        },
+        {
+          "caller": "TearDownTestCase",
+          "callee": "IDeviceManager::Get",
+          "lineNumber": 206
+        },
+        {
+          "caller": "TearDownTestCase",
+          "callee": "HDF_LOGI",
+          "lineNumber": 208
+        },
+        {
+          "caller": "TearDownTestCase",
+          "callee": "UnloadDevice",
+          "lineNumber": 209
+        },
+        {
+          "caller": "MapMemZone",
+          "callee": "std::make_shared<SharedMemQueueMeta<uint8_t>>",
+          "lineNumber": 327
+        },
+        {
+          "caller": "MapMemZone",
+          "callee": "GetMemZone",
+          "lineNumber": 328
+        },
+        {
+          "caller": "MapMemZone",
+          "callee": "HDF_LOGE",
+          "lineNumber": 330
+        },
+        {
+          "caller": "MapMemZone",
+          "callee": "reinterpret_cast<uintptr_t>",
+          "lineNumber": 331
+        },
+        {
+          "caller": "MapMemZone",
+          "callee": "static_cast<int>",
+          "lineNumber": 334
+        },
+        {
+          "caller": "MapMemZone",
+          "callee": "static_cast<int>",
+          "lineNumber": 335
+        },
+        {
+          "caller": "MapMemZone",
+          "callee": "static_cast<int>",
+          "lineNumber": 335
+        },
+        {
+          "caller": "MapMemZone",
+          "callee": "mmap",
+          "lineNumber": 337
+        },
+        {
+          "caller": "MapMemZone",
+          "callee": "GetFd",
+          "lineNumber": 337
+        },
+        {
+          "caller": "MapMemZone",
+          "callee": "HDF_LOGE",
+          "lineNumber": 339
+        },
+        {
+          "caller": "MapMemZone",
+          "callee": "GetFd",
+          "lineNumber": 341
+        },
+        {
+          "caller": "MapMemZone",
+          "callee": "reinterpret_cast<uintptr_t>",
+          "lineNumber": 344
+        },
+        {
+          "caller": "MapMemZone",
+          "callee": "reinterpret_cast<uintptr_t>",
+          "lineNumber": 346
+        },
+        {
+          "caller": "MapMemZone",
+          "callee": "static_cast<int>",
+          "lineNumber": 346
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/uhdf2/hdi/test/stub_collector/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 32,
+      "nonEmptyLines": 26,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/hdi/test/stub_collector/stub_collector_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 153,
+      "nonEmptyLines": 124,
+      "functions": [
+        {
+          "name": "TestDestruct",
+          "startLine": 32,
+          "endLine": 35,
+          "params": [
+            "remote"
+          ]
+        },
+        {
+          "name": "SetUpTestCase",
+          "startLine": 47,
+          "endLine": 47,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 48,
+          "endLine": 48,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "TestService",
+          "startLine": 24,
+          "endLine": 25,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "StubConstructor",
+          "startLine": 40,
+          "endLine": 40,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "StubCollectorTest",
+          "startLine": 45,
+          "endLine": 52,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "TestService",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "TestDestruct",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "StubConstructor",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "SetUpTestCase",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "StubCollectorTest",
+          "line": 45,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 3,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "adapter/uhdf2/host/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 116,
+      "nonEmptyLines": 106,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/host/devhost.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 336,
+      "nonEmptyLines": 301,
+      "functions": [
+        {
+          "name": "HdfStringToInt",
+          "startLine": 55,
+          "endLine": 71,
+          "params": [
+            "str",
+            "value"
+          ]
+        },
+        {
+          "name": "SetMallopt",
+          "startLine": 73,
+          "endLine": 82,
+          "params": [
+            "malloptKey",
+            "malloptValue"
+          ]
+        },
+        {
+          "name": "CommandIFunc",
+          "startLine": 90,
+          "endLine": 98,
+          "params": [
+            "key",
+            "value",
+            "config"
+          ]
+        },
+        {
+          "name": "CommandNFunc",
+          "startLine": 100,
+          "endLine": 105,
+          "params": [
+            "key",
+            "value",
+            "config"
+          ]
+        },
+        {
+          "name": "CommandPFunc",
+          "startLine": 107,
+          "endLine": 114,
+          "params": [
+            "key",
+            "value",
+            "config"
+          ]
+        },
+        {
+          "name": "CommandSFunc",
+          "startLine": 116,
+          "endLine": 123,
+          "params": [
+            "key",
+            "value",
+            "config"
+          ]
+        },
+        {
+          "name": "CommandMFunc",
+          "startLine": 125,
+          "endLine": 132,
+          "params": [
+            "key",
+            "value",
+            "config"
+          ]
+        },
+        {
+          "name": "CommandVFunc",
+          "startLine": 134,
+          "endLine": 141,
+          "params": [
+            "key",
+            "value",
+            "config"
+          ]
+        },
+        {
+          "name": "CommandNumFunc",
+          "startLine": 143,
+          "endLine": 157,
+          "params": [
+            "key",
+            "value",
+            "config"
+          ]
+        },
+        {
+          "name": "StartMemoryHook",
+          "startLine": 178,
+          "endLine": 193,
+          "params": [
+            "processName"
+          ]
+        },
+        {
+          "name": "SetProcTitle",
+          "startLine": 195,
+          "endLine": 212,
+          "params": [
+            "argv",
+            "newTitle"
+          ]
+        },
+        {
+          "name": "HdfSetProcPriority",
+          "startLine": 214,
+          "endLine": 227,
+          "params": [
+            "procPriority",
+            "schedPriority"
+          ]
+        },
+        {
+          "name": "FindFunc",
+          "startLine": 229,
+          "endLine": 238,
+          "params": [
+            "arg",
+            "value",
+            "config"
+          ]
+        },
+        {
+          "name": "ParseCommandLineArgs",
+          "startLine": 240,
+          "endLine": 265,
+          "params": [
+            "argc",
+            "argv",
+            "config"
+          ]
+        },
+        {
+          "name": "InitializeHost",
+          "startLine": 267,
+          "endLine": 281,
+          "params": [
+            "config",
+            "argv"
+          ]
+        },
+        {
+          "name": "StartHostService",
+          "startLine": 283,
+          "endLine": 314,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 316,
+          "endLine": 336,
+          "params": [
+            "argc",
+            "argv"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "CommandToFunc",
+          "startLine": 159,
+          "endLine": 159,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfStringToInt",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "CommandToFunc",
+          "line": 159,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 316,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfStringToInt",
+          "callee": "strtol",
+          "lineNumber": 64
+        },
+        {
+          "caller": "SetMallopt",
+          "callee": "mallopt",
+          "lineNumber": 75
+        },
+        {
+          "caller": "SetMallopt",
+          "callee": "HDF_LOGE",
+          "lineNumber": 77
+        },
+        {
+          "caller": "SetMallopt",
+          "callee": "HDF_LOGI",
+          "lineNumber": 81
+        },
+        {
+          "caller": "CommandIFunc",
+          "callee": "HdfStringToInt",
+          "lineNumber": 93
+        },
+        {
+          "caller": "CommandIFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 94
+        },
+        {
+          "caller": "CommandPFunc",
+          "callee": "HdfStringToInt",
+          "lineNumber": 110
+        },
+        {
+          "caller": "CommandPFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 111
+        },
+        {
+          "caller": "CommandSFunc",
+          "callee": "HdfStringToInt",
+          "lineNumber": 119
+        },
+        {
+          "caller": "CommandSFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 120
+        },
+        {
+          "caller": "CommandMFunc",
+          "callee": "HdfStringToInt",
+          "lineNumber": 128
+        },
+        {
+          "caller": "CommandMFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 129
+        },
+        {
+          "caller": "CommandVFunc",
+          "callee": "HdfStringToInt",
+          "lineNumber": 137
+        },
+        {
+          "caller": "CommandVFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 138
+        },
+        {
+          "caller": "CommandNumFunc",
+          "callee": "HdfStringToInt",
+          "lineNumber": 147
+        },
+        {
+          "caller": "CommandNumFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 148
+        },
+        {
+          "caller": "CommandNumFunc",
+          "callee": "HdfStringToInt",
+          "lineNumber": 151
+        },
+        {
+          "caller": "CommandNumFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 152
+        },
+        {
+          "caller": "CommandNumFunc",
+          "callee": "SetMallopt",
+          "lineNumber": 155
+        },
+        {
+          "caller": "StartMemoryHook",
+          "callee": "strlen",
+          "lineNumber": 182
+        },
+        {
+          "caller": "StartMemoryHook",
+          "callee": "GetParameter",
+          "lineNumber": 184
+        },
+        {
+          "caller": "StartMemoryHook",
+          "callee": "strncmp",
+          "lineNumber": 185
+        },
+        {
+          "caller": "StartMemoryHook",
+          "callee": "strstr",
+          "lineNumber": 188
+        },
+        {
+          "caller": "StartMemoryHook",
+          "callee": "HDF_LOGE",
+          "lineNumber": 190
+        },
+        {
+          "caller": "StartMemoryHook",
+          "callee": "raise",
+          "lineNumber": 191
+        },
+        {
+          "caller": "SetProcTitle",
+          "callee": "HDF_LOGE",
+          "lineNumber": 198
+        },
+        {
+          "caller": "SetProcTitle",
+          "callee": "strlen",
+          "lineNumber": 201
+        },
+        {
+          "caller": "SetProcTitle",
+          "callee": "strlen",
+          "lineNumber": 202
+        },
+        {
+          "caller": "SetProcTitle",
+          "callee": "HDF_LOGE",
+          "lineNumber": 203
+        },
+        {
+          "caller": "SetProcTitle",
+          "callee": "memset_s",
+          "lineNumber": 206
+        },
+        {
+          "caller": "SetProcTitle",
+          "callee": "strcpy_s",
+          "lineNumber": 207
+        },
+        {
+          "caller": "SetProcTitle",
+          "callee": "HDF_LOGE",
+          "lineNumber": 208
+        },
+        {
+          "caller": "SetProcTitle",
+          "callee": "prctl",
+          "lineNumber": 211
+        },
+        {
+          "caller": "HdfSetProcPriority",
+          "callee": "setpriority",
+          "lineNumber": 216
+        },
+        {
+          "caller": "HdfSetProcPriority",
+          "callee": "HDF_LOGE",
+          "lineNumber": 217
+        },
+        {
+          "caller": "HdfSetProcPriority",
+          "callee": "sched_setscheduler",
+          "lineNumber": 222
+        },
+        {
+          "caller": "HdfSetProcPriority",
+          "callee": "HDF_LOGE",
+          "lineNumber": 223
+        },
+        {
+          "caller": "HdfSetProcPriority",
+          "callee": "HDF_LOGI",
+          "lineNumber": 225
+        },
+        {
+          "caller": "FindFunc",
+          "callee": "strcmp",
+          "lineNumber": 232
+        },
+        {
+          "caller": "FindFunc",
+          "callee": "func",
+          "lineNumber": 233
+        },
+        {
+          "caller": "FindFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 236
+        },
+        {
+          "caller": "ParseCommandLineArgs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 246
+        },
+        {
+          "caller": "ParseCommandLineArgs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 252
+        },
+        {
+          "caller": "ParseCommandLineArgs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 257
+        },
+        {
+          "caller": "ParseCommandLineArgs",
+          "callee": "FindFunc",
+          "lineNumber": 260
+        },
+        {
+          "caller": "InitializeHost",
+          "callee": "prctl",
+          "lineNumber": 269
+        },
+        {
+          "caller": "InitializeHost",
+          "callee": "HDF_LOGI",
+          "lineNumber": 271
+        },
+        {
+          "caller": "InitializeHost",
+          "callee": "SetProcTitle",
+          "lineNumber": 272
+        },
+        {
+          "caller": "InitializeHost",
+          "callee": "StartMemoryHook",
+          "lineNumber": 273
+        },
+        {
+          "caller": "InitializeHost",
+          "callee": "HdfSetProcPriority",
+          "lineNumber": 275
+        },
+        {
+          "caller": "InitializeHost",
+          "callee": "SetMallopt",
+          "lineNumber": 278
+        },
+        {
+          "caller": "StartHostService",
+          "callee": "DevHostServiceNewInstance",
+          "lineNumber": 285
+        },
+        {
+          "caller": "StartHostService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 287
+        },
+        {
+          "caller": "StartHostService",
+          "callee": "HDF_LOGD",
+          "lineNumber": 290
+        },
+        {
+          "caller": "StartHostService",
+          "callee": "DevHostDumpInit",
+          "lineNumber": 292
+        },
+        {
+          "caller": "StartHostService",
+          "callee": "HDF_LOGD",
+          "lineNumber": 293
+        },
+        {
+          "caller": "StartHostService",
+          "callee": "StartService",
+          "lineNumber": 294
+        },
+        {
+          "caller": "StartHostService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 296
+        },
+        {
+          "caller": "StartHostService",
+          "callee": "DevHostServiceFreeInstance",
+          "lineNumber": 297
+        },
+        {
+          "caller": "StartHostService",
+          "callee": "DevHostDumpDeInit",
+          "lineNumber": 298
+        },
+        {
+          "caller": "StartHostService",
+          "callee": "HdfPowerManagerInit",
+          "lineNumber": 302
+        },
+        {
+          "caller": "StartHostService",
+          "callee": "HDF_LOGI",
+          "lineNumber": 306
+        },
+        {
+          "caller": "StartHostService",
+          "callee": "Start",
+          "lineNumber": 307
+        },
+        {
+          "caller": "StartHostService",
+          "callee": "DevHostServiceFreeInstance",
+          "lineNumber": 310
+        },
+        {
+          "caller": "StartHostService",
+          "callee": "HdfPowerManagerExit",
+          "lineNumber": 311
+        },
+        {
+          "caller": "StartHostService",
+          "callee": "DevHostDumpDeInit",
+          "lineNumber": 312
+        },
+        {
+          "caller": "main",
+          "callee": "HDF_LOGE",
+          "lineNumber": 319
+        },
+        {
+          "caller": "main",
+          "callee": "ParseCommandLineArgs",
+          "lineNumber": 324
+        },
+        {
+          "caller": "main",
+          "callee": "HDF_LOGE",
+          "lineNumber": 325
+        },
+        {
+          "caller": "main",
+          "callee": "InitializeHost",
+          "lineNumber": 329
+        },
+        {
+          "caller": "main",
+          "callee": "StartHostService",
+          "lineNumber": 333
+        },
+        {
+          "caller": "main",
+          "callee": "HDF_LOGI",
+          "lineNumber": 334
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 17,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/uhdf2/host/include/devhost_dump.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 33,
+      "nonEmptyLines": 27,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/uhdf2/host/include/devhost_service_full.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 39,
+      "nonEmptyLines": 33,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/uhdf2/host/include/devhost_service_stub.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 40,
+      "nonEmptyLines": 33,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

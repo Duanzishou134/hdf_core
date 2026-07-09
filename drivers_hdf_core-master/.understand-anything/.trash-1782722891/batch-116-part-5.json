@@ -1,0 +1,1461 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hdi-gen/codegen/c_code_emitter.h",
+      "type": "file",
+      "name": "c_code_emitter.h",
+      "filePath": "framework/tools/hdi-gen/codegen/c_code_emitter.h",
+      "summary": "C 语言代码发射器基类的头文件声明。",
+      "tags": [
+        "code-generation",
+        "c",
+        "emitter",
+        "header"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "type": "file",
+      "name": "c_custom_types_code_emitter.cpp",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "summary": "自定义类型的 C 语言代码发射器实现，生成用户自定义结构体/联合体的声明、序列化/反序列化及内存管理代码。",
+      "tags": [
+        "code-generation",
+        "c",
+        "custom-types",
+        "serialization",
+        "emitter"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:ResolveDirectory",
+      "type": "function",
+      "name": "ResolveDirectory",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        16,
+        29
+      ],
+      "summary": "解析并创建代码输出的目标目录。",
+      "tags": [
+        "utility",
+        "filesystem"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCode",
+      "type": "function",
+      "name": "EmitCode",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        31,
+        48
+      ],
+      "summary": "代码发射的主入口函数，根据模式选择不同的代码生成路径。",
+      "tags": [
+        "code-generation",
+        "entry-point"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitPassthroughCustomTypesHeaderFile",
+      "type": "function",
+      "name": "EmitPassthroughCustomTypesHeaderFile",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        50,
+        73
+      ],
+      "summary": "生成直通模式的自定义类型头文件。",
+      "tags": [
+        "code-generation",
+        "include"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitPassthroughHeaderInclusions",
+      "type": "function",
+      "name": "EmitPassthroughHeaderInclusions",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        75,
+        85
+      ],
+      "summary": "生成直通模式头文件的 Include 列表。",
+      "tags": [
+        "code-generation",
+        "include"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypesHeaderFile",
+      "type": "function",
+      "name": "EmitCustomTypesHeaderFile",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        87,
+        117
+      ],
+      "summary": "生成自定义类型的完整头文件。",
+      "tags": [
+        "code-generation",
+        "include"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitHeaderInclusions",
+      "type": "function",
+      "name": "EmitHeaderInclusions",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        119,
+        129
+      ],
+      "summary": "生成头文件的 Include 依赖列表。",
+      "tags": [
+        "code-generation",
+        "include"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitForwardDeclaration",
+      "type": "function",
+      "name": "EmitForwardDeclaration",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        131,
+        134
+      ],
+      "summary": "EmitForwardDeclaration 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeDecls",
+      "type": "function",
+      "name": "EmitCustomTypeDecls",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        136,
+        145
+      ],
+      "summary": "发射所有自定义类型的 C 声明代码。",
+      "tags": [
+        "code-generation",
+        "declaration-list"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeDecl",
+      "type": "function",
+      "name": "EmitCustomTypeDecl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        147,
+        168
+      ],
+      "summary": "发射单个自定义类型的 C 声明代码。",
+      "tags": [
+        "code-generation",
+        "declaration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeFuncDecl",
+      "type": "function",
+      "name": "EmitCustomTypeFuncDecl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        170,
+        186
+      ],
+      "summary": "EmitCustomTypeFuncDecl 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "declaration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeMarshallingDecl",
+      "type": "function",
+      "name": "EmitCustomTypeMarshallingDecl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        188,
+        194
+      ],
+      "summary": "EmitCustomTypeMarshallingDecl 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "marshalling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeUnmarshallingDecl",
+      "type": "function",
+      "name": "EmitCustomTypeUnmarshallingDecl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        196,
+        202
+      ],
+      "summary": "EmitCustomTypeUnmarshallingDecl 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "marshalling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeFreeDecl",
+      "type": "function",
+      "name": "EmitCustomTypeFreeDecl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        204,
+        209
+      ],
+      "summary": "EmitCustomTypeFreeDecl 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "memory",
+        "cleanup"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypesSourceFile",
+      "type": "function",
+      "name": "EmitCustomTypesSourceFile",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        211,
+        233
+      ],
+      "summary": "生成自定义类型的 C 源文件。",
+      "tags": [
+        "code-generation",
+        "file"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitSoucreInclusions",
+      "type": "function",
+      "name": "EmitSoucreInclusions",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        235,
+        244
+      ],
+      "summary": "EmitSoucreInclusions 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "include"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:GetSourceOtherLibInclusions",
+      "type": "function",
+      "name": "GetSourceOtherLibInclusions",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        246,
+        252
+      ],
+      "summary": "GetSourceOtherLibInclusions 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "include"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeDataProcess",
+      "type": "function",
+      "name": "EmitCustomTypeDataProcess",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        254,
+        270
+      ],
+      "summary": "EmitCustomTypeDataProcess 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "emitter"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeMarshallingImpl",
+      "type": "function",
+      "name": "EmitCustomTypeMarshallingImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        272,
+        304
+      ],
+      "summary": "发射单个自定义类型序列化的 C 实现代码。",
+      "tags": [
+        "code-generation",
+        "marshalling"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeUnmarshallingImpl",
+      "type": "function",
+      "name": "EmitCustomTypeUnmarshallingImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        306,
+        329
+      ],
+      "summary": "发射单个自定义类型反序列化的 C 实现代码。",
+      "tags": [
+        "code-generation",
+        "marshalling"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitMarshallingVarDecl",
+      "type": "function",
+      "name": "EmitMarshallingVarDecl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        331,
+        345
+      ],
+      "summary": "EmitMarshallingVarDecl 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "marshalling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitUnmarshallingVarDecl",
+      "type": "function",
+      "name": "EmitUnmarshallingVarDecl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        347,
+        366
+      ],
+      "summary": "EmitUnmarshallingVarDecl 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "marshalling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitParamCheck",
+      "type": "function",
+      "name": "EmitParamCheck",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        368,
+        379
+      ],
+      "summary": "EmitParamCheck 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "validation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitPodTypeUnmarshalling",
+      "type": "function",
+      "name": "EmitPodTypeUnmarshalling",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        381,
+        411
+      ],
+      "summary": "EmitPodTypeUnmarshalling 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "marshalling"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitMemberUnmarshalling",
+      "type": "function",
+      "name": "EmitMemberUnmarshalling",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        413,
+        449
+      ],
+      "summary": "发射结构体/联合体成员的反序列化代码。",
+      "tags": [
+        "code-generation",
+        "marshalling"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitStringMemberUnmarshalling",
+      "type": "function",
+      "name": "EmitStringMemberUnmarshalling",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        451,
+        476
+      ],
+      "summary": "EmitStringMemberUnmarshalling 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "marshalling"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitArrayMemberUnmarshalling",
+      "type": "function",
+      "name": "EmitArrayMemberUnmarshalling",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        478,
+        503
+      ],
+      "summary": "发射数组成员类型的反序列化代码。",
+      "tags": [
+        "code-generation",
+        "marshalling"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeFreeImpl",
+      "type": "function",
+      "name": "EmitCustomTypeFreeImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        505,
+        533
+      ],
+      "summary": "发射自定义类型的内存释放实现代码。",
+      "tags": [
+        "code-generation",
+        "memory",
+        "cleanup"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeMemoryRecycle",
+      "type": "function",
+      "name": "EmitCustomTypeMemoryRecycle",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        535,
+        554
+      ],
+      "summary": "发射自定义类型的内存回收代码。",
+      "tags": [
+        "code-generation",
+        "memory",
+        "cleanup"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:GetUtilMethods",
+      "type": "function",
+      "name": "GetUtilMethods",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "lineRange": [
+        556,
+        562
+      ],
+      "summary": "获取工具方法列表。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.h",
+      "type": "file",
+      "name": "c_custom_types_code_emitter.h",
+      "filePath": "framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.h",
+      "summary": "自定义类型 C 代码发射器的头文件声明。",
+      "tags": [
+        "code-generation",
+        "c",
+        "custom-types",
+        "header"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "type": "file",
+      "name": "c_interface_code_emitter.cpp",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "summary": "C 语言接口代码发射器实现，生成接口的客户端/服务端代码调用框架及参数序列化逻辑。",
+      "tags": [
+        "code-generation",
+        "c",
+        "interface",
+        "ipc",
+        "emitter"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:ResolveDirectory",
+      "type": "function",
+      "name": "ResolveDirectory",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "lineRange": [
+        15,
+        29
+      ],
+      "summary": "解析并创建代码输出的目标目录。",
+      "tags": [
+        "utility",
+        "filesystem"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitCode",
+      "type": "function",
+      "name": "EmitCode",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "lineRange": [
+        31,
+        47
+      ],
+      "summary": "代码发射的主入口函数，根据模式选择不同的代码生成路径。",
+      "tags": [
+        "code-generation",
+        "entry-point"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitLowModeInterfaceHeaderFile",
+      "type": "function",
+      "name": "EmitLowModeInterfaceHeaderFile",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "lineRange": [
+        49,
+        83
+      ],
+      "summary": "EmitLowModeInterfaceHeaderFile 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "include"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitLowModeExternalMethod",
+      "type": "function",
+      "name": "EmitLowModeExternalMethod",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "lineRange": [
+        85,
+        93
+      ],
+      "summary": "EmitLowModeExternalMethod 方法的实现代码。",
+      "tags": [
+        "utility",
+        "extern-c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceHeaderFile",
+      "type": "function",
+      "name": "EmitInterfaceHeaderFile",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "lineRange": [
+        95,
+        133
+      ],
+      "summary": "生成接口的头文件。",
+      "tags": [
+        "code-generation",
+        "include"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitImportInclusions",
+      "type": "function",
+      "name": "EmitImportInclusions",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "lineRange": [
+        135,
+        146
+      ],
+      "summary": "EmitImportInclusions 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "include"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:GetHeaderOtherLibInclusions",
+      "type": "function",
+      "name": "GetHeaderOtherLibInclusions",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "lineRange": [
+        148,
+        155
+      ],
+      "summary": "获取其他库的头文件依赖列表。",
+      "tags": [
+        "code-generation",
+        "include"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitPreDeclaration",
+      "type": "function",
+      "name": "EmitPreDeclaration",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "lineRange": [
+        157,
+        160
+      ],
+      "summary": "EmitPreDeclaration 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceDesc",
+      "type": "function",
+      "name": "EmitInterfaceDesc",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "lineRange": [
+        162,
+        165
+      ],
+      "summary": "EmitInterfaceDesc 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "interface"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceVersionMacro",
+      "type": "function",
+      "name": "EmitInterfaceVersionMacro",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "lineRange": [
+        167,
+        171
+      ],
+      "summary": "EmitInterfaceVersionMacro 方法的实现代码。",
+      "tags": [
+        "utility",
+        "macro"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceDefinition",
+      "type": "function",
+      "name": "EmitInterfaceDefinition",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "lineRange": [
+        173,
+        181
+      ],
+      "summary": "发射接口结构体定义代码。",
+      "tags": [
+        "code-generation",
+        "definition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceMethods",
+      "type": "function",
+      "name": "EmitInterfaceMethods",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "lineRange": [
+        183,
+        195
+      ],
+      "summary": "EmitInterfaceMethods 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceMethod",
+      "type": "function",
+      "name": "EmitInterfaceMethod",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "lineRange": [
+        197,
+        219
+      ],
+      "summary": "EmitInterfaceMethod 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "method"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitAsObjectMethod",
+      "type": "function",
+      "name": "EmitAsObjectMethod",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "lineRange": [
+        221,
+        224
+      ],
+      "summary": "EmitAsObjectMethod 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "object"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitExternalMethod",
+      "type": "function",
+      "name": "EmitExternalMethod",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "lineRange": [
+        226,
+        236
+      ],
+      "summary": "EmitExternalMethod 方法的实现代码。",
+      "tags": [
+        "utility",
+        "extern-c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceGetMethodDecl",
+      "type": "function",
+      "name": "EmitInterfaceGetMethodDecl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "lineRange": [
+        238,
+        258
+      ],
+      "summary": "EmitInterfaceGetMethodDecl 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "declaration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceReleaseMethodDecl",
+      "type": "function",
+      "name": "EmitInterfaceReleaseMethodDecl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "lineRange": [
+        260,
+        282
+      ],
+      "summary": "EmitInterfaceReleaseMethodDecl 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "declaration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.h",
+      "type": "file",
+      "name": "c_interface_code_emitter.h",
+      "filePath": "framework/tools/hdi-gen/codegen/c_interface_code_emitter.h",
+      "summary": "C 语言接口代码发射器的头文件声明。",
+      "tags": [
+        "code-generation",
+        "c",
+        "interface",
+        "header"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:ResolveDirectory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:ResolveDirectory",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitPassthroughCustomTypesHeaderFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitPassthroughCustomTypesHeaderFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitPassthroughHeaderInclusions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitPassthroughHeaderInclusions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypesHeaderFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypesHeaderFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitHeaderInclusions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitHeaderInclusions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitForwardDeclaration",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitForwardDeclaration",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeDecls",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeDecls",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeDecl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeDecl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeFuncDecl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeFuncDecl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeMarshallingDecl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeMarshallingDecl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeUnmarshallingDecl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeUnmarshallingDecl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeFreeDecl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeFreeDecl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypesSourceFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypesSourceFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitSoucreInclusions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitSoucreInclusions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:GetSourceOtherLibInclusions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:GetSourceOtherLibInclusions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeDataProcess",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeDataProcess",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeMarshallingImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeMarshallingImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeUnmarshallingImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeUnmarshallingImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitMarshallingVarDecl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitMarshallingVarDecl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitUnmarshallingVarDecl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitUnmarshallingVarDecl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitParamCheck",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitParamCheck",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitPodTypeUnmarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitPodTypeUnmarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitMemberUnmarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitMemberUnmarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitStringMemberUnmarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitStringMemberUnmarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitArrayMemberUnmarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitArrayMemberUnmarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeFreeImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeFreeImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeMemoryRecycle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:EmitCustomTypeMemoryRecycle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:GetUtilMethods",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_custom_types_code_emitter.cpp:GetUtilMethods",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:ResolveDirectory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:ResolveDirectory",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitCode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitCode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitLowModeInterfaceHeaderFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitLowModeInterfaceHeaderFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitLowModeExternalMethod",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitLowModeExternalMethod",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceHeaderFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceHeaderFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitImportInclusions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitImportInclusions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:GetHeaderOtherLibInclusions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:GetHeaderOtherLibInclusions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitPreDeclaration",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitPreDeclaration",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceDesc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceDesc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceVersionMacro",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceVersionMacro",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceDefinition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceDefinition",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceMethods",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceMethods",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceMethod",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceMethod",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitAsObjectMethod",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitAsObjectMethod",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitExternalMethod",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitExternalMethod",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceGetMethodDecl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceGetMethodDecl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceReleaseMethodDecl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_interface_code_emitter.cpp:EmitInterfaceReleaseMethodDecl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

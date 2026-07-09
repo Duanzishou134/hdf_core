@@ -1,0 +1,891 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/test/unittest/platform/common/pwm_driver_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 135,
+      "nonEmptyLines": 114,
+      "functions": [
+        {
+          "name": "PwmTestDispatch",
+          "startLine": 19,
+          "endLine": 38,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "PwmTestReadConfig",
+          "startLine": 40,
+          "endLine": 90,
+          "params": [
+            "config",
+            "node"
+          ]
+        },
+        {
+          "name": "PwmTestBind",
+          "startLine": 92,
+          "endLine": 111,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PwmTestInit",
+          "startLine": 113,
+          "endLine": 117,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PwmTestRelease",
+          "startLine": 119,
+          "endLine": 126,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PwmTestConfig",
+          "startLine": 17,
+          "endLine": 17,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 128,
+          "endLine": 128,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "PwmTestConfig",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 128,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PwmTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 25
+        },
+        {
+          "caller": "PwmTestDispatch",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 28
+        },
+        {
+          "caller": "PwmTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 29
+        },
+        {
+          "caller": "PwmTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 33
+        },
+        {
+          "caller": "PwmTestReadConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 46
+        },
+        {
+          "caller": "PwmTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 48
+        },
+        {
+          "caller": "PwmTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 53
+        },
+        {
+          "caller": "PwmTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 57
+        },
+        {
+          "caller": "PwmTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 59
+        },
+        {
+          "caller": "PwmTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 63
+        },
+        {
+          "caller": "PwmTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 65
+        },
+        {
+          "caller": "PwmTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 69
+        },
+        {
+          "caller": "PwmTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 71
+        },
+        {
+          "caller": "PwmTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 75
+        },
+        {
+          "caller": "PwmTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 77
+        },
+        {
+          "caller": "PwmTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 82
+        },
+        {
+          "caller": "PwmTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "PwmTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 98
+        },
+        {
+          "caller": "PwmTestBind",
+          "callee": "PwmTestReadConfig",
+          "lineNumber": 102
+        },
+        {
+          "caller": "PwmTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "PwmTestRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 124
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 5,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/pwm_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 420,
+      "nonEmptyLines": 351,
+      "functions": [
+        {
+          "name": "PwmTesterGetConfig",
+          "startLine": 22,
+          "endLine": 75,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "PwmTesterPut",
+          "startLine": 98,
+          "endLine": 107,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "PwmSetGetConfigTest",
+          "startLine": 109,
+          "endLine": 145,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "PwmSetPeriodTest",
+          "startLine": 147,
+          "endLine": 172,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "PwmSetDutyTest",
+          "startLine": 174,
+          "endLine": 199,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "PwmSetPolarityTest",
+          "startLine": 201,
+          "endLine": 234,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "PwmEnableTest",
+          "startLine": 236,
+          "endLine": 266,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "PwmDisableTest",
+          "startLine": 268,
+          "endLine": 298,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "PwmReliabilityTest",
+          "startLine": 303,
+          "endLine": 333,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "PwmIfPerformanceTest",
+          "startLine": 335,
+          "endLine": 358,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "PwmTestExecute",
+          "startLine": 376,
+          "endLine": 420,
+          "params": [
+            "cmd"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PwmTestEntry",
+          "startLine": 360,
+          "endLine": 363,
+          "methods": [
+            "(*func)"
+          ],
+          "properties": [
+            "cmd"
+          ]
+        },
+        {
+          "name": "PwmTestEntry",
+          "startLine": 365,
+          "endLine": 365,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "(*func)",
+          "line": 362,
+          "isDefault": false
+        },
+        {
+          "name": "PwmTestEntry",
+          "line": 360,
+          "isDefault": false
+        },
+        {
+          "name": "PwmTestEntry",
+          "line": 365,
+          "isDefault": false
+        },
+        {
+          "name": "PwmTestExecute",
+          "line": 376,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HdfIoServiceBind",
+          "lineNumber": 30
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 32
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HdfSbufObtain",
+          "lineNumber": 36
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 38
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 39
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "Dispatch",
+          "lineNumber": 43
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 45
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 46
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 47
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 51
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 52
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 53
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 54
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 59
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 60
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 61
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "memcpy_s",
+          "lineNumber": 65
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 66
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 67
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 68
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 72
+        },
+        {
+          "caller": "PwmTesterGetConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 73
+        },
+        {
+          "caller": "PwmTesterPut",
+          "callee": "HDF_LOGE",
+          "lineNumber": 101
+        },
+        {
+          "caller": "PwmTesterPut",
+          "callee": "PwmClose",
+          "lineNumber": 104
+        },
+        {
+          "caller": "PwmTesterPut",
+          "callee": "OsalMSleep",
+          "lineNumber": 106
+        },
+        {
+          "caller": "PwmSetGetConfigTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 117
+        },
+        {
+          "caller": "PwmSetGetConfigTest",
+          "callee": "PwmSetConfig",
+          "lineNumber": 118
+        },
+        {
+          "caller": "PwmSetGetConfigTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 120
+        },
+        {
+          "caller": "PwmSetGetConfigTest",
+          "callee": "OsalSleep",
+          "lineNumber": 124
+        },
+        {
+          "caller": "PwmSetGetConfigTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 126
+        },
+        {
+          "caller": "PwmSetGetConfigTest",
+          "callee": "PwmSetConfig",
+          "lineNumber": 127
+        },
+        {
+          "caller": "PwmSetGetConfigTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 129
+        },
+        {
+          "caller": "PwmSetGetConfigTest",
+          "callee": "PwmGetConfig",
+          "lineNumber": 133
+        },
+        {
+          "caller": "PwmSetGetConfigTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 135
+        },
+        {
+          "caller": "PwmSetGetConfigTest",
+          "callee": "memcmp",
+          "lineNumber": 139
+        },
+        {
+          "caller": "PwmSetGetConfigTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 140
+        },
+        {
+          "caller": "PwmSetPeriodTest",
+          "callee": "PwmSetPeriod",
+          "lineNumber": 154
+        },
+        {
+          "caller": "PwmSetPeriodTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 156
+        },
+        {
+          "caller": "PwmSetPeriodTest",
+          "callee": "PwmGetConfig",
+          "lineNumber": 160
+        },
+        {
+          "caller": "PwmSetPeriodTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 162
+        },
+        {
+          "caller": "PwmSetPeriodTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 167
+        },
+        {
+          "caller": "PwmSetDutyTest",
+          "callee": "PwmSetDuty",
+          "lineNumber": 181
+        },
+        {
+          "caller": "PwmSetDutyTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 183
+        },
+        {
+          "caller": "PwmSetDutyTest",
+          "callee": "PwmGetConfig",
+          "lineNumber": 187
+        },
+        {
+          "caller": "PwmSetDutyTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 189
+        },
+        {
+          "caller": "PwmSetDutyTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 194
+        },
+        {
+          "caller": "PwmSetPolarityTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 207
+        },
+        {
+          "caller": "PwmSetPolarityTest",
+          "callee": "PwmSetPolarity",
+          "lineNumber": 208
+        },
+        {
+          "caller": "PwmSetPolarityTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 210
+        },
+        {
+          "caller": "PwmSetPolarityTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 215
+        },
+        {
+          "caller": "PwmSetPolarityTest",
+          "callee": "PwmSetPolarity",
+          "lineNumber": 216
+        },
+        {
+          "caller": "PwmSetPolarityTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 218
+        },
+        {
+          "caller": "PwmSetPolarityTest",
+          "callee": "PwmGetConfig",
+          "lineNumber": 222
+        },
+        {
+          "caller": "PwmSetPolarityTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 224
+        },
+        {
+          "caller": "PwmSetPolarityTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 229
+        },
+        {
+          "caller": "PwmEnableTest",
+          "callee": "PwmDisable",
+          "lineNumber": 241
+        },
+        {
+          "caller": "PwmEnableTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 243
+        },
+        {
+          "caller": "PwmEnableTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 247
+        },
+        {
+          "caller": "PwmEnableTest",
+          "callee": "PwmEnable",
+          "lineNumber": 248
+        },
+        {
+          "caller": "PwmEnableTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 250
+        },
+        {
+          "caller": "PwmEnableTest",
+          "callee": "PwmGetConfig",
+          "lineNumber": 254
+        },
+        {
+          "caller": "PwmEnableTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 256
+        },
+        {
+          "caller": "PwmEnableTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 261
+        },
+        {
+          "caller": "PwmDisableTest",
+          "callee": "PwmEnable",
+          "lineNumber": 273
+        },
+        {
+          "caller": "PwmDisableTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 275
+        },
+        {
+          "caller": "PwmDisableTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 279
+        },
+        {
+          "caller": "PwmDisableTest",
+          "callee": "PwmDisable",
+          "lineNumber": 280
+        },
+        {
+          "caller": "PwmDisableTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 282
+        },
+        {
+          "caller": "PwmDisableTest",
+          "callee": "PwmGetConfig",
+          "lineNumber": 286
+        },
+        {
+          "caller": "PwmDisableTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 288
+        },
+        {
+          "caller": "PwmDisableTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 293
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmSetConfig",
+          "lineNumber": 307
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmSetConfig",
+          "lineNumber": 308
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmSetConfig",
+          "lineNumber": 309
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmGetConfig",
+          "lineNumber": 310
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmGetConfig",
+          "lineNumber": 311
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmGetConfig",
+          "lineNumber": 312
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmSetPeriod",
+          "lineNumber": 314
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmSetPeriod",
+          "lineNumber": 315
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmSetPeriod",
+          "lineNumber": 316
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmSetDuty",
+          "lineNumber": 318
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmSetDuty",
+          "lineNumber": 319
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmSetDuty",
+          "lineNumber": 320
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmSetPolarity",
+          "lineNumber": 322
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmSetPolarity",
+          "lineNumber": 323
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmSetPolarity",
+          "lineNumber": 324
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmEnable",
+          "lineNumber": 326
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmEnable",
+          "lineNumber": 327
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmDisable",
+          "lineNumber": 329
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "PwmDisable",
+          "lineNumber": 330
+        },
+        {
+          "caller": "PwmReliabilityTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 331
+        },
+        {
+          "caller": "PwmIfPerformanceTest",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 350
+        },
+        {
+          "caller": "PwmIfPerformanceTest",
+          "callee": "PwmGetConfig",
+          "lineNumber": 351
+        },
+        {
+          "caller": "PwmIfPerformanceTest",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 352
+        },
+        {
+          "caller": "PwmIfPerformanceTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 355
+        },
+        {
+          "caller": "PwmTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 383
+        },
+        {
+          "caller": "PwmTestExecute",
+          "callee": "PwmTesterGet",
+          "lineNumber": 387
+        },
+        {
+          "caller": "PwmTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 389
+        },
+        {
+          "caller": "PwmTestExecute",
+          "callee": "PwmGetConfig",
+          "lineNumber": 395
+        },
+        {
+          "caller": "PwmTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 397
+        },
+        {
+          "caller": "PwmTestExecute",
+          "callee": "HDF_LOGI",
+          "lineNumber": 398
+        },
+        {
+          "caller": "PwmTestExecute",
+          "callee": "PwmTesterPut",
+          "lineNumber": 399
+        },
+        {
+          "caller": "PwmTestExecute",
+          "callee": "func",
+          "lineNumber": 408
+        },
+        {
+          "caller": "PwmTestExecute",
+          "callee": "PwmSetConfig",
+          "lineNumber": 414
+        },
+        {
+          "caller": "PwmTestExecute",
+          "callee": "HDF_LOGI",
+          "lineNumber": 417
+        },
+        {
+          "caller": "PwmTestExecute",
+          "callee": "PwmTesterPut",
+          "lineNumber": 418
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 11,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/pwm_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 47,
+      "nonEmptyLines": 38,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

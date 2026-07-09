@@ -1,0 +1,6641 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/test/unittest/platform/virtual/mini/watchdog_mini_virtual.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 33,
+      "nonEmptyLines": 29,
+      "functions": [
+        {
+          "name": "WatchdogBark",
+          "startLine": 12,
+          "endLine": 17,
+          "params": [
+            "handle"
+          ]
+        },
+        {
+          "name": "WatchdogEnable",
+          "startLine": 19,
+          "endLine": 25,
+          "params": [
+            "handle",
+            "enable"
+          ]
+        },
+        {
+          "name": "WatchdogGetEnable",
+          "startLine": 27,
+          "endLine": 33,
+          "params": [
+            "handle",
+            "enable"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "WatchdogBark",
+          "line": 12,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogEnable",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogGetEnable",
+          "line": 27,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "WatchdogBark",
+          "callee": "HDF_LOGI",
+          "lineNumber": 15
+        },
+        {
+          "caller": "WatchdogEnable",
+          "callee": "HDF_LOGI",
+          "lineNumber": 23
+        },
+        {
+          "caller": "WatchdogGetEnable",
+          "callee": "HDF_LOGI",
+          "lineNumber": 31
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/virtual/pcie_virtual.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 224,
+      "nonEmptyLines": 196,
+      "functions": [
+        {
+          "name": "PcieVirtualAdapterRead",
+          "startLine": 32,
+          "endLine": 57,
+          "params": [
+            "cntlr",
+            "mode",
+            "pos",
+            "data",
+            "len"
+          ]
+        },
+        {
+          "name": "PcieVirtualAdapterWrite",
+          "startLine": 59,
+          "endLine": 71,
+          "params": [
+            "cntlr",
+            "mode",
+            "pos",
+            "data",
+            "len"
+          ]
+        },
+        {
+          "name": "PcieVirtualAdapterDmaMap",
+          "startLine": 73,
+          "endLine": 95,
+          "params": [
+            "cntlr",
+            "addr",
+            "len",
+            "dir"
+          ]
+        },
+        {
+          "name": "PcieVirtualAdapterDmaUnmap",
+          "startLine": 97,
+          "endLine": 112,
+          "params": [
+            "cntlr",
+            "addr",
+            "len",
+            "dir"
+          ]
+        },
+        {
+          "name": "PcieVirtualRegIrq",
+          "startLine": 114,
+          "endLine": 128,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "PcieVirtualUnregIrq",
+          "startLine": 130,
+          "endLine": 139,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "PcieVirtualAdapterBind",
+          "startLine": 150,
+          "endLine": 186,
+          "params": [
+            "obj"
+          ]
+        },
+        {
+          "name": "PcieVirtualAdapterInit",
+          "startLine": 188,
+          "endLine": 194,
+          "params": [
+            "obj"
+          ]
+        },
+        {
+          "name": "PcieVirtualAdapterRelease",
+          "startLine": 196,
+          "endLine": 215,
+          "params": [
+            "obj"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PcieVirtualAdapterHost",
+          "startLine": 24,
+          "endLine": 30,
+          "methods": [],
+          "properties": [
+            "cntlr",
+            "dmaData",
+            "len",
+            "dir",
+            "irqRegistered"
+          ]
+        },
+        {
+          "name": "PcieCntlrOps",
+          "startLine": 141,
+          "endLine": 141,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 217,
+          "endLine": 217,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "PcieVirtualAdapterHost",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "PcieVirtualRegIrq",
+          "line": 114,
+          "isDefault": false
+        },
+        {
+          "name": "PcieVirtualUnregIrq",
+          "line": 130,
+          "isDefault": false
+        },
+        {
+          "name": "PcieCntlrOps",
+          "line": 141,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 217,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PcieVirtualAdapterRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 38
+        },
+        {
+          "caller": "PcieVirtualAdapterWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 67
+        },
+        {
+          "caller": "PcieVirtualAdapterDmaMap",
+          "callee": "HDF_LOGE",
+          "lineNumber": 79
+        },
+        {
+          "caller": "PcieVirtualAdapterDmaMap",
+          "callee": "HDF_LOGE",
+          "lineNumber": 83
+        },
+        {
+          "caller": "PcieVirtualAdapterDmaMap",
+          "callee": "HDF_LOGE",
+          "lineNumber": 87
+        },
+        {
+          "caller": "PcieVirtualAdapterDmaMap",
+          "callee": "PcieCntlrDmaCallback",
+          "lineNumber": 94
+        },
+        {
+          "caller": "PcieVirtualAdapterDmaUnmap",
+          "callee": "HDF_LOGE",
+          "lineNumber": 102
+        },
+        {
+          "caller": "PcieVirtualAdapterDmaUnmap",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "PcieVirtualRegIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "PcieVirtualRegIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 123
+        },
+        {
+          "caller": "PcieVirtualRegIrq",
+          "callee": "PcieCntlrCallback",
+          "lineNumber": 127
+        },
+        {
+          "caller": "PcieVirtualUnregIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 135
+        },
+        {
+          "caller": "PcieVirtualAdapterBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 156
+        },
+        {
+          "caller": "PcieVirtualAdapterBind",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 160
+        },
+        {
+          "caller": "PcieVirtualAdapterBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 162
+        },
+        {
+          "caller": "PcieVirtualAdapterBind",
+          "callee": "PcieCntlrParse",
+          "lineNumber": 169
+        },
+        {
+          "caller": "PcieVirtualAdapterBind",
+          "callee": "PcieCntlrAdd",
+          "lineNumber": 174
+        },
+        {
+          "caller": "PcieVirtualAdapterBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 179
+        },
+        {
+          "caller": "PcieVirtualAdapterBind",
+          "callee": "PcieCntlrRemove",
+          "lineNumber": 182
+        },
+        {
+          "caller": "PcieVirtualAdapterBind",
+          "callee": "OsalMemFree",
+          "lineNumber": 183
+        },
+        {
+          "caller": "PcieVirtualAdapterBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 184
+        },
+        {
+          "caller": "PcieVirtualAdapterInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 192
+        },
+        {
+          "caller": "PcieVirtualAdapterRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 202
+        },
+        {
+          "caller": "PcieVirtualAdapterRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 208
+        },
+        {
+          "caller": "PcieVirtualAdapterRelease",
+          "callee": "PcieCntlrRemove",
+          "lineNumber": 211
+        },
+        {
+          "caller": "PcieVirtualAdapterRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 213
+        },
+        {
+          "caller": "PcieVirtualAdapterRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 214
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 9,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/virtual/pin_virtual.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 400,
+      "nonEmptyLines": 340,
+      "functions": [
+        {
+          "name": "VirtualPinSetFunc",
+          "startLine": 110,
+          "endLine": 142,
+          "params": [
+            "cntlr",
+            "index",
+            "funcName"
+          ]
+        },
+        {
+          "name": "VirtualPinGetFunc",
+          "startLine": 144,
+          "endLine": 162,
+          "params": [
+            "cntlr",
+            "index",
+            "funcName"
+          ]
+        },
+        {
+          "name": "VirtualPinReadFunc",
+          "startLine": 173,
+          "endLine": 220,
+          "params": [
+            "desc",
+            "node",
+            "drsOps"
+          ]
+        },
+        {
+          "name": "VirtualPinParsePinNode",
+          "startLine": 222,
+          "endLine": 255,
+          "params": [
+            "node",
+            "virtual",
+            "index"
+          ]
+        },
+        {
+          "name": "VirtualPinCntlrInit",
+          "startLine": 257,
+          "endLine": 302,
+          "params": [
+            "device",
+            "virtual"
+          ]
+        },
+        {
+          "name": "VirtualPinBind",
+          "startLine": 304,
+          "endLine": 308,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "VirtualPinInit",
+          "startLine": 310,
+          "endLine": 353,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "VirtualPinDesc",
+          "startLine": 22,
+          "endLine": 30,
+          "methods": [],
+          "properties": [
+            "pinName",
+            "init",
+            "index",
+            "pullType",
+            "strength",
+            "curFunc",
+            "func"
+          ]
+        },
+        {
+          "name": "VirtualPinCntlr",
+          "startLine": 32,
+          "endLine": 37,
+          "methods": [],
+          "properties": [
+            "cntlr",
+            "desc",
+            "number",
+            "pinCount"
+          ]
+        },
+        {
+          "name": "VirtualPinCntlr",
+          "startLine": 41,
+          "endLine": 41,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "VirtualPinCntlr",
+          "startLine": 60,
+          "endLine": 60,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "VirtualPinCntlr",
+          "startLine": 79,
+          "endLine": 79,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "VirtualPinCntlr",
+          "startLine": 98,
+          "endLine": 98,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "PinCntlrMethod",
+          "startLine": 164,
+          "endLine": 164,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "PinCntlr",
+          "startLine": 359,
+          "endLine": 359,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "VirtualPinCntlr",
+          "startLine": 360,
+          "endLine": 360,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "DeviceResourceIface",
+          "startLine": 361,
+          "endLine": 361,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "VirtualPinDesc",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualPinCntlr",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualPinCntlr",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualPinCntlr",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualPinCntlr",
+          "line": 79,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualPinCntlr",
+          "line": 98,
+          "isDefault": false
+        },
+        {
+          "name": "PinCntlrMethod",
+          "line": 164,
+          "isDefault": false
+        },
+        {
+          "name": "PinCntlr",
+          "line": 359,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualPinCntlr",
+          "line": 360,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceResourceIface",
+          "line": 361,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "VirtualPinSetFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 122
+        },
+        {
+          "caller": "VirtualPinSetFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 127
+        },
+        {
+          "caller": "VirtualPinSetFunc",
+          "callee": "strcmp",
+          "lineNumber": 134
+        },
+        {
+          "caller": "VirtualPinSetFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 140
+        },
+        {
+          "caller": "VirtualPinGetFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 149
+        },
+        {
+          "caller": "VirtualPinGetFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 154
+        },
+        {
+          "caller": "VirtualPinReadFunc",
+          "callee": "GetString",
+          "lineNumber": 179
+        },
+        {
+          "caller": "VirtualPinReadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 181
+        },
+        {
+          "caller": "VirtualPinReadFunc",
+          "callee": "GetString",
+          "lineNumber": 186
+        },
+        {
+          "caller": "VirtualPinReadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 188
+        },
+        {
+          "caller": "VirtualPinReadFunc",
+          "callee": "GetString",
+          "lineNumber": 193
+        },
+        {
+          "caller": "VirtualPinReadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 195
+        },
+        {
+          "caller": "VirtualPinReadFunc",
+          "callee": "GetString",
+          "lineNumber": 200
+        },
+        {
+          "caller": "VirtualPinReadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 202
+        },
+        {
+          "caller": "VirtualPinReadFunc",
+          "callee": "GetString",
+          "lineNumber": 207
+        },
+        {
+          "caller": "VirtualPinReadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 209
+        },
+        {
+          "caller": "VirtualPinReadFunc",
+          "callee": "GetString",
+          "lineNumber": 214
+        },
+        {
+          "caller": "VirtualPinReadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 216
+        },
+        {
+          "caller": "VirtualPinParsePinNode",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 228
+        },
+        {
+          "caller": "VirtualPinParsePinNode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 230
+        },
+        {
+          "caller": "VirtualPinParsePinNode",
+          "callee": "GetString",
+          "lineNumber": 233
+        },
+        {
+          "caller": "VirtualPinParsePinNode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 235
+        },
+        {
+          "caller": "VirtualPinParsePinNode",
+          "callee": "GetUint32",
+          "lineNumber": 239
+        },
+        {
+          "caller": "VirtualPinParsePinNode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 241
+        },
+        {
+          "caller": "VirtualPinParsePinNode",
+          "callee": "VirtualPinReadFunc",
+          "lineNumber": 245
+        },
+        {
+          "caller": "VirtualPinParsePinNode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 247
+        },
+        {
+          "caller": "VirtualPinParsePinNode",
+          "callee": "HDF_LOGD",
+          "lineNumber": 253
+        },
+        {
+          "caller": "VirtualPinCntlrInit",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 262
+        },
+        {
+          "caller": "VirtualPinCntlrInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 264
+        },
+        {
+          "caller": "VirtualPinCntlrInit",
+          "callee": "GetUint16",
+          "lineNumber": 268
+        },
+        {
+          "caller": "VirtualPinCntlrInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 270
+        },
+        {
+          "caller": "VirtualPinCntlrInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 274
+        },
+        {
+          "caller": "VirtualPinCntlrInit",
+          "callee": "GetUint32",
+          "lineNumber": 278
+        },
+        {
+          "caller": "VirtualPinCntlrInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 280
+        },
+        {
+          "caller": "VirtualPinCntlrInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 284
+        },
+        {
+          "caller": "VirtualPinCntlrInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 290
+        },
+        {
+          "caller": "VirtualPinCntlrInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 292
+        },
+        {
+          "caller": "VirtualPinCntlrInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 295
+        },
+        {
+          "caller": "VirtualPinCntlrInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 297
+        },
+        {
+          "caller": "VirtualPinCntlrInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 298
+        },
+        {
+          "caller": "OsalMemCalloc(sizeof(*virtual))",
+          "callee": "HDF_LOGE",
+          "lineNumber": 319
+        },
+        {
+          "caller": "VirtualPinInit",
+          "callee": "VirtualPinCntlrInit",
+          "lineNumber": 323
+        },
+        {
+          "caller": "VirtualPinInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 325
+        },
+        {
+          "caller": "VirtualPinInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 326
+        },
+        {
+          "caller": "VirtualPinInit",
+          "callee": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "lineNumber": 330
+        },
+        {
+          "caller": "VirtualPinInit",
+          "callee": "VirtualPinParsePinNode",
+          "lineNumber": 331
+        },
+        {
+          "caller": "VirtualPinInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 333
+        },
+        {
+          "caller": "VirtualPinInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 334
+        },
+        {
+          "caller": "VirtualPinInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 335
+        },
+        {
+          "caller": "VirtualPinInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 336
+        },
+        {
+          "caller": "VirtualPinInit",
+          "callee": "PinCntlrAdd",
+          "lineNumber": 343
+        },
+        {
+          "caller": "VirtualPinInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 345
+        },
+        {
+          "caller": "VirtualPinInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 346
+        },
+        {
+          "caller": "VirtualPinInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 347
+        },
+        {
+          "caller": "VirtualPinInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 348
+        },
+        {
+          "caller": "VirtualPinInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 351
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 10,
+        "functionCount": 7,
+        "classCount": 10
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/virtual/pwm_virtual.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 163,
+      "nonEmptyLines": 143,
+      "functions": [
+        {
+          "name": "VirtualPwmDeviceGet",
+          "startLine": 26,
+          "endLine": 34,
+          "params": [
+            "pwm"
+          ]
+        },
+        {
+          "name": "VirtualPwmDevicePut",
+          "startLine": 35,
+          "endLine": 43,
+          "params": [
+            "pwm"
+          ]
+        },
+        {
+          "name": "VirtualPwmSetConfig",
+          "startLine": 45,
+          "endLine": 67,
+          "params": [
+            "pwm",
+            "config"
+          ]
+        },
+        {
+          "name": "VirtualPwmProbe",
+          "startLine": 74,
+          "endLine": 105,
+          "params": [
+            "virtual",
+            "obj"
+          ]
+        },
+        {
+          "name": "VirtualPwmBind",
+          "startLine": 107,
+          "endLine": 111,
+          "params": [
+            "obj"
+          ]
+        },
+        {
+          "name": "VirtualPwmInit",
+          "startLine": 113,
+          "endLine": 136,
+          "params": [
+            "obj"
+          ]
+        },
+        {
+          "name": "VirtualPwmRelease",
+          "startLine": 138,
+          "endLine": 153,
+          "params": [
+            "obj"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "VirtualPwm",
+          "startLine": 21,
+          "endLine": 24,
+          "methods": [],
+          "properties": [
+            "dev",
+            "supportPolarity"
+          ]
+        },
+        {
+          "name": "PwmMethod",
+          "startLine": 68,
+          "endLine": 68,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 155,
+          "endLine": 155,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "VirtualPwm",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualPwmDeviceGet",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualPwmDevicePut",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualPwmSetConfig",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "PwmMethod",
+          "line": 68,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 155,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "VirtualPwmDeviceGet",
+          "callee": "HDF_LOGE",
+          "lineNumber": 29
+        },
+        {
+          "caller": "VirtualPwmDevicePut",
+          "callee": "HDF_LOGE",
+          "lineNumber": 38
+        },
+        {
+          "caller": "VirtualPwmSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 48
+        },
+        {
+          "caller": "VirtualPwmSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 52
+        },
+        {
+          "caller": "VirtualPwmSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "VirtualPwmSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 60
+        },
+        {
+          "caller": "VirtualPwmProbe",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 78
+        },
+        {
+          "caller": "VirtualPwmProbe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 80
+        },
+        {
+          "caller": "VirtualPwmProbe",
+          "callee": "GetUint32",
+          "lineNumber": 84
+        },
+        {
+          "caller": "VirtualPwmProbe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 85
+        },
+        {
+          "caller": "VirtualPwmProbe",
+          "callee": "PwmDeviceAdd",
+          "lineNumber": 97
+        },
+        {
+          "caller": "VirtualPwmProbe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 98
+        },
+        {
+          "caller": "VirtualPwmProbe",
+          "callee": "HDF_LOGI",
+          "lineNumber": 101
+        },
+        {
+          "caller": "VirtualPwmInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "OsalMemCalloc(sizeof(*virtual))",
+          "callee": "HDF_LOGE",
+          "lineNumber": 124
+        },
+        {
+          "caller": "VirtualPwmInit",
+          "callee": "VirtualPwmProbe",
+          "lineNumber": 128
+        },
+        {
+          "caller": "VirtualPwmInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 130
+        },
+        {
+          "caller": "VirtualPwmInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 131
+        },
+        {
+          "caller": "VirtualPwmInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 134
+        },
+        {
+          "caller": "VirtualPwmRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 143
+        },
+        {
+          "caller": "service",
+          "callee": "HDF_LOGE",
+          "lineNumber": 148
+        },
+        {
+          "caller": "VirtualPwmRelease",
+          "callee": "PwmDeviceRemove",
+          "lineNumber": 151
+        },
+        {
+          "caller": "VirtualPwmRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 152
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 7,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/virtual/regulator_linux_current_virtual_driver.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 219,
+      "nonEmptyLines": 185,
+      "functions": [
+        {
+          "name": "VirtualCurrentRegulatorDevRelease",
+          "startLine": 48,
+          "endLine": 51,
+          "params": [
+            "dev"
+          ]
+        },
+        {
+          "name": "VirtualCurrentRegulatorEnable",
+          "startLine": 67,
+          "endLine": 76,
+          "params": [
+            "rdev"
+          ]
+        },
+        {
+          "name": "VirtualCurrentRegulatorDisable",
+          "startLine": 78,
+          "endLine": 87,
+          "params": [
+            "rdev"
+          ]
+        },
+        {
+          "name": "VirtualCurrentRegulatorIsEnabled",
+          "startLine": 89,
+          "endLine": 97,
+          "params": [
+            "rdev"
+          ]
+        },
+        {
+          "name": "VirtualCurrentRegulatorSetCurrent",
+          "startLine": 99,
+          "endLine": 114,
+          "params": [
+            "rdev",
+            "minUa",
+            "maxUa"
+          ]
+        },
+        {
+          "name": "VirtualCurrentRegulatorGetCurrent",
+          "startLine": 117,
+          "endLine": 125,
+          "params": [
+            "rdev"
+          ]
+        },
+        {
+          "name": "VirtualCurrentRegulatorPlatformProbe",
+          "startLine": 142,
+          "endLine": 170,
+          "params": [
+            "platformDev"
+          ]
+        },
+        {
+          "name": "VirtualCurrentRegulatorPlatformRemove",
+          "startLine": 172,
+          "endLine": 181,
+          "params": [
+            "platformDev"
+          ]
+        },
+        {
+          "name": "VirtualCurrentRegulatorAdapterInit",
+          "startLine": 192,
+          "endLine": 201,
+          "params": []
+        },
+        {
+          "name": "VirtualCurrentRegulatorInit",
+          "startLine": 203,
+          "endLine": 210,
+          "params": []
+        },
+        {
+          "name": "VirtualCurrentRegulatorExit",
+          "startLine": 212,
+          "endLine": 216,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "VirtualCurrentRegulatorDev",
+          "startLine": 26,
+          "endLine": 29,
+          "methods": [],
+          "properties": [
+            "regmap",
+            "dev"
+          ]
+        },
+        {
+          "name": "regulator_consumer_supply",
+          "startLine": 32,
+          "endLine": 32,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "regulator_init_data",
+          "startLine": 37,
+          "endLine": 37,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "platform_device",
+          "startLine": 53,
+          "endLine": 53,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "regulator_ops",
+          "startLine": 127,
+          "endLine": 127,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "regulator_desc",
+          "startLine": 135,
+          "endLine": 135,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "platform_driver",
+          "startLine": 183,
+          "endLine": 183,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "VirtualCurrentRegulatorDev",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "regulator_consumer_supply",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "regulator_init_data",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "platform_device",
+          "line": 53,
+          "isDefault": false
+        },
+        {
+          "name": "regulator_ops",
+          "line": 127,
+          "isDefault": false
+        },
+        {
+          "name": "regulator_desc",
+          "line": 135,
+          "isDefault": false
+        },
+        {
+          "name": "platform_driver",
+          "line": 183,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualCurrentRegulatorAdapterInit",
+          "line": 192,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "VirtualCurrentRegulatorEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 70
+        },
+        {
+          "caller": "VirtualCurrentRegulatorDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 81
+        },
+        {
+          "caller": "VirtualCurrentRegulatorIsEnabled",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "VirtualCurrentRegulatorSetCurrent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "VirtualCurrentRegulatorGetCurrent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 120
+        },
+        {
+          "caller": "VirtualCurrentRegulatorPlatformProbe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 145
+        },
+        {
+          "caller": "VirtualCurrentRegulatorPlatformProbe",
+          "callee": "devm_kzalloc",
+          "lineNumber": 151
+        },
+        {
+          "caller": "VirtualCurrentRegulatorPlatformProbe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 153
+        },
+        {
+          "caller": "VirtualCurrentRegulatorPlatformProbe",
+          "callee": "regulator_register",
+          "lineNumber": 160
+        },
+        {
+          "caller": "VirtualCurrentRegulatorPlatformProbe",
+          "callee": "IS_ERR",
+          "lineNumber": 161
+        },
+        {
+          "caller": "VirtualCurrentRegulatorPlatformProbe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 162
+        },
+        {
+          "caller": "VirtualCurrentRegulatorPlatformProbe",
+          "callee": "PTR_ERR",
+          "lineNumber": 164
+        },
+        {
+          "caller": "VirtualCurrentRegulatorPlatformProbe",
+          "callee": "platform_set_drvdata",
+          "lineNumber": 167
+        },
+        {
+          "caller": "VirtualCurrentRegulatorPlatformProbe",
+          "callee": "HDF_LOGI",
+          "lineNumber": 168
+        },
+        {
+          "caller": "VirtualCurrentRegulatorPlatformRemove",
+          "callee": "platform_get_drvdata",
+          "lineNumber": 174
+        },
+        {
+          "caller": "VirtualCurrentRegulatorPlatformRemove",
+          "callee": "regulator_unregister",
+          "lineNumber": 176
+        },
+        {
+          "caller": "VirtualCurrentRegulatorPlatformRemove",
+          "callee": "platform_set_drvdata",
+          "lineNumber": 178
+        },
+        {
+          "caller": "VirtualCurrentRegulatorPlatformRemove",
+          "callee": "HDF_LOGI",
+          "lineNumber": 179
+        },
+        {
+          "caller": "VirtualCurrentRegulatorAdapterInit",
+          "callee": "platform_device_register",
+          "lineNumber": 194
+        },
+        {
+          "caller": "VirtualCurrentRegulatorAdapterInit",
+          "callee": "platform_driver_register",
+          "lineNumber": 196
+        },
+        {
+          "caller": "VirtualCurrentRegulatorAdapterInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 198
+        },
+        {
+          "caller": "VirtualCurrentRegulatorInit",
+          "callee": "platform_device_register",
+          "lineNumber": 205
+        },
+        {
+          "caller": "VirtualCurrentRegulatorInit",
+          "callee": "platform_driver_register",
+          "lineNumber": 207
+        },
+        {
+          "caller": "VirtualCurrentRegulatorExit",
+          "callee": "platform_device_unregister",
+          "lineNumber": 214
+        },
+        {
+          "caller": "VirtualCurrentRegulatorExit",
+          "callee": "platform_driver_unregister",
+          "lineNumber": 215
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 11,
+        "classCount": 7
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/virtual/regulator_linux_current_virtual_driver.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 15,
+      "nonEmptyLines": 12,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/virtual/regulator_linux_voltage_virtual_driver.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 224,
+      "nonEmptyLines": 190,
+      "functions": [
+        {
+          "name": "VirtualVoltageRegulatorDevRelease",
+          "startLine": 49,
+          "endLine": 52,
+          "params": [
+            "dev"
+          ]
+        },
+        {
+          "name": "VirtualVoltageRegulatorEnable",
+          "startLine": 67,
+          "endLine": 76,
+          "params": [
+            "rdev"
+          ]
+        },
+        {
+          "name": "VirtualVoltageRegulatorDisable",
+          "startLine": 78,
+          "endLine": 87,
+          "params": [
+            "rdev"
+          ]
+        },
+        {
+          "name": "VirtualVoltageRegulatorIsEnabled",
+          "startLine": 89,
+          "endLine": 97,
+          "params": [
+            "rdev"
+          ]
+        },
+        {
+          "name": "VirtualVoltageRegulatorSetVoltage",
+          "startLine": 99,
+          "endLine": 115,
+          "params": [
+            "rdev",
+            "minUv",
+            "maxUv",
+            "selector"
+          ]
+        },
+        {
+          "name": "VirtualVoltageRegulatorGetVoltage",
+          "startLine": 118,
+          "endLine": 126,
+          "params": [
+            "rdev"
+          ]
+        },
+        {
+          "name": "VirtualVoltageRegulatorPlatformProbe",
+          "startLine": 144,
+          "endLine": 172,
+          "params": [
+            "platformDev"
+          ]
+        },
+        {
+          "name": "VirtualVoltageRegulatorPlatformRemove",
+          "startLine": 174,
+          "endLine": 183,
+          "params": [
+            "platformDev"
+          ]
+        },
+        {
+          "name": "VirtualVoltageRegulatorAdapterInit",
+          "startLine": 194,
+          "endLine": 204,
+          "params": []
+        },
+        {
+          "name": "VirtualVoltageRegulatorInit",
+          "startLine": 206,
+          "endLine": 214,
+          "params": []
+        },
+        {
+          "name": "VirtualVoltageRegulatorExit",
+          "startLine": 216,
+          "endLine": 221,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "VirtualVoltageRegulatorDev",
+          "startLine": 26,
+          "endLine": 29,
+          "methods": [],
+          "properties": [
+            "regmap",
+            "dev"
+          ]
+        },
+        {
+          "name": "regulator_consumer_supply",
+          "startLine": 32,
+          "endLine": 32,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "regulator_init_data",
+          "startLine": 37,
+          "endLine": 37,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "platform_device",
+          "startLine": 53,
+          "endLine": 53,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "regulator_ops",
+          "startLine": 128,
+          "endLine": 128,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "regulator_desc",
+          "startLine": 136,
+          "endLine": 136,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "platform_driver",
+          "startLine": 185,
+          "endLine": 185,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "VirtualVoltageRegulatorDev",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "regulator_consumer_supply",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "regulator_init_data",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "platform_device",
+          "line": 53,
+          "isDefault": false
+        },
+        {
+          "name": "regulator_ops",
+          "line": 128,
+          "isDefault": false
+        },
+        {
+          "name": "regulator_desc",
+          "line": 136,
+          "isDefault": false
+        },
+        {
+          "name": "platform_driver",
+          "line": 185,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualVoltageRegulatorAdapterInit",
+          "line": 194,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "VirtualVoltageRegulatorEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 70
+        },
+        {
+          "caller": "VirtualVoltageRegulatorDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 81
+        },
+        {
+          "caller": "VirtualVoltageRegulatorIsEnabled",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "VirtualVoltageRegulatorSetVoltage",
+          "callee": "HDF_LOGE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "VirtualVoltageRegulatorGetVoltage",
+          "callee": "HDF_LOGE",
+          "lineNumber": 121
+        },
+        {
+          "caller": "VirtualVoltageRegulatorPlatformProbe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 147
+        },
+        {
+          "caller": "VirtualVoltageRegulatorPlatformProbe",
+          "callee": "devm_kzalloc",
+          "lineNumber": 153
+        },
+        {
+          "caller": "VirtualVoltageRegulatorPlatformProbe",
+          "callee": "regulator_register",
+          "lineNumber": 162
+        },
+        {
+          "caller": "VirtualVoltageRegulatorPlatformProbe",
+          "callee": "IS_ERR",
+          "lineNumber": 163
+        },
+        {
+          "caller": "VirtualVoltageRegulatorPlatformProbe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 164
+        },
+        {
+          "caller": "VirtualVoltageRegulatorPlatformProbe",
+          "callee": "PTR_ERR",
+          "lineNumber": 166
+        },
+        {
+          "caller": "VirtualVoltageRegulatorPlatformProbe",
+          "callee": "platform_set_drvdata",
+          "lineNumber": 169
+        },
+        {
+          "caller": "VirtualVoltageRegulatorPlatformProbe",
+          "callee": "HDF_LOGI",
+          "lineNumber": 170
+        },
+        {
+          "caller": "VirtualVoltageRegulatorPlatformRemove",
+          "callee": "platform_get_drvdata",
+          "lineNumber": 176
+        },
+        {
+          "caller": "VirtualVoltageRegulatorPlatformRemove",
+          "callee": "regulator_unregister",
+          "lineNumber": 178
+        },
+        {
+          "caller": "VirtualVoltageRegulatorPlatformRemove",
+          "callee": "platform_set_drvdata",
+          "lineNumber": 180
+        },
+        {
+          "caller": "VirtualVoltageRegulatorPlatformRemove",
+          "callee": "HDF_LOGI",
+          "lineNumber": 181
+        },
+        {
+          "caller": "VirtualVoltageRegulatorAdapterInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 196
+        },
+        {
+          "caller": "VirtualVoltageRegulatorAdapterInit",
+          "callee": "platform_device_register",
+          "lineNumber": 197
+        },
+        {
+          "caller": "VirtualVoltageRegulatorAdapterInit",
+          "callee": "platform_driver_register",
+          "lineNumber": 199
+        },
+        {
+          "caller": "VirtualVoltageRegulatorAdapterInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 201
+        },
+        {
+          "caller": "VirtualVoltageRegulatorInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 208
+        },
+        {
+          "caller": "VirtualVoltageRegulatorInit",
+          "callee": "platform_device_register",
+          "lineNumber": 209
+        },
+        {
+          "caller": "VirtualVoltageRegulatorInit",
+          "callee": "platform_driver_register",
+          "lineNumber": 211
+        },
+        {
+          "caller": "VirtualVoltageRegulatorExit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 218
+        },
+        {
+          "caller": "VirtualVoltageRegulatorExit",
+          "callee": "platform_device_unregister",
+          "lineNumber": 219
+        },
+        {
+          "caller": "VirtualVoltageRegulatorExit",
+          "callee": "platform_driver_unregister",
+          "lineNumber": 220
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 11,
+        "classCount": 7
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/virtual/regulator_linux_voltage_virtual_driver.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 15,
+      "nonEmptyLines": 12,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/virtual/regulator_virtual.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 297,
+      "nonEmptyLines": 248,
+      "functions": [
+        {
+          "name": "VirtualRegulatorEnable",
+          "startLine": 33,
+          "endLine": 43,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "VirtualRegulatorDisable",
+          "startLine": 45,
+          "endLine": 55,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "VirtualRegulatorSetVoltage",
+          "startLine": 57,
+          "endLine": 67,
+          "params": [
+            "node",
+            "minUv",
+            "maxUv"
+          ]
+        },
+        {
+          "name": "VirtualRegulatorGetVoltage",
+          "startLine": 69,
+          "endLine": 79,
+          "params": [
+            "node",
+            "voltage"
+          ]
+        },
+        {
+          "name": "VirtualRegulatorSetCurrent",
+          "startLine": 81,
+          "endLine": 91,
+          "params": [
+            "node",
+            "minUa",
+            "maxUa"
+          ]
+        },
+        {
+          "name": "VirtualRegulatorGetCurrent",
+          "startLine": 93,
+          "endLine": 103,
+          "params": [
+            "node",
+            "current"
+          ]
+        },
+        {
+          "name": "VirtualRegulatorGetStatus",
+          "startLine": 105,
+          "endLine": 115,
+          "params": [
+            "node",
+            "status"
+          ]
+        },
+        {
+          "name": "VirtualRegulatorContinueReadHcs",
+          "startLine": 127,
+          "endLine": 171,
+          "params": [
+            "regNode",
+            "node"
+          ]
+        },
+        {
+          "name": "VirtualRegulatorReadHcs",
+          "startLine": 173,
+          "endLine": 221,
+          "params": [
+            "regNode",
+            "node"
+          ]
+        },
+        {
+          "name": "VirtualRegulatorParseAndInit",
+          "startLine": 223,
+          "endLine": 256,
+          "params": [
+            "device",
+            "node"
+          ]
+        },
+        {
+          "name": "VirtualRegulatorInit",
+          "startLine": 258,
+          "endLine": 277,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "VirtualRegulatorRelease",
+          "startLine": 279,
+          "endLine": 289,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "RegulatorMethod",
+          "startLine": 117,
+          "endLine": 117,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 291,
+          "endLine": 291,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "RegulatorMethod",
+          "line": 117,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 291,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "VirtualRegulatorEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 36
+        },
+        {
+          "caller": "VirtualRegulatorEnable",
+          "callee": "HDF_LOGD",
+          "lineNumber": 41
+        },
+        {
+          "caller": "VirtualRegulatorDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 48
+        },
+        {
+          "caller": "VirtualRegulatorDisable",
+          "callee": "HDF_LOGD",
+          "lineNumber": 53
+        },
+        {
+          "caller": "VirtualRegulatorSetVoltage",
+          "callee": "HDF_LOGE",
+          "lineNumber": 60
+        },
+        {
+          "caller": "VirtualRegulatorSetVoltage",
+          "callee": "HDF_LOGD",
+          "lineNumber": 64
+        },
+        {
+          "caller": "VirtualRegulatorGetVoltage",
+          "callee": "HDF_LOGE",
+          "lineNumber": 72
+        },
+        {
+          "caller": "VirtualRegulatorGetVoltage",
+          "callee": "HDF_LOGD",
+          "lineNumber": 77
+        },
+        {
+          "caller": "VirtualRegulatorSetCurrent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "VirtualRegulatorSetCurrent",
+          "callee": "HDF_LOGD",
+          "lineNumber": 88
+        },
+        {
+          "caller": "VirtualRegulatorGetCurrent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 96
+        },
+        {
+          "caller": "VirtualRegulatorGetCurrent",
+          "callee": "HDF_LOGD",
+          "lineNumber": 101
+        },
+        {
+          "caller": "VirtualRegulatorGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 108
+        },
+        {
+          "caller": "VirtualRegulatorGetStatus",
+          "callee": "HDF_LOGD",
+          "lineNumber": 113
+        },
+        {
+          "caller": "VirtualRegulatorContinueReadHcs",
+          "callee": "HDF_LOGD",
+          "lineNumber": 132
+        },
+        {
+          "caller": "VirtualRegulatorContinueReadHcs",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 134
+        },
+        {
+          "caller": "VirtualRegulatorContinueReadHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 136
+        },
+        {
+          "caller": "VirtualRegulatorContinueReadHcs",
+          "callee": "GetUint32",
+          "lineNumber": 140
+        },
+        {
+          "caller": "VirtualRegulatorContinueReadHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 142
+        },
+        {
+          "caller": "VirtualRegulatorContinueReadHcs",
+          "callee": "GetUint32",
+          "lineNumber": 146
+        },
+        {
+          "caller": "VirtualRegulatorContinueReadHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 148
+        },
+        {
+          "caller": "VirtualRegulatorContinueReadHcs",
+          "callee": "GetUint32",
+          "lineNumber": 152
+        },
+        {
+          "caller": "VirtualRegulatorContinueReadHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 154
+        },
+        {
+          "caller": "VirtualRegulatorContinueReadHcs",
+          "callee": "GetUint32",
+          "lineNumber": 158
+        },
+        {
+          "caller": "VirtualRegulatorContinueReadHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 160
+        },
+        {
+          "caller": "VirtualRegulatorContinueReadHcs",
+          "callee": "HDF_LOGD",
+          "lineNumber": 164
+        },
+        {
+          "caller": "VirtualRegulatorReadHcs",
+          "callee": "HDF_LOGD",
+          "lineNumber": 178
+        },
+        {
+          "caller": "VirtualRegulatorReadHcs",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 180
+        },
+        {
+          "caller": "VirtualRegulatorReadHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 182
+        },
+        {
+          "caller": "VirtualRegulatorReadHcs",
+          "callee": "GetString",
+          "lineNumber": 186
+        },
+        {
+          "caller": "VirtualRegulatorReadHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 188
+        },
+        {
+          "caller": "VirtualRegulatorReadHcs",
+          "callee": "HDF_LOGD",
+          "lineNumber": 192
+        },
+        {
+          "caller": "VirtualRegulatorReadHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 194
+        },
+        {
+          "caller": "VirtualRegulatorReadHcs",
+          "callee": "GetString",
+          "lineNumber": 198
+        },
+        {
+          "caller": "VirtualRegulatorReadHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 200
+        },
+        {
+          "caller": "VirtualRegulatorReadHcs",
+          "callee": "HDF_LOGD",
+          "lineNumber": 204
+        },
+        {
+          "caller": "VirtualRegulatorReadHcs",
+          "callee": "GetBool",
+          "lineNumber": 207
+        },
+        {
+          "caller": "VirtualRegulatorReadHcs",
+          "callee": "HDF_LOGD",
+          "lineNumber": 208
+        },
+        {
+          "caller": "VirtualRegulatorReadHcs",
+          "callee": "GetUint8",
+          "lineNumber": 210
+        },
+        {
+          "caller": "VirtualRegulatorReadHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 212
+        },
+        {
+          "caller": "VirtualRegulatorReadHcs",
+          "callee": "VirtualRegulatorContinueReadHcs",
+          "lineNumber": 216
+        },
+        {
+          "caller": "VirtualRegulatorParseAndInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 229
+        },
+        {
+          "caller": "VirtualRegulatorParseAndInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 231
+        },
+        {
+          "caller": "VirtualRegulatorParseAndInit",
+          "callee": "HDF_LOGD",
+          "lineNumber": 235
+        },
+        {
+          "caller": "VirtualRegulatorParseAndInit",
+          "callee": "VirtualRegulatorReadHcs",
+          "lineNumber": 237
+        },
+        {
+          "caller": "VirtualRegulatorParseAndInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 239
+        },
+        {
+          "caller": "VirtualRegulatorParseAndInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 240
+        },
+        {
+          "caller": "VirtualRegulatorParseAndInit",
+          "callee": "RegulatorNodeAdd",
+          "lineNumber": 248
+        },
+        {
+          "caller": "VirtualRegulatorParseAndInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 250
+        },
+        {
+          "caller": "VirtualRegulatorParseAndInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 251
+        },
+        {
+          "caller": "VirtualRegulatorInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 264
+        },
+        {
+          "caller": "VirtualRegulatorInit",
+          "callee": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "lineNumber": 268
+        },
+        {
+          "caller": "VirtualRegulatorInit",
+          "callee": "VirtualRegulatorParseAndInit",
+          "lineNumber": 269
+        },
+        {
+          "caller": "VirtualRegulatorInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 271
+        },
+        {
+          "caller": "VirtualRegulatorInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 275
+        },
+        {
+          "caller": "VirtualRegulatorRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 281
+        },
+        {
+          "caller": "VirtualRegulatorRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 284
+        },
+        {
+          "caller": "VirtualRegulatorRelease",
+          "callee": "RegulatorNodeRemoveAll",
+          "lineNumber": 288
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 12,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/virtual/spi_virtual.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 479,
+      "nonEmptyLines": 424,
+      "functions": [
+        {
+          "name": "NextByte",
+          "startLine": 43,
+          "endLine": 50,
+          "params": [
+            "fifoSize",
+            "curByte"
+          ]
+        },
+        {
+          "name": "RingBufferReadWord",
+          "startLine": 52,
+          "endLine": 66,
+          "params": [
+            "virtual",
+            "word"
+          ]
+        },
+        {
+          "name": "RingBufferWriteWord",
+          "startLine": 68,
+          "endLine": 83,
+          "params": [
+            "virtual",
+            "word"
+          ]
+        },
+        {
+          "name": "RingBufferFlush",
+          "startLine": 85,
+          "endLine": 92,
+          "params": [
+            "virtual"
+          ]
+        },
+        {
+          "name": "RingBufferConfig",
+          "startLine": 94,
+          "endLine": 113,
+          "params": [
+            "virtual"
+          ]
+        },
+        {
+          "name": "VirtualSpiToByteWidth",
+          "startLine": 118,
+          "endLine": 125,
+          "params": [
+            "bitsPerWord"
+          ]
+        },
+        {
+          "name": "VirtualSpiWriteFifo",
+          "startLine": 127,
+          "endLine": 147,
+          "params": [
+            "virtual",
+            "tx",
+            "count"
+          ]
+        },
+        {
+          "name": "VirtualSpiReadFifo",
+          "startLine": 149,
+          "endLine": 175,
+          "params": [
+            "virtual",
+            "rx",
+            "count"
+          ]
+        },
+        {
+          "name": "VirtualSpiTxRx",
+          "startLine": 177,
+          "endLine": 212,
+          "params": [
+            "virtual",
+            "msg"
+          ]
+        },
+        {
+          "name": "VirtualSpiFindDeviceByCsNum",
+          "startLine": 214,
+          "endLine": 221,
+          "params": [
+            "virtual",
+            "cs"
+          ]
+        },
+        {
+          "name": "VirtualSpiSetCfg",
+          "startLine": 223,
+          "endLine": 238,
+          "params": [
+            "cntlr",
+            "cfg"
+          ]
+        },
+        {
+          "name": "VirtualSpiGetCfg",
+          "startLine": 240,
+          "endLine": 255,
+          "params": [
+            "cntlr",
+            "cfg"
+          ]
+        },
+        {
+          "name": "VirtualSpiTransferOneMessage",
+          "startLine": 257,
+          "endLine": 273,
+          "params": [
+            "virtual",
+            "msg"
+          ]
+        },
+        {
+          "name": "VirtualSpiTransfer",
+          "startLine": 275,
+          "endLine": 303,
+          "params": [
+            "cntlr",
+            "msg",
+            "count"
+          ]
+        },
+        {
+          "name": "VirtualSpiOpen",
+          "startLine": 305,
+          "endLine": 309,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "VirtualSpiClose",
+          "startLine": 311,
+          "endLine": 315,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "SpiGetCfgFromHcs",
+          "startLine": 325,
+          "endLine": 370,
+          "params": [
+            "virtual",
+            "node"
+          ]
+        },
+        {
+          "name": "VirtualSpiInit",
+          "startLine": 372,
+          "endLine": 407,
+          "params": [
+            "cntlr",
+            "device"
+          ]
+        },
+        {
+          "name": "VirtualSpiDeviceBind",
+          "startLine": 409,
+          "endLine": 416,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "VirtualSpiDeviceInit",
+          "startLine": 418,
+          "endLine": 446,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "VirtualSpiDeviceRelease",
+          "startLine": 448,
+          "endLine": 469,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "VirtualSpi",
+          "startLine": 27,
+          "endLine": 41,
+          "methods": [],
+          "properties": [
+            "cntlr",
+            "sem",
+            "lock",
+            "busNum",
+            "speed",
+            "fifoSize",
+            "numCs",
+            "waterline",
+            "wp",
+            "rp",
+            "validSize",
+            "ringBuffer",
+            "cfg"
+          ]
+        },
+        {
+          "name": "SpiCntlrMethod",
+          "startLine": 317,
+          "endLine": 317,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 471,
+          "endLine": 471,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "VirtualSpi",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualSpiOpen",
+          "line": 305,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualSpiClose",
+          "line": 311,
+          "isDefault": false
+        },
+        {
+          "name": "SpiCntlrMethod",
+          "line": 317,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 471,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "RingBufferReadWord",
+          "callee": "NextByte",
+          "lineNumber": 54
+        },
+        {
+          "caller": "RingBufferReadWord",
+          "callee": "OsalSpinLock",
+          "lineNumber": 56
+        },
+        {
+          "caller": "RingBufferReadWord",
+          "callee": "OsalSpinUnlock",
+          "lineNumber": 58
+        },
+        {
+          "caller": "RingBufferWriteWord",
+          "callee": "OsalSpinLock",
+          "lineNumber": 70
+        },
+        {
+          "caller": "RingBufferWriteWord",
+          "callee": "OsalSpinUnlock",
+          "lineNumber": 72
+        },
+        {
+          "caller": "RingBufferWriteWord",
+          "callee": "NextByte",
+          "lineNumber": 76
+        },
+        {
+          "caller": "RingBufferWriteWord",
+          "callee": "OsalSemPost",
+          "lineNumber": 79
+        },
+        {
+          "caller": "RingBufferWriteWord",
+          "callee": "OsalSpinUnlock",
+          "lineNumber": 81
+        },
+        {
+          "caller": "RingBufferFlush",
+          "callee": "OsalSpinLock",
+          "lineNumber": 87
+        },
+        {
+          "caller": "RingBufferFlush",
+          "callee": "OsalSpinUnlock",
+          "lineNumber": 91
+        },
+        {
+          "caller": "RingBufferConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 97
+        },
+        {
+          "caller": "RingBufferConfig",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 102
+        },
+        {
+          "caller": "RingBufferConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "RingBufferConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 108
+        },
+        {
+          "caller": "RingBufferConfig",
+          "callee": "RingBufferFlush",
+          "lineNumber": 111
+        },
+        {
+          "caller": "VirtualSpiWriteFifo",
+          "callee": "VirtualSpiToByteWidth",
+          "lineNumber": 130
+        },
+        {
+          "caller": "VirtualSpiWriteFifo",
+          "callee": "RingBufferWriteWord",
+          "lineNumber": 142
+        },
+        {
+          "caller": "VirtualSpiReadFifo",
+          "callee": "VirtualSpiToByteWidth",
+          "lineNumber": 152
+        },
+        {
+          "caller": "VirtualSpiReadFifo",
+          "callee": "RingBufferReadWord",
+          "lineNumber": 160
+        },
+        {
+          "caller": "VirtualSpiTxRx",
+          "callee": "VirtualSpiWriteFifo",
+          "lineNumber": 192
+        },
+        {
+          "caller": "VirtualSpiTxRx",
+          "callee": "HDF_LOGE",
+          "lineNumber": 193
+        },
+        {
+          "caller": "VirtualSpiTxRx",
+          "callee": "OsalSemWait",
+          "lineNumber": 198
+        },
+        {
+          "caller": "VirtualSpiTxRx",
+          "callee": "HDF_LOGE",
+          "lineNumber": 200
+        },
+        {
+          "caller": "VirtualSpiTxRx",
+          "callee": "VirtualSpiReadFifo",
+          "lineNumber": 205
+        },
+        {
+          "caller": "VirtualSpiTxRx",
+          "callee": "HDF_LOGE",
+          "lineNumber": 206
+        },
+        {
+          "caller": "VirtualSpiSetCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 228
+        },
+        {
+          "caller": "VirtualSpiSetCfg",
+          "callee": "VirtualSpiFindDeviceByCsNum",
+          "lineNumber": 232
+        },
+        {
+          "caller": "VirtualSpiSetCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 233
+        },
+        {
+          "caller": "VirtualSpiGetCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 245
+        },
+        {
+          "caller": "VirtualSpiGetCfg",
+          "callee": "VirtualSpiFindDeviceByCsNum",
+          "lineNumber": 249
+        },
+        {
+          "caller": "VirtualSpiGetCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 250
+        },
+        {
+          "caller": "VirtualSpiTransferOneMessage",
+          "callee": "HDF_LOGE",
+          "lineNumber": 262
+        },
+        {
+          "caller": "VirtualSpiTransferOneMessage",
+          "callee": "RingBufferConfig",
+          "lineNumber": 267
+        },
+        {
+          "caller": "VirtualSpiTransferOneMessage",
+          "callee": "VirtualSpiTxRx",
+          "lineNumber": 272
+        },
+        {
+          "caller": "VirtualSpiTransfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 282
+        },
+        {
+          "caller": "VirtualSpiTransfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 286
+        },
+        {
+          "caller": "VirtualSpiTransfer",
+          "callee": "VirtualSpiFindDeviceByCsNum",
+          "lineNumber": 291
+        },
+        {
+          "caller": "VirtualSpiTransfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 292
+        },
+        {
+          "caller": "VirtualSpiTransfer",
+          "callee": "VirtualSpiTransferOneMessage",
+          "lineNumber": 296
+        },
+        {
+          "caller": "VirtualSpiTransfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 298
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 327
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 330
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 333
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 334
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 337
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 338
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 341
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 342
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 345
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 346
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "GetUint16",
+          "lineNumber": 349
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 350
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "GetUint8",
+          "lineNumber": 353
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 354
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "GetUint8",
+          "lineNumber": 357
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 358
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 361
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 362
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "GetUint16",
+          "lineNumber": 365
+        },
+        {
+          "caller": "SpiGetCfgFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 366
+        },
+        {
+          "caller": "VirtualSpiInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 378
+        },
+        {
+          "caller": "OsalMemCalloc(sizeof(*virtual))",
+          "callee": "HDF_LOGE",
+          "lineNumber": 384
+        },
+        {
+          "caller": "VirtualSpiInit",
+          "callee": "SpiGetCfgFromHcs",
+          "lineNumber": 387
+        },
+        {
+          "caller": "VirtualSpiInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 389
+        },
+        {
+          "caller": "VirtualSpiInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 390
+        },
+        {
+          "caller": "VirtualSpiInit",
+          "callee": "OsalSemInit",
+          "lineNumber": 397
+        },
+        {
+          "caller": "VirtualSpiInit",
+          "callee": "OsalSpinInit",
+          "lineNumber": 401
+        },
+        {
+          "caller": "VirtualSpiInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 402
+        },
+        {
+          "caller": "VirtualSpiDeviceBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 411
+        },
+        {
+          "caller": "VirtualSpiDeviceBind",
+          "callee": "SpiCntlrCreate",
+          "lineNumber": 415
+        },
+        {
+          "caller": "VirtualSpiDeviceInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 424
+        },
+        {
+          "caller": "VirtualSpiDeviceInit",
+          "callee": "SpiCntlrFromDevice",
+          "lineNumber": 427
+        },
+        {
+          "caller": "VirtualSpiDeviceInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 429
+        },
+        {
+          "caller": "VirtualSpiDeviceInit",
+          "callee": "VirtualSpiInit",
+          "lineNumber": 433
+        },
+        {
+          "caller": "VirtualSpiDeviceInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 435
+        },
+        {
+          "caller": "VirtualSpiDeviceInit",
+          "callee": "RingBufferConfig",
+          "lineNumber": 438
+        },
+        {
+          "caller": "VirtualSpiDeviceInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 440
+        },
+        {
+          "caller": "VirtualSpiDeviceInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 442
+        },
+        {
+          "caller": "VirtualSpiDeviceRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 453
+        },
+        {
+          "caller": "VirtualSpiDeviceRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 455
+        },
+        {
+          "caller": "VirtualSpiDeviceRelease",
+          "callee": "SpiCntlrFromDevice",
+          "lineNumber": 458
+        },
+        {
+          "caller": "VirtualSpiDeviceRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 460
+        },
+        {
+          "caller": "VirtualSpiDeviceRelease",
+          "callee": "SpiCntlrDestroy",
+          "lineNumber": 463
+        },
+        {
+          "caller": "VirtualSpiDeviceRelease",
+          "callee": "OsalSpinDestroy",
+          "lineNumber": 465
+        },
+        {
+          "caller": "VirtualSpiDeviceRelease",
+          "callee": "OsalSemDestroy",
+          "lineNumber": 466
+        },
+        {
+          "caller": "VirtualSpiDeviceRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 467
+        },
+        {
+          "caller": "VirtualSpiDeviceRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 468
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 21,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/virtual/watchdog_virtual.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 179,
+      "nonEmptyLines": 148,
+      "functions": [
+        {
+          "name": "VirtualWatchdogGetStatus",
+          "startLine": 26,
+          "endLine": 43,
+          "params": [
+            "wdt",
+            "status"
+          ]
+        },
+        {
+          "name": "VirtualWatchdogFeed",
+          "startLine": 95,
+          "endLine": 105,
+          "params": [
+            "wdt"
+          ]
+        },
+        {
+          "name": "VirtualWatchdogBind",
+          "startLine": 116,
+          "endLine": 144,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "VirtualWatchdogInit",
+          "startLine": 146,
+          "endLine": 151,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "VirtualWatchdogRelease",
+          "startLine": 153,
+          "endLine": 170,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "VirtualWatchdogCntlr",
+          "startLine": 15,
+          "endLine": 19,
+          "methods": [],
+          "properties": [
+            "wdt",
+            "seconds",
+            "status"
+          ]
+        },
+        {
+          "name": "VirtualWatchdogCntlr",
+          "startLine": 47,
+          "endLine": 47,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "VirtualWatchdogCntlr",
+          "startLine": 61,
+          "endLine": 61,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "VirtualWatchdogCntlr",
+          "startLine": 75,
+          "endLine": 75,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "VirtualWatchdogCntlr",
+          "startLine": 89,
+          "endLine": 89,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "WatchdogMethod",
+          "startLine": 107,
+          "endLine": 107,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 172,
+          "endLine": 172,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "VirtualWatchdogCntlr",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualWatchdogCntlr",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualWatchdogCntlr",
+          "line": 61,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualWatchdogCntlr",
+          "line": 75,
+          "isDefault": false
+        },
+        {
+          "name": "VirtualWatchdogCntlr",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogMethod",
+          "line": 107,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 172,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "VirtualWatchdogGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 31
+        },
+        {
+          "caller": "VirtualWatchdogGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "VirtualWatchdogBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 121
+        },
+        {
+          "caller": "VirtualWatchdogBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 123
+        },
+        {
+          "caller": "VirtualWatchdogBind",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 127
+        },
+        {
+          "caller": "VirtualWatchdogBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 129
+        },
+        {
+          "caller": "VirtualWatchdogBind",
+          "callee": "WatchdogCntlrAdd",
+          "lineNumber": 136
+        },
+        {
+          "caller": "VirtualWatchdogBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 138
+        },
+        {
+          "caller": "VirtualWatchdogBind",
+          "callee": "OsalMemFree",
+          "lineNumber": 139
+        },
+        {
+          "caller": "VirtualWatchdogBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 142
+        },
+        {
+          "caller": "VirtualWatchdogBind",
+          "callee": "HdfDeviceGetServiceName",
+          "lineNumber": 142
+        },
+        {
+          "caller": "VirtualWatchdogInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 148
+        },
+        {
+          "caller": "VirtualWatchdogRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 157
+        },
+        {
+          "caller": "VirtualWatchdogRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 159
+        },
+        {
+          "caller": "VirtualWatchdogRelease",
+          "callee": "WatchdogCntlrFromDevice",
+          "lineNumber": 163
+        },
+        {
+          "caller": "VirtualWatchdogRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 165
+        },
+        {
+          "caller": "VirtualWatchdogRelease",
+          "callee": "WatchdogCntlrRemove",
+          "lineNumber": 168
+        },
+        {
+          "caller": "VirtualWatchdogRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 169
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 5,
+        "classCount": 7
+      }
+    },
+    {
+      "path": "framework/test/unittest/pm/hdf_pm_driver_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 635,
+      "nonEmptyLines": 526,
+      "functions": [
+        {
+          "name": "HdfPmHdfTestDozeResume",
+          "startLine": 115,
+          "endLine": 120,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfPmHdfTestDozeSuspend",
+          "startLine": 122,
+          "endLine": 127,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfPmHdfTestResume",
+          "startLine": 129,
+          "endLine": 138,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfPmHdfTestSuspend",
+          "startLine": 140,
+          "endLine": 148,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfPmSampleDozeResume",
+          "startLine": 150,
+          "endLine": 155,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfPmSampleDozeSuspend",
+          "startLine": 157,
+          "endLine": 162,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfPmSampleResume",
+          "startLine": 164,
+          "endLine": 172,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfPmSampleSuspend",
+          "startLine": 174,
+          "endLine": 182,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfPmTestDozeResume",
+          "startLine": 184,
+          "endLine": 189,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfPmTestDozeSuspend",
+          "startLine": 191,
+          "endLine": 196,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfPmTestResume",
+          "startLine": 198,
+          "endLine": 206,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfPmTestSuspend",
+          "startLine": 208,
+          "endLine": 216,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfPmSetListeners",
+          "startLine": 218,
+          "endLine": 234,
+          "params": []
+        },
+        {
+          "name": "HdfPmClearTestCnt",
+          "startLine": 236,
+          "endLine": 244,
+          "params": []
+        },
+        {
+          "name": "HdfPmRegisterTestListener",
+          "startLine": 246,
+          "endLine": 272,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "HdfPmBakListener",
+          "startLine": 274,
+          "endLine": 281,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "HdfPmTestAcquire",
+          "startLine": 283,
+          "endLine": 286,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "HdfPmTestRelease",
+          "startLine": 288,
+          "endLine": 291,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "HdfPmTestAcquireSync",
+          "startLine": 293,
+          "endLine": 296,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "HdfPmTestReleaseSync",
+          "startLine": 298,
+          "endLine": 301,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "HdfPmTestBegin",
+          "startLine": 303,
+          "endLine": 315,
+          "params": []
+        },
+        {
+          "name": "HdfPmTestEnd",
+          "startLine": 317,
+          "endLine": 330,
+          "params": []
+        },
+        {
+          "name": "HdfPmTestOneDriver",
+          "startLine": 332,
+          "endLine": 354,
+          "params": [
+            "times"
+          ]
+        },
+        {
+          "name": "HdfPmTestTwoDriver",
+          "startLine": 356,
+          "endLine": 381,
+          "params": [
+            "times"
+          ]
+        },
+        {
+          "name": "HdfPmTestThreeDriver",
+          "startLine": 383,
+          "endLine": 427,
+          "params": [
+            "times",
+            "sync"
+          ]
+        },
+        {
+          "name": "HdfPmTestThreeDriverSeqHundred",
+          "startLine": 429,
+          "endLine": 464,
+          "params": []
+        },
+        {
+          "name": "HdfPmTestOneDriverOnce",
+          "startLine": 466,
+          "endLine": 470,
+          "params": []
+        },
+        {
+          "name": "HdfPmTestOneDriverTwice",
+          "startLine": 472,
+          "endLine": 476,
+          "params": []
+        },
+        {
+          "name": "HdfPmTestOneDriverTen",
+          "startLine": 478,
+          "endLine": 482,
+          "params": []
+        },
+        {
+          "name": "HdfPmTestOneDriverHundred",
+          "startLine": 484,
+          "endLine": 488,
+          "params": []
+        },
+        {
+          "name": "HdfPmTestOneDriverThousand",
+          "startLine": 490,
+          "endLine": 494,
+          "params": []
+        },
+        {
+          "name": "HdfPmTestTwoDriverOnce",
+          "startLine": 496,
+          "endLine": 500,
+          "params": []
+        },
+        {
+          "name": "HdfPmTestTwoDriverTwice",
+          "startLine": 502,
+          "endLine": 506,
+          "params": []
+        },
+        {
+          "name": "HdfPmTestTwoDriverTen",
+          "startLine": 508,
+          "endLine": 512,
+          "params": []
+        },
+        {
+          "name": "HdfPmTestTwoDriverHundred",
+          "startLine": 514,
+          "endLine": 518,
+          "params": []
+        },
+        {
+          "name": "HdfPmTestTwoDriverThousand",
+          "startLine": 520,
+          "endLine": 524,
+          "params": []
+        },
+        {
+          "name": "HdfPmTestThreeDriverOnce",
+          "startLine": 526,
+          "endLine": 530,
+          "params": []
+        },
+        {
+          "name": "HdfPmTestThreeDriverTwice",
+          "startLine": 532,
+          "endLine": 536,
+          "params": []
+        },
+        {
+          "name": "HdfPmTestThreeDriverTen",
+          "startLine": 538,
+          "endLine": 542,
+          "params": []
+        },
+        {
+          "name": "HdfPmTestThreeDriverHundred",
+          "startLine": 544,
+          "endLine": 548,
+          "params": []
+        },
+        {
+          "name": "HdfPmTestThreeDriverThousand",
+          "startLine": 550,
+          "endLine": 554,
+          "params": []
+        },
+        {
+          "name": "HdfPmTestThreeDriverHundredWithSync",
+          "startLine": 556,
+          "endLine": 560,
+          "params": []
+        },
+        {
+          "name": "HdfPmDriverRelease",
+          "startLine": 562,
+          "endLine": 566,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfPmDriverDispatch",
+          "startLine": 568,
+          "endLine": 587,
+          "params": [
+            "client",
+            "cmdId",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "HdfPmDriverBind",
+          "startLine": 589,
+          "endLine": 602,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfPmDriverInit",
+          "startLine": 604,
+          "endLine": 624,
+          "params": [
+            "deviceObject"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PmDriverPmListener",
+          "startLine": 48,
+          "endLine": 51,
+          "methods": [],
+          "properties": [
+            "powerListener",
+            "p"
+          ]
+        },
+        {
+          "name": "TestCaseType",
+          "startLine": 54,
+          "endLine": 57,
+          "methods": [],
+          "properties": [
+            "cmd",
+            "testFunc"
+          ]
+        },
+        {
+          "name": "TestCaseType",
+          "startLine": 78,
+          "endLine": 78,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "PmTestType",
+          "startLine": 102,
+          "endLine": 109,
+          "methods": [],
+          "properties": [
+            "serviceName",
+            "obj",
+            "listener",
+            "listenerBak",
+            "resumeCnt",
+            "suspendCnt"
+          ]
+        },
+        {
+          "name": "PmTestType",
+          "startLine": 111,
+          "endLine": 111,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 626,
+          "endLine": 626,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "PmDriverPmListener",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "TestCaseType",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "TestCaseType",
+          "line": 78,
+          "isDefault": false
+        },
+        {
+          "name": "PmTestType",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "PmTestType",
+          "line": 111,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 626,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfPmHdfTestDozeResume",
+          "callee": "HDF_LOGI",
+          "lineNumber": 118
+        },
+        {
+          "caller": "HdfPmHdfTestDozeSuspend",
+          "callee": "HDF_LOGI",
+          "lineNumber": 125
+        },
+        {
+          "caller": "HdfPmHdfTestResume",
+          "callee": "HDF_LOGI",
+          "lineNumber": 133
+        },
+        {
+          "caller": "HdfPmHdfTestSuspend",
+          "callee": "HDF_LOGI",
+          "lineNumber": 144
+        },
+        {
+          "caller": "HdfPmSampleDozeResume",
+          "callee": "HDF_LOGI",
+          "lineNumber": 153
+        },
+        {
+          "caller": "HdfPmSampleDozeSuspend",
+          "callee": "HDF_LOGI",
+          "lineNumber": 160
+        },
+        {
+          "caller": "HdfPmSampleResume",
+          "callee": "HDF_LOGI",
+          "lineNumber": 168
+        },
+        {
+          "caller": "HdfPmSampleSuspend",
+          "callee": "HDF_LOGI",
+          "lineNumber": 178
+        },
+        {
+          "caller": "HdfPmTestDozeResume",
+          "callee": "HDF_LOGI",
+          "lineNumber": 187
+        },
+        {
+          "caller": "HdfPmTestDozeSuspend",
+          "callee": "HDF_LOGI",
+          "lineNumber": 194
+        },
+        {
+          "caller": "HdfPmTestResume",
+          "callee": "HDF_LOGI",
+          "lineNumber": 202
+        },
+        {
+          "caller": "HdfPmTestSuspend",
+          "callee": "HDF_LOGI",
+          "lineNumber": 212
+        },
+        {
+          "caller": "HdfPmRegisterTestListener",
+          "callee": "DevSvcManagerClntGetDeviceObject",
+          "lineNumber": 252
+        },
+        {
+          "caller": "HdfPmRegisterTestListener",
+          "callee": "DevSvcManagerClntSubscribeService",
+          "lineNumber": 254
+        },
+        {
+          "caller": "HdfPmRegisterTestListener",
+          "callee": "OsalMSleep",
+          "lineNumber": 255
+        },
+        {
+          "caller": "HdfPmRegisterTestListener",
+          "callee": "DevSvcManagerClntGetDeviceObject",
+          "lineNumber": 256
+        },
+        {
+          "caller": "HdfPmRegisterTestListener",
+          "callee": "HDF_SLIST_CONTAINER_OF",
+          "lineNumber": 260
+        },
+        {
+          "caller": "HdfPmRegisterTestListener",
+          "callee": "HdfPmUnregisterPowerListener",
+          "lineNumber": 264
+        },
+        {
+          "caller": "HdfPmRegisterTestListener",
+          "callee": "HdfPmRegisterPowerListener",
+          "lineNumber": 269
+        },
+        {
+          "caller": "HdfPmRegisterTestListener",
+          "callee": "HdfPmSetMode",
+          "lineNumber": 271
+        },
+        {
+          "caller": "HdfPmBakListener",
+          "callee": "HdfPmUnregisterPowerListener",
+          "lineNumber": 276
+        },
+        {
+          "caller": "HdfPmBakListener",
+          "callee": "HdfPmRegisterPowerListener",
+          "lineNumber": 278
+        },
+        {
+          "caller": "HdfPmBakListener",
+          "callee": "HdfPmSetMode",
+          "lineNumber": 279
+        },
+        {
+          "caller": "HdfPmTestAcquire",
+          "callee": "HdfPmAcquireDeviceAsync",
+          "lineNumber": 285
+        },
+        {
+          "caller": "HdfPmTestRelease",
+          "callee": "HdfPmReleaseDeviceAsync",
+          "lineNumber": 290
+        },
+        {
+          "caller": "HdfPmTestAcquireSync",
+          "callee": "HdfPmAcquireDevice",
+          "lineNumber": 295
+        },
+        {
+          "caller": "HdfPmTestReleaseSync",
+          "callee": "HdfPmReleaseDevice",
+          "lineNumber": 300
+        },
+        {
+          "caller": "HdfPmTestBegin",
+          "callee": "HdfPmTaskQueueInit",
+          "lineNumber": 307
+        },
+        {
+          "caller": "HdfPmTestBegin",
+          "callee": "HdfPmSetListeners",
+          "lineNumber": 308
+        },
+        {
+          "caller": "HdfPmTestBegin",
+          "callee": "HdfPmClearTestCnt",
+          "lineNumber": 309
+        },
+        {
+          "caller": "HdfPmTestBegin",
+          "callee": "HdfPmRegisterTestListener",
+          "lineNumber": 312
+        },
+        {
+          "caller": "HdfPmTestEnd",
+          "callee": "HdfPmBakListener",
+          "lineNumber": 322
+        },
+        {
+          "caller": "HdfPmTestEnd",
+          "callee": "HdfPowerManagerExit",
+          "lineNumber": 325
+        },
+        {
+          "caller": "HdfPmTestEnd",
+          "callee": "HdfPmTaskQueueInit",
+          "lineNumber": 326
+        },
+        {
+          "caller": "HdfPmTestOneDriver",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 336
+        },
+        {
+          "caller": "HdfPmTestOneDriver",
+          "callee": "HdfPmClearTestCnt",
+          "lineNumber": 339
+        },
+        {
+          "caller": "HdfPmTestOneDriver",
+          "callee": "HdfPmTestAcquire",
+          "lineNumber": 342
+        },
+        {
+          "caller": "HdfPmTestOneDriver",
+          "callee": "HdfPmTestRelease",
+          "lineNumber": 343
+        },
+        {
+          "caller": "HdfPmTestOneDriver",
+          "callee": "WAIT_TEST_END",
+          "lineNumber": 346
+        },
+        {
+          "caller": "HdfPmTestOneDriver",
+          "callee": "CHECK_VALUE",
+          "lineNumber": 346
+        },
+        {
+          "caller": "HdfPmTestOneDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 348
+        },
+        {
+          "caller": "HdfPmTestOneDriver",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 350
+        },
+        {
+          "caller": "HdfPmTestOneDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 351
+        },
+        {
+          "caller": "HdfPmTestOneDriver",
+          "callee": "CHECK_VALUE",
+          "lineNumber": 353
+        },
+        {
+          "caller": "HdfPmTestTwoDriver",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 360
+        },
+        {
+          "caller": "HdfPmTestTwoDriver",
+          "callee": "HdfPmClearTestCnt",
+          "lineNumber": 363
+        },
+        {
+          "caller": "HdfPmTestTwoDriver",
+          "callee": "HdfPmTestAcquire",
+          "lineNumber": 366
+        },
+        {
+          "caller": "HdfPmTestTwoDriver",
+          "callee": "HdfPmTestAcquire",
+          "lineNumber": 367
+        },
+        {
+          "caller": "HdfPmTestTwoDriver",
+          "callee": "HdfPmTestRelease",
+          "lineNumber": 368
+        },
+        {
+          "caller": "HdfPmTestTwoDriver",
+          "callee": "HdfPmTestRelease",
+          "lineNumber": 369
+        },
+        {
+          "caller": "HdfPmTestTwoDriver",
+          "callee": "WAIT_TEST_END",
+          "lineNumber": 372
+        },
+        {
+          "caller": "HdfPmTestTwoDriver",
+          "callee": "CHECK_VALUE",
+          "lineNumber": 372
+        },
+        {
+          "caller": "HdfPmTestTwoDriver",
+          "callee": "CHECK_VALUE",
+          "lineNumber": 372
+        },
+        {
+          "caller": "HdfPmTestTwoDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 374
+        },
+        {
+          "caller": "HdfPmTestTwoDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 375
+        },
+        {
+          "caller": "HdfPmTestTwoDriver",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 377
+        },
+        {
+          "caller": "HdfPmTestTwoDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 378
+        },
+        {
+          "caller": "HdfPmTestTwoDriver",
+          "callee": "CHECK_VALUE",
+          "lineNumber": 380
+        },
+        {
+          "caller": "HdfPmTestTwoDriver",
+          "callee": "CHECK_VALUE",
+          "lineNumber": 380
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 388
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "HdfPmClearTestCnt",
+          "lineNumber": 391
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "HdfPmTestAcquireSync",
+          "lineNumber": 395
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "HdfPmTestAcquireSync",
+          "lineNumber": 396
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "HdfPmTestAcquireSync",
+          "lineNumber": 397
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "HdfPmTestReleaseSync",
+          "lineNumber": 398
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "HdfPmTestReleaseSync",
+          "lineNumber": 399
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "HdfPmTestReleaseSync",
+          "lineNumber": 400
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "HdfPmTestAcquire",
+          "lineNumber": 404
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "HdfPmTestAcquire",
+          "lineNumber": 405
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "HdfPmTestAcquire",
+          "lineNumber": 406
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "HdfPmTestRelease",
+          "lineNumber": 408
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "HdfPmTestRelease",
+          "lineNumber": 409
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "HdfPmTestRelease",
+          "lineNumber": 410
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "WAIT_TEST_END",
+          "lineNumber": 413
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "CHECK_VALUE",
+          "lineNumber": 413
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "CHECK_VALUE",
+          "lineNumber": 414
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "CHECK_VALUE",
+          "lineNumber": 415
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 417
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 418
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 419
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 422
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 423
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "CHECK_VALUE",
+          "lineNumber": 425
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "CHECK_VALUE",
+          "lineNumber": 425
+        },
+        {
+          "caller": "HdfPmTestThreeDriver",
+          "callee": "CHECK_VALUE",
+          "lineNumber": 426
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 433
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "HdfPmClearTestCnt",
+          "lineNumber": 436
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "HdfPmTestAcquire",
+          "lineNumber": 439
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "HdfPmTestAcquire",
+          "lineNumber": 440
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "HdfPmTestAcquire",
+          "lineNumber": 441
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "HdfPmTestRelease",
+          "lineNumber": 445
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "HdfPmTestRelease",
+          "lineNumber": 446
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "HdfPmTestRelease",
+          "lineNumber": 447
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "WAIT_TEST_END",
+          "lineNumber": 450
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "CHECK_VALUE",
+          "lineNumber": 450
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "CHECK_VALUE",
+          "lineNumber": 451
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "CHECK_VALUE",
+          "lineNumber": 452
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "HDF_LOGI",
+          "lineNumber": 454
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "HDF_LOGI",
+          "lineNumber": 455
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "HDF_LOGI",
+          "lineNumber": 456
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 459
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "HDF_LOGI",
+          "lineNumber": 460
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "CHECK_VALUE",
+          "lineNumber": 462
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "CHECK_VALUE",
+          "lineNumber": 462
+        },
+        {
+          "caller": "HdfPmTestThreeDriverSeqHundred",
+          "callee": "CHECK_VALUE",
+          "lineNumber": 463
+        },
+        {
+          "caller": "HdfPmTestOneDriverOnce",
+          "callee": "HdfPmTestOneDriver",
+          "lineNumber": 469
+        },
+        {
+          "caller": "HdfPmTestOneDriverTwice",
+          "callee": "HdfPmTestOneDriver",
+          "lineNumber": 475
+        },
+        {
+          "caller": "HdfPmTestOneDriverTen",
+          "callee": "HdfPmTestOneDriver",
+          "lineNumber": 481
+        },
+        {
+          "caller": "HdfPmTestOneDriverHundred",
+          "callee": "HdfPmTestOneDriver",
+          "lineNumber": 487
+        },
+        {
+          "caller": "HdfPmTestOneDriverThousand",
+          "callee": "HdfPmTestOneDriver",
+          "lineNumber": 493
+        },
+        {
+          "caller": "HdfPmTestTwoDriverOnce",
+          "callee": "HdfPmTestTwoDriver",
+          "lineNumber": 499
+        },
+        {
+          "caller": "HdfPmTestTwoDriverTwice",
+          "callee": "HdfPmTestTwoDriver",
+          "lineNumber": 505
+        },
+        {
+          "caller": "HdfPmTestTwoDriverTen",
+          "callee": "HdfPmTestTwoDriver",
+          "lineNumber": 511
+        },
+        {
+          "caller": "HdfPmTestTwoDriverHundred",
+          "callee": "HdfPmTestTwoDriver",
+          "lineNumber": 517
+        },
+        {
+          "caller": "HdfPmTestTwoDriverThousand",
+          "callee": "HdfPmTestTwoDriver",
+          "lineNumber": 523
+        },
+        {
+          "caller": "HdfPmTestThreeDriverOnce",
+          "callee": "HdfPmTestThreeDriver",
+          "lineNumber": 529
+        },
+        {
+          "caller": "HdfPmTestThreeDriverTwice",
+          "callee": "HdfPmTestThreeDriver",
+          "lineNumber": 535
+        },
+        {
+          "caller": "HdfPmTestThreeDriverTen",
+          "callee": "HdfPmTestThreeDriver",
+          "lineNumber": 541
+        },
+        {
+          "caller": "HdfPmTestThreeDriverHundred",
+          "callee": "HdfPmTestThreeDriver",
+          "lineNumber": 547
+        },
+        {
+          "caller": "HdfPmTestThreeDriverThousand",
+          "callee": "HdfPmTestThreeDriver",
+          "lineNumber": 553
+        },
+        {
+          "caller": "HdfPmTestThreeDriverHundredWithSync",
+          "callee": "HdfPmTestThreeDriver",
+          "lineNumber": 559
+        },
+        {
+          "caller": "HdfPmDriverDispatch",
+          "callee": "HDF_LOGI",
+          "lineNumber": 577
+        },
+        {
+          "caller": "HdfPmDriverDispatch",
+          "callee": "testFunc",
+          "lineNumber": 581
+        },
+        {
+          "caller": "HdfPmDriverBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 591
+        },
+        {
+          "caller": "HdfPmDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 608
+        },
+        {
+          "caller": "HdfPmDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 610
+        },
+        {
+          "caller": "HdfPmDriverInit",
+          "callee": "HDF_LOGD",
+          "lineNumber": 613
+        },
+        {
+          "caller": "HdfPmDriverInit",
+          "callee": "HdfPmRegisterPowerListener",
+          "lineNumber": 620
+        },
+        {
+          "caller": "HdfPmDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 621
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 6,
+        "functionCount": 46,
+        "classCount": 6
+      }
+    },
+    {
+      "path": "framework/test/unittest/pm/hdf_pm_driver_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 39,
+      "nonEmptyLines": 33,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/sensor/hdf_sensor_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 268,
+      "nonEmptyLines": 223,
+      "functions": [
+        {
+          "name": "SensorTestDataWorkEntry",
+          "startLine": 36,
+          "endLine": 54,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "SensorTestTimerEntry",
+          "startLine": 56,
+          "endLine": 72,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "SensorInitTestConfig",
+          "startLine": 74,
+          "endLine": 92,
+          "params": []
+        },
+        {
+          "name": "SensorEnableTest",
+          "startLine": 94,
+          "endLine": 118,
+          "params": []
+        },
+        {
+          "name": "SensorDisableTest",
+          "startLine": 120,
+          "endLine": 141,
+          "params": []
+        },
+        {
+          "name": "SensorSetBatchTest",
+          "startLine": 143,
+          "endLine": 152,
+          "params": [
+            "samplingInterval",
+            "interval"
+          ]
+        },
+        {
+          "name": "SensorSetModeTest",
+          "startLine": 154,
+          "endLine": 157,
+          "params": [
+            "mode"
+          ]
+        },
+        {
+          "name": "SensorSetOptionTest",
+          "startLine": 159,
+          "endLine": 163,
+          "params": [
+            "option"
+          ]
+        },
+        {
+          "name": "SensorTestDispatch",
+          "startLine": 165,
+          "endLine": 174,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "BindSensorDriverTest",
+          "startLine": 176,
+          "endLine": 187,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "InitSensorDriverTest",
+          "startLine": 189,
+          "endLine": 229,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ReleaseSensorDriverTest",
+          "startLine": 231,
+          "endLine": 258,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 260,
+          "endLine": 260,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "BindSensorDriverTest",
+          "line": 176,
+          "isDefault": false
+        },
+        {
+          "name": "InitSensorDriverTest",
+          "line": 189,
+          "isDefault": false
+        },
+        {
+          "name": "ReleaseSensorDriverTest",
+          "line": 231,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 260,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SensorTestDataWorkEntry",
+          "callee": "memset_s",
+          "lineNumber": 43
+        },
+        {
+          "caller": "SensorTestDataWorkEntry",
+          "callee": "memset_s",
+          "lineNumber": 44
+        },
+        {
+          "caller": "SensorTestDataWorkEntry",
+          "callee": "OsalGetTime",
+          "lineNumber": 45
+        },
+        {
+          "caller": "SensorTestDataWorkEntry",
+          "callee": "ReportSensorEvent",
+          "lineNumber": 53
+        },
+        {
+          "caller": "SensorTestTimerEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 60
+        },
+        {
+          "caller": "SensorTestTimerEntry",
+          "callee": "HdfAddWork",
+          "lineNumber": 62
+        },
+        {
+          "caller": "SensorTestTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 63
+        },
+        {
+          "caller": "SensorTestTimerEntry",
+          "callee": "OsalDivS64",
+          "lineNumber": 66
+        },
+        {
+          "caller": "SensorTestTimerEntry",
+          "callee": "OsalTimerSetTimeout",
+          "lineNumber": 69
+        },
+        {
+          "caller": "SensorTestTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 70
+        },
+        {
+          "caller": "SensorInitTestConfig",
+          "callee": "GetSensorTestDrvData",
+          "lineNumber": 76
+        },
+        {
+          "caller": "SensorInitTestConfig",
+          "callee": "HdfWorkQueueInit",
+          "lineNumber": 78
+        },
+        {
+          "caller": "SensorInitTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 79
+        },
+        {
+          "caller": "SensorInitTestConfig",
+          "callee": "HdfWorkInit",
+          "lineNumber": 83
+        },
+        {
+          "caller": "SensorInitTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "SensorEnableTest",
+          "callee": "GetSensorTestDrvData",
+          "lineNumber": 97
+        },
+        {
+          "caller": "SensorEnableTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 100
+        },
+        {
+          "caller": "SensorEnableTest",
+          "callee": "OsalTimerCreate",
+          "lineNumber": 104
+        },
+        {
+          "caller": "SensorEnableTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "SensorEnableTest",
+          "callee": "OsalTimerStartLoop",
+          "lineNumber": 110
+        },
+        {
+          "caller": "SensorEnableTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 112
+        },
+        {
+          "caller": "SensorDisableTest",
+          "callee": "GetSensorTestDrvData",
+          "lineNumber": 123
+        },
+        {
+          "caller": "SensorDisableTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 126
+        },
+        {
+          "caller": "SensorDisableTest",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 131
+        },
+        {
+          "caller": "SensorDisableTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 133
+        },
+        {
+          "caller": "SensorSetBatchTest",
+          "callee": "GetSensorTestDrvData",
+          "lineNumber": 148
+        },
+        {
+          "caller": "BindSensorDriverTest",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 183
+        },
+        {
+          "caller": "InitSensorDriverTest",
+          "callee": "SensorInitTestConfig",
+          "lineNumber": 215
+        },
+        {
+          "caller": "InitSensorDriverTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 217
+        },
+        {
+          "caller": "InitSensorDriverTest",
+          "callee": "AddSensorDevice",
+          "lineNumber": 221
+        },
+        {
+          "caller": "InitSensorDriverTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 223
+        },
+        {
+          "caller": "InitSensorDriverTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 227
+        },
+        {
+          "caller": "ReleaseSensorDriverTest",
+          "callee": "GetSensorTestDrvData",
+          "lineNumber": 248
+        },
+        {
+          "caller": "ReleaseSensorDriverTest",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 250
+        },
+        {
+          "caller": "ReleaseSensorDriverTest",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 253
+        },
+        {
+          "caller": "ReleaseSensorDriverTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 255
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 12,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/test/unittest/sensor/hdf_sensor_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 26,
+      "nonEmptyLines": 21,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/uevent/devmgr_uevent_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 69,
+      "nonEmptyLines": 53,
+      "functions": [
+        {
+          "name": "HdfUeventDriverDispatch",
+          "startLine": 14,
+          "endLine": 23,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "HdfUeventDriverRelease",
+          "startLine": 25,
+          "endLine": 32,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfUeventDriverBind",
+          "startLine": 34,
+          "endLine": 50,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfUeventDriverInit",
+          "startLine": 52,
+          "endLine": 59,
+          "params": [
+            "deviceObject"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 61,
+          "endLine": 61,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfDriverEntry",
+          "line": 61,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfUeventDriverRelease",
+          "callee": "HDF_LOGD",
+          "lineNumber": 29
+        },
+        {
+          "caller": "HdfUeventDriverBind",
+          "callee": "HDF_LOGD",
+          "lineNumber": 40
+        },
+        {
+          "caller": "HdfUeventDriverInit",
+          "callee": "HDF_LOGD",
+          "lineNumber": 56
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/test/unittest/utils/hcs_parser/unittest/hcs_macro_cases.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 399,
+      "nonEmptyLines": 338,
+      "functions": [
+        {
+          "name": "TraversalInfoReadU32",
+          "startLine": 97,
+          "endLine": 108,
+          "params": []
+        },
+        {
+          "name": "TraversalStringListNames",
+          "startLine": 110,
+          "endLine": 121,
+          "params": []
+        },
+        {
+          "name": "TraversalReadFourDatas",
+          "startLine": 123,
+          "endLine": 134,
+          "params": []
+        },
+        {
+          "name": "TraversalTestU8ElemData",
+          "startLine": 136,
+          "endLine": 147,
+          "params": []
+        },
+        {
+          "name": "TraversalTestU16ElemData",
+          "startLine": 148,
+          "endLine": 159,
+          "params": []
+        },
+        {
+          "name": "TraversalBoardId",
+          "startLine": 160,
+          "endLine": 171,
+          "params": []
+        },
+        {
+          "name": "TraversalModemId",
+          "startLine": 172,
+          "endLine": 183,
+          "params": []
+        },
+        {
+          "name": "TraversalAudio",
+          "startLine": 185,
+          "endLine": 200,
+          "params": []
+        },
+        {
+          "name": "TraversalFPFingerInfo",
+          "startLine": 202,
+          "endLine": 207,
+          "params": []
+        },
+        {
+          "name": "TraversalFPAudio",
+          "startLine": 209,
+          "endLine": 223,
+          "params": []
+        },
+        {
+          "name": "TraversalFPOne",
+          "startLine": 225,
+          "endLine": 232,
+          "params": []
+        },
+        {
+          "name": "TraversalFPTwo",
+          "startLine": 234,
+          "endLine": 241,
+          "params": []
+        },
+        {
+          "name": "TraversalPringerprintThree",
+          "startLine": 243,
+          "endLine": 250,
+          "params": []
+        },
+        {
+          "name": "TraversalFPInfo",
+          "startLine": 252,
+          "endLine": 265,
+          "params": []
+        },
+        {
+          "name": "TraversalDataTypeTest",
+          "startLine": 267,
+          "endLine": 274,
+          "params": []
+        },
+        {
+          "name": "HcsMacroGetOneNode",
+          "startLine": 276,
+          "endLine": 280,
+          "params": []
+        },
+        {
+          "name": "HcsMacroCheckNodeExists",
+          "startLine": 282,
+          "endLine": 290,
+          "params": []
+        },
+        {
+          "name": "HcsMacroCheckNodeNotExists",
+          "startLine": 292,
+          "endLine": 299,
+          "params": []
+        },
+        {
+          "name": "HcsMacroCheckPropExists",
+          "startLine": 301,
+          "endLine": 309,
+          "params": []
+        },
+        {
+          "name": "HcsMacroCheckPropNotExists",
+          "startLine": 311,
+          "endLine": 318,
+          "params": []
+        },
+        {
+          "name": "HcsMacroGetOneNodeProp",
+          "startLine": 320,
+          "endLine": 324,
+          "params": []
+        },
+        {
+          "name": "HcsMacroTraversalOneNode",
+          "startLine": 326,
+          "endLine": 329,
+          "params": []
+        },
+        {
+          "name": "HcsMacroGetArraySize",
+          "startLine": 331,
+          "endLine": 341,
+          "params": []
+        },
+        {
+          "name": "HcsMacroGetArrayElement",
+          "startLine": 343,
+          "endLine": 351,
+          "params": []
+        },
+        {
+          "name": "HcsMacroTraversalOneArray",
+          "startLine": 353,
+          "endLine": 356,
+          "params": []
+        },
+        {
+          "name": "HcsMacroTraversalAllArray",
+          "startLine": 358,
+          "endLine": 368,
+          "params": []
+        },
+        {
+          "name": "HcsMacroTraversalOneNodeChild",
+          "startLine": 370,
+          "endLine": 376,
+          "params": []
+        },
+        {
+          "name": "HcsMacroTraversalOneNodeChildVargs",
+          "startLine": 378,
+          "endLine": 384,
+          "params": []
+        },
+        {
+          "name": "HcsMacroGetOneFile",
+          "startLine": 386,
+          "endLine": 399,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "OneChild",
+          "startLine": 73,
+          "endLine": 75,
+          "methods": [],
+          "properties": [
+            "status"
+          ]
+        },
+        {
+          "name": "FingerPrint",
+          "startLine": 76,
+          "endLine": 81,
+          "methods": [],
+          "properties": [
+            "product",
+            "chip",
+            "child",
+            "status"
+          ]
+        },
+        {
+          "name": "FingerPrint",
+          "startLine": 91,
+          "endLine": 91,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "OneChild",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "FingerPrint",
+          "line": 76,
+          "isDefault": false
+        },
+        {
+          "name": "FingerPrint",
+          "line": 91,
+          "isDefault": false
+        },
+        {
+          "name": "HcsMacroGetOneNode",
+          "line": 276,
+          "isDefault": false
+        },
+        {
+          "name": "HcsMacroCheckNodeExists",
+          "line": 282,
+          "isDefault": false
+        },
+        {
+          "name": "HcsMacroCheckNodeNotExists",
+          "line": 292,
+          "isDefault": false
+        },
+        {
+          "name": "HcsMacroCheckPropExists",
+          "line": 301,
+          "isDefault": false
+        },
+        {
+          "name": "HcsMacroCheckPropNotExists",
+          "line": 311,
+          "isDefault": false
+        },
+        {
+          "name": "HcsMacroGetOneNodeProp",
+          "line": 320,
+          "isDefault": false
+        },
+        {
+          "name": "HcsMacroTraversalOneNode",
+          "line": 326,
+          "isDefault": false
+        },
+        {
+          "name": "HcsMacroGetArraySize",
+          "line": 331,
+          "isDefault": false
+        },
+        {
+          "name": "HcsMacroGetArrayElement",
+          "line": 343,
+          "isDefault": false
+        },
+        {
+          "name": "HcsMacroTraversalOneArray",
+          "line": 353,
+          "isDefault": false
+        },
+        {
+          "name": "HcsMacroTraversalAllArray",
+          "line": 358,
+          "isDefault": false
+        },
+        {
+          "name": "HcsMacroTraversalOneNodeChild",
+          "line": 370,
+          "isDefault": false
+        },
+        {
+          "name": "HcsMacroTraversalOneNodeChildVargs",
+          "line": 378,
+          "isDefault": false
+        },
+        {
+          "name": "HcsMacroGetOneFile",
+          "line": 386,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "TraversalInfoReadU32",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 100
+        },
+        {
+          "caller": "TraversalInfoReadU32",
+          "callee": "HCS_NODE",
+          "lineNumber": 100
+        },
+        {
+          "caller": "TraversalInfoReadU32",
+          "callee": "HCS_ARRAYS_SIZE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "TraversalInfoReadU32",
+          "callee": "HCS_NODE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "TraversalInfoReadU32",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 104
+        },
+        {
+          "caller": "TraversalStringListNames",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 113
+        },
+        {
+          "caller": "TraversalStringListNames",
+          "callee": "HCS_NODE",
+          "lineNumber": 113
+        },
+        {
+          "caller": "TraversalStringListNames",
+          "callee": "HCS_ARRAYS_SIZE",
+          "lineNumber": 116
+        },
+        {
+          "caller": "TraversalStringListNames",
+          "callee": "HCS_NODE",
+          "lineNumber": 116
+        },
+        {
+          "caller": "TraversalStringListNames",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 117
+        },
+        {
+          "caller": "TraversalReadFourDatas",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 126
+        },
+        {
+          "caller": "TraversalReadFourDatas",
+          "callee": "HCS_NODE",
+          "lineNumber": 126
+        },
+        {
+          "caller": "TraversalReadFourDatas",
+          "callee": "HCS_ARRAYS_SIZE",
+          "lineNumber": 129
+        },
+        {
+          "caller": "TraversalReadFourDatas",
+          "callee": "HCS_NODE",
+          "lineNumber": 129
+        },
+        {
+          "caller": "TraversalReadFourDatas",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 130
+        },
+        {
+          "caller": "TraversalTestU8ElemData",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 139
+        },
+        {
+          "caller": "TraversalTestU8ElemData",
+          "callee": "HCS_NODE",
+          "lineNumber": 139
+        },
+        {
+          "caller": "TraversalTestU8ElemData",
+          "callee": "HCS_ARRAYS_SIZE",
+          "lineNumber": 142
+        },
+        {
+          "caller": "TraversalTestU8ElemData",
+          "callee": "HCS_NODE",
+          "lineNumber": 142
+        },
+        {
+          "caller": "TraversalTestU8ElemData",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 143
+        },
+        {
+          "caller": "TraversalTestU16ElemData",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 151
+        },
+        {
+          "caller": "TraversalTestU16ElemData",
+          "callee": "HCS_NODE",
+          "lineNumber": 151
+        },
+        {
+          "caller": "TraversalTestU16ElemData",
+          "callee": "HCS_ARRAYS_SIZE",
+          "lineNumber": 154
+        },
+        {
+          "caller": "TraversalTestU16ElemData",
+          "callee": "HCS_NODE",
+          "lineNumber": 154
+        },
+        {
+          "caller": "TraversalTestU16ElemData",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 155
+        },
+        {
+          "caller": "TraversalBoardId",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 163
+        },
+        {
+          "caller": "TraversalBoardId",
+          "callee": "HCS_NODE",
+          "lineNumber": 163
+        },
+        {
+          "caller": "TraversalBoardId",
+          "callee": "HCS_ARRAYS_SIZE",
+          "lineNumber": 166
+        },
+        {
+          "caller": "TraversalBoardId",
+          "callee": "HCS_NODE",
+          "lineNumber": 166
+        },
+        {
+          "caller": "TraversalBoardId",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 167
+        },
+        {
+          "caller": "TraversalModemId",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 175
+        },
+        {
+          "caller": "TraversalModemId",
+          "callee": "HCS_NODE",
+          "lineNumber": 175
+        },
+        {
+          "caller": "TraversalModemId",
+          "callee": "HCS_ARRAYS_SIZE",
+          "lineNumber": 178
+        },
+        {
+          "caller": "TraversalModemId",
+          "callee": "HCS_NODE",
+          "lineNumber": 178
+        },
+        {
+          "caller": "TraversalModemId",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 179
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 187
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 187
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 188
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 188
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 189
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 189
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 190
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 190
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 191
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 191
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 192
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 192
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 193
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 193
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 194
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 194
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 195
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 195
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 196
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 196
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 197
+        },
+        {
+          "caller": "TraversalAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 197
+        },
+        {
+          "caller": "TraversalFPFingerInfo",
+          "callee": "FP_DEAL_",
+          "lineNumber": 205
+        },
+        {
+          "caller": "TraversalFPFingerInfo",
+          "callee": "HCS_NODE",
+          "lineNumber": 205
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 211
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 211
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 212
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 212
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 213
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 213
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 214
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 214
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 215
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 215
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 216
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 216
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 217
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 217
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 218
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 218
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 219
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 219
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 220
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 220
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 221
+        },
+        {
+          "caller": "TraversalFPAudio",
+          "callee": "HCS_PROP",
+          "lineNumber": 221
+        },
+        {
+          "caller": "TraversalFPOne",
+          "callee": "FP_DEAL_",
+          "lineNumber": 228
+        },
+        {
+          "caller": "TraversalFPOne",
+          "callee": "HCS_NODE",
+          "lineNumber": 228
+        },
+        {
+          "caller": "TraversalFPOne",
+          "callee": "FP_DEAL_VARGS_",
+          "lineNumber": 230
+        },
+        {
+          "caller": "TraversalFPOne",
+          "callee": "HCS_NODE",
+          "lineNumber": 230
+        },
+        {
+          "caller": "TraversalFPTwo",
+          "callee": "FP_DEAL_",
+          "lineNumber": 237
+        },
+        {
+          "caller": "TraversalFPTwo",
+          "callee": "HCS_NODE",
+          "lineNumber": 237
+        },
+        {
+          "caller": "TraversalFPTwo",
+          "callee": "FP_DEAL_VARGS_",
+          "lineNumber": 239
+        },
+        {
+          "caller": "TraversalFPTwo",
+          "callee": "HCS_NODE",
+          "lineNumber": 239
+        },
+        {
+          "caller": "TraversalPringerprintThree",
+          "callee": "FP_DEAL_",
+          "lineNumber": 246
+        },
+        {
+          "caller": "TraversalPringerprintThree",
+          "callee": "HCS_NODE",
+          "lineNumber": 246
+        },
+        {
+          "caller": "TraversalPringerprintThree",
+          "callee": "FP_DEAL_VARGS_",
+          "lineNumber": 248
+        },
+        {
+          "caller": "TraversalPringerprintThree",
+          "callee": "HCS_NODE",
+          "lineNumber": 248
+        },
+        {
+          "caller": "TraversalFPInfo",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 254
+        },
+        {
+          "caller": "TraversalFPInfo",
+          "callee": "HCS_PROP",
+          "lineNumber": 254
+        },
+        {
+          "caller": "TraversalFPInfo",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 255
+        },
+        {
+          "caller": "TraversalFPInfo",
+          "callee": "TraversalInfoReadU32",
+          "lineNumber": 255
+        },
+        {
+          "caller": "TraversalFPInfo",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 256
+        },
+        {
+          "caller": "TraversalFPInfo",
+          "callee": "TraversalFPFingerInfo",
+          "lineNumber": 256
+        },
+        {
+          "caller": "TraversalFPInfo",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 257
+        },
+        {
+          "caller": "TraversalFPInfo",
+          "callee": "TraversalFPAudio",
+          "lineNumber": 257
+        },
+        {
+          "caller": "TraversalFPInfo",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 258
+        },
+        {
+          "caller": "TraversalFPInfo",
+          "callee": "TraversalFPOne",
+          "lineNumber": 258
+        },
+        {
+          "caller": "TraversalFPInfo",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 259
+        },
+        {
+          "caller": "TraversalFPInfo",
+          "callee": "HCS_PROP",
+          "lineNumber": 259
+        },
+        {
+          "caller": "TraversalFPInfo",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 260
+        },
+        {
+          "caller": "TraversalFPInfo",
+          "callee": "TraversalFPTwo",
+          "lineNumber": 260
+        },
+        {
+          "caller": "TraversalFPInfo",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 261
+        },
+        {
+          "caller": "TraversalFPInfo",
+          "callee": "TraversalStringListNames",
+          "lineNumber": 261
+        },
+        {
+          "caller": "TraversalFPInfo",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 262
+        },
+        {
+          "caller": "TraversalFPInfo",
+          "callee": "HCS_PROP",
+          "lineNumber": 262
+        },
+        {
+          "caller": "TraversalDataTypeTest",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 269
+        },
+        {
+          "caller": "TraversalDataTypeTest",
+          "callee": "HCS_PROP",
+          "lineNumber": 269
+        },
+        {
+          "caller": "TraversalDataTypeTest",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 270
+        },
+        {
+          "caller": "TraversalDataTypeTest",
+          "callee": "TraversalReadFourDatas",
+          "lineNumber": 270
+        },
+        {
+          "caller": "TraversalDataTypeTest",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 271
+        },
+        {
+          "caller": "TraversalDataTypeTest",
+          "callee": "TraversalTestU8ElemData",
+          "lineNumber": 271
+        },
+        {
+          "caller": "TraversalDataTypeTest",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 272
+        },
+        {
+          "caller": "TraversalDataTypeTest",
+          "callee": "TraversalTestU16ElemData",
+          "lineNumber": 272
+        },
+        {
+          "caller": "HcsMacroGetOneNode",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 278
+        },
+        {
+          "caller": "HcsMacroGetOneNode",
+          "callee": "HCS_PROP",
+          "lineNumber": 278
+        },
+        {
+          "caller": "HcsMacroCheckNodeExists",
+          "callee": "HCS_NODE_EXISTS",
+          "lineNumber": 284
+        },
+        {
+          "caller": "HcsMacroCheckNodeExists",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 285
+        },
+        {
+          "caller": "HcsMacroCheckNodeExists",
+          "callee": "HCS_PROP",
+          "lineNumber": 285
+        },
+        {
+          "caller": "HcsMacroCheckNodeNotExists",
+          "callee": "HCS_NODE_EXISTS",
+          "lineNumber": 294
+        },
+        {
+          "caller": "HcsMacroCheckNodeNotExists",
+          "callee": "HCS_NODE",
+          "lineNumber": 294
+        },
+        {
+          "caller": "HcsMacroCheckPropExists",
+          "callee": "HCS_NODE_HAS_PROP",
+          "lineNumber": 303
+        },
+        {
+          "caller": "HcsMacroCheckPropExists",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 304
+        },
+        {
+          "caller": "HcsMacroCheckPropExists",
+          "callee": "HCS_PROP",
+          "lineNumber": 304
+        },
+        {
+          "caller": "HcsMacroCheckPropNotExists",
+          "callee": "HCS_NODE_HAS_PROP",
+          "lineNumber": 313
+        },
+        {
+          "caller": "HcsMacroGetOneNodeProp",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 322
+        },
+        {
+          "caller": "HcsMacroGetOneNodeProp",
+          "callee": "HCS_PROP",
+          "lineNumber": 322
+        },
+        {
+          "caller": "HcsMacroTraversalOneNode",
+          "callee": "TraversalAudio",
+          "lineNumber": 328
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 333
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "HCS_ARRAYS_SIZE",
+          "lineNumber": 333
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "HCS_NODE",
+          "lineNumber": 333
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 334
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "HCS_ARRAYS_SIZE",
+          "lineNumber": 334
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "HCS_NODE",
+          "lineNumber": 334
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 335
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "HCS_ARRAYS_SIZE",
+          "lineNumber": 335
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "HCS_NODE",
+          "lineNumber": 335
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 336
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "HCS_ARRAYS_SIZE",
+          "lineNumber": 336
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "HCS_NODE",
+          "lineNumber": 336
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 337
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "HCS_ARRAYS_SIZE",
+          "lineNumber": 337
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "HCS_NODE",
+          "lineNumber": 337
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 338
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "HCS_ARRAYS_SIZE",
+          "lineNumber": 338
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "HCS_NODE",
+          "lineNumber": 338
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 339
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "HCS_ARRAYS_SIZE",
+          "lineNumber": 339
+        },
+        {
+          "caller": "HcsMacroGetArraySize",
+          "callee": "HCS_NODE",
+          "lineNumber": 339
+        },
+        {
+          "caller": "HcsMacroGetArrayElement",
+          "callee": "HCS_ARRAYS",
+          "lineNumber": 346
+        },
+        {
+          "caller": "HcsMacroGetArrayElement",
+          "callee": "HCS_NODE",
+          "lineNumber": 346
+        },
+        {
+          "caller": "HcsMacroGetArrayElement",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 348
+        },
+        {
+          "caller": "HcsMacroTraversalOneArray",
+          "callee": "TraversalInfoReadU32",
+          "lineNumber": 355
+        },
+        {
+          "caller": "HcsMacroTraversalAllArray",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 360
+        },
+        {
+          "caller": "HcsMacroTraversalAllArray",
+          "callee": "TraversalInfoReadU32",
+          "lineNumber": 360
+        },
+        {
+          "caller": "HcsMacroTraversalAllArray",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 361
+        },
+        {
+          "caller": "HcsMacroTraversalAllArray",
+          "callee": "TraversalStringListNames",
+          "lineNumber": 361
+        },
+        {
+          "caller": "HcsMacroTraversalAllArray",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 362
+        },
+        {
+          "caller": "HcsMacroTraversalAllArray",
+          "callee": "TraversalReadFourDatas",
+          "lineNumber": 362
+        },
+        {
+          "caller": "HcsMacroTraversalAllArray",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 363
+        },
+        {
+          "caller": "HcsMacroTraversalAllArray",
+          "callee": "TraversalTestU8ElemData",
+          "lineNumber": 363
+        },
+        {
+          "caller": "HcsMacroTraversalAllArray",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 364
+        },
+        {
+          "caller": "HcsMacroTraversalAllArray",
+          "callee": "TraversalTestU16ElemData",
+          "lineNumber": 364
+        },
+        {
+          "caller": "HcsMacroTraversalAllArray",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 365
+        },
+        {
+          "caller": "HcsMacroTraversalAllArray",
+          "callee": "TraversalBoardId",
+          "lineNumber": 365
+        },
+        {
+          "caller": "HcsMacroTraversalAllArray",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 366
+        },
+        {
+          "caller": "HcsMacroTraversalAllArray",
+          "callee": "TraversalModemId",
+          "lineNumber": 366
+        },
+        {
+          "caller": "HcsMacroTraversalOneNodeChild",
+          "callee": "HCS_FOREACH_CHILD",
+          "lineNumber": 374
+        },
+        {
+          "caller": "HcsMacroTraversalOneNodeChildVargs",
+          "callee": "HCS_FOREACH_CHILD_VARGS",
+          "lineNumber": 382
+        },
+        {
+          "caller": "HcsMacroGetOneFile",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 388
+        },
+        {
+          "caller": "HcsMacroGetOneFile",
+          "callee": "HCS_PROP",
+          "lineNumber": 388
+        },
+        {
+          "caller": "HcsMacroGetOneFile",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 389
+        },
+        {
+          "caller": "HcsMacroGetOneFile",
+          "callee": "TraversalAudio",
+          "lineNumber": 389
+        },
+        {
+          "caller": "HcsMacroGetOneFile",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 390
+        },
+        {
+          "caller": "HcsMacroGetOneFile",
+          "callee": "TraversalFPInfo",
+          "lineNumber": 390
+        },
+        {
+          "caller": "HcsMacroGetOneFile",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 391
+        },
+        {
+          "caller": "HcsMacroGetOneFile",
+          "callee": "TraversalDataTypeTest",
+          "lineNumber": 391
+        },
+        {
+          "caller": "HcsMacroGetOneFile",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 392
+        },
+        {
+          "caller": "HcsMacroGetOneFile",
+          "callee": "TraversalBoardId",
+          "lineNumber": 392
+        },
+        {
+          "caller": "HcsMacroGetOneFile",
+          "callee": "CHECK_STRING_EQU",
+          "lineNumber": 393
+        },
+        {
+          "caller": "HcsMacroGetOneFile",
+          "callee": "HCS_PROP",
+          "lineNumber": 393
+        },
+        {
+          "caller": "HcsMacroGetOneFile",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 394
+        },
+        {
+          "caller": "HcsMacroGetOneFile",
+          "callee": "TraversalPringerprintThree",
+          "lineNumber": 394
+        },
+        {
+          "caller": "HcsMacroGetOneFile",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 395
+        },
+        {
+          "caller": "HcsMacroGetOneFile",
+          "callee": "TraversalModemId",
+          "lineNumber": 395
+        },
+        {
+          "caller": "HcsMacroGetOneFile",
+          "callee": "CHECK_INT_EQU",
+          "lineNumber": 396
+        },
+        {
+          "caller": "HcsMacroGetOneFile",
+          "callee": "HCS_PROP",
+          "lineNumber": 396
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 17,
+        "functionCount": 29,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/test/unittest/wifi/hdf_wifi_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 72,
+      "nonEmptyLines": 67,
+      "functions": [
+        {
+          "name": "HdfWifiEntry",
+          "startLine": 53,
+          "endLine": 72,
+          "params": [
+            "msg"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfWifiEntry",
+          "line": 53,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfWifiEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 59
+        },
+        {
+          "caller": "HdfWifiEntry",
+          "callee": "testFunc",
+          "lineNumber": 65
+        },
+        {
+          "caller": "HdfWifiEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 66
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/wifi/hdf_wifi_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 61,
+      "nonEmptyLines": 56,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/tools/hc-gen/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 28,
+      "nonEmptyLines": 26,
+      "metrics": {}
+    },
+    {
+      "path": "framework/tools/hc-gen/CMakeLists.txt",
+      "language": "txt",
+      "fileCategory": "docs",
+      "totalLines": 23,
+      "nonEmptyLines": 16,
+      "metrics": {}
+    },
+    {
+      "path": "framework/tools/hc-gen/hc_gen.gni",
+      "language": "gni",
+      "fileCategory": "code",
+      "totalLines": 111,
+      "nonEmptyLines": 102,
+      "metrics": {}
+    },
+    {
+      "path": "framework/tools/hc-gen/hcs_build_info.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 250,
+      "nonEmptyLines": 214,
+      "functions": [
+        {
+          "name": "check_python_version",
+          "startLine": 235,
+          "endLine": 237,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "TokenType",
+          "startLine": 15,
+          "endLine": 20,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "Token",
+          "startLine": 23,
+          "endLine": 42,
+          "methods": [
+            "__init__",
+            "clean",
+            "dump",
+            "info"
+          ],
+          "properties": []
+        },
+        {
+          "name": "Char",
+          "startLine": 45,
+          "endLine": 51,
+          "methods": [
+            "__init__",
+            "dump"
+          ],
+          "properties": []
+        },
+        {
+          "name": "Lexer",
+          "startLine": 54,
+          "endLine": 189,
+          "methods": [
+            "__init__",
+            "peek_char",
+            "get_char",
+            "peek_token",
+            "get_token",
+            "read_token",
+            "read_include",
+            "read_string",
+            "read_comment",
+            "read_line_comment",
+            "read_block_comment"
+          ],
+          "properties": []
+        },
+        {
+          "name": "HcsParser",
+          "startLine": 192,
+          "endLine": 232,
+          "methods": [
+            "__init__",
+            "get_hcs_info",
+            "parse",
+            "parse_one",
+            "parse_include"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "TokenType",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "Token",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "Char",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "Lexer",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "HcsParser",
+          "line": 192,
+          "isDefault": false
+        },
+        {
+          "name": "check_python_version",
+          "line": 235,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "dump",
+          "callee": "\"<{}:{}:{}: {},'{}'>\".format",
+          "lineNumber": 38
+        },
+        {
+          "caller": "info",
+          "callee": "\"{}:{}:{}\".format",
+          "lineNumber": 42
+        },
+        {
+          "caller": "__init__",
+          "callee": "open",
+          "lineNumber": 57
+        },
+        {
+          "caller": "__init__",
+          "callee": "idl_file.read",
+          "lineNumber": 58
+        },
+        {
+          "caller": "__init__",
+          "callee": "len",
+          "lineNumber": 60
+        },
+        {
+          "caller": "__init__",
+          "callee": "Token",
+          "lineNumber": 62
+        },
+        {
+          "caller": "__init__",
+          "callee": "os.path.basename",
+          "lineNumber": 62
+        },
+        {
+          "caller": "peek_char",
+          "callee": "Char",
+          "lineNumber": 70
+        },
+        {
+          "caller": "peek_char",
+          "callee": "Char",
+          "lineNumber": 71
+        },
+        {
+          "caller": "get_char",
+          "callee": "Char",
+          "lineNumber": 75
+        },
+        {
+          "caller": "get_char",
+          "callee": "Char",
+          "lineNumber": 83
+        },
+        {
+          "caller": "peek_token",
+          "callee": "self.read_token",
+          "lineNumber": 87
+        },
+        {
+          "caller": "get_token",
+          "callee": "self.read_token",
+          "lineNumber": 93
+        },
+        {
+          "caller": "read_token",
+          "callee": "self.cur_token.clean",
+          "lineNumber": 98
+        },
+        {
+          "caller": "read_token",
+          "callee": "self.peek_char",
+          "lineNumber": 99
+        },
+        {
+          "caller": "read_token",
+          "callee": "self.peek_char",
+          "lineNumber": 100
+        },
+        {
+          "caller": "read_token",
+          "callee": "new_char.char.isspace",
+          "lineNumber": 101
+        },
+        {
+          "caller": "read_token",
+          "callee": "self.get_char",
+          "lineNumber": 102
+        },
+        {
+          "caller": "read_token",
+          "callee": "self.read_include",
+          "lineNumber": 107
+        },
+        {
+          "caller": "read_token",
+          "callee": "self.read_string",
+          "lineNumber": 110
+        },
+        {
+          "caller": "read_token",
+          "callee": "self.read_comment",
+          "lineNumber": 113
+        },
+        {
+          "caller": "read_token",
+          "callee": "self.get_char",
+          "lineNumber": 117
+        },
+        {
+          "caller": "read_include",
+          "callee": "token_value.append",
+          "lineNumber": 123
+        },
+        {
+          "caller": "read_include",
+          "callee": "self.get_char",
+          "lineNumber": 123
+        },
+        {
+          "caller": "read_include",
+          "callee": "self.peek_char",
+          "lineNumber": 124
+        },
+        {
+          "caller": "read_include",
+          "callee": "self.peek_char",
+          "lineNumber": 125
+        },
+        {
+          "caller": "read_include",
+          "callee": "new_char.char.isalpha",
+          "lineNumber": 126
+        },
+        {
+          "caller": "read_include",
+          "callee": "token_value.append",
+          "lineNumber": 127
+        },
+        {
+          "caller": "read_include",
+          "callee": "self.get_char",
+          "lineNumber": 128
+        },
+        {
+          "caller": "read_include",
+          "callee": "\"\".join",
+          "lineNumber": 131
+        },
+        {
+          "caller": "read_string",
+          "callee": "self.get_char",
+          "lineNumber": 140
+        },
+        {
+          "caller": "read_string",
+          "callee": "self.peek_char",
+          "lineNumber": 141
+        },
+        {
+          "caller": "read_string",
+          "callee": "self.peek_char",
+          "lineNumber": 141
+        },
+        {
+          "caller": "read_string",
+          "callee": "token_value.append",
+          "lineNumber": 142
+        },
+        {
+          "caller": "read_string",
+          "callee": "self.get_char",
+          "lineNumber": 142
+        },
+        {
+          "caller": "read_string",
+          "callee": "self.peek_char",
+          "lineNumber": 144
+        },
+        {
+          "caller": "read_string",
+          "callee": "self.get_char",
+          "lineNumber": 146
+        },
+        {
+          "caller": "read_string",
+          "callee": "\"\".join",
+          "lineNumber": 149
+        },
+        {
+          "caller": "read_comment",
+          "callee": "token_value.append",
+          "lineNumber": 153
+        },
+        {
+          "caller": "read_comment",
+          "callee": "self.get_char",
+          "lineNumber": 153
+        },
+        {
+          "caller": "read_comment",
+          "callee": "self.peek_char",
+          "lineNumber": 154
+        },
+        {
+          "caller": "read_comment",
+          "callee": "self.read_line_comment",
+          "lineNumber": 157
+        },
+        {
+          "caller": "read_comment",
+          "callee": "self.read_block_comment",
+          "lineNumber": 160
+        },
+        {
+          "caller": "read_comment",
+          "callee": "\"\".join",
+          "lineNumber": 163
+        },
+        {
+          "caller": "read_line_comment",
+          "callee": "token_value.append",
+          "lineNumber": 166
+        },
+        {
+          "caller": "read_line_comment",
+          "callee": "self.get_char",
+          "lineNumber": 166
+        },
+        {
+          "caller": "read_line_comment",
+          "callee": "self.peek_char",
+          "lineNumber": 167
+        },
+        {
+          "caller": "read_line_comment",
+          "callee": "self.get_char",
+          "lineNumber": 168
+        },
+        {
+          "caller": "read_line_comment",
+          "callee": "token_value.append",
+          "lineNumber": 171
+        },
+        {
+          "caller": "read_line_comment",
+          "callee": "\"\".join",
+          "lineNumber": 173
+        },
+        {
+          "caller": "read_block_comment",
+          "callee": "token_value.append",
+          "lineNumber": 177
+        },
+        {
+          "caller": "read_block_comment",
+          "callee": "self.get_char",
+          "lineNumber": 177
+        },
+        {
+          "caller": "read_block_comment",
+          "callee": "self.peek_char",
+          "lineNumber": 178
+        },
+        {
+          "caller": "read_block_comment",
+          "callee": "self.get_char",
+          "lineNumber": 179
+        },
+        {
+          "caller": "read_block_comment",
+          "callee": "token_value.append",
+          "lineNumber": 180
+        },
+        {
+          "caller": "read_block_comment",
+          "callee": "self.peek_char",
+          "lineNumber": 181
+        },
+        {
+          "caller": "read_block_comment",
+          "callee": "token_value.append",
+          "lineNumber": 182
+        },
+        {
+          "caller": "read_block_comment",
+          "callee": "self.get_char",
+          "lineNumber": 182
+        },
+        {
+          "caller": "read_block_comment",
+          "callee": "\"\".join",
+          "lineNumber": 184
+        },
+        {
+          "caller": "read_block_comment",
+          "callee": "value.endswith",
+          "lineNumber": 185
+        },
+        {
+          "caller": "__init__",
+          "callee": "set",
+          "lineNumber": 194
+        },
+        {
+          "caller": "__init__",
+          "callee": "Queue",
+          "lineNumber": 195
+        },
+        {
+          "caller": "get_hcs_info",
+          "callee": "sorted",
+          "lineNumber": 200
+        },
+        {
+          "caller": "get_hcs_info",
+          "callee": "list",
+          "lineNumber": 200
+        },
+        {
+          "caller": "get_hcs_info",
+          "callee": "\"{}\\n\".format",
+          "lineNumber": 202
+        },
+        {
+          "caller": "parse",
+          "callee": "os.path.exists",
+          "lineNumber": 206
+        },
+        {
+          "caller": "parse",
+          "callee": "self.src_queue.put",
+          "lineNumber": 208
+        },
+        {
+          "caller": "parse",
+          "callee": "os.path.abspath",
+          "lineNumber": 208
+        },
+        {
+          "caller": "parse",
+          "callee": "self.src_queue.empty",
+          "lineNumber": 209
+        },
+        {
+          "caller": "parse",
+          "callee": "self.src_queue.get",
+          "lineNumber": 210
+        },
+        {
+          "caller": "parse",
+          "callee": "self.all_hcs_files.add",
+          "lineNumber": 211
+        },
+        {
+          "caller": "parse",
+          "callee": "self.parse_one",
+          "lineNumber": 212
+        },
+        {
+          "caller": "parse_one",
+          "callee": "os.path.dirname",
+          "lineNumber": 215
+        },
+        {
+          "caller": "parse_one",
+          "callee": "Lexer",
+          "lineNumber": 216
+        },
+        {
+          "caller": "parse_one",
+          "callee": "lex.peek_token",
+          "lineNumber": 217
+        },
+        {
+          "caller": "parse_one",
+          "callee": "lex.peek_token",
+          "lineNumber": 218
+        },
+        {
+          "caller": "parse_one",
+          "callee": "self.parse_include",
+          "lineNumber": 220
+        },
+        {
+          "caller": "parse_one",
+          "callee": "lex.get_token",
+          "lineNumber": 222
+        },
+        {
+          "caller": "parse_include",
+          "callee": "lex.get_token",
+          "lineNumber": 225
+        },
+        {
+          "caller": "parse_include",
+          "callee": "lex.peek_token",
+          "lineNumber": 226
+        },
+        {
+          "caller": "parse_include",
+          "callee": "os.path.join",
+          "lineNumber": 228
+        },
+        {
+          "caller": "parse_include",
+          "callee": "os.path.exists",
+          "lineNumber": 230
+        },
+        {
+          "caller": "parse_include",
+          "callee": "self.src_queue.put",
+          "lineNumber": 232
+        },
+        {
+          "caller": "parse_include",
+          "callee": "os.path.abspath",
+          "lineNumber": 232
+        },
+        {
+          "caller": "check_python_version",
+          "callee": "Exception",
+          "lineNumber": 237
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 1,
+        "classCount": 5
+      }
+    },
+    {
+      "path": "framework/tools/hc-gen/Makefile",
+      "language": "makefile",
+      "fileCategory": "infra",
+      "totalLines": 44,
+      "nonEmptyLines": 33,
+      "steps": [
+        {
+          "name": "all",
+          "startLine": 24,
+          "endLine": 25
+        },
+        {
+          "name": "test",
+          "startLine": 35,
+          "endLine": 37
+        },
+        {
+          "name": "update_testcase",
+          "startLine": 38,
+          "endLine": 40
+        },
+        {
+          "name": "clean",
+          "startLine": 41,
+          "endLine": 43
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "stepCount": 4
+      }
+    },
+    {
+      "path": "framework/tools/hc-gen/src/generator.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 32,
+      "nonEmptyLines": 24,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

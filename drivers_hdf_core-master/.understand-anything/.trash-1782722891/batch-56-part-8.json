@@ -1,0 +1,87 @@
+{
+  "nodes": [
+    {
+      "id": "file:adapter/khdf/liteos/osal/include/hdf_log_adapter.h",
+      "type": "file",
+      "name": "hdf_log_adapter.h",
+      "filePath": "adapter/khdf/liteos/osal/include/hdf_log_adapter.h",
+      "summary": "HDF日志适配器头文件，定义日志级别的宏和适配接口。",
+      "tags": [
+        "头文件",
+        "日志",
+        "适配器"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/osal/include/hdf_types.h",
+      "type": "file",
+      "name": "hdf_types.h",
+      "filePath": "adapter/khdf/liteos/osal/include/hdf_types.h",
+      "summary": "HDF类型定义头文件，定义框架使用的基础数据类型。",
+      "tags": [
+        "头文件",
+        "类型定义",
+        "基础类型"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/osal/include/osal_atomic_def.h",
+      "type": "file",
+      "name": "osal_atomic_def.h",
+      "filePath": "adapter/khdf/liteos/osal/include/osal_atomic_def.h",
+      "summary": "OSAL原子操作定义头文件，定义位操作宏和原子操作封装。",
+      "tags": [
+        "头文件",
+        "原子操作",
+        "位操作"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/khdf/liteos/osal/include/hdf_log_adapter.h",
+      "target": "file:adapter/khdf/liteos/osal/include/hdf_types.h",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/include/hdf_log_adapter.h",
+      "target": "file:adapter/khdf/liteos/osal/include/osal_atomic_def.h",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/include/hdf_log_adapter.h",
+      "target": "file:adapter/khdf/liteos/osal/include/osal_cdev_adapter.h",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/include/hdf_types.h",
+      "target": "file:adapter/khdf/liteos/osal/include/osal_atomic_def.h",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/include/hdf_types.h",
+      "target": "file:adapter/khdf/liteos/osal/include/osal_cdev_adapter.h",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/include/osal_atomic_def.h",
+      "target": "file:adapter/khdf/liteos/osal/include/osal_cdev_adapter.h",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

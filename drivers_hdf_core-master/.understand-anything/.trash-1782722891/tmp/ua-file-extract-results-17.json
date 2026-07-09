@@ -1,0 +1,886 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/model/display/driver/backlight/hdf_bl.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 443,
+      "nonEmptyLines": 402,
+      "functions": [
+        {
+          "name": "UpdateBacklightState",
+          "startLine": 145,
+          "endLine": 159,
+          "params": [
+            "blDev",
+            "status"
+          ]
+        },
+        {
+          "name": "UpdateBrightness",
+          "startLine": 161,
+          "endLine": 196,
+          "params": [
+            "blDev",
+            "brightness"
+          ]
+        },
+        {
+          "name": "GetBlDevBrightness",
+          "startLine": 198,
+          "endLine": 228,
+          "params": [
+            "blDev",
+            "type"
+          ]
+        },
+        {
+          "name": "GetMinBrightness",
+          "startLine": 230,
+          "endLine": 238,
+          "params": [
+            "blDev",
+            "brightness"
+          ]
+        },
+        {
+          "name": "GetCurrBrightness",
+          "startLine": 240,
+          "endLine": 248,
+          "params": [
+            "blDev",
+            "brightness"
+          ]
+        },
+        {
+          "name": "GetDefBrightness",
+          "startLine": 250,
+          "endLine": 258,
+          "params": [
+            "blDev",
+            "brightness"
+          ]
+        },
+        {
+          "name": "GetMaxBrightness",
+          "startLine": 260,
+          "endLine": 268,
+          "params": [
+            "blDev",
+            "brightness"
+          ]
+        },
+        {
+          "name": "HdfGetBrightness",
+          "startLine": 270,
+          "endLine": 297,
+          "params": [
+            "type",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "HdfGetMinBrightness",
+          "startLine": 299,
+          "endLine": 304,
+          "params": [
+            "device",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "HdfGetCurrBrightness",
+          "startLine": 306,
+          "endLine": 311,
+          "params": [
+            "device",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "HdfGetDefBrightness",
+          "startLine": 313,
+          "endLine": 318,
+          "params": [
+            "device",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "HdfGetMaxBrightness",
+          "startLine": 320,
+          "endLine": 325,
+          "params": [
+            "device",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "HdfSetBrightness",
+          "startLine": 327,
+          "endLine": 352,
+          "params": [
+            "device",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "HdfGetBlDevList",
+          "startLine": 354,
+          "endLine": 387,
+          "params": [
+            "device",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "BacklightDispatch",
+          "startLine": 398,
+          "endLine": 412,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "BacklightBind",
+          "startLine": 414,
+          "endLine": 424,
+          "params": [
+            "dev"
+          ]
+        },
+        {
+          "name": "BacklightInit",
+          "startLine": 426,
+          "endLine": 434,
+          "params": [
+            "object"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "BacklightDev",
+          "startLine": 31,
+          "endLine": 38,
+          "methods": [],
+          "properties": [
+            "name",
+            "props",
+            "ops",
+            "mutex",
+            "isRegister",
+            "priv"
+          ]
+        },
+        {
+          "name": "BlDevManager",
+          "startLine": 40,
+          "endLine": 43,
+          "methods": [],
+          "properties": [
+            "blDev",
+            "devNum"
+          ]
+        },
+        {
+          "name": "BlDevManager",
+          "startLine": 45,
+          "endLine": 45,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 436,
+          "endLine": 436,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "BacklightDev",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "BlDevManager",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "BlDevManager",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "UpdateBacklightState",
+          "line": 145,
+          "isDefault": false
+        },
+        {
+          "name": "UpdateBrightness",
+          "line": 161,
+          "isDefault": false
+        },
+        {
+          "name": "GetMinBrightness",
+          "line": 230,
+          "isDefault": false
+        },
+        {
+          "name": "GetCurrBrightness",
+          "line": 240,
+          "isDefault": false
+        },
+        {
+          "name": "GetDefBrightness",
+          "line": 250,
+          "isDefault": false
+        },
+        {
+          "name": "GetMaxBrightness",
+          "line": 260,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 436,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "UpdateBacklightState",
+          "callee": "HDF_LOGE",
+          "lineNumber": 148
+        },
+        {
+          "caller": "UpdateBacklightState",
+          "callee": "HDF_LOGE",
+          "lineNumber": 152
+        },
+        {
+          "caller": "UpdateBacklightState",
+          "callee": "OsalMutexLock",
+          "lineNumber": 155
+        },
+        {
+          "caller": "UpdateBacklightState",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 157
+        },
+        {
+          "caller": "UpdateBrightness",
+          "callee": "HDF_LOGE",
+          "lineNumber": 166
+        },
+        {
+          "caller": "UpdateBrightness",
+          "callee": "OsalMutexLock",
+          "lineNumber": 175
+        },
+        {
+          "caller": "UpdateBrightness",
+          "callee": "HDF_LOGI",
+          "lineNumber": 177
+        },
+        {
+          "caller": "UpdateBrightness",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 178
+        },
+        {
+          "caller": "UpdateBrightness",
+          "callee": "updateBrightness",
+          "lineNumber": 187
+        },
+        {
+          "caller": "UpdateBrightness",
+          "callee": "HDF_LOGE",
+          "lineNumber": 191
+        },
+        {
+          "caller": "UpdateBrightness",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 194
+        },
+        {
+          "caller": "GetBlDevBrightness",
+          "callee": "OsalMutexLock",
+          "lineNumber": 202
+        },
+        {
+          "caller": "GetBlDevBrightness",
+          "callee": "getBrightness",
+          "lineNumber": 214
+        },
+        {
+          "caller": "GetBlDevBrightness",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 226
+        },
+        {
+          "caller": "GetMinBrightness",
+          "callee": "HDF_LOGE",
+          "lineNumber": 233
+        },
+        {
+          "caller": "GetMinBrightness",
+          "callee": "GetBlDevBrightness",
+          "lineNumber": 236
+        },
+        {
+          "caller": "GetCurrBrightness",
+          "callee": "HDF_LOGE",
+          "lineNumber": 243
+        },
+        {
+          "caller": "GetCurrBrightness",
+          "callee": "GetBlDevBrightness",
+          "lineNumber": 246
+        },
+        {
+          "caller": "GetDefBrightness",
+          "callee": "HDF_LOGE",
+          "lineNumber": 253
+        },
+        {
+          "caller": "GetDefBrightness",
+          "callee": "GetBlDevBrightness",
+          "lineNumber": 256
+        },
+        {
+          "caller": "GetMaxBrightness",
+          "callee": "HDF_LOGE",
+          "lineNumber": 263
+        },
+        {
+          "caller": "GetMaxBrightness",
+          "callee": "GetBlDevBrightness",
+          "lineNumber": 266
+        },
+        {
+          "caller": "HdfGetBrightness",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 281
+        },
+        {
+          "caller": "HdfGetBrightness",
+          "callee": "HDF_LOGE",
+          "lineNumber": 282
+        },
+        {
+          "caller": "HdfGetBrightness",
+          "callee": "GetBlDevManager",
+          "lineNumber": 285
+        },
+        {
+          "caller": "HdfGetBrightness",
+          "callee": "HDF_LOGE",
+          "lineNumber": 287
+        },
+        {
+          "caller": "HdfGetBrightness",
+          "callee": "GetBlDevBrightness",
+          "lineNumber": 291
+        },
+        {
+          "caller": "HdfGetBrightness",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 292
+        },
+        {
+          "caller": "HdfGetBrightness",
+          "callee": "HDF_LOGE",
+          "lineNumber": 293
+        },
+        {
+          "caller": "HdfGetMinBrightness",
+          "callee": "HdfGetBrightness",
+          "lineNumber": 303
+        },
+        {
+          "caller": "HdfGetCurrBrightness",
+          "callee": "HdfGetBrightness",
+          "lineNumber": 310
+        },
+        {
+          "caller": "HdfGetDefBrightness",
+          "callee": "HdfGetBrightness",
+          "lineNumber": 317
+        },
+        {
+          "caller": "HdfGetMaxBrightness",
+          "callee": "HdfGetBrightness",
+          "lineNumber": 324
+        },
+        {
+          "caller": "HdfSetBrightness",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 339
+        },
+        {
+          "caller": "HdfSetBrightness",
+          "callee": "HDF_LOGE",
+          "lineNumber": 340
+        },
+        {
+          "caller": "HdfSetBrightness",
+          "callee": "GetBlDevManager",
+          "lineNumber": 345
+        },
+        {
+          "caller": "HdfSetBrightness",
+          "callee": "HDF_LOGE",
+          "lineNumber": 347
+        },
+        {
+          "caller": "HdfSetBrightness",
+          "callee": "UpdateBrightness",
+          "lineNumber": 351
+        },
+        {
+          "caller": "HdfGetBlDevList",
+          "callee": "GetBlDevManager",
+          "lineNumber": 366
+        },
+        {
+          "caller": "HdfGetBlDevList",
+          "callee": "HDF_LOGE",
+          "lineNumber": 371
+        },
+        {
+          "caller": "HdfGetBlDevList",
+          "callee": "snprintf_s",
+          "lineNumber": 375
+        },
+        {
+          "caller": "HdfGetBlDevList",
+          "callee": "strlen",
+          "lineNumber": 375
+        },
+        {
+          "caller": "HdfGetBlDevList",
+          "callee": "HDF_LOGE",
+          "lineNumber": 377
+        },
+        {
+          "caller": "HdfGetBlDevList",
+          "callee": "strlen",
+          "lineNumber": 380
+        },
+        {
+          "caller": "HdfGetBlDevList",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 382
+        },
+        {
+          "caller": "HdfGetBlDevList",
+          "callee": "strlen",
+          "lineNumber": 382
+        },
+        {
+          "caller": "HdfGetBlDevList",
+          "callee": "HDF_LOGE",
+          "lineNumber": 383
+        },
+        {
+          "caller": "BacklightDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 407
+        },
+        {
+          "caller": "BacklightDispatch",
+          "callee": "blCmdHandle",
+          "lineNumber": 411
+        },
+        {
+          "caller": "BacklightInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 429
+        },
+        {
+          "caller": "BacklightInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 432
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 10,
+        "functionCount": 17,
+        "classCount": 4
+      }
+    },
+    {
+      "path": "framework/model/display/driver/backlight/hdf_bl.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 47,
+      "nonEmptyLines": 40,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/display/driver/backlight/pwm_bl.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 184,
+      "nonEmptyLines": 168,
+      "functions": [
+        {
+          "name": "BlPwmUpdateBrightness",
+          "startLine": 36,
+          "endLine": 61,
+          "params": [
+            "blDev",
+            "brightness"
+          ]
+        },
+        {
+          "name": "ParsePwmNum",
+          "startLine": 67,
+          "endLine": 84,
+          "params": [
+            "node",
+            "pwmNum"
+          ]
+        },
+        {
+          "name": "ParseBlPwmCfg",
+          "startLine": 85,
+          "endLine": 115,
+          "params": [
+            "node",
+            "blPwmDev"
+          ]
+        },
+        {
+          "name": "BlPwmDevInit",
+          "startLine": 117,
+          "endLine": 141,
+          "params": [
+            "object",
+            "blPwmDev"
+          ]
+        },
+        {
+          "name": "BlPwmEntryInit",
+          "startLine": 143,
+          "endLine": 176,
+          "params": [
+            "object"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "BlPwmDev",
+          "startLine": 28,
+          "endLine": 34,
+          "methods": [],
+          "properties": [
+            "name",
+            "pwmDevNum",
+            "pwmHandle",
+            "config",
+            "props"
+          ]
+        },
+        {
+          "name": "BacklightOps",
+          "startLine": 63,
+          "endLine": 63,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 178,
+          "endLine": 178,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "BlPwmDev",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "BacklightOps",
+          "line": 63,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 178,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BlPwmUpdateBrightness",
+          "callee": "ToBlDevPriv",
+          "lineNumber": 42
+        },
+        {
+          "caller": "BlPwmUpdateBrightness",
+          "callee": "HDF_LOGE",
+          "lineNumber": 44
+        },
+        {
+          "caller": "BlPwmUpdateBrightness",
+          "callee": "HDF_LOGE",
+          "lineNumber": 48
+        },
+        {
+          "caller": "BlPwmUpdateBrightness",
+          "callee": "PwmDisable",
+          "lineNumber": 52
+        },
+        {
+          "caller": "BlPwmUpdateBrightness",
+          "callee": "PwmSetDuty",
+          "lineNumber": 55
+        },
+        {
+          "caller": "BlPwmUpdateBrightness",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "BlPwmUpdateBrightness",
+          "callee": "PwmEnable",
+          "lineNumber": 60
+        },
+        {
+          "caller": "ParsePwmNum",
+          "callee": "HDF_LOGE",
+          "lineNumber": 73
+        },
+        {
+          "caller": "ParsePwmNum",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 76
+        },
+        {
+          "caller": "ParsePwmNum",
+          "callee": "HDF_LOGE",
+          "lineNumber": 78
+        },
+        {
+          "caller": "ParsePwmNum",
+          "callee": "GetUint8",
+          "lineNumber": 81
+        },
+        {
+          "caller": "ParsePwmNum",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 82
+        },
+        {
+          "caller": "ParseBlPwmCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "ParseBlPwmCfg",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 95
+        },
+        {
+          "caller": "ParseBlPwmCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 97
+        },
+        {
+          "caller": "ParseBlPwmCfg",
+          "callee": "GetString",
+          "lineNumber": 100
+        },
+        {
+          "caller": "ParseBlPwmCfg",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 101
+        },
+        {
+          "caller": "ParseBlPwmCfg",
+          "callee": "GetUint32",
+          "lineNumber": 102
+        },
+        {
+          "caller": "ParseBlPwmCfg",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 103
+        },
+        {
+          "caller": "ParseBlPwmCfg",
+          "callee": "GetUint32",
+          "lineNumber": 104
+        },
+        {
+          "caller": "ParseBlPwmCfg",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 105
+        },
+        {
+          "caller": "ParseBlPwmCfg",
+          "callee": "GetUint32",
+          "lineNumber": 106
+        },
+        {
+          "caller": "ParseBlPwmCfg",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 107
+        },
+        {
+          "caller": "ParseBlPwmCfg",
+          "callee": "GetUint32",
+          "lineNumber": 110
+        },
+        {
+          "caller": "ParseBlPwmCfg",
+          "callee": "CHECK_PARSER_RET",
+          "lineNumber": 111
+        },
+        {
+          "caller": "BlPwmDevInit",
+          "callee": "ParsePwmNum",
+          "lineNumber": 119
+        },
+        {
+          "caller": "BlPwmDevInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 120
+        },
+        {
+          "caller": "BlPwmDevInit",
+          "callee": "PwmOpen",
+          "lineNumber": 123
+        },
+        {
+          "caller": "BlPwmDevInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 125
+        },
+        {
+          "caller": "BlPwmDevInit",
+          "callee": "PwmGetConfig",
+          "lineNumber": 128
+        },
+        {
+          "caller": "BlPwmDevInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 129
+        },
+        {
+          "caller": "BlPwmDevInit",
+          "callee": "ParseBlPwmCfg",
+          "lineNumber": 132
+        },
+        {
+          "caller": "BlPwmDevInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 133
+        },
+        {
+          "caller": "BlPwmDevInit",
+          "callee": "PwmSetConfig",
+          "lineNumber": 136
+        },
+        {
+          "caller": "BlPwmDevInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 137
+        },
+        {
+          "caller": "BlPwmEntryInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 149
+        },
+        {
+          "caller": "BlPwmEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 151
+        },
+        {
+          "caller": "BlPwmEntryInit",
+          "callee": "BlPwmDevInit",
+          "lineNumber": 154
+        },
+        {
+          "caller": "BlPwmEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 156
+        },
+        {
+          "caller": "BlPwmEntryInit",
+          "callee": "RegisterBlDev",
+          "lineNumber": 159
+        },
+        {
+          "caller": "BlPwmEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 161
+        },
+        {
+          "caller": "BlPwmEntryInit",
+          "callee": "UpdateBacklightState",
+          "lineNumber": 164
+        },
+        {
+          "caller": "BlPwmEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 165
+        },
+        {
+          "caller": "BlPwmEntryInit",
+          "callee": "UpdateBrightness",
+          "lineNumber": 167
+        },
+        {
+          "caller": "BlPwmEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 168
+        },
+        {
+          "caller": "BlPwmEntryInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 170
+        },
+        {
+          "caller": "BlPwmEntryInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 174
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 3,
+        "functionCount": 5,
+        "classCount": 3
+      }
+    }
+  ]
+}

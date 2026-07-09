@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "config:adapter/OAT.xml",
+      "type": "config",
+      "name": "OAT.xml",
+      "filePath": "adapter/OAT.xml",
+      "summary": "Adapter目录开源合规性声明文件，定义适配器层各模块的许可证和合规检查配置。",
+      "tags": [
+        "configuration",
+        "compliance",
+        "license",
+        "adapter"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:adapter/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "adapter/README.md",
+      "summary": "Adapter层英文说明文档，介绍HDF外设适配器层的架构和Linux/用户态适配器的组织方式。",
+      "tags": [
+        "documentation",
+        "adapter",
+        "readme"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:adapter/README_zh.md",
+      "type": "document",
+      "name": "README_zh.md",
+      "filePath": "adapter/README_zh.md",
+      "summary": "Adapter层中文说明文档，介绍HDF外设适配器层的架构和各平台适配器的组织方式。",
+      "tags": [
+        "documentation",
+        "adapter",
+        "readme",
+        "chinese"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:adapter/README.md",
+      "target": "file:adapter",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:adapter/README_zh.md",
+      "target": "file:adapter",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

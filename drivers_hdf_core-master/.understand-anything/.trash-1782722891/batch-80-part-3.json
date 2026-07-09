@@ -1,0 +1,1415 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/model/network/wifi/platform/src/message/nodes/local_node.c",
+      "type": "file",
+      "name": "local_node.c",
+      "filePath": "framework/model/network/wifi/platform/src/message/nodes/local_node.c",
+      "summary": "本地消息节点实现，提供本地节点的消息发送、请求/响应处理、服务关闭及节点创建/销毁功能。",
+      "tags": [
+        "wifi",
+        "message-system",
+        "local-node",
+        "request-response"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:HandleRequestMessage",
+      "type": "function",
+      "name": "HandleRequestMessage",
+      "filePath": "framework/model/network/wifi/platform/src/message/nodes/local_node.c",
+      "lineRange": [
+        32,
+        51
+      ],
+      "summary": "HandleRequestMessage——命令处理函数，位于local_node.c第32-51行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:HandleResponseMessage",
+      "type": "function",
+      "name": "HandleResponseMessage",
+      "filePath": "framework/model/network/wifi/platform/src/message/nodes/local_node.c",
+      "lineRange": [
+        53,
+        78
+      ],
+      "summary": "HandleResponseMessage——命令处理函数，位于local_node.c第53-78行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:SendMessageLocalNode",
+      "type": "function",
+      "name": "SendMessageLocalNode",
+      "filePath": "framework/model/network/wifi/platform/src/message/nodes/local_node.c",
+      "lineRange": [
+        80,
+        118
+      ],
+      "summary": "SendMessageLocalNode——工具函数函数，位于local_node.c第80-118行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:DestroyLocalNodeRemoteService",
+      "type": "function",
+      "name": "DestroyLocalNodeRemoteService",
+      "filePath": "framework/model/network/wifi/platform/src/message/nodes/local_node.c",
+      "lineRange": [
+        125,
+        140
+      ],
+      "summary": "DestroyLocalNodeRemoteService——工具函数函数，位于local_node.c第125-140行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:InitLocalNode",
+      "type": "function",
+      "name": "InitLocalNode",
+      "filePath": "framework/model/network/wifi/platform/src/message/nodes/local_node.c",
+      "lineRange": [
+        192,
+        243
+      ],
+      "summary": "InitLocalNode——生命周期函数，位于local_node.c第192-243行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:DestroyLocalNode",
+      "type": "function",
+      "name": "DestroyLocalNode",
+      "filePath": "framework/model/network/wifi/platform/src/message/nodes/local_node.c",
+      "lineRange": [
+        245,
+        258
+      ],
+      "summary": "DestroyLocalNode——工具函数函数，位于local_node.c第245-258行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:CreateLocalNode",
+      "type": "function",
+      "name": "CreateLocalNode",
+      "filePath": "framework/model/network/wifi/platform/src/message/nodes/local_node.c",
+      "lineRange": [
+        260,
+        304
+      ],
+      "summary": "CreateLocalNode——工具函数函数，位于local_node.c第260-304行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/network/wifi/platform/src/message/sidecar.c",
+      "type": "file",
+      "name": "sidecar.c",
+      "filePath": "framework/model/network/wifi/platform/src/message/sidecar.c",
+      "summary": "Sidecar通信代理实现，提供服务ID/命令提取、消息分发、同步/异步/单向消息发送及服务销毁功能。",
+      "tags": [
+        "wifi",
+        "message-system",
+        "sidecar",
+        "rpc-proxy",
+        "message-dispatch"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/platform/src/message/sidecar.c:MessageInputCheck",
+      "type": "function",
+      "name": "MessageInputCheck",
+      "filePath": "framework/model/network/wifi/platform/src/message/sidecar.c",
+      "lineRange": [
+        28,
+        41
+      ],
+      "summary": "MessageInputCheck——工具函数函数，位于sidecar.c第28-41行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/wifi/platform/src/message/sidecar.c:GetServiceID",
+      "type": "function",
+      "name": "GetServiceID",
+      "filePath": "framework/model/network/wifi/platform/src/message/sidecar.c",
+      "lineRange": [
+        63,
+        66
+      ],
+      "summary": "GetServiceID——寄存器操作函数，位于sidecar.c第63-66行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/wifi/platform/src/message/sidecar.c:GetCmd",
+      "type": "function",
+      "name": "GetCmd",
+      "filePath": "framework/model/network/wifi/platform/src/message/sidecar.c",
+      "lineRange": [
+        68,
+        71
+      ],
+      "summary": "GetCmd——寄存器操作、命令处理函数，位于sidecar.c第68-71行。",
+      "tags": [
+        "register-io",
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/wifi/platform/src/message/sidecar.c:DispatchToMessage",
+      "type": "function",
+      "name": "DispatchToMessage",
+      "filePath": "framework/model/network/wifi/platform/src/message/sidecar.c",
+      "lineRange": [
+        73,
+        109
+      ],
+      "summary": "DispatchToMessage——命令处理函数，位于sidecar.c第73-109行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/platform/src/message/sidecar.c:SideCarSendSyncMessage",
+      "type": "function",
+      "name": "SideCarSendSyncMessage",
+      "filePath": "framework/model/network/wifi/platform/src/message/sidecar.c",
+      "lineRange": [
+        111,
+        143
+      ],
+      "summary": "SideCarSendSyncMessage——工具函数函数，位于sidecar.c第111-143行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/platform/src/message/sidecar.c:SideCarSendAsyncMessageInner",
+      "type": "function",
+      "name": "SideCarSendAsyncMessageInner",
+      "filePath": "framework/model/network/wifi/platform/src/message/sidecar.c",
+      "lineRange": [
+        145,
+        188
+      ],
+      "summary": "SideCarSendAsyncMessageInner——工具函数函数，位于sidecar.c第145-188行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/platform/src/message/sidecar.c:DestroyService",
+      "type": "function",
+      "name": "DestroyService",
+      "filePath": "framework/model/network/wifi/platform/src/message/sidecar.c",
+      "lineRange": [
+        206,
+        230
+      ],
+      "summary": "DestroyService——工具函数函数，位于sidecar.c第206-230行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "type": "file",
+      "name": "sensor_als_driver.c",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "summary": "环境光传感器(ALS)驱动实现，提供ALS芯片操作注册、传感器使能/禁能、数据读取、扩展寄存器配置解析及HDF驱动框架接口。",
+      "tags": [
+        "sensor",
+        "als",
+        "ambient-light",
+        "register-config",
+        "hdf-entry"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "支持扩展寄存器组配置（按时间/增益分组），实现了传感器模式切换、批量采样和选项设置功能。"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:GetTimeByRegValue",
+      "type": "function",
+      "name": "GetTimeByRegValue",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        35,
+        48
+      ],
+      "summary": "GetTimeByRegValue——寄存器操作函数，位于sensor_als_driver.c第35-48行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:GetRegGroupIndexByTime",
+      "type": "function",
+      "name": "GetRegGroupIndexByTime",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        50,
+        63
+      ],
+      "summary": "GetRegGroupIndexByTime——寄存器操作函数，位于sensor_als_driver.c第50-63行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:GetGainByRegValue",
+      "type": "function",
+      "name": "GetGainByRegValue",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        65,
+        78
+      ],
+      "summary": "GetGainByRegValue——寄存器操作函数，位于sensor_als_driver.c第65-78行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:GetExtendedAlsRegGroupNameIndex",
+      "type": "function",
+      "name": "GetExtendedAlsRegGroupNameIndex",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        80,
+        93
+      ],
+      "summary": "GetExtendedAlsRegGroupNameIndex——寄存器操作函数，位于sensor_als_driver.c第80-93行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:ReleaseExtendedAlsRegConfig",
+      "type": "function",
+      "name": "ReleaseExtendedAlsRegConfig",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        95,
+        113
+      ],
+      "summary": "ReleaseExtendedAlsRegConfig——生命周期、配置解析函数，位于sensor_als_driver.c第95-113行。",
+      "tags": [
+        "lifecycle",
+        "config-parsing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:ParseExtendedAlsRegConfig",
+      "type": "function",
+      "name": "ParseExtendedAlsRegConfig",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        115,
+        155
+      ],
+      "summary": "ParseExtendedAlsRegConfig——配置解析函数，位于sensor_als_driver.c第115-155行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsRegisterChipOps",
+      "type": "function",
+      "name": "AlsRegisterChipOps",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        157,
+        167
+      ],
+      "summary": "AlsRegisterChipOps——工具函数函数，位于sensor_als_driver.c第157-167行。",
+      "tags": [
+        "device-probe"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:InitAlsData",
+      "type": "function",
+      "name": "InitAlsData",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        213,
+        231
+      ],
+      "summary": "InitAlsData——生命周期函数，位于sensor_als_driver.c第213-231行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:SetAlsEnable",
+      "type": "function",
+      "name": "SetAlsEnable",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        233,
+        267
+      ],
+      "summary": "SetAlsEnable——寄存器操作、设备控制函数，位于sensor_als_driver.c第233-267行。",
+      "tags": [
+        "register-io",
+        "device-control"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:SetAlsDisable",
+      "type": "function",
+      "name": "SetAlsDisable",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        269,
+        297
+      ],
+      "summary": "SetAlsDisable——寄存器操作、设备控制函数，位于sensor_als_driver.c第269-297行。",
+      "tags": [
+        "register-io",
+        "device-control"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:SetAlsBatch",
+      "type": "function",
+      "name": "SetAlsBatch",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        299,
+        311
+      ],
+      "summary": "SetAlsBatch——寄存器操作函数，位于sensor_als_driver.c第299-311行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:ReadAlsData",
+      "type": "function",
+      "name": "ReadAlsData",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        329,
+        343
+      ],
+      "summary": "ReadAlsData——寄存器操作函数，位于sensor_als_driver.c第329-343行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:DispatchAls",
+      "type": "function",
+      "name": "DispatchAls",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        344,
+        353
+      ],
+      "summary": "DispatchAls——命令处理函数，位于sensor_als_driver.c第344-353行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsBindDriver",
+      "type": "function",
+      "name": "AlsBindDriver",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        355,
+        370
+      ],
+      "summary": "AlsBindDriver——生命周期函数，位于sensor_als_driver.c第355-370行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:InitAlsOps",
+      "type": "function",
+      "name": "InitAlsOps",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        372,
+        390
+      ],
+      "summary": "InitAlsOps——生命周期函数，位于sensor_als_driver.c第372-390行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:InitAlsAfterDetected",
+      "type": "function",
+      "name": "InitAlsAfterDetected",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        392,
+        425
+      ],
+      "summary": "InitAlsAfterDetected——生命周期函数，位于sensor_als_driver.c第392-425行。",
+      "tags": [
+        "lifecycle",
+        "device-probe"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsReleaseCfgData",
+      "type": "function",
+      "name": "AlsReleaseCfgData",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        475,
+        488
+      ],
+      "summary": "AlsReleaseCfgData——生命周期函数，位于sensor_als_driver.c第475-488行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsInitDriver",
+      "type": "function",
+      "name": "AlsInitDriver",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        490,
+        511
+      ],
+      "summary": "AlsInitDriver——生命周期函数，位于sensor_als_driver.c第490-511行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsReleaseDriver",
+      "type": "function",
+      "name": "AlsReleaseDriver",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.c",
+      "lineRange": [
+        513,
+        531
+      ],
+      "summary": "AlsReleaseDriver——生命周期函数，位于sensor_als_driver.c第513-531行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/als/sensor_als_driver.h",
+      "type": "file",
+      "name": "sensor_als_driver.h",
+      "filePath": "framework/model/sensor/driver/als/sensor_als_driver.h",
+      "summary": "ALS驱动头文件，定义ALS驱动数据结构、传感器寄存器配置组和操作接口。",
+      "tags": [
+        "sensor",
+        "als",
+        "header-only",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "type": "file",
+      "name": "sensor_barometer_driver.c",
+      "filePath": "framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "summary": "气压传感器驱动实现，提供气压计芯片操作注册、传感器使能/禁能、定时器驱动数据采集及HDF驱动框架接口。",
+      "tags": [
+        "sensor",
+        "barometer",
+        "pressure-sensor",
+        "timer-driven",
+        "hdf-entry"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerRegisterChipOps",
+      "type": "function",
+      "name": "BarometerRegisterChipOps",
+      "filePath": "framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "lineRange": [
+        32,
+        42
+      ],
+      "summary": "BarometerRegisterChipOps——工具函数函数，位于sensor_barometer_driver.c第32-42行。",
+      "tags": [
+        "device-probe"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerDataWorkEntry",
+      "type": "function",
+      "name": "BarometerDataWorkEntry",
+      "filePath": "framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "lineRange": [
+        44,
+        58
+      ],
+      "summary": "BarometerDataWorkEntry——工具函数函数，位于sensor_barometer_driver.c第44-58行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerTimerEntry",
+      "type": "function",
+      "name": "BarometerTimerEntry",
+      "filePath": "framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "lineRange": [
+        60,
+        77
+      ],
+      "summary": "BarometerTimerEntry——工具函数函数，位于sensor_barometer_driver.c第60-77行。",
+      "tags": [
+        "async"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:InitBarometerData",
+      "type": "function",
+      "name": "InitBarometerData",
+      "filePath": "framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "lineRange": [
+        79,
+        96
+      ],
+      "summary": "InitBarometerData——生命周期函数，位于sensor_barometer_driver.c第79-96行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:SetBarometerEnable",
+      "type": "function",
+      "name": "SetBarometerEnable",
+      "filePath": "framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "lineRange": [
+        98,
+        131
+      ],
+      "summary": "SetBarometerEnable——寄存器操作、设备控制函数，位于sensor_barometer_driver.c第98-131行。",
+      "tags": [
+        "register-io",
+        "device-control"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:SetBarometerDisable",
+      "type": "function",
+      "name": "SetBarometerDisable",
+      "filePath": "framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "lineRange": [
+        133,
+        160
+      ],
+      "summary": "SetBarometerDisable——寄存器操作、设备控制函数，位于sensor_barometer_driver.c第133-160行。",
+      "tags": [
+        "register-io",
+        "device-control"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:SetBarometerBatch",
+      "type": "function",
+      "name": "SetBarometerBatch",
+      "filePath": "framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "lineRange": [
+        162,
+        174
+      ],
+      "summary": "SetBarometerBatch——寄存器操作函数，位于sensor_barometer_driver.c第162-174行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:DispatchBarometer",
+      "type": "function",
+      "name": "DispatchBarometer",
+      "filePath": "framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "lineRange": [
+        192,
+        201
+      ],
+      "summary": "DispatchBarometer——命令处理函数，位于sensor_barometer_driver.c第192-201行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerBindDriver",
+      "type": "function",
+      "name": "BarometerBindDriver",
+      "filePath": "framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "lineRange": [
+        203,
+        218
+      ],
+      "summary": "BarometerBindDriver——生命周期函数，位于sensor_barometer_driver.c第203-218行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:InitBarometerOps",
+      "type": "function",
+      "name": "InitBarometerOps",
+      "filePath": "framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "lineRange": [
+        220,
+        237
+      ],
+      "summary": "InitBarometerOps——生命周期函数，位于sensor_barometer_driver.c第220-237行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:InitBarometerAfterDetected",
+      "type": "function",
+      "name": "InitBarometerAfterDetected",
+      "filePath": "framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "lineRange": [
+        239,
+        261
+      ],
+      "summary": "InitBarometerAfterDetected——生命周期函数，位于sensor_barometer_driver.c第239-261行。",
+      "tags": [
+        "lifecycle",
+        "device-probe"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerReleaseCfgData",
+      "type": "function",
+      "name": "BarometerReleaseCfgData",
+      "filePath": "framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "lineRange": [
+        311,
+        323
+      ],
+      "summary": "BarometerReleaseCfgData——生命周期函数，位于sensor_barometer_driver.c第311-323行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerInitDriver",
+      "type": "function",
+      "name": "BarometerInitDriver",
+      "filePath": "framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "lineRange": [
+        325,
+        346
+      ],
+      "summary": "BarometerInitDriver——生命周期函数，位于sensor_barometer_driver.c第325-346行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerReleaseDriver",
+      "type": "function",
+      "name": "BarometerReleaseDriver",
+      "filePath": "framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "lineRange": [
+        348,
+        365
+      ],
+      "summary": "BarometerReleaseDriver——生命周期函数，位于sensor_barometer_driver.c第348-365行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.h",
+      "type": "file",
+      "name": "sensor_barometer_driver.h",
+      "filePath": "framework/model/sensor/driver/barometer/sensor_barometer_driver.h",
+      "summary": "气压传感器驱动头文件，定义气压计驱动数据结构和操作接口。",
+      "tags": [
+        "sensor",
+        "barometer",
+        "header-only",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/common/include/sensor_config_controller.h",
+      "type": "file",
+      "name": "sensor_config_controller.h",
+      "filePath": "framework/model/sensor/driver/common/include/sensor_config_controller.h",
+      "summary": "传感器配置控制器头文件，声明传感器通用配置控制接口。",
+      "tags": [
+        "sensor",
+        "config-controller",
+        "header-only",
+        "interface"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/nodes/local_node.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:HandleRequestMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/nodes/local_node.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:HandleResponseMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/nodes/local_node.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:SendMessageLocalNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/nodes/local_node.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:SendMessageLocalNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/nodes/local_node.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:DestroyLocalNodeRemoteService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/nodes/local_node.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:InitLocalNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/nodes/local_node.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:DestroyLocalNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/nodes/local_node.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:CreateLocalNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/nodes/local_node.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:CreateLocalNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:SendMessageLocalNode",
+      "target": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:HandleRequestMessage",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:CreateLocalNode",
+      "target": "function:framework/model/network/wifi/platform/src/message/nodes/local_node.c:DestroyLocalNode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/sidecar.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/sidecar.c:MessageInputCheck",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/sidecar.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/sidecar.c:GetServiceID",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/sidecar.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/sidecar.c:GetServiceID",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/sidecar.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/sidecar.c:GetCmd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/sidecar.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/sidecar.c:GetCmd",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/sidecar.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/sidecar.c:DispatchToMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/sidecar.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/sidecar.c:DispatchToMessage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/sidecar.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/sidecar.c:SideCarSendSyncMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/sidecar.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/sidecar.c:SideCarSendAsyncMessageInner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/platform/src/message/sidecar.c",
+      "target": "function:framework/model/network/wifi/platform/src/message/sidecar.c:DestroyService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:framework/model/network/wifi/platform/src/message/sidecar.c:DispatchToMessage",
+      "target": "function:framework/model/network/wifi/platform/src/message/sidecar.c:GetServiceID",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/wifi/platform/src/message/sidecar.c:DispatchToMessage",
+      "target": "function:framework/model/network/wifi/platform/src/message/sidecar.c:GetCmd",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/wifi/platform/src/message/sidecar.c:SideCarSendSyncMessage",
+      "target": "function:framework/model/network/wifi/platform/src/message/sidecar.c:MessageInputCheck",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/wifi/platform/src/message/sidecar.c:SideCarSendAsyncMessageInner",
+      "target": "function:framework/model/network/wifi/platform/src/message/sidecar.c:MessageInputCheck",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:GetTimeByRegValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:GetTimeByRegValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:GetRegGroupIndexByTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:GetRegGroupIndexByTime",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:GetGainByRegValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:GetGainByRegValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:GetExtendedAlsRegGroupNameIndex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:ReleaseExtendedAlsRegConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:ReleaseExtendedAlsRegConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:ParseExtendedAlsRegConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:ParseExtendedAlsRegConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsRegisterChipOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsRegisterChipOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:InitAlsData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:SetAlsEnable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:SetAlsDisable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:SetAlsBatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:ReadAlsData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:DispatchAls",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsBindDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsBindDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:InitAlsOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:InitAlsAfterDetected",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsReleaseCfgData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsReleaseCfgData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsInitDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsInitDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsReleaseDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsReleaseDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/als/sensor_als_driver.c",
+      "target": "file:framework/model/sensor/driver/als/sensor_als_driver.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:framework/model/sensor/driver/als/sensor_als_driver.c:ParseExtendedAlsRegConfig",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:ReleaseExtendedAlsRegConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/sensor/driver/als/sensor_als_driver.c:InitAlsAfterDetected",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:InitAlsOps",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/sensor/driver/als/sensor_als_driver.c:InitAlsAfterDetected",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:ParseExtendedAlsRegConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsReleaseCfgData",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:ReleaseExtendedAlsRegConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsInitDriver",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:InitAlsData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsReleaseDriver",
+      "target": "function:framework/model/sensor/driver/als/sensor_als_driver.c:AlsReleaseCfgData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerRegisterChipOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerRegisterChipOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerDataWorkEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerTimerEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:InitBarometerData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:SetBarometerEnable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:SetBarometerDisable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:SetBarometerBatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:DispatchBarometer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerBindDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerBindDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:InitBarometerOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:InitBarometerAfterDetected",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerReleaseCfgData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerReleaseCfgData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerInitDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerInitDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerReleaseDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerReleaseDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.c",
+      "target": "file:framework/model/sensor/driver/barometer/sensor_barometer_driver.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:InitBarometerAfterDetected",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:InitBarometerOps",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerInitDriver",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:InitBarometerData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerReleaseDriver",
+      "target": "function:framework/model/sensor/driver/barometer/sensor_barometer_driver.c:BarometerReleaseCfgData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

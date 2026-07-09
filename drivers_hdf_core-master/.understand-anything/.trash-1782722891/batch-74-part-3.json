@@ -1,0 +1,1707 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/model/audio/core/include/audio_host.h",
+      "type": "file",
+      "name": "audio_host.h",
+      "filePath": "framework/model/audio/core/include/audio_host.h",
+      "summary": "定义音频宿主（Host）接口，包含音频设备管理、流控制和编解码器/DAI/DMA/Platform绑定。",
+      "tags": [
+        "header-file",
+        "interface-definition",
+        "public-api",
+        "audio-subsystem"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/model/audio/core/include/audio_parse.h",
+      "type": "file",
+      "name": "audio_parse.h",
+      "filePath": "framework/model/audio/core/include/audio_parse.h",
+      "summary": "定义音频配置解析接口，从HCS/HCS宏配置源解析音频设备树和音频控件配置数据。",
+      "tags": [
+        "header-file",
+        "interface-definition",
+        "public-api",
+        "audio-subsystem"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/audio/core/src/audio_core.c",
+      "type": "file",
+      "name": "audio_core.c",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "summary": "音频核心模块实现，管理音频驱动全局初始化、音频管理器生命周期和设备树解析入口。",
+      "tags": [
+        "implementation",
+        "audio-subsystem",
+        "driver-framework"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioSocRegisterPlatform",
+      "type": "function",
+      "name": "AudioSocRegisterPlatform",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        36,
+        62
+      ],
+      "summary": "注册或添加到系统中。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioSocRegisterDai",
+      "type": "function",
+      "name": "AudioSocRegisterDai",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        64,
+        90
+      ],
+      "summary": "注册或添加到系统中。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioRegisterCodec",
+      "type": "function",
+      "name": "AudioRegisterCodec",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        92,
+        131
+      ],
+      "summary": "注册或添加到系统中。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioRegisterDsp",
+      "type": "function",
+      "name": "AudioRegisterDsp",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        133,
+        171
+      ],
+      "summary": "注册或添加到系统中。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioSeekPlatformDevice",
+      "type": "function",
+      "name": "AudioSeekPlatformDevice",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        173,
+        195
+      ],
+      "summary": "AudioSeekPlatformDevice的实现函数。",
+      "tags": [
+        "device-management",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioSeekCpuDaiDevice",
+      "type": "function",
+      "name": "AudioSeekCpuDaiDevice",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        197,
+        225
+      ],
+      "summary": "AudioSeekCpuDaiDevice的实现函数。",
+      "tags": [
+        "device-management",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioSeekCodecDevice",
+      "type": "function",
+      "name": "AudioSeekCodecDevice",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        227,
+        262
+      ],
+      "summary": "AudioSeekCodecDevice的实现函数。",
+      "tags": [
+        "device-management",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioSeekDspDevice",
+      "type": "function",
+      "name": "AudioSeekDspDevice",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        264,
+        303
+      ],
+      "summary": "AudioSeekDspDevice的实现函数。",
+      "tags": [
+        "device-management",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioBindDaiLink",
+      "type": "function",
+      "name": "AudioBindDaiLink",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        305,
+        341
+      ],
+      "summary": "AudioBindDaiLink的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioDaiReadReg",
+      "type": "function",
+      "name": "AudioDaiReadReg",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        343,
+        358
+      ],
+      "summary": "AudioDaiReadReg的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioDaiWriteReg",
+      "type": "function",
+      "name": "AudioDaiWriteReg",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        360,
+        374
+      ],
+      "summary": "AudioDaiWriteReg的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioCodecReadReg",
+      "type": "function",
+      "name": "AudioCodecReadReg",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        376,
+        391
+      ],
+      "summary": "AudioCodecReadReg的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioCodecWriteReg",
+      "type": "function",
+      "name": "AudioCodecWriteReg",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        393,
+        408
+      ],
+      "summary": "AudioCodecWriteReg的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioUpdateCodecRegBits",
+      "type": "function",
+      "name": "AudioUpdateCodecRegBits",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        410,
+        450
+      ],
+      "summary": "AudioUpdateCodecRegBits的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioUpdateDaiRegBits",
+      "type": "function",
+      "name": "AudioUpdateDaiRegBits",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        452,
+        494
+      ],
+      "summary": "AudioUpdateDaiRegBits的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioCodecRegUpdate",
+      "type": "function",
+      "name": "AudioCodecRegUpdate",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        496,
+        527
+      ],
+      "summary": "AudioCodecRegUpdate的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioCodecMuxRegUpdate",
+      "type": "function",
+      "name": "AudioCodecMuxRegUpdate",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        529,
+        569
+      ],
+      "summary": "AudioCodecMuxRegUpdate的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioDaiRegUpdate",
+      "type": "function",
+      "name": "AudioDaiRegUpdate",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        571,
+        604
+      ],
+      "summary": "AudioDaiRegUpdate的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioAddControls",
+      "type": "function",
+      "name": "AudioAddControls",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        666,
+        695
+      ],
+      "summary": "注册或添加到系统中。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioInfoCtrlOps",
+      "type": "function",
+      "name": "AudioInfoCtrlOps",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        697,
+        718
+      ],
+      "summary": "AudioInfoCtrlOps的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioInfoEnumCtrlOps",
+      "type": "function",
+      "name": "AudioInfoEnumCtrlOps",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        720,
+        741
+      ],
+      "summary": "AudioInfoEnumCtrlOps的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioGetCtrlOpsRReg",
+      "type": "function",
+      "name": "AudioGetCtrlOpsRReg",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        743,
+        768
+      ],
+      "summary": "AudioGetCtrlOpsRReg的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioGetCtrlOpsReg",
+      "type": "function",
+      "name": "AudioGetCtrlOpsReg",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        770,
+        789
+      ],
+      "summary": "AudioGetCtrlOpsReg的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioGetEnumCtrlOpsReg",
+      "type": "function",
+      "name": "AudioGetEnumCtrlOpsReg",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        791,
+        808
+      ],
+      "summary": "AudioGetEnumCtrlOpsReg的实现函数。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioGetEnumCtrlOpsRReg",
+      "type": "function",
+      "name": "AudioGetEnumCtrlOpsRReg",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        810,
+        830
+      ],
+      "summary": "AudioGetEnumCtrlOpsRReg的实现函数。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioCodecGetCtrlOps",
+      "type": "function",
+      "name": "AudioCodecGetCtrlOps",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        832,
+        860
+      ],
+      "summary": "AudioCodecGetCtrlOps的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioCodecGetEnumCtrlOps",
+      "type": "function",
+      "name": "AudioCodecGetEnumCtrlOps",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        862,
+        891
+      ],
+      "summary": "AudioCodecGetEnumCtrlOps的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioSetCtrlOpsReg",
+      "type": "function",
+      "name": "AudioSetCtrlOpsReg",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        893,
+        912
+      ],
+      "summary": "AudioSetCtrlOpsReg的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioSetCtrlOpsRReg",
+      "type": "function",
+      "name": "AudioSetCtrlOpsRReg",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        914,
+        939
+      ],
+      "summary": "AudioSetCtrlOpsRReg的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioCodecSetCtrlOps",
+      "type": "function",
+      "name": "AudioCodecSetCtrlOps",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        941,
+        985
+      ],
+      "summary": "AudioCodecSetCtrlOps的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioCodecSetEnumRegUpdate",
+      "type": "function",
+      "name": "AudioCodecSetEnumRegUpdate",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        987,
+        1029
+      ],
+      "summary": "AudioCodecSetEnumRegUpdate的实现函数。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioCodecSetEnumCtrlOps",
+      "type": "function",
+      "name": "AudioCodecSetEnumCtrlOps",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        1031,
+        1052
+      ],
+      "summary": "AudioCodecSetEnumCtrlOps的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioCpuDaiSetCtrlOps",
+      "type": "function",
+      "name": "AudioCpuDaiSetCtrlOps",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        1054,
+        1093
+      ],
+      "summary": "AudioCpuDaiSetCtrlOps的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_core.c:AudioCpuDaiGetCtrlOps",
+      "type": "function",
+      "name": "AudioCpuDaiGetCtrlOps",
+      "filePath": "framework/model/audio/core/src/audio_core.c",
+      "lineRange": [
+        1095,
+        1123
+      ],
+      "summary": "AudioCpuDaiGetCtrlOps的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/audio/core/src/audio_host.c",
+      "type": "file",
+      "name": "audio_host.c",
+      "filePath": "framework/model/audio/core/src/audio_host.c",
+      "summary": "音频宿主（Host）实现，管理音频设备注册、编解码器/DAI/DMA绑定和音频流控制。",
+      "tags": [
+        "implementation",
+        "audio-subsystem",
+        "driver-framework"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_host.c:AudioCodecDevInit",
+      "type": "function",
+      "name": "AudioCodecDevInit",
+      "filePath": "framework/model/audio/core/src/audio_host.c",
+      "lineRange": [
+        60,
+        87
+      ],
+      "summary": "初始化AudioCodecDev系统组件。",
+      "tags": [
+        "constructor",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_host.c:AudioPlatformDevInit",
+      "type": "function",
+      "name": "AudioPlatformDevInit",
+      "filePath": "framework/model/audio/core/src/audio_host.c",
+      "lineRange": [
+        89,
+        117
+      ],
+      "summary": "初始化AudioPlatformDev系统组件。",
+      "tags": [
+        "constructor",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_host.c:AudioDspDevInit",
+      "type": "function",
+      "name": "AudioDspDevInit",
+      "filePath": "framework/model/audio/core/src/audio_host.c",
+      "lineRange": [
+        119,
+        148
+      ],
+      "summary": "初始化AudioDspDev系统组件。",
+      "tags": [
+        "constructor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_host.c:AudioCodecDaiDevInit",
+      "type": "function",
+      "name": "AudioCodecDaiDevInit",
+      "filePath": "framework/model/audio/core/src/audio_host.c",
+      "lineRange": [
+        150,
+        178
+      ],
+      "summary": "初始化AudioCodecDaiDev系统组件。",
+      "tags": [
+        "constructor",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_host.c:AudioCpuDaiDevInit",
+      "type": "function",
+      "name": "AudioCpuDaiDevInit",
+      "filePath": "framework/model/audio/core/src/audio_host.c",
+      "lineRange": [
+        180,
+        208
+      ],
+      "summary": "初始化AudioCpuDaiDev系统组件。",
+      "tags": [
+        "constructor",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_host.c:AudioDspDaiDevInit",
+      "type": "function",
+      "name": "AudioDspDaiDevInit",
+      "filePath": "framework/model/audio/core/src/audio_host.c",
+      "lineRange": [
+        210,
+        239
+      ],
+      "summary": "初始化AudioDspDaiDev系统组件。",
+      "tags": [
+        "constructor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_host.c:AudioInitDaiLink",
+      "type": "function",
+      "name": "AudioInitDaiLink",
+      "filePath": "framework/model/audio/core/src/audio_host.c",
+      "lineRange": [
+        241,
+        280
+      ],
+      "summary": "初始化AudioDaiLink系统组件。",
+      "tags": [
+        "constructor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_host.c:AudioDriverBind",
+      "type": "function",
+      "name": "AudioDriverBind",
+      "filePath": "framework/model/audio/core/src/audio_host.c",
+      "lineRange": [
+        302,
+        320
+      ],
+      "summary": "AudioDriverBind的实现函数。",
+      "tags": [
+        "device-management",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_host.c:AudioCardInit",
+      "type": "function",
+      "name": "AudioCardInit",
+      "filePath": "framework/model/audio/core/src/audio_host.c",
+      "lineRange": [
+        322,
+        375
+      ],
+      "summary": "初始化AudioCard系统组件。",
+      "tags": [
+        "constructor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_host.c:AudioDriverInit",
+      "type": "function",
+      "name": "AudioDriverInit",
+      "filePath": "framework/model/audio/core/src/audio_host.c",
+      "lineRange": [
+        377,
+        397
+      ],
+      "summary": "初始化AudioDriver系统组件。",
+      "tags": [
+        "constructor",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_host.c:AudioDriverRelease",
+      "type": "function",
+      "name": "AudioDriverRelease",
+      "filePath": "framework/model/audio/core/src/audio_host.c",
+      "lineRange": [
+        399,
+        446
+      ],
+      "summary": "释放AudioDriver相关资源。",
+      "tags": [
+        "destructor",
+        "device-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/model/audio/core/src/audio_host.c:HdfDriverEntry",
+      "type": "class",
+      "name": "HdfDriverEntry",
+      "filePath": "framework/model/audio/core/src/audio_host.c",
+      "lineRange": [
+        449,
+        449
+      ],
+      "summary": "定义了HdfDriverEntry结构体/类型。",
+      "tags": [
+        "data-structure",
+        "exported-type"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/audio/core/src/audio_parse.c",
+      "type": "file",
+      "name": "audio_parse.c",
+      "filePath": "framework/model/audio/core/src/audio_parse.c",
+      "summary": "音频配置解析实现，负责从HCS配置文件解析音频设备树、编解码器定义和控件配置。",
+      "tags": [
+        "implementation",
+        "audio-subsystem",
+        "driver-framework"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_parse.c:AudioFillConfigData",
+      "type": "function",
+      "name": "AudioFillConfigData",
+      "filePath": "framework/model/audio/core/src/audio_parse.c",
+      "lineRange": [
+        85,
+        121
+      ],
+      "summary": "AudioFillConfigData的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_parse.c:GetAudioRegGroupNameIndex",
+      "type": "function",
+      "name": "GetAudioRegGroupNameIndex",
+      "filePath": "framework/model/audio/core/src/audio_parse.c",
+      "lineRange": [
+        123,
+        138
+      ],
+      "summary": "GetAudioRegGroupNameIndex的实现函数。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_parse.c:ParseAudioRegItem",
+      "type": "function",
+      "name": "ParseAudioRegItem",
+      "filePath": "framework/model/audio/core/src/audio_parse.c",
+      "lineRange": [
+        181,
+        222
+      ],
+      "summary": "ParseAudioRegItem的实现函数。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_parse.c:ParseAudioEnumRegItem",
+      "type": "function",
+      "name": "ParseAudioEnumRegItem",
+      "filePath": "framework/model/audio/core/src/audio_parse.c",
+      "lineRange": [
+        224,
+        266
+      ],
+      "summary": "ParseAudioEnumRegItem的实现函数。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_parse.c:ParseAudioSapmItem",
+      "type": "function",
+      "name": "ParseAudioSapmItem",
+      "filePath": "framework/model/audio/core/src/audio_parse.c",
+      "lineRange": [
+        268,
+        307
+      ],
+      "summary": "ParseAudioSapmItem的实现函数。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_parse.c:ParseAudioCtrlItem",
+      "type": "function",
+      "name": "ParseAudioCtrlItem",
+      "filePath": "framework/model/audio/core/src/audio_parse.c",
+      "lineRange": [
+        310,
+        345
+      ],
+      "summary": "ParseAudioCtrlItem的实现函数。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_parse.c:ParseAudioAddrItem",
+      "type": "function",
+      "name": "ParseAudioAddrItem",
+      "filePath": "framework/model/audio/core/src/audio_parse.c",
+      "lineRange": [
+        347,
+        379
+      ],
+      "summary": "注册或添加到系统中。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_parse.c:ParseAudioRegGroup",
+      "type": "function",
+      "name": "ParseAudioRegGroup",
+      "filePath": "framework/model/audio/core/src/audio_parse.c",
+      "lineRange": [
+        381,
+        433
+      ],
+      "summary": "ParseAudioRegGroup的实现函数。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_parse.c:ReleaseAudioAllRegConfig",
+      "type": "function",
+      "name": "ReleaseAudioAllRegConfig",
+      "filePath": "framework/model/audio/core/src/audio_parse.c",
+      "lineRange": [
+        435,
+        453
+      ],
+      "summary": "释放AudioAllRegConfig相关资源。",
+      "tags": [
+        "destructor",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_parse.c:ParseAudioAttr",
+      "type": "function",
+      "name": "ParseAudioAttr",
+      "filePath": "framework/model/audio/core/src/audio_parse.c",
+      "lineRange": [
+        455,
+        477
+      ],
+      "summary": "ParseAudioAttr的实现函数。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_parse.c:AudioSetPortInfoConfig",
+      "type": "function",
+      "name": "AudioSetPortInfoConfig",
+      "filePath": "framework/model/audio/core/src/audio_parse.c",
+      "lineRange": [
+        479,
+        490
+      ],
+      "summary": "AudioSetPortInfoConfig的实现函数。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_parse.c:AudioSetPortInfoConfigStub",
+      "type": "function",
+      "name": "AudioSetPortInfoConfigStub",
+      "filePath": "framework/model/audio/core/src/audio_parse.c",
+      "lineRange": [
+        492,
+        503
+      ],
+      "summary": "AudioSetPortInfoConfigStub的实现函数。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_parse.c:AudioGetPortInfoConfig",
+      "type": "function",
+      "name": "AudioGetPortInfoConfig",
+      "filePath": "framework/model/audio/core/src/audio_parse.c",
+      "lineRange": [
+        505,
+        549
+      ],
+      "summary": "AudioGetPortInfoConfig的实现函数。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_parse.c:AudioGetPortConfig",
+      "type": "function",
+      "name": "AudioGetPortConfig",
+      "filePath": "framework/model/audio/core/src/audio_parse.c",
+      "lineRange": [
+        551,
+        573
+      ],
+      "summary": "AudioGetPortConfig的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/core/src/audio_parse.c:AudioGetRegConfig",
+      "type": "function",
+      "name": "AudioGetRegConfig",
+      "filePath": "framework/model/audio/core/src/audio_parse.c",
+      "lineRange": [
+        575,
+        626
+      ],
+      "summary": "AudioGetRegConfig的实现函数。",
+      "tags": [
+        "exported-function",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/audio/dispatch/include/audio_control_dispatch.h",
+      "type": "file",
+      "name": "audio_control_dispatch.h",
+      "filePath": "framework/model/audio/dispatch/include/audio_control_dispatch.h",
+      "summary": "定义音频控制派发接口，将音频控制命令从服务层派发到具体的编解码器驱动实现。",
+      "tags": [
+        "header-file",
+        "interface-definition",
+        "public-api",
+        "audio-subsystem"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/audio/dispatch/include/audio_stream_dispatch.h",
+      "type": "file",
+      "name": "audio_stream_dispatch.h",
+      "filePath": "framework/model/audio/dispatch/include/audio_stream_dispatch.h",
+      "summary": "定义音频流派发接口，将音频流操作（播放/录音）从服务层派发到具体的驱动实现。",
+      "tags": [
+        "header-file",
+        "interface-definition",
+        "public-api",
+        "audio-subsystem"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioSocRegisterPlatform",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioSocRegisterPlatform",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioSocRegisterDai",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioSocRegisterDai",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioRegisterCodec",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioRegisterCodec",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioRegisterDsp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioRegisterDsp",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioSeekPlatformDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioSeekCpuDaiDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioSeekCodecDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioSeekDspDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioBindDaiLink",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioBindDaiLink",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioDaiReadReg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioDaiReadReg",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioDaiWriteReg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioDaiWriteReg",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCodecReadReg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCodecReadReg",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCodecWriteReg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCodecWriteReg",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioUpdateCodecRegBits",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioUpdateCodecRegBits",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioUpdateDaiRegBits",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioUpdateDaiRegBits",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCodecRegUpdate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCodecRegUpdate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCodecMuxRegUpdate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCodecMuxRegUpdate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioDaiRegUpdate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioDaiRegUpdate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioAddControls",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioAddControls",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioInfoCtrlOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioInfoCtrlOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioInfoEnumCtrlOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioInfoEnumCtrlOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioGetCtrlOpsRReg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioGetCtrlOpsRReg",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioGetCtrlOpsReg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioGetCtrlOpsReg",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioGetEnumCtrlOpsReg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioGetEnumCtrlOpsRReg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCodecGetCtrlOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCodecGetCtrlOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCodecGetEnumCtrlOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCodecGetEnumCtrlOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioSetCtrlOpsReg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioSetCtrlOpsReg",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioSetCtrlOpsRReg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioSetCtrlOpsRReg",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCodecSetCtrlOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCodecSetCtrlOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCodecSetEnumRegUpdate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCodecSetEnumCtrlOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCodecSetEnumCtrlOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCpuDaiSetCtrlOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCpuDaiSetCtrlOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCpuDaiGetCtrlOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_core.c",
+      "target": "function:framework/model/audio/core/src/audio_core.c:AudioCpuDaiGetCtrlOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_host.c",
+      "target": "function:framework/model/audio/core/src/audio_host.c:AudioCodecDevInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_host.c",
+      "target": "function:framework/model/audio/core/src/audio_host.c:AudioPlatformDevInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_host.c",
+      "target": "function:framework/model/audio/core/src/audio_host.c:AudioDspDevInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_host.c",
+      "target": "function:framework/model/audio/core/src/audio_host.c:AudioCodecDaiDevInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_host.c",
+      "target": "function:framework/model/audio/core/src/audio_host.c:AudioCpuDaiDevInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_host.c",
+      "target": "function:framework/model/audio/core/src/audio_host.c:AudioDspDaiDevInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_host.c",
+      "target": "function:framework/model/audio/core/src/audio_host.c:AudioInitDaiLink",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_host.c",
+      "target": "function:framework/model/audio/core/src/audio_host.c:AudioDriverBind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_host.c",
+      "target": "function:framework/model/audio/core/src/audio_host.c:AudioCardInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_host.c",
+      "target": "function:framework/model/audio/core/src/audio_host.c:AudioDriverInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_host.c",
+      "target": "function:framework/model/audio/core/src/audio_host.c:AudioDriverRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_host.c",
+      "target": "class:framework/model/audio/core/src/audio_host.c:HdfDriverEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_host.c",
+      "target": "class:framework/model/audio/core/src/audio_host.c:HdfDriverEntry",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_parse.c",
+      "target": "function:framework/model/audio/core/src/audio_parse.c:AudioFillConfigData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_parse.c",
+      "target": "function:framework/model/audio/core/src/audio_parse.c:AudioFillConfigData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_parse.c",
+      "target": "function:framework/model/audio/core/src/audio_parse.c:GetAudioRegGroupNameIndex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_parse.c",
+      "target": "function:framework/model/audio/core/src/audio_parse.c:ParseAudioRegItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_parse.c",
+      "target": "function:framework/model/audio/core/src/audio_parse.c:ParseAudioEnumRegItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_parse.c",
+      "target": "function:framework/model/audio/core/src/audio_parse.c:ParseAudioSapmItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_parse.c",
+      "target": "function:framework/model/audio/core/src/audio_parse.c:ParseAudioCtrlItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_parse.c",
+      "target": "function:framework/model/audio/core/src/audio_parse.c:ParseAudioAddrItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_parse.c",
+      "target": "function:framework/model/audio/core/src/audio_parse.c:ParseAudioRegGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_parse.c",
+      "target": "function:framework/model/audio/core/src/audio_parse.c:ReleaseAudioAllRegConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_parse.c",
+      "target": "function:framework/model/audio/core/src/audio_parse.c:ParseAudioAttr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_parse.c",
+      "target": "function:framework/model/audio/core/src/audio_parse.c:AudioSetPortInfoConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_parse.c",
+      "target": "function:framework/model/audio/core/src/audio_parse.c:AudioSetPortInfoConfigStub",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_parse.c",
+      "target": "function:framework/model/audio/core/src/audio_parse.c:AudioGetPortInfoConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_parse.c",
+      "target": "function:framework/model/audio/core/src/audio_parse.c:AudioGetPortConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_parse.c",
+      "target": "function:framework/model/audio/core/src/audio_parse.c:AudioGetPortConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_parse.c",
+      "target": "function:framework/model/audio/core/src/audio_parse.c:AudioGetRegConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/core/src/audio_parse.c",
+      "target": "function:framework/model/audio/core/src/audio_parse.c:AudioGetRegConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

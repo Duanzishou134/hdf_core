@@ -1,0 +1,202 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/model/audio/usb/include/audio_usb_mixer.h",
+      "type": "file",
+      "name": "audio_usb_mixer.h",
+      "filePath": "framework/model/audio/usb/include/audio_usb_mixer.h",
+      "summary": "USB音频混音器接口头文件，声明USB音频混音器创建和销毁函数。",
+      "tags": [
+        "audio-usb",
+        "mixer",
+        "header-only",
+        "interface"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/audio/usb/include/audio_usb_parse_interface.h",
+      "type": "file",
+      "name": "audio_usb_parse_interface.h",
+      "filePath": "framework/model/audio/usb/include/audio_usb_parse_interface.h",
+      "summary": "USB音频接口解析头文件，声明USB音频接口描述符解析函数原型及音频格式信息结构体。",
+      "tags": [
+        "audio-usb",
+        "interface-parsing",
+        "header-only",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/audio/usb/include/audio_usb_validate_desc.h",
+      "type": "file",
+      "name": "audio_usb_validate_desc.h",
+      "filePath": "framework/model/audio/usb/include/audio_usb_validate_desc.h",
+      "summary": "USB音频描述符验证头文件，定义USB描述符验证器结构体及各类描述符校验函数原型。",
+      "tags": [
+        "audio-usb",
+        "descriptor-validation",
+        "header-only",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/audio/usb/src/audio_usb_codec_adapter.c",
+      "type": "file",
+      "name": "audio_usb_codec_adapter.c",
+      "filePath": "framework/model/audio/usb/src/audio_usb_codec_adapter.c",
+      "summary": "USB音频Codec驱动适配层，实现HDF驱动框架的Bind/Init/Release接口，注册USB音频Codec和Dai设备。",
+      "tags": [
+        "audio-usb",
+        "codec-adapter",
+        "driver-adapter",
+        "hdf-entry"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_codec_adapter.c:AudioUsbCodecDriverBind",
+      "type": "function",
+      "name": "AudioUsbCodecDriverBind",
+      "filePath": "framework/model/audio/usb/src/audio_usb_codec_adapter.c",
+      "lineRange": [
+        33,
+        54
+      ],
+      "summary": "AudioUsbCodecDriverBind——生命周期函数，位于audio_usb_codec_adapter.c第33-54行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_codec_adapter.c:AudioUsbCodecDriverInit",
+      "type": "function",
+      "name": "AudioUsbCodecDriverInit",
+      "filePath": "framework/model/audio/usb/src/audio_usb_codec_adapter.c",
+      "lineRange": [
+        56,
+        78
+      ],
+      "summary": "AudioUsbCodecDriverInit——生命周期函数，位于audio_usb_codec_adapter.c第56-78行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_codec_adapter.c:AudioUsbCodecDriverRelease",
+      "type": "function",
+      "name": "AudioUsbCodecDriverRelease",
+      "filePath": "framework/model/audio/usb/src/audio_usb_codec_adapter.c",
+      "lineRange": [
+        80,
+        95
+      ],
+      "summary": "AudioUsbCodecDriverRelease——生命周期函数，位于audio_usb_codec_adapter.c第80-95行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/audio/usb/src/audio_usb_codec_ops.c",
+      "type": "file",
+      "name": "audio_usb_codec_ops.c",
+      "filePath": "framework/model/audio/usb/src/audio_usb_codec_ops.c",
+      "summary": "USB音频Codec操作实现，提供Codec设备和DAI设备初始化函数。",
+      "tags": [
+        "audio-usb",
+        "codec-ops",
+        "device-init"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_codec_ops.c:AudioUsbCodecDeviceInit",
+      "type": "function",
+      "name": "AudioUsbCodecDeviceInit",
+      "filePath": "framework/model/audio/usb/src/audio_usb_codec_ops.c",
+      "lineRange": [
+        17,
+        41
+      ],
+      "summary": "AudioUsbCodecDeviceInit——生命周期函数，位于audio_usb_codec_ops.c第17-41行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_codec_ops.c:AudioUsbCodecDaiDeviceInit",
+      "type": "function",
+      "name": "AudioUsbCodecDaiDeviceInit",
+      "filePath": "framework/model/audio/usb/src/audio_usb_codec_ops.c",
+      "lineRange": [
+        43,
+        56
+      ],
+      "summary": "AudioUsbCodecDaiDeviceInit——生命周期函数，位于audio_usb_codec_ops.c第43-56行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_codec_adapter.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_codec_adapter.c:AudioUsbCodecDriverBind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_codec_adapter.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_codec_adapter.c:AudioUsbCodecDriverInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_codec_adapter.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_codec_adapter.c:AudioUsbCodecDriverRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_codec_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_codec_ops.c:AudioUsbCodecDeviceInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_codec_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_codec_ops.c:AudioUsbCodecDeviceInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_codec_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_codec_ops.c:AudioUsbCodecDaiDeviceInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_codec_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_codec_ops.c:AudioUsbCodecDaiDeviceInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

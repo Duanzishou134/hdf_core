@@ -1,0 +1,3970 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 379,
+      "nonEmptyLines": 304,
+      "functions": [
+        {
+          "name": "ProximityRegisterChipOps",
+          "startLine": 32,
+          "endLine": 43,
+          "params": [
+            "ops"
+          ]
+        },
+        {
+          "name": "ProximityDataWorkEntry",
+          "startLine": 45,
+          "endLine": 57,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "ProximityTimerEntry",
+          "startLine": 59,
+          "endLine": 76,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "InitProximityData",
+          "startLine": 78,
+          "endLine": 95,
+          "params": [
+            "drvData"
+          ]
+        },
+        {
+          "name": "SetProximityEnable",
+          "startLine": 97,
+          "endLine": 130,
+          "params": []
+        },
+        {
+          "name": "SetProximityDisable",
+          "startLine": 132,
+          "endLine": 159,
+          "params": []
+        },
+        {
+          "name": "SetProximityBatch",
+          "startLine": 161,
+          "endLine": 173,
+          "params": [
+            "samplingInterval",
+            "interval"
+          ]
+        },
+        {
+          "name": "SetProximityMode",
+          "startLine": 175,
+          "endLine": 183,
+          "params": [
+            "mode"
+          ]
+        },
+        {
+          "name": "SetProximityOption",
+          "startLine": 185,
+          "endLine": 189,
+          "params": [
+            "option"
+          ]
+        },
+        {
+          "name": "DispatchProximity",
+          "startLine": 191,
+          "endLine": 200,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "ProximityBindDriver",
+          "startLine": 202,
+          "endLine": 219,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "InitProximityOps",
+          "startLine": 221,
+          "endLine": 240,
+          "params": [
+            "config",
+            "deviceInfo"
+          ]
+        },
+        {
+          "name": "InitProximityAfterDetected",
+          "startLine": 242,
+          "endLine": 264,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "ProximityReleaseCfgData",
+          "startLine": 314,
+          "endLine": 326,
+          "params": [
+            "proximityCfg"
+          ]
+        },
+        {
+          "name": "ProximityInitDriver",
+          "startLine": 328,
+          "endLine": 349,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ProximityReleaseDriver",
+          "startLine": 351,
+          "endLine": 369,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ProximityDrvData",
+          "startLine": 23,
+          "endLine": 23,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "SensorRegCfgGroupNode",
+          "startLine": 30,
+          "endLine": 30,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 371,
+          "endLine": 371,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ProximityDrvData",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "SensorRegCfgGroupNode",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "ProximityRegisterChipOps",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "ProximityBindDriver",
+          "line": 202,
+          "isDefault": false
+        },
+        {
+          "name": "ProximityReleaseCfgData",
+          "line": 314,
+          "isDefault": false
+        },
+        {
+          "name": "ProximityInitDriver",
+          "line": 328,
+          "isDefault": false
+        },
+        {
+          "name": "ProximityReleaseDriver",
+          "line": 351,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 371,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ProximityRegisterChipOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 36
+        },
+        {
+          "caller": "ProximityRegisterChipOps",
+          "callee": "ProximityGetDrvData",
+          "lineNumber": 38
+        },
+        {
+          "caller": "ProximityRegisterChipOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 39
+        },
+        {
+          "caller": "ProximityDataWorkEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 49
+        },
+        {
+          "caller": "ProximityDataWorkEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 50
+        },
+        {
+          "caller": "ProximityDataWorkEntry",
+          "callee": "ReadData",
+          "lineNumber": 52
+        },
+        {
+          "caller": "ProximityDataWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 54
+        },
+        {
+          "caller": "ProximityTimerEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 64
+        },
+        {
+          "caller": "ProximityTimerEntry",
+          "callee": "HdfAddWork",
+          "lineNumber": 66
+        },
+        {
+          "caller": "ProximityTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 67
+        },
+        {
+          "caller": "ProximityTimerEntry",
+          "callee": "OsalDivS64",
+          "lineNumber": 70
+        },
+        {
+          "caller": "ProximityTimerEntry",
+          "callee": "OsalTimerSetTimeout",
+          "lineNumber": 72
+        },
+        {
+          "caller": "ProximityTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 74
+        },
+        {
+          "caller": "InitProximityData",
+          "callee": "HdfWorkQueueInit",
+          "lineNumber": 80
+        },
+        {
+          "caller": "InitProximityData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 81
+        },
+        {
+          "caller": "InitProximityData",
+          "callee": "HdfWorkInit",
+          "lineNumber": 85
+        },
+        {
+          "caller": "InitProximityData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 86
+        },
+        {
+          "caller": "SetProximityEnable",
+          "callee": "ProximityGetDrvData",
+          "lineNumber": 100
+        },
+        {
+          "caller": "SetProximityEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 102
+        },
+        {
+          "caller": "SetProximityEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "SetProximityEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "SetProximityEnable",
+          "callee": "SetSensorRegCfgArray",
+          "lineNumber": 110
+        },
+        {
+          "caller": "SetProximityEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 112
+        },
+        {
+          "caller": "SetProximityEnable",
+          "callee": "OsalTimerCreate",
+          "lineNumber": 116
+        },
+        {
+          "caller": "SetProximityEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 118
+        },
+        {
+          "caller": "SetProximityEnable",
+          "callee": "OsalTimerStartLoop",
+          "lineNumber": 122
+        },
+        {
+          "caller": "SetProximityEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 124
+        },
+        {
+          "caller": "SetProximityDisable",
+          "callee": "ProximityGetDrvData",
+          "lineNumber": 135
+        },
+        {
+          "caller": "SetProximityDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 137
+        },
+        {
+          "caller": "SetProximityDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 138
+        },
+        {
+          "caller": "SetProximityDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 141
+        },
+        {
+          "caller": "SetProximityDisable",
+          "callee": "SetSensorRegCfgArray",
+          "lineNumber": 145
+        },
+        {
+          "caller": "SetProximityDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 148
+        },
+        {
+          "caller": "SetProximityDisable",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 152
+        },
+        {
+          "caller": "SetProximityDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 154
+        },
+        {
+          "caller": "SetProximityBatch",
+          "callee": "ProximityGetDrvData",
+          "lineNumber": 167
+        },
+        {
+          "caller": "SetProximityBatch",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 168
+        },
+        {
+          "caller": "SetProximityMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 178
+        },
+        {
+          "caller": "ProximityBindDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 204
+        },
+        {
+          "caller": "ProximityBindDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 206
+        },
+        {
+          "caller": "ProximityBindDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 207
+        },
+        {
+          "caller": "ProximityBindDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 209
+        },
+        {
+          "caller": "ProximityBindDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 217
+        },
+        {
+          "caller": "InitProximityOps",
+          "callee": "ProximityGetDrvData",
+          "lineNumber": 223
+        },
+        {
+          "caller": "InitProximityOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 225
+        },
+        {
+          "caller": "InitProximityOps",
+          "callee": "memcpy_s",
+          "lineNumber": 233
+        },
+        {
+          "caller": "InitProximityOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 235
+        },
+        {
+          "caller": "InitProximityAfterDetected",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 245
+        },
+        {
+          "caller": "InitProximityAfterDetected",
+          "callee": "InitProximityOps",
+          "lineNumber": 247
+        },
+        {
+          "caller": "InitProximityAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 248
+        },
+        {
+          "caller": "InitProximityAfterDetected",
+          "callee": "AddSensorDevice",
+          "lineNumber": 252
+        },
+        {
+          "caller": "InitProximityAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 253
+        },
+        {
+          "caller": "InitProximityAfterDetected",
+          "callee": "ParseSensorRegConfig",
+          "lineNumber": 257
+        },
+        {
+          "caller": "InitProximityAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 258
+        },
+        {
+          "caller": "InitProximityAfterDetected",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 259
+        },
+        {
+          "caller": "InitProximityAfterDetected",
+          "callee": "ReleaseSensorAllRegConfig",
+          "lineNumber": 260
+        },
+        {
+          "caller": "ProximityReleaseCfgData",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 316
+        },
+        {
+          "caller": "ProximityReleaseCfgData",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 318
+        },
+        {
+          "caller": "ProximityReleaseCfgData",
+          "callee": "ReleaseSensorAllRegConfig",
+          "lineNumber": 319
+        },
+        {
+          "caller": "ProximityReleaseCfgData",
+          "callee": "ReleaseSensorBusHandle",
+          "lineNumber": 320
+        },
+        {
+          "caller": "ProximityReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 323
+        },
+        {
+          "caller": "ProximityReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 324
+        },
+        {
+          "caller": "ProximityReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 325
+        },
+        {
+          "caller": "ProximityInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 330
+        },
+        {
+          "caller": "ProximityInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 332
+        },
+        {
+          "caller": "ProximityInitDriver",
+          "callee": "InitProximityData",
+          "lineNumber": 334
+        },
+        {
+          "caller": "ProximityInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 335
+        },
+        {
+          "caller": "ProximityInitDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 339
+        },
+        {
+          "caller": "ProximityInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 341
+        },
+        {
+          "caller": "ProximityInitDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 347
+        },
+        {
+          "caller": "ProximityReleaseDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 353
+        },
+        {
+          "caller": "ProximityReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 354
+        },
+        {
+          "caller": "ProximityReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 357
+        },
+        {
+          "caller": "ProximityReleaseDriver",
+          "callee": "ProximityReleaseCfgData",
+          "lineNumber": 360
+        },
+        {
+          "caller": "ProximityReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 363
+        },
+        {
+          "caller": "ProximityReleaseDriver",
+          "callee": "HdfWorkDestroy",
+          "lineNumber": 366
+        },
+        {
+          "caller": "ProximityReleaseDriver",
+          "callee": "HdfWorkQueueDestroy",
+          "lineNumber": 367
+        },
+        {
+          "caller": "ProximityReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 368
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 8,
+        "functionCount": 16,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/proximity/sensor_proximity_driver.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 43,
+      "nonEmptyLines": 36,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 392,
+      "nonEmptyLines": 311,
+      "functions": [
+        {
+          "name": "TemperatureRegisterChipOps",
+          "startLine": 32,
+          "endLine": 42,
+          "params": [
+            "ops"
+          ]
+        },
+        {
+          "name": "TemperatureDataWorkEntry",
+          "startLine": 44,
+          "endLine": 58,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "TemperatureTimerEntry",
+          "startLine": 60,
+          "endLine": 77,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "InitTemperatureData",
+          "startLine": 79,
+          "endLine": 96,
+          "params": [
+            "drvData"
+          ]
+        },
+        {
+          "name": "SetTemperatureEnable",
+          "startLine": 98,
+          "endLine": 132,
+          "params": []
+        },
+        {
+          "name": "SetTemperatureDisable",
+          "startLine": 134,
+          "endLine": 162,
+          "params": []
+        },
+        {
+          "name": "SetTemperatureBatch",
+          "startLine": 164,
+          "endLine": 176,
+          "params": [
+            "samplingInterval",
+            "interval"
+          ]
+        },
+        {
+          "name": "SetTemperatureMode",
+          "startLine": 178,
+          "endLine": 186,
+          "params": [
+            "mode"
+          ]
+        },
+        {
+          "name": "SetTemperatureOption",
+          "startLine": 188,
+          "endLine": 193,
+          "params": [
+            "option"
+          ]
+        },
+        {
+          "name": "DispatchTemperature",
+          "startLine": 195,
+          "endLine": 204,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "TemperatureBindDriver",
+          "startLine": 206,
+          "endLine": 222,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "InitTemperatureOps",
+          "startLine": 224,
+          "endLine": 241,
+          "params": [
+            "config",
+            "deviceInfo"
+          ]
+        },
+        {
+          "name": "InitTemperatureAfterDetected",
+          "startLine": 243,
+          "endLine": 267,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "TemperatureReleaseCfgData",
+          "startLine": 327,
+          "endLine": 340,
+          "params": [
+            "temperatureCfg"
+          ]
+        },
+        {
+          "name": "TemperatureInitDriver",
+          "startLine": 342,
+          "endLine": 363,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "TemperatureReleaseDriver",
+          "startLine": 365,
+          "endLine": 382,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "TemperatureDrvData",
+          "startLine": 23,
+          "endLine": 23,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "SensorRegCfgGroupNode",
+          "startLine": 30,
+          "endLine": 30,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 384,
+          "endLine": 384,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "TemperatureDrvData",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "SensorRegCfgGroupNode",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "TemperatureRegisterChipOps",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "TemperatureBindDriver",
+          "line": 206,
+          "isDefault": false
+        },
+        {
+          "name": "TemperatureReleaseCfgData",
+          "line": 327,
+          "isDefault": false
+        },
+        {
+          "name": "TemperatureInitDriver",
+          "line": 342,
+          "isDefault": false
+        },
+        {
+          "name": "TemperatureReleaseDriver",
+          "line": 365,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 384,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "TemperatureRegisterChipOps",
+          "callee": "TemperatureGetDrvData",
+          "lineNumber": 34
+        },
+        {
+          "caller": "TemperatureRegisterChipOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 36
+        },
+        {
+          "caller": "TemperatureRegisterChipOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "TemperatureDataWorkEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 49
+        },
+        {
+          "caller": "TemperatureDataWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 52
+        },
+        {
+          "caller": "TemperatureDataWorkEntry",
+          "callee": "ReadData",
+          "lineNumber": 55
+        },
+        {
+          "caller": "TemperatureDataWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "TemperatureTimerEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 65
+        },
+        {
+          "caller": "TemperatureTimerEntry",
+          "callee": "HdfAddWork",
+          "lineNumber": 67
+        },
+        {
+          "caller": "TemperatureTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 68
+        },
+        {
+          "caller": "TemperatureTimerEntry",
+          "callee": "OsalDivS64",
+          "lineNumber": 71
+        },
+        {
+          "caller": "TemperatureTimerEntry",
+          "callee": "OsalTimerSetTimeout",
+          "lineNumber": 73
+        },
+        {
+          "caller": "TemperatureTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "InitTemperatureData",
+          "callee": "HdfWorkQueueInit",
+          "lineNumber": 81
+        },
+        {
+          "caller": "InitTemperatureData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 82
+        },
+        {
+          "caller": "InitTemperatureData",
+          "callee": "HdfWorkInit",
+          "lineNumber": 86
+        },
+        {
+          "caller": "InitTemperatureData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 87
+        },
+        {
+          "caller": "SetTemperatureEnable",
+          "callee": "TemperatureGetDrvData",
+          "lineNumber": 101
+        },
+        {
+          "caller": "SetTemperatureEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "SetTemperatureEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "SetTemperatureEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 107
+        },
+        {
+          "caller": "SetTemperatureEnable",
+          "callee": "SetSensorRegCfgArray",
+          "lineNumber": 111
+        },
+        {
+          "caller": "SetTemperatureEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 114
+        },
+        {
+          "caller": "SetTemperatureEnable",
+          "callee": "OsalTimerCreate",
+          "lineNumber": 118
+        },
+        {
+          "caller": "SetTemperatureEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 120
+        },
+        {
+          "caller": "SetTemperatureEnable",
+          "callee": "OsalTimerStartLoop",
+          "lineNumber": 124
+        },
+        {
+          "caller": "SetTemperatureEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 126
+        },
+        {
+          "caller": "SetTemperatureDisable",
+          "callee": "TemperatureGetDrvData",
+          "lineNumber": 137
+        },
+        {
+          "caller": "SetTemperatureDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 139
+        },
+        {
+          "caller": "SetTemperatureDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 140
+        },
+        {
+          "caller": "SetTemperatureDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 143
+        },
+        {
+          "caller": "SetTemperatureDisable",
+          "callee": "SetSensorRegCfgArray",
+          "lineNumber": 147
+        },
+        {
+          "caller": "SetTemperatureDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 150
+        },
+        {
+          "caller": "SetTemperatureDisable",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 154
+        },
+        {
+          "caller": "SetTemperatureDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 156
+        },
+        {
+          "caller": "SetTemperatureBatch",
+          "callee": "TemperatureGetDrvData",
+          "lineNumber": 170
+        },
+        {
+          "caller": "SetTemperatureBatch",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 171
+        },
+        {
+          "caller": "SetTemperatureMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 181
+        },
+        {
+          "caller": "TemperatureBindDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 208
+        },
+        {
+          "caller": "TemperatureBindDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 210
+        },
+        {
+          "caller": "TemperatureBindDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 212
+        },
+        {
+          "caller": "InitTemperatureOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 226
+        },
+        {
+          "caller": "InitTemperatureOps",
+          "callee": "memcpy_s",
+          "lineNumber": 234
+        },
+        {
+          "caller": "InitTemperatureOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 236
+        },
+        {
+          "caller": "InitTemperatureAfterDetected",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 246
+        },
+        {
+          "caller": "InitTemperatureAfterDetected",
+          "callee": "InitTemperatureOps",
+          "lineNumber": 248
+        },
+        {
+          "caller": "InitTemperatureAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 249
+        },
+        {
+          "caller": "InitTemperatureAfterDetected",
+          "callee": "AddSensorDevice",
+          "lineNumber": 253
+        },
+        {
+          "caller": "InitTemperatureAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 254
+        },
+        {
+          "caller": "InitTemperatureAfterDetected",
+          "callee": "ParseSensorRegConfig",
+          "lineNumber": 258
+        },
+        {
+          "caller": "InitTemperatureAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 259
+        },
+        {
+          "caller": "InitTemperatureAfterDetected",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 260
+        },
+        {
+          "caller": "InitTemperatureAfterDetected",
+          "callee": "ReleaseSensorAllRegConfig",
+          "lineNumber": 261
+        },
+        {
+          "caller": "InitTemperatureAfterDetected",
+          "callee": "ReleaseSensorDirectionConfig",
+          "lineNumber": 262
+        },
+        {
+          "caller": "TemperatureReleaseCfgData",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 329
+        },
+        {
+          "caller": "TemperatureReleaseCfgData",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 331
+        },
+        {
+          "caller": "TemperatureReleaseCfgData",
+          "callee": "ReleaseSensorAllRegConfig",
+          "lineNumber": 332
+        },
+        {
+          "caller": "TemperatureReleaseCfgData",
+          "callee": "ReleaseSensorBusHandle",
+          "lineNumber": 333
+        },
+        {
+          "caller": "TemperatureReleaseCfgData",
+          "callee": "ReleaseSensorDirectionConfig",
+          "lineNumber": 334
+        },
+        {
+          "caller": "TemperatureReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 337
+        },
+        {
+          "caller": "TemperatureReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 338
+        },
+        {
+          "caller": "TemperatureReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 339
+        },
+        {
+          "caller": "TemperatureInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 344
+        },
+        {
+          "caller": "TemperatureInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 346
+        },
+        {
+          "caller": "TemperatureInitDriver",
+          "callee": "InitTemperatureData",
+          "lineNumber": 348
+        },
+        {
+          "caller": "TemperatureInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 349
+        },
+        {
+          "caller": "TemperatureInitDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 353
+        },
+        {
+          "caller": "TemperatureInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 355
+        },
+        {
+          "caller": "TemperatureInitDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 361
+        },
+        {
+          "caller": "TemperatureReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 367
+        },
+        {
+          "caller": "TemperatureReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 370
+        },
+        {
+          "caller": "TemperatureReleaseDriver",
+          "callee": "TemperatureReleaseCfgData",
+          "lineNumber": 373
+        },
+        {
+          "caller": "TemperatureReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 376
+        },
+        {
+          "caller": "TemperatureReleaseDriver",
+          "callee": "HdfWorkDestroy",
+          "lineNumber": 379
+        },
+        {
+          "caller": "TemperatureReleaseDriver",
+          "callee": "HdfWorkQueueDestroy",
+          "lineNumber": 380
+        },
+        {
+          "caller": "TemperatureReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 381
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 8,
+        "functionCount": 16,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/temperature/sensor_temperature_driver.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 37,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/include/mmc/mmc_block.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 113,
+      "nonEmptyLines": 98,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/include/mmc/mmc_caps.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 104,
+      "nonEmptyLines": 93,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/include/mmc/mmc_corex.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 329,
+      "nonEmptyLines": 294,
+      "callGraph": [
+        {
+          "caller": "MmcCntlrPut",
+          "callee": "PlatformDevicePut",
+          "lineNumber": 124
+        },
+        {
+          "caller": "MmcCntlrLock",
+          "callee": "OsalMutexLock",
+          "lineNumber": 136
+        },
+        {
+          "caller": "MmcCntlrUnlock",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 143
+        },
+        {
+          "caller": "MmcMDelay",
+          "callee": "OsalMSleep",
+          "lineNumber": 150
+        },
+        {
+          "caller": "MmcMDelay",
+          "callee": "OsalMDelay",
+          "lineNumber": 152
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/include/mmc/mmc_dispatch.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 36,
+      "nonEmptyLines": 29,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/include/mmc/mmc_emmc.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 44,
+      "nonEmptyLines": 35,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/include/mmc/mmc_protocol.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 1192,
+      "nonEmptyLines": 1088,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/include/mmc/mmc_sd.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 40,
+      "nonEmptyLines": 33,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/include/mmc/mmc_sdio.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 106,
+      "nonEmptyLines": 95,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/include/mtd/mtd_block.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 68,
+      "nonEmptyLines": 59,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/include/mtd/mtd_char.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 70,
+      "nonEmptyLines": 60,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/include/mtd/mtd_core.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 417,
+      "nonEmptyLines": 378,
+      "callGraph": [
+        {
+          "caller": "MtdDevicePut",
+          "callee": "PlatformDevicePut",
+          "lineNumber": 229
+        },
+        {
+          "caller": "MtdDmaCacheClean",
+          "callee": "ALIGN",
+          "lineNumber": 391
+        },
+        {
+          "caller": "MtdDmaCacheClean",
+          "callee": "DCacheFlushRange",
+          "lineNumber": 392
+        },
+        {
+          "caller": "MtdDmaCacheInv",
+          "callee": "ALIGN",
+          "lineNumber": 405
+        },
+        {
+          "caller": "MtdDmaCacheInv",
+          "callee": "DCacheInvRange",
+          "lineNumber": 406
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/include/mtd/mtd_nand.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 59,
+      "nonEmptyLines": 51,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/include/mtd/mtd_spi_common.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 202,
+      "nonEmptyLines": 169,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/include/mtd/mtd_spi_nand.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 67,
+      "nonEmptyLines": 57,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/include/mtd/mtd_spi_nor.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 50,
+      "nonEmptyLines": 42,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/include/mtd/mtd_user.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 55,
+      "nonEmptyLines": 46,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/src/mmc/emmc_if.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 161,
+      "nonEmptyLines": 140,
+      "functions": [
+        {
+          "name": "EmmcGetCid",
+          "startLine": 113,
+          "endLine": 138,
+          "params": [
+            "handle",
+            "cid",
+            "size"
+          ]
+        },
+        {
+          "name": "EmmcGetHuid",
+          "startLine": 140,
+          "endLine": 161,
+          "params": [
+            "cid",
+            "size"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "EmmcGetCid",
+          "line": 113,
+          "isDefault": false
+        },
+        {
+          "name": "EmmcGetHuid",
+          "line": 140,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "EmmcGetCidReadReplyData",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 27
+        },
+        {
+          "caller": "EmmcGetCidReadReplyData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 28
+        },
+        {
+          "caller": "EmmcGetCidReadReplyData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 32
+        },
+        {
+          "caller": "EmmcGetCidReadReplyData",
+          "callee": "memcpy_s",
+          "lineNumber": 38
+        },
+        {
+          "caller": "EmmcGetCidReadReplyData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 39
+        },
+        {
+          "caller": "EmmcServiceGetCid",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 50
+        },
+        {
+          "caller": "EmmcServiceGetCid",
+          "callee": "HDF_LOGE",
+          "lineNumber": 52
+        },
+        {
+          "caller": "EmmcServiceGetCid",
+          "callee": "HDF_LOGE",
+          "lineNumber": 58
+        },
+        {
+          "caller": "EmmcServiceGetCid",
+          "callee": "Dispatch",
+          "lineNumber": 63
+        },
+        {
+          "caller": "EmmcServiceGetCid",
+          "callee": "HDF_LOGE",
+          "lineNumber": 65
+        },
+        {
+          "caller": "EmmcServiceGetCid",
+          "callee": "EmmcGetCidReadReplyData",
+          "lineNumber": 69
+        },
+        {
+          "caller": "EmmcServiceGetCid",
+          "callee": "HDF_LOGD",
+          "lineNumber": 73
+        },
+        {
+          "caller": "EmmcServiceGetCid",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 77
+        },
+        {
+          "caller": "EmmcDeviceGetFromHandle",
+          "callee": "HDF_LOGE",
+          "lineNumber": 88
+        },
+        {
+          "caller": "EmmcDeviceGetFromHandle",
+          "callee": "HDF_LOGE",
+          "lineNumber": 93
+        },
+        {
+          "caller": "EmmcDeviceGetFromHandle",
+          "callee": "MmcCntlrGetDevice",
+          "lineNumber": 97
+        },
+        {
+          "caller": "EmmcDeviceGetFromHandle",
+          "callee": "HDF_LOGE",
+          "lineNumber": 99
+        },
+        {
+          "caller": "EmmcDeviceGetFromHandle",
+          "callee": "MmcDevicePut",
+          "lineNumber": 103
+        },
+        {
+          "caller": "EmmcGetCid",
+          "callee": "HDF_LOGE",
+          "lineNumber": 120
+        },
+        {
+          "caller": "EmmcGetCid",
+          "callee": "HDF_LOGE",
+          "lineNumber": 125
+        },
+        {
+          "caller": "EmmcGetCid",
+          "callee": "EmmcServiceGetCid",
+          "lineNumber": 129
+        },
+        {
+          "caller": "EmmcGetCid",
+          "callee": "EmmcDeviceGetFromHandle",
+          "lineNumber": 131
+        },
+        {
+          "caller": "EmmcGetCid",
+          "callee": "EmmcDeviceGetCid",
+          "lineNumber": 134
+        },
+        {
+          "caller": "EmmcGetCid",
+          "callee": "MmcDevicePut",
+          "lineNumber": 135
+        },
+        {
+          "caller": "EmmcGetHuid",
+          "callee": "HDF_LOGE",
+          "lineNumber": 145
+        },
+        {
+          "caller": "EmmcGetHuid",
+          "callee": "memset_s",
+          "lineNumber": 148
+        },
+        {
+          "caller": "EmmcGetHuid",
+          "callee": "HDF_LOGE",
+          "lineNumber": 149
+        },
+        {
+          "caller": "EmmcGetHuid",
+          "callee": "EmmcOpen",
+          "lineNumber": 152
+        },
+        {
+          "caller": "EmmcGetHuid",
+          "callee": "HDF_LOGD",
+          "lineNumber": 154
+        },
+        {
+          "caller": "EmmcGetHuid",
+          "callee": "EmmcGetCid",
+          "lineNumber": 157
+        },
+        {
+          "caller": "EmmcGetHuid",
+          "callee": "HDF_LOGD",
+          "lineNumber": 158
+        },
+        {
+          "caller": "EmmcGetHuid",
+          "callee": "EmmcClose",
+          "lineNumber": 160
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/src/mmc/mmc_block.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 72,
+      "nonEmptyLines": 62,
+      "functions": [
+        {
+          "name": "MmcBlockInit",
+          "startLine": 17,
+          "endLine": 62,
+          "params": [
+            "mmcDevice"
+          ]
+        },
+        {
+          "name": "MmcBlockUninit",
+          "startLine": 64,
+          "endLine": 72,
+          "params": [
+            "mmcDevice"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MmcBlockInit",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "MmcBlockUninit",
+          "line": 64,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MmcBlockInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 24
+        },
+        {
+          "caller": "MmcBlockInit",
+          "callee": "MmcDeviceGet",
+          "lineNumber": 28
+        },
+        {
+          "caller": "MmcBlockInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 29
+        },
+        {
+          "caller": "MmcBlockInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 33
+        },
+        {
+          "caller": "MmcBlockInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 35
+        },
+        {
+          "caller": "MmcBlockInit",
+          "callee": "PlatformDevicePut",
+          "lineNumber": 36
+        },
+        {
+          "caller": "MmcBlockInit",
+          "callee": "snprintf_s",
+          "lineNumber": 46
+        },
+        {
+          "caller": "MmcBlockInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 48
+        },
+        {
+          "caller": "MmcBlockInit",
+          "callee": "PlatformDevicePut",
+          "lineNumber": 49
+        },
+        {
+          "caller": "MmcBlockInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "MmcBlockInit",
+          "callee": "MmcBlockOsInit",
+          "lineNumber": 54
+        },
+        {
+          "caller": "MmcBlockInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "MmcBlockInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 57
+        },
+        {
+          "caller": "MmcBlockInit",
+          "callee": "PlatformDevicePut",
+          "lineNumber": 58
+        },
+        {
+          "caller": "MmcBlockUninit",
+          "callee": "MmcBlockOsUninit",
+          "lineNumber": 67
+        },
+        {
+          "caller": "MmcBlockUninit",
+          "callee": "OsalMemFree",
+          "lineNumber": 68
+        },
+        {
+          "caller": "MmcBlockUninit",
+          "callee": "PlatformDevicePut",
+          "lineNumber": 70
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/src/mmc/mmc_core.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 1333,
+      "nonEmptyLines": 1172,
+      "functions": [
+        {
+          "name": "MmcCntlrDoRequest",
+          "startLine": 32,
+          "endLine": 47,
+          "params": [
+            "cntlr",
+            "cmd"
+          ]
+        },
+        {
+          "name": "MmcCntlrExecRequest",
+          "startLine": 49,
+          "endLine": 70,
+          "params": [
+            "cntlr",
+            "cmd"
+          ]
+        },
+        {
+          "name": "MmcCntlrPlug",
+          "startLine": 72,
+          "endLine": 113,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrUnplug",
+          "startLine": 115,
+          "endLine": 127,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrSdioRescanHandle",
+          "startLine": 129,
+          "endLine": 162,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcMsgHandleDefault",
+          "startLine": 164,
+          "endLine": 206,
+          "params": [
+            "queue",
+            "msg"
+          ]
+        },
+        {
+          "name": "MmcCntlrQueueCreate",
+          "startLine": 208,
+          "endLine": 235,
+          "params": [
+            "cntlr",
+            "needQueue"
+          ]
+        },
+        {
+          "name": "MmcCntlrInit",
+          "startLine": 237,
+          "endLine": 273,
+          "params": [
+            "cntlr",
+            "needQueue"
+          ]
+        },
+        {
+          "name": "MmcCntlrUninit",
+          "startLine": 275,
+          "endLine": 281,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrAdd",
+          "startLine": 283,
+          "endLine": 306,
+          "params": [
+            "cntlr",
+            "needQueue"
+          ]
+        },
+        {
+          "name": "MmcCntlrRemove",
+          "startLine": 308,
+          "endLine": 314,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrSetDevice",
+          "startLine": 316,
+          "endLine": 323,
+          "params": [
+            "cntlr",
+            "mmc"
+          ]
+        },
+        {
+          "name": "MmcCntlrPostMsg",
+          "startLine": 335,
+          "endLine": 363,
+          "params": [
+            "cntlr",
+            "mmcMsg"
+          ]
+        },
+        {
+          "name": "MmcCntlrSetClock",
+          "startLine": 365,
+          "endLine": 373,
+          "params": [
+            "cntlr",
+            "clock"
+          ]
+        },
+        {
+          "name": "MmcCntlrSetBusWidth",
+          "startLine": 375,
+          "endLine": 383,
+          "params": [
+            "cntlr",
+            "width"
+          ]
+        },
+        {
+          "name": "MmcCntlrSetBusTiming",
+          "startLine": 385,
+          "endLine": 393,
+          "params": [
+            "cntlr",
+            "timing"
+          ]
+        },
+        {
+          "name": "MmcCntlrSetEnhanceStrobe",
+          "startLine": 395,
+          "endLine": 402,
+          "params": [
+            "cntlr",
+            "enable"
+          ]
+        },
+        {
+          "name": "MmcCntlrSwitchVoltage",
+          "startLine": 404,
+          "endLine": 411,
+          "params": [
+            "cntlr",
+            "voltage"
+          ]
+        },
+        {
+          "name": "MmcCntlrDevReadOnly",
+          "startLine": 413,
+          "endLine": 420,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrDevPlugged",
+          "startLine": 422,
+          "endLine": 433,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrDevBusy",
+          "startLine": 435,
+          "endLine": 443,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrTune",
+          "startLine": 445,
+          "endLine": 452,
+          "params": [
+            "cntlr",
+            "cmdCode"
+          ]
+        },
+        {
+          "name": "MmcCntlrSelectWorkVoltage",
+          "startLine": 454,
+          "endLine": 487,
+          "params": [
+            "cntlr",
+            "ocr"
+          ]
+        },
+        {
+          "name": "MmcCntlrPowerUp",
+          "startLine": 489,
+          "endLine": 532,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrPowerOff",
+          "startLine": 534,
+          "endLine": 552,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrAllocDev",
+          "startLine": 554,
+          "endLine": 586,
+          "params": [
+            "cntlr",
+            "devType"
+          ]
+        },
+        {
+          "name": "MmcCntlrFreeDev",
+          "startLine": 588,
+          "endLine": 597,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrSupportUhs",
+          "startLine": 599,
+          "endLine": 614,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrSupportHighSpeed400EnhancedStrobe",
+          "startLine": 616,
+          "endLine": 630,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrSupportHighSpeed400",
+          "startLine": 632,
+          "endLine": 645,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrSupportHighSpeed200",
+          "startLine": 647,
+          "endLine": 659,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrSdSupportCmd23",
+          "startLine": 661,
+          "endLine": 678,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrEmmcSupportCmd23",
+          "startLine": 680,
+          "endLine": 698,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrAddMsgToQueue",
+          "startLine": 700,
+          "endLine": 720,
+          "params": [
+            "cntlr",
+            "cmd",
+            "code",
+            "block"
+          ]
+        },
+        {
+          "name": "MmcCntlrAddRequestMsgToQueue",
+          "startLine": 722,
+          "endLine": 738,
+          "params": [
+            "cntlr",
+            "cmd"
+          ]
+        },
+        {
+          "name": "MmcCntlrAddDetectMsgToQueue",
+          "startLine": 740,
+          "endLine": 757,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrAddPlugMsgToQueue",
+          "startLine": 759,
+          "endLine": 789,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrAddSdioRescanMsgToQueue",
+          "startLine": 791,
+          "endLine": 803,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "SdioHandlePendingIrq",
+          "startLine": 805,
+          "endLine": 842,
+          "params": [
+            "cntlr",
+            "dev"
+          ]
+        },
+        {
+          "name": "SdioIrqThreadWorker",
+          "startLine": 844,
+          "endLine": 875,
+          "params": [
+            "data"
+          ]
+        },
+        {
+          "name": "MmcCntlrCreatSdioIrqThread",
+          "startLine": 877,
+          "endLine": 923,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrDestroySdioIrqThread",
+          "startLine": 925,
+          "endLine": 938,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcCntlrNotifySdioIrqThread",
+          "startLine": 940,
+          "endLine": 957,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "MmcDeviceAdd",
+          "startLine": 1099,
+          "endLine": 1149,
+          "params": [
+            "mmc"
+          ]
+        },
+        {
+          "name": "MmcDeviceRemove",
+          "startLine": 1151,
+          "endLine": 1162,
+          "params": [
+            "mmc"
+          ]
+        },
+        {
+          "name": "MmcDevicePut",
+          "startLine": 1178,
+          "endLine": 1185,
+          "params": [
+            "mmc"
+          ]
+        },
+        {
+          "name": "MmcDeviceAddOps",
+          "startLine": 1187,
+          "endLine": 1202,
+          "params": [
+            "mmc",
+            "ops"
+          ]
+        },
+        {
+          "name": "MmcDeviceFillRwInfo",
+          "startLine": 1204,
+          "endLine": 1211,
+          "params": [
+            "info",
+            "buf",
+            "writeFlag",
+            "startSec",
+            "nSec"
+          ]
+        },
+        {
+          "name": "MmcDeviceRead",
+          "startLine": 1213,
+          "endLine": 1257,
+          "params": [
+            "mmc",
+            "buf",
+            "startSec",
+            "nSec"
+          ]
+        },
+        {
+          "name": "MmcDeviceWrite",
+          "startLine": 1259,
+          "endLine": 1303,
+          "params": [
+            "mmc",
+            "buf",
+            "startSec",
+            "nSec"
+          ]
+        },
+        {
+          "name": "MmcDeviceErase",
+          "startLine": 1305,
+          "endLine": 1333,
+          "params": [
+            "mmc",
+            "startSec",
+            "nSec"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MmcCntlrDoRequest",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrAdd",
+          "line": 283,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrRemove",
+          "line": 308,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrSetDevice",
+          "line": 316,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrSetClock",
+          "line": 365,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrSetBusWidth",
+          "line": 375,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrSetBusTiming",
+          "line": 385,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrSetEnhanceStrobe",
+          "line": 395,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrSwitchVoltage",
+          "line": 404,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrDevReadOnly",
+          "line": 413,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrDevPlugged",
+          "line": 422,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrDevBusy",
+          "line": 435,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrTune",
+          "line": 445,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrSelectWorkVoltage",
+          "line": 454,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrPowerUp",
+          "line": 489,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrPowerOff",
+          "line": 534,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrAllocDev",
+          "line": 554,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrFreeDev",
+          "line": 588,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrSupportUhs",
+          "line": 599,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrSupportHighSpeed400EnhancedStrobe",
+          "line": 616,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrSupportHighSpeed400",
+          "line": 632,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrSupportHighSpeed200",
+          "line": 647,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrSdSupportCmd23",
+          "line": 661,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrEmmcSupportCmd23",
+          "line": 680,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrAddMsgToQueue",
+          "line": 700,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrAddRequestMsgToQueue",
+          "line": 722,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrAddDetectMsgToQueue",
+          "line": 740,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrAddPlugMsgToQueue",
+          "line": 759,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrAddSdioRescanMsgToQueue",
+          "line": 791,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrCreatSdioIrqThread",
+          "line": 877,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrDestroySdioIrqThread",
+          "line": 925,
+          "isDefault": false
+        },
+        {
+          "name": "MmcCntlrNotifySdioIrqThread",
+          "line": 940,
+          "isDefault": false
+        },
+        {
+          "name": "MmcDeviceAdd",
+          "line": 1099,
+          "isDefault": false
+        },
+        {
+          "name": "MmcDeviceRemove",
+          "line": 1151,
+          "isDefault": false
+        },
+        {
+          "name": "MmcDevicePut",
+          "line": 1178,
+          "isDefault": false
+        },
+        {
+          "name": "MmcDeviceAddOps",
+          "line": 1187,
+          "isDefault": false
+        },
+        {
+          "name": "MmcDeviceRead",
+          "line": 1213,
+          "isDefault": false
+        },
+        {
+          "name": "MmcDeviceWrite",
+          "line": 1259,
+          "isDefault": false
+        },
+        {
+          "name": "MmcDeviceErase",
+          "line": 1305,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MmcCntlrDoRequest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 35
+        },
+        {
+          "caller": "MmcCntlrDoRequest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 39
+        },
+        {
+          "caller": "MmcCntlrDoRequest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 43
+        },
+        {
+          "caller": "MmcCntlrDoRequest",
+          "callee": "request",
+          "lineNumber": 46
+        },
+        {
+          "caller": "MmcCntlrExecRequest",
+          "callee": "MmcCntlrLock",
+          "lineNumber": 55
+        },
+        {
+          "caller": "MmcCntlrExecRequest",
+          "callee": "MmcCntlrDoRequest",
+          "lineNumber": 56
+        },
+        {
+          "caller": "MmcCntlrExecRequest",
+          "callee": "MmcCntlrUnlock",
+          "lineNumber": 57
+        },
+        {
+          "caller": "MmcCntlrPlug",
+          "callee": "HDF_LOGE",
+          "lineNumber": 77
+        },
+        {
+          "caller": "MmcCntlrPlug",
+          "callee": "MmcCntlrDevPlugged",
+          "lineNumber": 80
+        },
+        {
+          "caller": "MmcCntlrPlug",
+          "callee": "HDF_LOGD",
+          "lineNumber": 81
+        },
+        {
+          "caller": "MmcCntlrPlug",
+          "callee": "MmcCntlrLock",
+          "lineNumber": 87
+        },
+        {
+          "caller": "MmcCntlrPlug",
+          "callee": "MmcDeleteDev",
+          "lineNumber": 88
+        },
+        {
+          "caller": "MmcCntlrPlug",
+          "callee": "MmcCntlrUnlock",
+          "lineNumber": 89
+        },
+        {
+          "caller": "MmcCntlrPlug",
+          "callee": "systemInit",
+          "lineNumber": 93
+        },
+        {
+          "caller": "MmcCntlrPlug",
+          "callee": "HDF_LOGE",
+          "lineNumber": 94
+        },
+        {
+          "caller": "MmcCntlrPlug",
+          "callee": "MmcCntlrLock",
+          "lineNumber": 99
+        },
+        {
+          "caller": "MmcCntlrPlug",
+          "callee": "MmcDoDetect",
+          "lineNumber": 102
+        },
+        {
+          "caller": "MmcCntlrPlug",
+          "callee": "MmcDeviceAddOps",
+          "lineNumber": 103
+        },
+        {
+          "caller": "MmcCntlrPlug",
+          "callee": "MmcCntlrUnlock",
+          "lineNumber": 105
+        },
+        {
+          "caller": "MmcCntlrPlug",
+          "callee": "MmcCntlrUnlock",
+          "lineNumber": 110
+        },
+        {
+          "caller": "MmcCntlrUnplug",
+          "callee": "HDF_LOGE",
+          "lineNumber": 118
+        },
+        {
+          "caller": "MmcCntlrUnplug",
+          "callee": "MmcCntlrLock",
+          "lineNumber": 122
+        },
+        {
+          "caller": "MmcCntlrUnplug",
+          "callee": "MmcDeleteDev",
+          "lineNumber": 123
+        },
+        {
+          "caller": "MmcCntlrUnplug",
+          "callee": "MmcCntlrUnlock",
+          "lineNumber": 124
+        },
+        {
+          "caller": "MmcCntlrUnplug",
+          "callee": "HDF_LOGD",
+          "lineNumber": 125
+        },
+        {
+          "caller": "MmcCntlrSdioRescanHandle",
+          "callee": "HDF_LOGE",
+          "lineNumber": 135
+        },
+        {
+          "caller": "MmcCntlrSdioRescanHandle",
+          "callee": "SdioReadCccrIoEnable",
+          "lineNumber": 141
+        },
+        {
+          "caller": "MmcCntlrSdioRescanHandle",
+          "callee": "HDF_LOGD",
+          "lineNumber": 143
+        },
+        {
+          "caller": "MmcCntlrSdioRescanHandle",
+          "callee": "MmcCntlrPlug",
+          "lineNumber": 144
+        },
+        {
+          "caller": "MmcCntlrSdioRescanHandle",
+          "callee": "HDF_LOGD",
+          "lineNumber": 146
+        },
+        {
+          "caller": "MmcCntlrSdioRescanHandle",
+          "callee": "HDF_LOGD",
+          "lineNumber": 150
+        },
+        {
+          "caller": "MmcCntlrSdioRescanHandle",
+          "callee": "HDF_LOGD",
+          "lineNumber": 153
+        },
+        {
+          "caller": "MmcCntlrSdioRescanHandle",
+          "callee": "MmcCntlrPlug",
+          "lineNumber": 154
+        },
+        {
+          "caller": "MmcCntlrSdioRescanHandle",
+          "callee": "HDF_LOGE",
+          "lineNumber": 158
+        },
+        {
+          "caller": "MmcMsgHandleDefault",
+          "callee": "HDF_LOGE",
+          "lineNumber": 171
+        },
+        {
+          "caller": "MmcMsgHandleDefault",
+          "callee": "HDF_LOGE",
+          "lineNumber": 177
+        },
+        {
+          "caller": "MmcMsgHandleDefault",
+          "callee": "MmcCntlrPlug",
+          "lineNumber": 183
+        },
+        {
+          "caller": "MmcMsgHandleDefault",
+          "callee": "MmcCntlrUnplug",
+          "lineNumber": 186
+        },
+        {
+          "caller": "MmcMsgHandleDefault",
+          "callee": "MmcCntlrExecRequest",
+          "lineNumber": 189
+        },
+        {
+          "caller": "MmcMsgHandleDefault",
+          "callee": "MmcCntlrSdioRescanHandle",
+          "lineNumber": 192
+        },
+        {
+          "caller": "MmcMsgHandleDefault",
+          "callee": "HDF_LOGE",
+          "lineNumber": 195
+        },
+        {
+          "caller": "MmcMsgHandleDefault",
+          "callee": "OsalMemFree",
+          "lineNumber": 201
+        },
+        {
+          "caller": "MmcMsgHandleDefault",
+          "callee": "OsalSemPost",
+          "lineNumber": 203
+        },
+        {
+          "caller": "MmcCntlrQueueCreate",
+          "callee": "PlatformQueueCreate",
+          "lineNumber": 224
+        },
+        {
+          "caller": "MmcCntlrQueueCreate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 226
+        },
+        {
+          "caller": "MmcCntlrQueueCreate",
+          "callee": "PlatformQueueStart",
+          "lineNumber": 229
+        },
+        {
+          "caller": "MmcCntlrQueueCreate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 231
+        },
+        {
+          "caller": "MmcCntlrQueueCreate",
+          "callee": "PlatformQueueDestroy",
+          "lineNumber": 232
+        },
+        {
+          "caller": "MmcCntlrInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 242
+        },
+        {
+          "caller": "MmcCntlrInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 247
+        },
+        {
+          "caller": "MmcCntlrInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 252
+        },
+        {
+          "caller": "MmcCntlrInit",
+          "callee": "OsalMutexInit",
+          "lineNumber": 256
+        },
+        {
+          "caller": "MmcCntlrInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 258
+        },
+        {
+          "caller": "MmcCntlrInit",
+          "callee": "MmcCntlrQueueCreate",
+          "lineNumber": 262
+        },
+        {
+          "caller": "MmcCntlrInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 264
+        },
+        {
+          "caller": "MmcCntlrUninit",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 278
+        },
+        {
+          "caller": "MmcCntlrUninit",
+          "callee": "PlatformQueueDestroy",
+          "lineNumber": 279
+        },
+        {
+          "caller": "MmcCntlrAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 288
+        },
+        {
+          "caller": "MmcCntlrAdd",
+          "callee": "MmcCntlrInit",
+          "lineNumber": 292
+        },
+        {
+          "caller": "MmcCntlrAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 294
+        },
+        {
+          "caller": "MmcCntlrAdd",
+          "callee": "PlatformManagerGet",
+          "lineNumber": 298
+        },
+        {
+          "caller": "MmcCntlrAdd",
+          "callee": "PlatformDeviceAdd",
+          "lineNumber": 299
+        },
+        {
+          "caller": "MmcCntlrAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 301
+        },
+        {
+          "caller": "MmcCntlrAdd",
+          "callee": "MmcCntlrUninit",
+          "lineNumber": 302
+        },
+        {
+          "caller": "MmcCntlrRemove",
+          "callee": "MmcCntlrUninit",
+          "lineNumber": 311
+        },
+        {
+          "caller": "MmcCntlrRemove",
+          "callee": "PlatformDeviceDel",
+          "lineNumber": 312
+        },
+        {
+          "caller": "MmcCntlrSetDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 319
+        },
+        {
+          "caller": "MmcCntlrPostMsg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 340
+        },
+        {
+          "caller": "MmcCntlrPostMsg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 344
+        },
+        {
+          "caller": "MmcCntlrPostMsg",
+          "callee": "OsalSemInit",
+          "lineNumber": 349
+        },
+        {
+          "caller": "MmcCntlrPostMsg",
+          "callee": "PlatformQueueAddMsg",
+          "lineNumber": 351
+        },
+        {
+          "caller": "MmcCntlrPostMsg",
+          "callee": "OsalSemWait",
+          "lineNumber": 356
+        },
+        {
+          "caller": "MmcCntlrPostMsg",
+          "callee": "OsalSemDestroy",
+          "lineNumber": 357
+        },
+        {
+          "caller": "MmcCntlrPostMsg",
+          "callee": "OsalMemFree",
+          "lineNumber": 358
+        },
+        {
+          "caller": "MmcCntlrPostMsg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 360
+        },
+        {
+          "caller": "MmcCntlrSetClock",
+          "callee": "HDF_LOGE",
+          "lineNumber": 368
+        },
+        {
+          "caller": "MmcCntlrSetClock",
+          "callee": "setClock",
+          "lineNumber": 372
+        },
+        {
+          "caller": "MmcCntlrSetBusWidth",
+          "callee": "HDF_LOGE",
+          "lineNumber": 378
+        },
+        {
+          "caller": "MmcCntlrSetBusWidth",
+          "callee": "setBusWidth",
+          "lineNumber": 382
+        },
+        {
+          "caller": "MmcCntlrSetBusTiming",
+          "callee": "HDF_LOGE",
+          "lineNumber": 388
+        },
+        {
+          "caller": "MmcCntlrSetBusTiming",
+          "callee": "setBusTiming",
+          "lineNumber": 392
+        },
+        {
+          "caller": "MmcCntlrSetEnhanceStrobe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 398
+        },
+        {
+          "caller": "MmcCntlrSetEnhanceStrobe",
+          "callee": "setEnhanceStrobe",
+          "lineNumber": 401
+        },
+        {
+          "caller": "MmcCntlrSwitchVoltage",
+          "callee": "HDF_LOGE",
+          "lineNumber": 407
+        },
+        {
+          "caller": "MmcCntlrSwitchVoltage",
+          "callee": "switchVoltage",
+          "lineNumber": 410
+        },
+        {
+          "caller": "MmcCntlrDevReadOnly",
+          "callee": "HDF_LOGE",
+          "lineNumber": 416
+        },
+        {
+          "caller": "MmcCntlrDevReadOnly",
+          "callee": "devReadOnly",
+          "lineNumber": 419
+        },
+        {
+          "caller": "MmcCntlrDevPlugged",
+          "callee": "HDF_LOGE",
+          "lineNumber": 425
+        },
+        {
+          "caller": "MmcCntlrDevPlugged",
+          "callee": "devPlugged",
+          "lineNumber": 432
+        },
+        {
+          "caller": "MmcCntlrDevBusy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 438
+        },
+        {
+          "caller": "MmcCntlrDevBusy",
+          "callee": "devBusy",
+          "lineNumber": 442
+        },
+        {
+          "caller": "MmcCntlrTune",
+          "callee": "HDF_LOGE",
+          "lineNumber": 448
+        },
+        {
+          "caller": "MmcCntlrTune",
+          "callee": "tune",
+          "lineNumber": 451
+        },
+        {
+          "caller": "MmcCntlrPowerUp",
+          "callee": "HDF_LOGE",
+          "lineNumber": 492
+        },
+        {
+          "caller": "MmcCntlrPowerUp",
+          "callee": "setEnhanceStrobe",
+          "lineNumber": 497
+        },
+        {
+          "caller": "MmcCntlrPowerUp",
+          "callee": "setClock",
+          "lineNumber": 501
+        },
+        {
+          "caller": "MmcCntlrPowerUp",
+          "callee": "setPowerMode",
+          "lineNumber": 505
+        },
+        {
+          "caller": "MmcCntlrPowerUp",
+          "callee": "setBusWidth",
+          "lineNumber": 508
+        },
+        {
+          "caller": "MmcCntlrPowerUp",
+          "callee": "setBusTiming",
+          "lineNumber": 511
+        },
+        {
+          "caller": "MmcCntlrPowerUp",
+          "callee": "MmcMDelay",
+          "lineNumber": 513
+        },
+        {
+          "caller": "MmcCntlrPowerUp",
+          "callee": "setClock",
+          "lineNumber": 517
+        },
+        {
+          "caller": "MmcCntlrPowerUp",
+          "callee": "setPowerMode",
+          "lineNumber": 521
+        },
+        {
+          "caller": "MmcCntlrPowerUp",
+          "callee": "MmcMDelay",
+          "lineNumber": 523
+        },
+        {
+          "caller": "MmcCntlrPowerUp",
+          "callee": "hardwareReset",
+          "lineNumber": 526
+        },
+        {
+          "caller": "MmcCntlrPowerUp",
+          "callee": "switchVoltage",
+          "lineNumber": 530
+        },
+        {
+          "caller": "MmcCntlrPowerOff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 537
+        },
+        {
+          "caller": "MmcCntlrPowerOff",
+          "callee": "setClock",
+          "lineNumber": 543
+        },
+        {
+          "caller": "MmcCntlrPowerOff",
+          "callee": "setPowerMode",
+          "lineNumber": 547
+        },
+        {
+          "caller": "MmcCntlrPowerOff",
+          "callee": "setBusWidth",
+          "lineNumber": 550
+        },
+        {
+          "caller": "MmcCntlrAllocDev",
+          "callee": "HDF_LOGE",
+          "lineNumber": 560
+        },
+        {
+          "caller": "MmcCntlrAllocDev",
+          "callee": "HDF_LOGE",
+          "lineNumber": 573
+        },
+        {
+          "caller": "MmcCntlrAllocDev",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 577
+        },
+        {
+          "caller": "MmcCntlrAllocDev",
+          "callee": "HDF_LOGE",
+          "lineNumber": 579
+        },
+        {
+          "caller": "MmcCntlrAllocDev",
+          "callee": "MmcCntlrSetDevice",
+          "lineNumber": 584
+        },
+        {
+          "caller": "MmcCntlrFreeDev",
+          "callee": "HDF_LOGE",
+          "lineNumber": 591
+        },
+        {
+          "caller": "MmcCntlrFreeDev",
+          "callee": "OsalMemFree",
+          "lineNumber": 595
+        },
+        {
+          "caller": "MmcCntlrSupportUhs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 602
+        },
+        {
+          "caller": "MmcCntlrSupportHighSpeed400EnhancedStrobe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 619
+        },
+        {
+          "caller": "MmcCntlrSupportHighSpeed400",
+          "callee": "HDF_LOGE",
+          "lineNumber": 635
+        },
+        {
+          "caller": "MmcCntlrSupportHighSpeed200",
+          "callee": "HDF_LOGE",
+          "lineNumber": 650
+        },
+        {
+          "caller": "MmcCntlrSdSupportCmd23",
+          "callee": "HDF_LOGE",
+          "lineNumber": 666
+        },
+        {
+          "caller": "MmcCntlrEmmcSupportCmd23",
+          "callee": "HDF_LOGE",
+          "lineNumber": 685
+        },
+        {
+          "caller": "MmcCntlrAddMsgToQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 706
+        },
+        {
+          "caller": "MmcCntlrAddMsgToQueue",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 710
+        },
+        {
+          "caller": "MmcCntlrAddMsgToQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 712
+        },
+        {
+          "caller": "MmcCntlrAddMsgToQueue",
+          "callee": "MmcCntlrPostMsg",
+          "lineNumber": 719
+        },
+        {
+          "caller": "MmcCntlrAddRequestMsgToQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 725
+        },
+        {
+          "caller": "MmcCntlrAddRequestMsgToQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 729
+        },
+        {
+          "caller": "MmcCntlrAddRequestMsgToQueue",
+          "callee": "devPlugged",
+          "lineNumber": 732
+        },
+        {
+          "caller": "MmcCntlrAddRequestMsgToQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 733
+        },
+        {
+          "caller": "MmcCntlrAddRequestMsgToQueue",
+          "callee": "MmcCntlrAddMsgToQueue",
+          "lineNumber": 737
+        },
+        {
+          "caller": "MmcCntlrAddDetectMsgToQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 743
+        },
+        {
+          "caller": "MmcCntlrAddDetectMsgToQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 747
+        },
+        {
+          "caller": "MmcCntlrAddDetectMsgToQueue",
+          "callee": "devPlugged",
+          "lineNumber": 751
+        },
+        {
+          "caller": "MmcCntlrAddDetectMsgToQueue",
+          "callee": "HDF_LOGD",
+          "lineNumber": 752
+        },
+        {
+          "caller": "MmcCntlrAddDetectMsgToQueue",
+          "callee": "MmcCntlrAddMsgToQueue",
+          "lineNumber": 756
+        },
+        {
+          "caller": "MmcCntlrAddPlugMsgToQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 765
+        },
+        {
+          "caller": "MmcCntlrAddPlugMsgToQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 769
+        },
+        {
+          "caller": "MmcCntlrAddPlugMsgToQueue",
+          "callee": "devPlugged",
+          "lineNumber": 773
+        },
+        {
+          "caller": "MmcCntlrAddPlugMsgToQueue",
+          "callee": "HDF_LOGD",
+          "lineNumber": 775
+        },
+        {
+          "caller": "MmcCntlrAddPlugMsgToQueue",
+          "callee": "HDF_LOGD",
+          "lineNumber": 782
+        },
+        {
+          "caller": "MmcCntlrAddPlugMsgToQueue",
+          "callee": "HDF_LOGD",
+          "lineNumber": 786
+        },
+        {
+          "caller": "MmcCntlrAddPlugMsgToQueue",
+          "callee": "MmcCntlrAddMsgToQueue",
+          "lineNumber": 788
+        },
+        {
+          "caller": "MmcCntlrAddSdioRescanMsgToQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 794
+        },
+        {
+          "caller": "MmcCntlrAddSdioRescanMsgToQueue",
+          "callee": "HDF_LOGD",
+          "lineNumber": 798
+        },
+        {
+          "caller": "MmcCntlrAddSdioRescanMsgToQueue",
+          "callee": "MmcCntlrAddMsgToQueue",
+          "lineNumber": 802
+        },
+        {
+          "caller": "SdioHandlePendingIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 813
+        },
+        {
+          "caller": "SdioHandlePendingIrq",
+          "callee": "irqHandler",
+          "lineNumber": 817
+        },
+        {
+          "caller": "SdioHandlePendingIrq",
+          "callee": "SdioReadCccrIntPending",
+          "lineNumber": 821
+        },
+        {
+          "caller": "SdioHandlePendingIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 823
+        },
+        {
+          "caller": "SdioHandlePendingIrq",
+          "callee": "HDF_LOGD",
+          "lineNumber": 833
+        },
+        {
+          "caller": "SdioHandlePendingIrq",
+          "callee": "HDF_LOGD",
+          "lineNumber": 837
+        },
+        {
+          "caller": "SdioHandlePendingIrq",
+          "callee": "irqHandler",
+          "lineNumber": 840
+        },
+        {
+          "caller": "SdioIrqThreadWorker",
+          "callee": "HDF_LOGE",
+          "lineNumber": 851
+        },
+        {
+          "caller": "SdioIrqThreadWorker",
+          "callee": "HDF_LOGE",
+          "lineNumber": 857
+        },
+        {
+          "caller": "SdioIrqThreadWorker",
+          "callee": "OsalSemWait",
+          "lineNumber": 863
+        },
+        {
+          "caller": "SdioIrqThreadWorker",
+          "callee": "SdioHandlePendingIrq",
+          "lineNumber": 867
+        },
+        {
+          "caller": "SdioIrqThreadWorker",
+          "callee": "setSdioIrq",
+          "lineNumber": 870
+        },
+        {
+          "caller": "MmcCntlrCreatSdioIrqThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 884
+        },
+        {
+          "caller": "MmcCntlrCreatSdioIrqThread",
+          "callee": "OsalSemInit",
+          "lineNumber": 889
+        },
+        {
+          "caller": "MmcCntlrCreatSdioIrqThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 891
+        },
+        {
+          "caller": "MmcCntlrCreatSdioIrqThread",
+          "callee": "OsalThreadCreate",
+          "lineNumber": 895
+        },
+        {
+          "caller": "MmcCntlrCreatSdioIrqThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 897
+        },
+        {
+          "caller": "MmcCntlrCreatSdioIrqThread",
+          "callee": "OsalSemDestroy",
+          "lineNumber": 898
+        },
+        {
+          "caller": "MmcCntlrCreatSdioIrqThread",
+          "callee": "memset_s",
+          "lineNumber": 902
+        },
+        {
+          "caller": "MmcCntlrCreatSdioIrqThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 903
+        },
+        {
+          "caller": "MmcCntlrCreatSdioIrqThread",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 904
+        },
+        {
+          "caller": "MmcCntlrCreatSdioIrqThread",
+          "callee": "OsalSemDestroy",
+          "lineNumber": 905
+        },
+        {
+          "caller": "MmcCntlrCreatSdioIrqThread",
+          "callee": "OsalThreadStart",
+          "lineNumber": 911
+        },
+        {
+          "caller": "MmcCntlrCreatSdioIrqThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 913
+        },
+        {
+          "caller": "MmcCntlrCreatSdioIrqThread",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 914
+        },
+        {
+          "caller": "MmcCntlrCreatSdioIrqThread",
+          "callee": "OsalSemDestroy",
+          "lineNumber": 915
+        },
+        {
+          "caller": "MmcCntlrCreatSdioIrqThread",
+          "callee": "setSdioIrq",
+          "lineNumber": 920
+        },
+        {
+          "caller": "MmcCntlrDestroySdioIrqThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 930
+        },
+        {
+          "caller": "MmcCntlrDestroySdioIrqThread",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 935
+        },
+        {
+          "caller": "MmcCntlrDestroySdioIrqThread",
+          "callee": "OsalSemDestroy",
+          "lineNumber": 936
+        },
+        {
+          "caller": "MmcCntlrNotifySdioIrqThread",
+          "callee": "HDF_LOGD",
+          "lineNumber": 945
+        },
+        {
+          "caller": "MmcCntlrNotifySdioIrqThread",
+          "callee": "OsalSemPost",
+          "lineNumber": 955
+        },
+        {
+          "caller": "MmcCntlrParse",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1000
+        },
+        {
+          "caller": "MmcCntlrParse",
+          "callee": "HCS_NODE_HAS_PROP",
+          "lineNumber": 1005
+        },
+        {
+          "caller": "MmcCntlrParse",
+          "callee": "HCS_FOREACH_CHILD_VARGS",
+          "lineNumber": 1006
+        },
+        {
+          "caller": "MmcCntlrParseCapability",
+          "callee": "GetUint16",
+          "lineNumber": 1017
+        },
+        {
+          "caller": "MmcCntlrParseCapability",
+          "callee": "GetUint32",
+          "lineNumber": 1021
+        },
+        {
+          "caller": "MmcCntlrParseCapability",
+          "callee": "GetUint32",
+          "lineNumber": 1025
+        },
+        {
+          "caller": "MmcCntlrParseCapability",
+          "callee": "GetUint32",
+          "lineNumber": 1029
+        },
+        {
+          "caller": "MmcCntlrParseCapability",
+          "callee": "GetUint32",
+          "lineNumber": 1033
+        },
+        {
+          "caller": "MmcCntlrParseCapability",
+          "callee": "GetUint32",
+          "lineNumber": 1038
+        },
+        {
+          "caller": "MmcCntlrParseCapability",
+          "callee": "GetUint32",
+          "lineNumber": 1042
+        },
+        {
+          "caller": "MmcCntlrParseCapability",
+          "callee": "GetUint32",
+          "lineNumber": 1047
+        },
+        {
+          "caller": "MmcCntlrParseCapability",
+          "callee": "GetUint32",
+          "lineNumber": 1051
+        },
+        {
+          "caller": "MmcCntlrParse",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1065
+        },
+        {
+          "caller": "MmcCntlrParse",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1071
+        },
+        {
+          "caller": "MmcCntlrParse",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 1074
+        },
+        {
+          "caller": "MmcCntlrParse",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1076
+        },
+        {
+          "caller": "MmcCntlrParse",
+          "callee": "GetUint16",
+          "lineNumber": 1080
+        },
+        {
+          "caller": "MmcCntlrParse",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1082
+        },
+        {
+          "caller": "MmcCntlrParse",
+          "callee": "HDF_LOGD",
+          "lineNumber": 1085
+        },
+        {
+          "caller": "MmcCntlrParse",
+          "callee": "GetUint32",
+          "lineNumber": 1087
+        },
+        {
+          "caller": "MmcCntlrParse",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1089
+        },
+        {
+          "caller": "MmcCntlrParse",
+          "callee": "HDF_LOGD",
+          "lineNumber": 1092
+        },
+        {
+          "caller": "MmcCntlrParse",
+          "callee": "MmcCntlrParseCapability",
+          "lineNumber": 1094
+        },
+        {
+          "caller": "MmcDeviceAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1104
+        },
+        {
+          "caller": "MmcDeviceAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1113
+        },
+        {
+          "caller": "MmcDeviceAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1117
+        },
+        {
+          "caller": "MmcDeviceAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1121
+        },
+        {
+          "caller": "MmcDeviceAdd",
+          "callee": "MmcCntlrGet",
+          "lineNumber": 1126
+        },
+        {
+          "caller": "MmcDeviceAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1127
+        },
+        {
+          "caller": "MmcDeviceAdd",
+          "callee": "PlatformManagerGet",
+          "lineNumber": 1131
+        },
+        {
+          "caller": "MmcDeviceAdd",
+          "callee": "PlatformDeviceAdd",
+          "lineNumber": 1132
+        },
+        {
+          "caller": "MmcDeviceAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1134
+        },
+        {
+          "caller": "MmcDeviceAdd",
+          "callee": "MmcCntlrPut",
+          "lineNumber": 1135
+        },
+        {
+          "caller": "MmcDeviceAdd",
+          "callee": "MmcBlockInit",
+          "lineNumber": 1140
+        },
+        {
+          "caller": "MmcDeviceAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1142
+        },
+        {
+          "caller": "MmcDeviceAdd",
+          "callee": "MmcCntlrPut",
+          "lineNumber": 1143
+        },
+        {
+          "caller": "MmcDeviceAdd",
+          "callee": "PlatformDeviceDel",
+          "lineNumber": 1144
+        },
+        {
+          "caller": "MmcDeviceRemove",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1154
+        },
+        {
+          "caller": "MmcDeviceRemove",
+          "callee": "MmcBlockUninit",
+          "lineNumber": 1158
+        },
+        {
+          "caller": "MmcDeviceRemove",
+          "callee": "PlatformDeviceDel",
+          "lineNumber": 1160
+        },
+        {
+          "caller": "MmcDeviceRemove",
+          "callee": "MmcCntlrPut",
+          "lineNumber": 1161
+        },
+        {
+          "caller": "MmcDevicePut",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1181
+        },
+        {
+          "caller": "MmcDevicePut",
+          "callee": "PlatformDevicePut",
+          "lineNumber": 1184
+        },
+        {
+          "caller": "MmcDeviceAddOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1190
+        },
+        {
+          "caller": "MmcDeviceAddOps",
+          "callee": "SdioDeviceAddOps",
+          "lineNumber": 1195
+        },
+        {
+          "caller": "MmcDeviceAddOps",
+          "callee": "EmmcDeviceAddOps",
+          "lineNumber": 1200
+        },
+        {
+          "caller": "MmcDeviceRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1224
+        },
+        {
+          "caller": "MmcDeviceRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1228
+        },
+        {
+          "caller": "MmcDeviceRead",
+          "callee": "MmcDeviceFillRwInfo",
+          "lineNumber": 1238
+        },
+        {
+          "caller": "MmcDeviceRead",
+          "callee": "MmcSendReadWriteBlocks",
+          "lineNumber": 1241
+        },
+        {
+          "caller": "MmcDeviceRead",
+          "callee": "MmcSetupReadWriteBlocksCmd",
+          "lineNumber": 1244
+        },
+        {
+          "caller": "MmcDeviceRead",
+          "callee": "MmcCntlrAddRequestMsgToQueue",
+          "lineNumber": 1245
+        },
+        {
+          "caller": "MmcDeviceRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1248
+        },
+        {
+          "caller": "MmcDeviceWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1270
+        },
+        {
+          "caller": "MmcDeviceWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1274
+        },
+        {
+          "caller": "MmcDeviceWrite",
+          "callee": "MmcDeviceFillRwInfo",
+          "lineNumber": 1284
+        },
+        {
+          "caller": "MmcDeviceWrite",
+          "callee": "MmcSendReadWriteBlocks",
+          "lineNumber": 1287
+        },
+        {
+          "caller": "MmcDeviceWrite",
+          "callee": "MmcSetupReadWriteBlocksCmd",
+          "lineNumber": 1290
+        },
+        {
+          "caller": "MmcDeviceWrite",
+          "callee": "MmcCntlrAddRequestMsgToQueue",
+          "lineNumber": 1291
+        },
+        {
+          "caller": "MmcDeviceWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1294
+        },
+        {
+          "caller": "MmcDeviceErase",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1313
+        },
+        {
+          "caller": "MmcDeviceErase",
+          "callee": "MmcSendErase",
+          "lineNumber": 1323
+        },
+        {
+          "caller": "MmcDeviceErase",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1325
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 39,
+        "functionCount": 51,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/src/mmc/mmc_dispatch.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 110,
+      "nonEmptyLines": 94,
+      "functions": [
+        {
+          "name": "MmcCmdDevPresent",
+          "startLine": 15,
+          "endLine": 26,
+          "params": [
+            "cntlr",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "MmcDispatch",
+          "startLine": 28,
+          "endLine": 36,
+          "params": [
+            "cntlr",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "EmmcCmdGetCid",
+          "startLine": 38,
+          "endLine": 60,
+          "params": [
+            "cntlr",
+            "reply"
+          ]
+        },
+        {
+          "name": "EmmcDispatch",
+          "startLine": 62,
+          "endLine": 72,
+          "params": [
+            "cntlr",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "SdioDispatch",
+          "startLine": 74,
+          "endLine": 81,
+          "params": [
+            "cntlr",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "MmcIoDispatch",
+          "startLine": 83,
+          "endLine": 110,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MmcIoDispatch",
+          "line": 83,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MmcCmdDevPresent",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 21
+        },
+        {
+          "caller": "MmcCmdDevPresent",
+          "callee": "MmcCntlrDevPresent",
+          "lineNumber": 21
+        },
+        {
+          "caller": "MmcCmdDevPresent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 22
+        },
+        {
+          "caller": "MmcDispatch",
+          "callee": "MmcCmdDevPresent",
+          "lineNumber": 31
+        },
+        {
+          "caller": "MmcDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 33
+        },
+        {
+          "caller": "EmmcCmdGetCid",
+          "callee": "HDF_LOGE",
+          "lineNumber": 44
+        },
+        {
+          "caller": "EmmcCmdGetCid",
+          "callee": "EmmcDeviceGetCid",
+          "lineNumber": 48
+        },
+        {
+          "caller": "EmmcCmdGetCid",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "EmmcCmdGetCid",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 54
+        },
+        {
+          "caller": "EmmcCmdGetCid",
+          "callee": "HDF_LOGE",
+          "lineNumber": 55
+        },
+        {
+          "caller": "EmmcDispatch",
+          "callee": "EmmcCmdGetCid",
+          "lineNumber": 67
+        },
+        {
+          "caller": "EmmcDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 69
+        },
+        {
+          "caller": "MmcIoDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 89
+        },
+        {
+          "caller": "MmcIoDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 95
+        },
+        {
+          "caller": "MmcIoDispatch",
+          "callee": "MmcDispatch",
+          "lineNumber": 100
+        },
+        {
+          "caller": "MmcIoDispatch",
+          "callee": "EmmcDispatch",
+          "lineNumber": 102
+        },
+        {
+          "caller": "MmcIoDispatch",
+          "callee": "SdioDispatch",
+          "lineNumber": 104
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 6,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/storage/src/mmc/mmc_emmc.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 59,
+      "nonEmptyLines": 52,
+      "functions": [
+        {
+          "name": "EmmcDeviceDefaultGetCid",
+          "startLine": 14,
+          "endLine": 24,
+          "params": [
+            "dev",
+            "cid",
+            "len"
+          ]
+        },
+        {
+          "name": "EmmcDeviceGetCid",
+          "startLine": 30,
+          "endLine": 45,
+          "params": [
+            "dev",
+            "cid",
+            "len"
+          ]
+        },
+        {
+          "name": "EmmcDeviceAddOps",
+          "startLine": 47,
+          "endLine": 59,
+          "params": [
+            "dev",
+            "ops"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "EmmcDeviceOps",
+          "startLine": 26,
+          "endLine": 26,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "EmmcDeviceOps",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "EmmcDeviceGetCid",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "EmmcDeviceAddOps",
+          "line": 47,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "EmmcDeviceDefaultGetCid",
+          "callee": "memcpy_s",
+          "lineNumber": 18
+        },
+        {
+          "caller": "EmmcDeviceDefaultGetCid",
+          "callee": "HDF_LOGE",
+          "lineNumber": 20
+        },
+        {
+          "caller": "EmmcDeviceGetCid",
+          "callee": "HDF_LOGE",
+          "lineNumber": 33
+        },
+        {
+          "caller": "EmmcDeviceGetCid",
+          "callee": "HDF_LOGE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "EmmcDeviceGetCid",
+          "callee": "HDF_LOGE",
+          "lineNumber": 41
+        },
+        {
+          "caller": "EmmcDeviceGetCid",
+          "callee": "getCid",
+          "lineNumber": 44
+        },
+        {
+          "caller": "EmmcDeviceAddOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "EmmcDeviceAddOps",
+          "callee": "HDF_LOGD",
+          "lineNumber": 55
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    }
+  ]
+}

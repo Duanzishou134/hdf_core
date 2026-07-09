@@ -1,0 +1,1352 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/src/attr/AttributeArea.js",
+      "type": "file",
+      "name": "AttributeArea.js",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/attr/AttributeArea.js",
+      "summary": "属性编辑区域 UI 组件，动态生成输入框、选择器、标签按钮等交互控件，用于编辑 HCS 节点的属性值，并支持回调注册与事件通知。",
+      "tags": [
+        "hcs",
+        "editor",
+        "ui-component",
+        "form",
+        "attribute"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/src/AttrEditor.js",
+      "type": "file",
+      "name": "AttrEditor.js",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/AttrEditor.js",
+      "summary": "HCS 属性编辑器，提供节点类型的属性编辑面板，支持数据节点、复制节点、删除节点、模板节点和属性定义节点的表单式编辑界面，并通过 AttributeArea 渲染 UI 控件。",
+      "tags": [
+        "hcs",
+        "editor",
+        "attribute",
+        "ui-panel",
+        "form"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/src/engine/control/XButton.js",
+      "type": "file",
+      "name": "XButton.js",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/control/XButton.js",
+      "summary": "可移动按钮控件，支持位置调整、自定义绘制和触摸/点击检测，用于编辑器的交互式 UI 按钮。",
+      "tags": [
+        "ui-component",
+        "button",
+        "interaction",
+        "control"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/src/engine/control/XSelect.js",
+      "type": "file",
+      "name": "XSelect.js",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/control/XSelect.js",
+      "summary": "下拉选择器控件，支持选项列表重置、自定义颜色绘制和触摸交互，带回调注册机制用于通知选择变更。",
+      "tags": [
+        "ui-component",
+        "select",
+        "dropdown",
+        "interaction"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "type": "file",
+      "name": "GLFrame.js",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "summary": "WebGL 帧循环框架，封装了 WebGL 上下文的初始化、渲染循环调度、触摸/鼠标/键盘事件分发，并导出 GLFrame 类和 gl 全局上下文供图形渲染使用。",
+      "tags": [
+        "webgl",
+        "rendering",
+        "event-handling",
+        "canvas",
+        "engine"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/shaders/shader_fast.js",
+      "type": "file",
+      "name": "shader_fast.js",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/graphics/shaders/shader_fast.js",
+      "summary": "快速渲染管线 GLSL 着色器源码，包含顶点着色器和片段着色器的完整 GLSL 字符串定义，被 XShader 加载编译。",
+      "tags": [
+        "glsl",
+        "shader",
+        "rendering",
+        "vertex-shader",
+        "fragment-shader"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js",
+      "type": "file",
+      "name": "X2DFast.js",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js",
+      "summary": "高性能 2D 图形渲染器，封装 WebGL 绘制原语（圆形、矩形、直线、文本），支持剪切区域、变换矩阵和缓冲区管理，用于编辑器的快速渲染管线。",
+      "tags": [
+        "webgl",
+        "2d-graphics",
+        "rendering",
+        "canvas",
+        "engine"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XMat4.js",
+      "type": "file",
+      "name": "XMat4.js",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/graphics/XMat4.js",
+      "summary": "4x4 矩阵数学库，提供旋转、缩放、平移、透视投影和正交投影矩阵的构建与复合运算，为 WebGL 3D 变换管线提供底层支持。",
+      "tags": [
+        "math",
+        "matrix",
+        "transform",
+        "3d",
+        "webgl"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XShader.js",
+      "type": "file",
+      "name": "XShader.js",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/graphics/XShader.js",
+      "summary": "WebGL 着色器管理器，负责着色器程序的编译、链接和使用，封装 GLSL 源码初始化与上下文绑定。",
+      "tags": [
+        "webgl",
+        "shader",
+        "glsl",
+        "compilation",
+        "rendering"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XTexture.js",
+      "type": "file",
+      "name": "XTexture.js",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/graphics/XTexture.js",
+      "summary": "纹理资源管理器，处理图片纹理的加载、存储、裁剪区域管理和文本纹理生成，为 2D 绘制提供纹理素材缓存。",
+      "tags": [
+        "webgl",
+        "texture",
+        "image",
+        "cache",
+        "rendering"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/src/engine/RightMenu.js",
+      "type": "file",
+      "name": "RightMenu.js",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/RightMenu.js",
+      "summary": "右键菜单组件，支持按钮和分组布局的动态渲染、点击检测与回调，用于编辑器的上下文菜单交互。",
+      "tags": [
+        "ui-component",
+        "context-menu",
+        "interaction",
+        "engine"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/src/engine/XDefine.js",
+      "type": "file",
+      "name": "XDefine.js",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/XDefine.js",
+      "summary": "屏幕定义模块，封装逻辑屏幕尺寸与像素比率计算，为所有 UI 和图形组件提供坐标基准和缩放参数。",
+      "tags": [
+        "engine",
+        "screen",
+        "coordinate",
+        "scaling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "type": "file",
+      "name": "XTools.js",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "summary": "通用工具集，提供矩形碰撞检测、角度/距离计算、高精度计时器、随机数生成和 URL 参数解析等基础函数。",
+      "tags": [
+        "utility",
+        "math",
+        "geometry",
+        "timer",
+        "engine"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hcs-view/hcsWebView/src/attr/AttributeArea.js:AttributeArea",
+      "type": "class",
+      "name": "AttributeArea",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/attr/AttributeArea.js",
+      "lineRange": [
+        18,
+        205
+      ],
+      "summary": "属性编辑区域 UI 管理类，动态创建和管理输入控件（文本框、选择器、按钮等），提供编辑面板的完整生命周期方法。",
+      "tags": [
+        "hcs",
+        "ui-component",
+        "form-controls",
+        "singleton"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:framework/tools/hcs-view/hcsWebView/src/AttrEditor.js:AttrEditor",
+      "type": "class",
+      "name": "AttrEditor",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/AttrEditor.js",
+      "lineRange": [
+        29,
+        388
+      ],
+      "summary": "属性编辑器类，管理 HCS 节点的属性编辑面板生命周期，根据节点类型动态生成编辑表单并处理用户输入变更。",
+      "tags": [
+        "hcs",
+        "editor",
+        "attribute-editing",
+        "singleton"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:framework/tools/hcs-view/hcsWebView/src/engine/control/XButton.js:XButton",
+      "type": "class",
+      "name": "XButton",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/control/XButton.js",
+      "lineRange": [
+        18,
+        128
+      ],
+      "summary": "可交互按钮控件类，支持坐标移动、自定义绘制样式（圆角、边框、渐变）和触摸命中检测。",
+      "tags": [
+        "ui-component",
+        "button",
+        "interaction"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/tools/hcs-view/hcsWebView/src/engine/control/XSelect.js:XSelect",
+      "type": "class",
+      "name": "XSelect",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/control/XSelect.js",
+      "lineRange": [
+        19,
+        158
+      ],
+      "summary": "下拉选择器控件类，管理选项列表、选中状态、颜色样式和触摸交互，带回调通知机制。",
+      "tags": [
+        "ui-component",
+        "select",
+        "dropdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:GLFrame",
+      "type": "class",
+      "name": "GLFrame",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "lineRange": [
+        149,
+        207
+      ],
+      "summary": "WebGL 帧循环管理类，封装主循环调度、事件回调和视口调整，驱动编辑器渲染管线的持续刷新。",
+      "tags": [
+        "webgl",
+        "render-loop",
+        "singleton"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:touchStart",
+      "type": "function",
+      "name": "touchStart",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "lineRange": [
+        37,
+        47
+      ],
+      "summary": "触摸开始事件处理器，记录触摸起始坐标。",
+      "tags": [
+        "event-handler",
+        "touch"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:touchMove",
+      "type": "function",
+      "name": "touchMove",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "lineRange": [
+        48,
+        55
+      ],
+      "summary": "触摸移动事件处理器，转发移动事件。",
+      "tags": [
+        "event-handler",
+        "touch"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:touchEnd",
+      "type": "function",
+      "name": "touchEnd",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "lineRange": [
+        56,
+        63
+      ],
+      "summary": "触摸结束事件处理器，转发抬起事件。",
+      "tags": [
+        "event-handler",
+        "touch"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:mouseDown",
+      "type": "function",
+      "name": "mouseDown",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "lineRange": [
+        65,
+        83
+      ],
+      "summary": "鼠标按下事件处理器，获取 Canvas 相对坐标并转发点击事件，包含坐标计算和事件对象构建逻辑。",
+      "tags": [
+        "event-handler",
+        "mouse"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:mouseMove",
+      "type": "function",
+      "name": "mouseMove",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "lineRange": [
+        84,
+        91
+      ],
+      "summary": "鼠标移动事件处理器，跟踪鼠标移动坐标。",
+      "tags": [
+        "event-handler",
+        "mouse"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:mouseUp",
+      "type": "function",
+      "name": "mouseUp",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "lineRange": [
+        92,
+        110
+      ],
+      "summary": "鼠标释放事件处理器，计算释放时的 Canvas 坐标并转发事件。",
+      "tags": [
+        "event-handler",
+        "mouse"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:keyDown",
+      "type": "function",
+      "name": "keyDown",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "lineRange": [
+        112,
+        142
+      ],
+      "summary": "键盘事件处理器，将键盘事件映射到编辑器命令（方向键移动、Ctrl+操作等），支持文本输入捕获。",
+      "tags": [
+        "event-handler",
+        "keyboard",
+        "input"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:mainLoop",
+      "type": "function",
+      "name": "mainLoop",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "lineRange": [
+        144,
+        147
+      ],
+      "summary": "渲染主循环入口函数，通过 requestAnimationFrame 驱动逐帧绘制。",
+      "tags": [
+        "render-loop",
+        "webgl"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js:X2DFast",
+      "type": "class",
+      "name": "X2DFast",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js",
+      "lineRange": [
+        26,
+        263
+      ],
+      "summary": "高性能 2D 图形渲染器类，封装 WebGL 原语绘制、变换矩阵管理、剪切区域操作和文本渲染，是编辑器的核心渲染后端。",
+      "tags": [
+        "webgl",
+        "2d-graphics",
+        "rendering",
+        "singleton"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XMat4.js:XMat4",
+      "type": "class",
+      "name": "XMat4",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/graphics/XMat4.js",
+      "lineRange": [
+        18,
+        206
+      ],
+      "summary": "4x4 矩阵类，提供三维空间变换矩阵的构建（旋转、缩放、平移、透视、正交）和复合运算，为 WebGL 管线的基础数学模块。",
+      "tags": [
+        "math",
+        "matrix",
+        "3d-transform",
+        "webgl"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XShader.js:XShader",
+      "type": "class",
+      "name": "XShader",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/graphics/XShader.js",
+      "lineRange": [
+        20,
+        115
+      ],
+      "summary": "WebGL 着色器程序管理器（单例），封装着色器编译、链接和激活逻辑，是 GLSL 与 JavaScript 的桥接层。",
+      "tags": [
+        "webgl",
+        "shader",
+        "glsl",
+        "singleton"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XTexture.js:XTexture",
+      "type": "class",
+      "name": "XTexture",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/graphics/XTexture.js",
+      "lineRange": [
+        18,
+        270
+      ],
+      "summary": "纹理资源管理器（单例），管理图片/文字纹理的 GPU 上传、裁剪区域计算和缓存生命周期。",
+      "tags": [
+        "webgl",
+        "texture",
+        "cache",
+        "singleton"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:framework/tools/hcs-view/hcsWebView/src/engine/RightMenu.js:RightMenu",
+      "type": "class",
+      "name": "RightMenu",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/RightMenu.js",
+      "lineRange": [
+        34,
+        226
+      ],
+      "summary": "右键菜单管理类，支持按钮项和分组项的增删、布局绘制和触摸命中检测，为编辑器提供上下文操作入口。",
+      "tags": [
+        "ui-component",
+        "context-menu"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:framework/tools/hcs-view/hcsWebView/src/engine/XDefine.js:Scr",
+      "type": "class",
+      "name": "Scr",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/XDefine.js",
+      "lineRange": [
+        17,
+        43
+      ],
+      "summary": "逻辑屏幕配置类，根据设备像素比计算逻辑尺寸，为所有 UI 组件提供统一的坐标缩放基准。",
+      "tags": [
+        "screen",
+        "coordinate",
+        "dpi"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:XTools",
+      "type": "class",
+      "name": "XTools",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "lineRange": [
+        15,
+        36
+      ],
+      "summary": "工具类封装，提供矩形碰撞检测（InRect）等通用辅助方法。",
+      "tags": [
+        "utility",
+        "geometry"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:fAngle",
+      "type": "function",
+      "name": "fAngle",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "lineRange": [
+        37,
+        39
+      ],
+      "summary": "计算点 (x, y) 相对于原点的角度（弧度）。",
+      "tags": [
+        "math",
+        "geometry",
+        "angle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:iDistance",
+      "type": "function",
+      "name": "iDistance",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "lineRange": [
+        40,
+        42
+      ],
+      "summary": "计算点 (x, y) 到原点的欧几里得距离。",
+      "tags": [
+        "math",
+        "geometry",
+        "distance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:freshTime",
+      "type": "function",
+      "name": "freshTime",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "lineRange": [
+        45,
+        48
+      ],
+      "summary": "基于 performance.now() 的高精度时间戳获取函数，用于帧同步。",
+      "tags": [
+        "timer",
+        "performance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:TimeMS",
+      "type": "function",
+      "name": "TimeMS",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "lineRange": [
+        50,
+        53
+      ],
+      "summary": "获取当前毫秒级时间戳。",
+      "tags": [
+        "timer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:RandInt",
+      "type": "function",
+      "name": "RandInt",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "lineRange": [
+        54,
+        56
+      ],
+      "summary": "生成指定范围内的随机整数。",
+      "tags": [
+        "random",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:GetURL",
+      "type": "function",
+      "name": "GetURL",
+      "filePath": "framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "lineRange": [
+        58,
+        64
+      ],
+      "summary": "解析 URL 查询参数并返回键值对对象，用于加载页面初始化参数。",
+      "tags": [
+        "url",
+        "parameter-parsing"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/attr/AttributeArea.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/attr/AttributeArea.js:AttributeArea",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/AttrEditor.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/AttrEditor.js:AttrEditor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/control/XButton.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/control/XButton.js:XButton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/control/XSelect.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/control/XSelect.js:XSelect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:GLFrame",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:touchStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:touchMove",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:touchEnd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:mouseDown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:mouseMove",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:mouseUp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:keyDown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:mainLoop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js:X2DFast",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XMat4.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XMat4.js:XMat4",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XShader.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XShader.js:XShader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XTexture.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XTexture.js:XTexture",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/RightMenu.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/RightMenu.js:RightMenu",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/XDefine.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/XDefine.js:Scr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:XTools",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:fAngle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:iDistance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:freshTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:TimeMS",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:RandInt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:GetURL",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/attr/AttributeArea.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/XDefine.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/AttrEditor.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/hcs/ModifyNode.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/AttrEditor.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/attr/AttributeArea.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/AttrEditor.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/XDefine.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/AttrEditor.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/AttrEditor.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/message/XMessage.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/AttrEditor.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/control/XButton.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/XDefine.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/control/XButton.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/control/XButton.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/control/XButton.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/control/XSelect.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/control/XSelect.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/XDefine.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/control/XSelect.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/control/XSelect.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XShader.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XMat4.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/shaders/shader_fast.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/hcs/NapiLog.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XShader.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XMat4.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XTexture.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/hcs/NapiLog.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/XDefine.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XMat4.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/hcs/NapiLog.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XShader.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XShader.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/hcs/NapiLog.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XTexture.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/XDefine.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XTexture.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XTexture.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/hcs/NapiLog.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/RightMenu.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/XDefine.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/RightMenu.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/RightMenu.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/message/XMessage.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/RightMenu.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/XDefine.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:GLFrame",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:touchStart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:touchMove",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:touchEnd",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:mouseDown",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:mouseMove",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:mouseUp",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:keyDown",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js:mainLoop",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/XDefine.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/XDefine.js:Scr",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:XTools",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:fAngle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:iDistance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:freshTime",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:TimeMS",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:RandInt",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "target": "function:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:GetURL",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js:X2DFast",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XMat4.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XMat4.js:XMat4",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XShader.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XShader.js:XShader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XTexture.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XTexture.js:XTexture",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/AttrEditor.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/attr/AttributeArea.js:AttributeArea",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XShader.js:XShader",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XMat4.js:XMat4",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/RightMenu.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:XTools",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/control/XButton.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js:X2DFast",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/control/XSelect.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js:X2DFast",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/control/XSelect.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:XTools",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XShader.js:XShader",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XMat4.js:XMat4",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XTexture.js:XTexture",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XShader.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js:XTools",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XTexture.js",
+      "target": "class:framework/tools/hcs-view/hcsWebView/src/engine/XDefine.js:Scr",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XShader.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/shaders/shader_fast.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/shaders/shader_fast.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/XDefine.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/control/XButton.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/control/XSelect.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XMat4.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/hcs/NapiLog.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/X2DFast.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/hcs/NapiLog.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XTexture.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/engine/XTools.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/graphics/XTexture.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/hcs/NapiLog.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/GLFrame.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/hcs/NapiLog.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:framework/tools/hcs-view/hcsWebView/src/engine/RightMenu.js",
+      "target": "file:framework/tools/hcs-view/hcsWebView/src/index.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

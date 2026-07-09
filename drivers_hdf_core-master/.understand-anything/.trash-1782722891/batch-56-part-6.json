@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "id": "file:adapter/khdf/liteos/network/include/net_device_adapter.h",
+      "type": "file",
+      "name": "net_device_adapter.h",
+      "filePath": "adapter/khdf/liteos/network/include/net_device_adapter.h",
+      "summary": "网络设备适配器头文件，定义HDF网络设备到LwIP的适配接口。",
+      "tags": [
+        "头文件",
+        "网络",
+        "适配器",
+        "接口定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/network/include/net_device_types_adapter.h",
+      "type": "file",
+      "name": "net_device_types_adapter.h",
+      "filePath": "adapter/khdf/liteos/network/include/net_device_types_adapter.h",
+      "summary": "网络设备类型适配头文件，定义网络设备相关的适配类型和结构体。",
+      "tags": [
+        "头文件",
+        "网络",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/network/include/netbuf_adapter.h",
+      "type": "file",
+      "name": "netbuf_adapter.h",
+      "filePath": "adapter/khdf/liteos/network/include/netbuf_adapter.h",
+      "summary": "网络缓冲区适配器头文件，定义NetBuf缓冲区结构和操作接口。",
+      "tags": [
+        "头文件",
+        "网络",
+        "缓冲区",
+        "接口定义"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/khdf/liteos/network/include/net_device_adapter.h",
+      "target": "file:adapter/khdf/liteos/network/include/net_device_types_adapter.h",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/include/net_device_adapter.h",
+      "target": "file:adapter/khdf/liteos/network/include/netbuf_adapter.h",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/include/net_device_types_adapter.h",
+      "target": "file:adapter/khdf/liteos/network/include/netbuf_adapter.h",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

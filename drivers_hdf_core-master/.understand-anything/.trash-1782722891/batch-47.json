@@ -1,0 +1,605 @@
+{
+  "nodes": [
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/src/osal_spinlock.c",
+      "type": "file",
+      "name": "osal_spinlock.c",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_spinlock.c",
+      "summary": "鸿蒙内核自旋锁实现文件，提供OsalSpinInit/Lock/Unlock等8个自旋锁操作接口，支持普通锁、关中断锁和保存中断状态锁。",
+      "tags": ["自旋锁", "鸿蒙内核", "同步", "并发控制", "中断安全"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_spinlock.c:OsalSpinInit",
+      "type": "function",
+      "name": "OsalSpinInit",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_spinlock.c",
+      "lineRange": [23, 42],
+      "summary": "初始化鸿蒙内核自旋锁，分配内存并通过udk_spinlock_init初始化底层自旋锁对象。",
+      "tags": ["自旋锁", "初始化", "鸿蒙内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_spinlock.c:OsalSpinLock",
+      "type": "function",
+      "name": "OsalSpinLock",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_spinlock.c",
+      "lineRange": [56, 73],
+      "summary": "获取鸿蒙内核自旋锁，调用udk_spinlock_lock加锁。",
+      "tags": ["自旋锁", "加锁", "鸿蒙内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/src/osal_thread.c",
+      "type": "file",
+      "name": "osal_thread.c",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_thread.c",
+      "summary": "鸿蒙内核线程管理实现文件，提供OsalThreadCreate/Start/Bind/Destroy等8个线程操作接口，使用ThreadWrapper封装线程上下文。",
+      "tags": ["线程管理", "鸿蒙内核", "并发", "调度"],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:adapter/khdf/hongmeng/osal/src/osal_thread.c:ThreadWrapper",
+      "type": "class",
+      "name": "ThreadWrapper",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_thread.c",
+      "lineRange": [29, 39],
+      "summary": "鸿蒙内核线程包装结构体，包含线程入口函数、参数、返回值、原子状态和CPU亲和性等线程控制信息。",
+      "tags": ["数据结构", "线程", "鸿蒙内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_thread.c:OsalThreadCreate",
+      "type": "function",
+      "name": "OsalThreadCreate",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_thread.c",
+      "lineRange": [47, 84],
+      "summary": "创建鸿蒙内核线程，分配ThreadWrapper结构，初始化互斥锁、条件变量和原子状态变量。",
+      "tags": ["线程创建", "鸿蒙内核", "并发"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_thread.c:OsalThreadStart",
+      "type": "function",
+      "name": "OsalThreadStart",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_thread.c",
+      "lineRange": [168, 206],
+      "summary": "启动鸿蒙内核线程，通过udk_thread_create创建底层线程，设置线程名和CPU亲和性，并唤醒线程执行。",
+      "tags": ["线程启动", "鸿蒙内核", "并发调度"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/src/osal_time.c",
+      "type": "file",
+      "name": "osal_time.c",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_time.c",
+      "summary": "鸿蒙内核时间管理实现文件，提供OsalGetTime/DiffTime/Sleep/MSleep/USleep/MDelay/UDelay等8个时间操作接口。",
+      "tags": ["时间管理", "鸿蒙内核", "定时器", "延迟"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_time.c:OsalGetTime",
+      "type": "function",
+      "name": "OsalGetTime",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_time.c",
+      "lineRange": [51, 72],
+      "summary": "获取鸿蒙内核系统时间，通过udk_clock_gettime获取当前时钟值。",
+      "tags": ["时间管理", "系统时钟", "鸿蒙内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/src/osal_timer.c",
+      "type": "file",
+      "name": "osal_timer.c",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_timer.c",
+      "summary": "鸿蒙内核定时器实现文件，提供OsalTimerCreate/Start/Delete等定时器操作接口，支持单次和循环两种定时模式。",
+      "tags": ["定时器", "鸿蒙内核", "时间管理"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/src/osal_workqueue.c",
+      "type": "file",
+      "name": "osal_workqueue.c",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_workqueue.c",
+      "summary": "鸿蒙内核工作队列实现文件，提供HdfWorkQueueInit/AddWork/CancelWorkSync等13个工作项管理接口，支持即时任务和延迟任务。",
+      "tags": ["工作队列", "鸿蒙内核", "异步任务", "延迟执行"],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:adapter/khdf/hongmeng/osal/src/osal_workqueue.c:OsalHdfWork",
+      "type": "class",
+      "name": "OsalHdfWork",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_workqueue.c",
+      "lineRange": [27, 31],
+      "summary": "鸿蒙内核工作项结构体，封装即时工作项的内核work对象、回调函数和参数。",
+      "tags": ["数据结构", "工作队列", "鸿蒙内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:adapter/khdf/hongmeng/osal/src/osal_workqueue.c:OsalHdfDelayedWork",
+      "type": "class",
+      "name": "OsalHdfDelayedWork",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_workqueue.c",
+      "lineRange": [33, 37],
+      "summary": "鸿蒙内核延迟工作项结构体，封装延迟工作项的内核dwork对象、回调函数和参数。",
+      "tags": ["数据结构", "工作队列", "延迟任务", "鸿蒙内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_workqueue.c:HdfWorkQueueInit",
+      "type": "function",
+      "name": "HdfWorkQueueInit",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_workqueue.c",
+      "lineRange": [39, 62],
+      "summary": "初始化鸿蒙内核HDF工作队列，通过udk_workqueue_alloc分配内核工作队列资源。",
+      "tags": ["工作队列", "初始化", "鸿蒙内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:adapter/khdf/hongmeng/README_zh.md",
+      "type": "document",
+      "name": "README_zh.md",
+      "filePath": "adapter/khdf/hongmeng/README_zh.md",
+      "summary": "鸿蒙内核适配层空白中文说明文档。",
+      "tags": ["documentation", "鸿蒙内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:adapter/khdf/hongmeng/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "adapter/khdf/hongmeng/README.md",
+      "summary": "鸿蒙内核适配层空白英文说明文档。",
+      "tags": ["documentation", "鸿蒙内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/include/core/hdf_driver_module.h",
+      "type": "file",
+      "name": "hdf_driver_module.h",
+      "filePath": "adapter/khdf/linux/include/core/hdf_driver_module.h",
+      "summary": "Linux内核HDF驱动模块核心头文件，定义HDF驱动模块的注册和管理接口宏，驱动入口点声明规范。",
+      "tags": ["头文件", "驱动模块", "linux内核", "驱动框架"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/Kconfig",
+      "type": "file",
+      "name": "Kconfig",
+      "filePath": "adapter/khdf/linux/Kconfig",
+      "summary": "Linux内核HDF适配层Kconfig配置文件，定义HDF驱动框架在Linux内核中的编译配置选项和菜单结构。",
+      "tags": ["configuration", "linux内核", "编译配置", "kconfig"],
+      "complexity": "simple"
+    },
+    {
+      "id": "service:adapter/khdf/linux/manager/Makefile",
+      "type": "service",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/linux/manager/Makefile",
+      "summary": "Linux内核HDF设备管理器构建文件，定义devmgr_load、devmgr_pm_reg、hdf_kevent和sym_export等模块的编译规则。",
+      "tags": ["infrastructure", "build-system", "linux内核", "设备管理"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/linux/manager/src/devmgr_load.c",
+      "type": "file",
+      "name": "devmgr_load.c",
+      "filePath": "adapter/khdf/linux/manager/src/devmgr_load.c",
+      "summary": "Linux内核设备管理器加载入口，实现DeviceManagerInit函数，负责启动Linux内核HDF设备管理服务。",
+      "tags": ["设备管理", "linux内核", "入口点", "驱动加载"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/manager/src/devmgr_pm_reg.c",
+      "type": "file",
+      "name": "devmgr_pm_reg.c",
+      "filePath": "adapter/khdf/linux/manager/src/devmgr_pm_reg.c",
+      "summary": "Linux内核设备管理器电源管理注册文件，实现DevMgrPmRegister函数，注册电源管理回调处理suspend和resume事件。",
+      "tags": ["电源管理", "linux内核", "设备管理", "suspend", "resume"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/manager/src/devmgr_pm_reg.c:DevMgrPmRegister",
+      "type": "function",
+      "name": "DevMgrPmRegister",
+      "filePath": "adapter/khdf/linux/manager/src/devmgr_pm_reg.c",
+      "lineRange": [82, 93],
+      "summary": "注册设备管理器电源管理通知回调，调用register_pm_notifier向Linux内核注册电源事件通知链。",
+      "tags": ["电源管理", "注册", "linux内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/manager/src/hdf_kevent.c",
+      "type": "file",
+      "name": "hdf_kevent.c",
+      "filePath": "adapter/khdf/linux/manager/src/hdf_kevent.c",
+      "summary": "Linux内核HDF内核事件驱动实现文件，提供HDF内核事件发送、分发、客户端管理和电源事件通知机制，支持framebuffer事件和电源管理通知。",
+      "tags": ["内核事件", "linux内核", "驱动", "事件分发", "电源管理"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:adapter/khdf/linux/manager/src/hdf_kevent.c:HdfKeventDriverBind",
+      "type": "function",
+      "name": "HdfKeventDriverBind",
+      "filePath": "adapter/khdf/linux/manager/src/hdf_kevent.c",
+      "lineRange": [390, 424],
+      "summary": "HDF内核事件驱动绑定函数，初始化HdfKeventModule模块，创建互斥锁和等待列表，分配模块内存。",
+      "tags": ["驱动绑定", "内核事件", "linux内核", "初始化"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/manager/src/hdf_kevent.c:SendKevent",
+      "type": "function",
+      "name": "SendKevent",
+      "filePath": "adapter/khdf/linux/manager/src/hdf_kevent.c",
+      "lineRange": [122, 172],
+      "summary": "发送内核事件的核心函数，准备事件数据，遍历客户端列表发送事件，支持同步等待客户端回复。",
+      "tags": ["内核事件", "事件发送", "linux内核", "核心逻辑"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/linux/manager/src/hdf_kevent.c:HdfKeventDriverInit",
+      "type": "function",
+      "name": "HdfKeventDriverInit",
+      "filePath": "adapter/khdf/linux/manager/src/hdf_kevent.c",
+      "lineRange": [426, 450],
+      "summary": "HDF内核事件驱动初始化函数，注册电源管理通知器和framebuffer通知客户端。",
+      "tags": ["驱动初始化", "内核事件", "linux内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/manager/src/sym_export.c",
+      "type": "file",
+      "name": "sym_export.c",
+      "filePath": "adapter/khdf/linux/manager/src/sym_export.c",
+      "summary": "Linux内核HDF符号导出文件，通过EXPORT_SYMBOL宏将HDF框架内部函数导出给其他内核模块使用。",
+      "tags": ["符号导出", "linux内核", "内核模块"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/model/audio/Kconfig",
+      "type": "file",
+      "name": "Kconfig",
+      "filePath": "adapter/khdf/linux/model/audio/Kconfig",
+      "summary": "Linux内核音频驱动模型Kconfig配置文件，定义音频相关驱动的编译选项和依赖关系。",
+      "tags": ["configuration", "linux内核", "音频", "kconfig"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "service:adapter/khdf/linux/model/audio/Makefile",
+      "type": "service",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/linux/model/audio/Makefile",
+      "summary": "Linux内核音频驱动模型构建文件，定义音频HDF适配层的编译规则和源文件列表。",
+      "tags": ["infrastructure", "build-system", "linux内核", "音频"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/linux/model/camera/include/camera_buffer_manager_adapter.h",
+      "type": "file",
+      "name": "camera_buffer_manager_adapter.h",
+      "filePath": "adapter/khdf/linux/model/camera/include/camera_buffer_manager_adapter.h",
+      "summary": "Linux内核Camera缓冲区管理器适配头文件，定义DMA缓冲区管理的接口函数声明。",
+      "tags": ["头文件", "camera", "dma缓冲区", "linux内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/model/camera/include/contig_dma.h",
+      "type": "file",
+      "name": "contig_dma.h",
+      "filePath": "adapter/khdf/linux/model/camera/include/contig_dma.h",
+      "summary": "Linux内核连续DMA缓冲区头文件，定义ContigBuffer连续物理内存DMA缓冲区的结构体和操作接口。",
+      "tags": ["头文件", "dma", "连续内存", "camera", "linux内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/model/camera/include/sg_dma.h",
+      "type": "file",
+      "name": "sg_dma.h",
+      "filePath": "adapter/khdf/linux/model/camera/include/sg_dma.h",
+      "summary": "Linux内核散聚DMA缓冲区头文件，定义SgDmaBuffer散聚模式DMA缓冲区的结构体和操作接口。",
+      "tags": ["头文件", "dma", "散聚内存", "camera", "linux内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/model/camera/include/virtual_malloc.h",
+      "type": "file",
+      "name": "virtual_malloc.h",
+      "filePath": "adapter/khdf/linux/model/camera/include/virtual_malloc.h",
+      "summary": "Linux内核虚拟内存分配头文件，定义VmallocBuffer虚拟内存DMA缓冲区的结构体和操作接口。",
+      "tags": ["头文件", "虚拟内存", "dma", "camera", "linux内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/model/camera/src/camera_buffer_manager_adapter.c",
+      "type": "file",
+      "name": "camera_buffer_manager_adapter.c",
+      "filePath": "adapter/khdf/linux/model/camera/src/camera_buffer_manager_adapter.c",
+      "summary": "Linux内核Camera缓冲区管理器适配实现文件，提供VM操作、DMA缓冲区管理、互斥锁和帧向量管理等内存适配接口。",
+      "tags": ["camera", "dma缓冲区", "linux内核", "内存管理", "适配层"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/linux/model/camera/src/contig_dma.c",
+      "type": "file",
+      "name": "contig_dma.c",
+      "filePath": "adapter/khdf/linux/model/camera/src/contig_dma.c",
+      "summary": "Linux内核连续DMA缓冲区实现文件，提供连续物理内存的DMA映射、mmap、attach/detach和内存同步等操作。",
+      "tags": ["dma", "连续内存", "camera", "linux内核", "内存映射"],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:adapter/khdf/linux/model/camera/src/contig_dma.c:ContigBuffer",
+      "type": "class",
+      "name": "ContigBuffer",
+      "filePath": "adapter/khdf/linux/model/camera/src/contig_dma.c",
+      "lineRange": [14, 32],
+      "summary": "连续DMA缓冲区结构体，包含设备指针、虚拟地址、DMA地址、散聚表和引用计数等连续物理内存DMA管理所需字段。",
+      "tags": ["数据结构", "dma", "连续内存", "camera"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/linux/model/camera/src/sg_dma.c",
+      "type": "file",
+      "name": "sg_dma.c",
+      "filePath": "adapter/khdf/linux/model/camera/src/sg_dma.c",
+      "summary": "Linux内核散聚DMA缓冲区实现文件，提供散聚模式物理内存的页分配、DMA映射、mmap和绑定/解绑操作。",
+      "tags": ["dma", "散聚内存", "camera", "linux内核", "页分配"],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:adapter/khdf/linux/model/camera/src/sg_dma.c:SgDmaBuffer",
+      "type": "class",
+      "name": "SgDmaBuffer",
+      "filePath": "adapter/khdf/linux/model/camera/src/sg_dma.c",
+      "lineRange": [14, 28],
+      "summary": "散聚DMA缓冲区结构体，包含页数组、帧向量、DMA方向、散聚表和引用计数等散聚模式DMA管理所需字段。",
+      "tags": ["数据结构", "dma", "散聚内存", "camera"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/linux/model/camera/src/virtual_malloc.c",
+      "type": "file",
+      "name": "virtual_malloc.c",
+      "filePath": "adapter/khdf/linux/model/camera/src/virtual_malloc.c",
+      "summary": "Linux内核虚拟内存DMA适配实现文件，提供vmalloc内存分配、mmap映射、DMA缓冲区绑定/解绑和帧向量管理。",
+      "tags": ["虚拟内存", "dma", "camera", "linux内核", "vmalloc"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:adapter/khdf/linux/model/display/Kconfig",
+      "type": "file",
+      "name": "Kconfig",
+      "filePath": "adapter/khdf/linux/model/display/Kconfig",
+      "summary": "Linux内核显示驱动模型Kconfig配置文件，定义Display HDF适配的编译选项。",
+      "tags": ["configuration", "linux内核", "display", "kconfig"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_spinlock.c:OsalSpinInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_spinlock.c:OsalSpinInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_spinlock.c:OsalSpinLock",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_spinlock.c:OsalSpinLock",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_thread.c",
+      "target": "class:adapter/khdf/hongmeng/osal/src/osal_thread.c:ThreadWrapper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_thread.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_thread.c:OsalThreadCreate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_thread.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_thread.c:OsalThreadCreate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_thread.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_thread.c:OsalThreadStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_thread.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_thread.c:OsalThreadStart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:adapter/khdf/hongmeng/osal/src/osal_thread.c:OsalThreadStart",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_thread.c:OsalThreadCreate",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_time.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_time.c:OsalGetTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_time.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_time.c:OsalGetTime",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_workqueue.c",
+      "target": "class:adapter/khdf/hongmeng/osal/src/osal_workqueue.c:OsalHdfWork",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_workqueue.c",
+      "target": "class:adapter/khdf/hongmeng/osal/src/osal_workqueue.c:OsalHdfDelayedWork",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_workqueue.c:HdfWorkQueueInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_workqueue.c:HdfWorkQueueInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "service:adapter/khdf/linux/manager/Makefile",
+      "target": "file:adapter/khdf/linux/manager/src/devmgr_load.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "service:adapter/khdf/linux/manager/Makefile",
+      "target": "file:adapter/khdf/linux/manager/src/devmgr_pm_reg.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "service:adapter/khdf/linux/manager/Makefile",
+      "target": "file:adapter/khdf/linux/manager/src/hdf_kevent.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/linux/manager/src/devmgr_pm_reg.c",
+      "target": "function:adapter/khdf/linux/manager/src/devmgr_pm_reg.c:DevMgrPmRegister",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/linux/manager/src/devmgr_pm_reg.c",
+      "target": "function:adapter/khdf/linux/manager/src/devmgr_pm_reg.c:DevMgrPmRegister",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/linux/manager/src/hdf_kevent.c",
+      "target": "function:adapter/khdf/linux/manager/src/hdf_kevent.c:HdfKeventDriverBind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/linux/manager/src/hdf_kevent.c",
+      "target": "function:adapter/khdf/linux/manager/src/hdf_kevent.c:SendKevent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/linux/manager/src/hdf_kevent.c",
+      "target": "function:adapter/khdf/linux/manager/src/hdf_kevent.c:HdfKeventDriverInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/linux/manager/src/hdf_kevent.c",
+      "target": "function:adapter/khdf/linux/manager/src/hdf_kevent.c:HdfKeventDriverInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/linux/model/camera/src/contig_dma.c",
+      "target": "class:adapter/khdf/linux/model/camera/src/contig_dma.c:ContigBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/linux/model/camera/src/contig_dma.c",
+      "target": "class:adapter/khdf/linux/model/camera/src/contig_dma.c:ContigBuffer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/linux/model/camera/src/sg_dma.c",
+      "target": "class:adapter/khdf/linux/model/camera/src/sg_dma.c:SgDmaBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/linux/model/camera/src/sg_dma.c",
+      "target": "class:adapter/khdf/linux/model/camera/src/sg_dma.c:SgDmaBuffer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/linux/model/camera/src/contig_dma.c",
+      "target": "file:adapter/khdf/linux/model/camera/src/camera_buffer_manager_adapter.c",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:adapter/khdf/linux/model/camera/src/sg_dma.c",
+      "target": "file:adapter/khdf/linux/model/camera/src/camera_buffer_manager_adapter.c",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:adapter/khdf/linux/model/camera/src/virtual_malloc.c",
+      "target": "file:adapter/khdf/linux/model/camera/src/camera_buffer_manager_adapter.c",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

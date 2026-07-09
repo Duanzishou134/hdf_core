@@ -1,0 +1,1024 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/model/display/driver/lcdkit/lcdkit_parse_config.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 294,
+      "nonEmptyLines": 278,
+      "functions": [
+        {
+          "name": "GetDsiCmdCount",
+          "startLine": 22,
+          "endLine": 39,
+          "params": [
+            "array",
+            "len",
+            "count"
+          ]
+        },
+        {
+          "name": "FreeDsiPayload",
+          "startLine": 41,
+          "endLine": 47,
+          "params": [
+            "dsiCmd",
+            "num"
+          ]
+        },
+        {
+          "name": "ParseDsiCmd",
+          "startLine": 49,
+          "endLine": 97,
+          "params": [
+            "cmd",
+            "count",
+            "array",
+            "len"
+          ]
+        },
+        {
+          "name": "ParseCmdConfig",
+          "startLine": 99,
+          "endLine": 124,
+          "params": [
+            "node",
+            "drsOps",
+            "name",
+            "cmd"
+          ]
+        },
+        {
+          "name": "ParsePanelInfo",
+          "startLine": 126,
+          "endLine": 157,
+          "params": [
+            "node",
+            "drsOps",
+            "info"
+          ]
+        },
+        {
+          "name": "ParsePowerSetting",
+          "startLine": 159,
+          "endLine": 194,
+          "params": [
+            "node",
+            "drsOps",
+            "setting"
+          ]
+        },
+        {
+          "name": "ParsePowerSequeue",
+          "startLine": 196,
+          "endLine": 231,
+          "params": [
+            "node",
+            "drsOps",
+            "name",
+            "seq"
+          ]
+        },
+        {
+          "name": "ParsePanelConfig",
+          "startLine": 233,
+          "endLine": 268,
+          "params": [
+            "node",
+            "cfg"
+          ]
+        },
+        {
+          "name": "ParseLcdConfig",
+          "startLine": 270,
+          "endLine": 293,
+          "params": [
+            "node",
+            "cfg"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ParseLcdConfig",
+          "line": 270,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GetDsiCmdCount",
+          "callee": "HDF_LOGE",
+          "lineNumber": 34
+        },
+        {
+          "caller": "FreeDsiPayload",
+          "callee": "OsalMemFree",
+          "lineNumber": 45
+        },
+        {
+          "caller": "ParseDsiCmd",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 51
+        },
+        {
+          "caller": "ParseDsiCmd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 53
+        },
+        {
+          "caller": "ParseDsiCmd",
+          "callee": "OsalMemFree",
+          "lineNumber": 54
+        },
+        {
+          "caller": "ParseDsiCmd",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 67
+        },
+        {
+          "caller": "ParseDsiCmd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 69
+        },
+        {
+          "caller": "ParseDsiCmd",
+          "callee": "FreeDsiPayload",
+          "lineNumber": 70
+        },
+        {
+          "caller": "ParseDsiCmd",
+          "callee": "OsalMemFree",
+          "lineNumber": 71
+        },
+        {
+          "caller": "ParseDsiCmd",
+          "callee": "OsalMemFree",
+          "lineNumber": 72
+        },
+        {
+          "caller": "ParseDsiCmd",
+          "callee": "memcpy_s",
+          "lineNumber": 78
+        },
+        {
+          "caller": "ParseDsiCmd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 80
+        },
+        {
+          "caller": "ParseDsiCmd",
+          "callee": "FreeDsiPayload",
+          "lineNumber": 81
+        },
+        {
+          "caller": "ParseDsiCmd",
+          "callee": "OsalMemFree",
+          "lineNumber": 82
+        },
+        {
+          "caller": "ParseDsiCmd",
+          "callee": "OsalMemFree",
+          "lineNumber": 83
+        },
+        {
+          "caller": "ParseDsiCmd",
+          "callee": "OsalMemFree",
+          "lineNumber": 95
+        },
+        {
+          "caller": "ParseCmdConfig",
+          "callee": "GetElemNum",
+          "lineNumber": 102
+        },
+        {
+          "caller": "ParseCmdConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "ParseCmdConfig",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 107
+        },
+        {
+          "caller": "ParseCmdConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 109
+        },
+        {
+          "caller": "ParseCmdConfig",
+          "callee": "GetUint8Array",
+          "lineNumber": 112
+        },
+        {
+          "caller": "ParseCmdConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 113
+        },
+        {
+          "caller": "ParseCmdConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 114
+        },
+        {
+          "caller": "ParseCmdConfig",
+          "callee": "GetDsiCmdCount",
+          "lineNumber": 118
+        },
+        {
+          "caller": "ParseCmdConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "ParseCmdConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 120
+        },
+        {
+          "caller": "ParseCmdConfig",
+          "callee": "ParseDsiCmd",
+          "lineNumber": 123
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 130
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 131
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 132
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 133
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 134
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 135
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 136
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 137
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 138
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 139
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 140
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 142
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 143
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 144
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 145
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 147
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 148
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 149
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 150
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 153
+        },
+        {
+          "caller": "ParsePanelInfo",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 154
+        },
+        {
+          "caller": "ParsePowerSetting",
+          "callee": "GetElemNum",
+          "lineNumber": 162
+        },
+        {
+          "caller": "ParsePowerSetting",
+          "callee": "HDF_LOGE",
+          "lineNumber": 164
+        },
+        {
+          "caller": "ParsePowerSetting",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 167
+        },
+        {
+          "caller": "ParsePowerSetting",
+          "callee": "HDF_LOGE",
+          "lineNumber": 169
+        },
+        {
+          "caller": "ParsePowerSetting",
+          "callee": "GetUint32Array",
+          "lineNumber": 172
+        },
+        {
+          "caller": "ParsePowerSetting",
+          "callee": "HDF_LOGE",
+          "lineNumber": 173
+        },
+        {
+          "caller": "ParsePowerSetting",
+          "callee": "OsalMemFree",
+          "lineNumber": 174
+        },
+        {
+          "caller": "ParsePowerSetting",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 178
+        },
+        {
+          "caller": "ParsePowerSetting",
+          "callee": "HDF_LOGE",
+          "lineNumber": 180
+        },
+        {
+          "caller": "ParsePowerSetting",
+          "callee": "OsalMemFree",
+          "lineNumber": 181
+        },
+        {
+          "caller": "ParsePowerSetting",
+          "callee": "OsalMemFree",
+          "lineNumber": 192
+        },
+        {
+          "caller": "ParsePowerSequeue",
+          "callee": "GetElemNum",
+          "lineNumber": 199
+        },
+        {
+          "caller": "ParsePowerSequeue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 201
+        },
+        {
+          "caller": "ParsePowerSequeue",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 204
+        },
+        {
+          "caller": "ParsePowerSequeue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 206
+        },
+        {
+          "caller": "ParsePowerSequeue",
+          "callee": "GetUint32Array",
+          "lineNumber": 209
+        },
+        {
+          "caller": "ParsePowerSequeue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 210
+        },
+        {
+          "caller": "ParsePowerSequeue",
+          "callee": "OsalMemFree",
+          "lineNumber": 211
+        },
+        {
+          "caller": "ParsePowerSequeue",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 215
+        },
+        {
+          "caller": "ParsePowerSequeue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 217
+        },
+        {
+          "caller": "ParsePowerSequeue",
+          "callee": "OsalMemFree",
+          "lineNumber": 218
+        },
+        {
+          "caller": "ParsePowerSequeue",
+          "callee": "OsalMemFree",
+          "lineNumber": 229
+        },
+        {
+          "caller": "ParsePanelConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 236
+        },
+        {
+          "caller": "ParsePanelConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 239
+        },
+        {
+          "caller": "ParsePanelConfig",
+          "callee": "ParsePanelInfo",
+          "lineNumber": 242
+        },
+        {
+          "caller": "ParsePanelConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 243
+        },
+        {
+          "caller": "ParsePanelConfig",
+          "callee": "PARSE_PANEL_SYMBOL",
+          "lineNumber": 246
+        },
+        {
+          "caller": "ParsePanelConfig",
+          "callee": "ParsePowerSetting",
+          "lineNumber": 247
+        },
+        {
+          "caller": "ParsePanelConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 248
+        },
+        {
+          "caller": "ParsePanelConfig",
+          "callee": "ParseCmdConfig",
+          "lineNumber": 251
+        },
+        {
+          "caller": "ParsePanelConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 252
+        },
+        {
+          "caller": "ParsePanelConfig",
+          "callee": "ParseCmdConfig",
+          "lineNumber": 255
+        },
+        {
+          "caller": "ParsePanelConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 256
+        },
+        {
+          "caller": "ParsePanelConfig",
+          "callee": "ParsePowerSequeue",
+          "lineNumber": 259
+        },
+        {
+          "caller": "ParsePanelConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 260
+        },
+        {
+          "caller": "ParsePanelConfig",
+          "callee": "ParsePowerSequeue",
+          "lineNumber": 263
+        },
+        {
+          "caller": "ParsePanelConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 264
+        },
+        {
+          "caller": "ParseLcdConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 273
+        },
+        {
+          "caller": "ParseLcdConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 277
+        },
+        {
+          "caller": "ParseLcdConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 279
+        },
+        {
+          "caller": "ParseLcdConfig",
+          "callee": "GetString",
+          "lineNumber": 282
+        },
+        {
+          "caller": "ParseLcdConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 283
+        },
+        {
+          "caller": "ParseLcdConfig",
+          "callee": "HDF_LOGI",
+          "lineNumber": 286
+        },
+        {
+          "caller": "ParseLcdConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 287
+        },
+        {
+          "caller": "ParseLcdConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 289
+        },
+        {
+          "caller": "ParseLcdConfig",
+          "callee": "ParsePanelConfig",
+          "lineNumber": 292
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 9,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/display/driver/lcdkit/lite_lcdkit.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 292,
+      "nonEmptyLines": 262,
+      "functions": [
+        {
+          "name": "PowerInit",
+          "startLine": 24,
+          "endLine": 42,
+          "params": []
+        },
+        {
+          "name": "LcdkitInit",
+          "startLine": 44,
+          "endLine": 75,
+          "params": []
+        },
+        {
+          "name": "MipiDsiOn",
+          "startLine": 77,
+          "endLine": 99,
+          "params": []
+        },
+        {
+          "name": "MipiDsiOff",
+          "startLine": 101,
+          "endLine": 123,
+          "params": []
+        },
+        {
+          "name": "PowerOn",
+          "startLine": 125,
+          "endLine": 142,
+          "params": []
+        },
+        {
+          "name": "PowerOff",
+          "startLine": 144,
+          "endLine": 161,
+          "params": []
+        },
+        {
+          "name": "LcdkitOn",
+          "startLine": 163,
+          "endLine": 178,
+          "params": []
+        },
+        {
+          "name": "LcdkitOff",
+          "startLine": 180,
+          "endLine": 195,
+          "params": []
+        },
+        {
+          "name": "SetBacklightByPwm",
+          "startLine": 197,
+          "endLine": 221,
+          "params": [
+            "level"
+          ]
+        },
+        {
+          "name": "SetBacklightByMipi",
+          "startLine": 223,
+          "endLine": 241,
+          "params": [
+            "level"
+          ]
+        },
+        {
+          "name": "LcdkitSetBkl",
+          "startLine": 243,
+          "endLine": 256,
+          "params": [
+            "level"
+          ]
+        },
+        {
+          "name": "LcdkitEntryInit",
+          "startLine": 265,
+          "endLine": 284,
+          "params": [
+            "object"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PanelData",
+          "startLine": 258,
+          "endLine": 258,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 286,
+          "endLine": 286,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "PanelData",
+          "line": 258,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 286,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PowerInit",
+          "callee": "GetPanelCfg",
+          "lineNumber": 29
+        },
+        {
+          "caller": "PowerInit",
+          "callee": "GpioSetDir",
+          "lineNumber": 34
+        },
+        {
+          "caller": "PowerInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 36
+        },
+        {
+          "caller": "LcdkitInit",
+          "callee": "GetPanelCfg",
+          "lineNumber": 47
+        },
+        {
+          "caller": "LcdkitInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "LcdkitInit",
+          "callee": "PowerInit",
+          "lineNumber": 53
+        },
+        {
+          "caller": "LcdkitInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 55
+        },
+        {
+          "caller": "LcdkitInit",
+          "callee": "MipiDsiOpen",
+          "lineNumber": 59
+        },
+        {
+          "caller": "LcdkitInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 61
+        },
+        {
+          "caller": "LcdkitInit",
+          "callee": "PwmOpen",
+          "lineNumber": 66
+        },
+        {
+          "caller": "LcdkitInit",
+          "callee": "MipiDsiClose",
+          "lineNumber": 68
+        },
+        {
+          "caller": "LcdkitInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 70
+        },
+        {
+          "caller": "MipiDsiOn",
+          "callee": "GetPanelCfg",
+          "lineNumber": 80
+        },
+        {
+          "caller": "MipiDsiOn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "MipiDsiOn",
+          "callee": "MipiDsiTx",
+          "lineNumber": 90
+        },
+        {
+          "caller": "MipiDsiOn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "MipiDsiOn",
+          "callee": "MipiDsiSetHsMode",
+          "lineNumber": 97
+        },
+        {
+          "caller": "MipiDsiOff",
+          "callee": "GetPanelCfg",
+          "lineNumber": 104
+        },
+        {
+          "caller": "MipiDsiOff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 108
+        },
+        {
+          "caller": "MipiDsiOff",
+          "callee": "MipiDsiTx",
+          "lineNumber": 114
+        },
+        {
+          "caller": "MipiDsiOff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 116
+        },
+        {
+          "caller": "MipiDsiOff",
+          "callee": "MipiDsiSetLpMode",
+          "lineNumber": 121
+        },
+        {
+          "caller": "PowerOn",
+          "callee": "GetPanelCfg",
+          "lineNumber": 128
+        },
+        {
+          "caller": "PowerOn",
+          "callee": "GpioWrite",
+          "lineNumber": 133
+        },
+        {
+          "caller": "PowerOn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 135
+        },
+        {
+          "caller": "PowerOn",
+          "callee": "OsalMSleep",
+          "lineNumber": 138
+        },
+        {
+          "caller": "PowerOff",
+          "callee": "GetPanelCfg",
+          "lineNumber": 147
+        },
+        {
+          "caller": "PowerOff",
+          "callee": "GpioWrite",
+          "lineNumber": 152
+        },
+        {
+          "caller": "PowerOff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 154
+        },
+        {
+          "caller": "PowerOff",
+          "callee": "OsalMSleep",
+          "lineNumber": 157
+        },
+        {
+          "caller": "LcdkitOn",
+          "callee": "PowerOn",
+          "lineNumber": 167
+        },
+        {
+          "caller": "LcdkitOn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 169
+        },
+        {
+          "caller": "LcdkitOn",
+          "callee": "MipiDsiOn",
+          "lineNumber": 172
+        },
+        {
+          "caller": "LcdkitOn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 174
+        },
+        {
+          "caller": "LcdkitOff",
+          "callee": "MipiDsiOff",
+          "lineNumber": 184
+        },
+        {
+          "caller": "LcdkitOff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 186
+        },
+        {
+          "caller": "LcdkitOff",
+          "callee": "PowerOff",
+          "lineNumber": 189
+        },
+        {
+          "caller": "LcdkitOff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 191
+        },
+        {
+          "caller": "SetBacklightByPwm",
+          "callee": "GetPanelCfg",
+          "lineNumber": 199
+        },
+        {
+          "caller": "SetBacklightByPwm",
+          "callee": "HDF_LOGE",
+          "lineNumber": 204
+        },
+        {
+          "caller": "SetBacklightByPwm",
+          "callee": "PwmSetDuty",
+          "lineNumber": 208
+        },
+        {
+          "caller": "SetBacklightByPwm",
+          "callee": "HDF_LOGE",
+          "lineNumber": 210
+        },
+        {
+          "caller": "SetBacklightByPwm",
+          "callee": "PwmEnable",
+          "lineNumber": 215
+        },
+        {
+          "caller": "SetBacklightByPwm",
+          "callee": "PwmDisable",
+          "lineNumber": 217
+        },
+        {
+          "caller": "SetBacklightByMipi",
+          "callee": "GetPanelCfg",
+          "lineNumber": 226
+        },
+        {
+          "caller": "SetBacklightByMipi",
+          "callee": "HDF_LOGE",
+          "lineNumber": 231
+        },
+        {
+          "caller": "SetBacklightByMipi",
+          "callee": "MipiDsiTx",
+          "lineNumber": 235
+        },
+        {
+          "caller": "SetBacklightByMipi",
+          "callee": "HDF_LOGE",
+          "lineNumber": 237
+        },
+        {
+          "caller": "LcdkitSetBkl",
+          "callee": "GetPanelCfg",
+          "lineNumber": 245
+        },
+        {
+          "caller": "LcdkitSetBkl",
+          "callee": "SetBacklightByPwm",
+          "lineNumber": 248
+        },
+        {
+          "caller": "LcdkitSetBkl",
+          "callee": "SetBacklightByMipi",
+          "lineNumber": 250
+        },
+        {
+          "caller": "LcdkitSetBkl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 252
+        },
+        {
+          "caller": "LcdkitEntryInit",
+          "callee": "GetPanelCfg",
+          "lineNumber": 267
+        },
+        {
+          "caller": "LcdkitEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 270
+        },
+        {
+          "caller": "LcdkitEntryInit",
+          "callee": "ParseLcdConfig",
+          "lineNumber": 273
+        },
+        {
+          "caller": "LcdkitEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 274
+        },
+        {
+          "caller": "LcdkitEntryInit",
+          "callee": "PanelDataRegister",
+          "lineNumber": 278
+        },
+        {
+          "caller": "LcdkitEntryInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 279
+        },
+        {
+          "caller": "LcdkitEntryInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 282
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 12,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/model/display/driver/lcdkit/lite_lcdkit.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 74,
+      "nonEmptyLines": 64,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

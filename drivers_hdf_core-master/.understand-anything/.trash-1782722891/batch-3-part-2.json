@@ -1,0 +1,264 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_device_info_hcs.py",
+      "type": "file",
+      "name": "hdf_device_info_hcs.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_device_info_hcs.py",
+      "summary": "HDF 设备信息 HCS 文件管理类，负责解析和修改 device_info.hcs，支持模块级和驱动级 HCS 配置段的添加、删除以及模板渲染。",
+      "tags": ["hcs-config", "device-info", "template-engine", "config-management"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_device_info_hcs.py:HdfDeviceInfoHcsFile",
+      "type": "class",
+      "name": "HdfDeviceInfoHcsFile",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_device_info_hcs.py",
+      "lineRange": [21, 201],
+      "summary": "操作 device_info.hcs 文件的核心类，提供模块级 HCS 配置添加（标准/用户两种模板）、驱动级配置追加到已有模块以及按模块或驱动删除配置段的功能。",
+      "tags": ["hcs-config", "device-info", "template-rendering", "config-management"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_dot_config_file.py",
+      "type": "file",
+      "name": "hdf_dot_config_file.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_dot_config_file.py",
+      "summary": "Linux 内核 .config 文件管理类，提供 HDF 配置项的启用/禁用/查询操作，支持 LOSCFG_ 前缀自动添加和依赖项检查。",
+      "tags": ["dot-config", "linux-kernel", "config-management", "enable-disable"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_dot_config_file.py:ConfigItem",
+      "type": "class",
+      "name": "ConfigItem",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_dot_config_file.py",
+      "lineRange": [17, 20],
+      "summary": "配置项数据结构，存储配置行在文件中的索引和行内容。",
+      "tags": ["data-structure", "config-item"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_dot_config_file.py:HdfDotConfigFile",
+      "type": "class",
+      "name": "HdfDotConfigFile",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_dot_config_file.py",
+      "lineRange": [23, 131],
+      "summary": ".config 文件管理类，通过缓存加速配置项查找，支持 enable（取消注释或追加）、disable（注释掉）和 is_enabled 状态查询。",
+      "tags": ["dot-config", "linux-kernel", "config-enable", "cache"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_driver_config_file.py",
+      "type": "file",
+      "name": "hdf_driver_config_file.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_driver_config_file.py",
+      "summary": "HDF 驱动级 HCS 配置文件管理类，负责驱动 config.hcs 文件的创建与删除，同时更新 manager_config 和 hdf.hcs 中的 include 引用。",
+      "tags": ["hcs-config", "driver-config", "file-management"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_driver_config_file.py:HdfDriverConfigFile",
+      "type": "class",
+      "name": "HdfDriverConfigFile",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_driver_config_file.py",
+      "lineRange": [22, 72],
+      "summary": "驱动 HCS 配置管理类，通过模板生成 driver_config.hcs，并协调 HdfManagerConfigFile 和 HdfHcsFile 更新设备信息和驱动 include。",
+      "tags": ["hcs-config", "driver-config", "template-rendering"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_get_handler.py",
+      "type": "file",
+      "name": "hdf_get_handler.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_get_handler.py",
+      "summary": "HDF 查询命令处理器，继承 HdfCommandHandlerBase，提供 vendor/board/driver/module 等维度的查询接口，以及模型扫描和设备列表查询。",
+      "tags": ["api-handler", "query-command", "model-scan", "device-management"],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_get_handler.py:HdfGetHandler",
+      "type": "class",
+      "name": "HdfGetHandler",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_get_handler.py",
+      "lineRange": [30, 323],
+      "summary": "查询命令处理器，支持 vendor_list、current_vendor、board_list、driver_list、driver_file、drv_config_file、model_scan、version 等多种查询操作。",
+      "tags": ["api-handler", "query-command", "model-scan", "device-query"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_hcs_file.py",
+      "type": "file",
+      "name": "hdf_hcs_file.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_hcs_file.py",
+      "summary": "HDF 顶层 hdf.hcs 文件管理类，维护各模块驱动配置的 #include 行，支持查找、添加和删除驱动 include 引用，并自动创建配套 Makefile。",
+      "tags": ["hcs-config", "include-management", "file-management"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_hcs_file.py:HdfHcsFile",
+      "type": "class",
+      "name": "HdfHcsFile",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_hcs_file.py",
+      "lineRange": [17, 81],
+      "summary": "hdf.hcs 文件管理器，通过正则匹配定位 #include 行，支持按模块/驱动添加或删除配置 include，并自动创建缺失文件目录和 Makefile。",
+      "tags": ["hcs-config", "include-management", "regex-matching"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_linux_scann.py",
+      "type": "file",
+      "name": "hdf_linux_scann.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_linux_scann.py",
+      "summary": "Linux 内核 HDF 模型扫描器，解析 Makefile 构建体系中的模块定义、编译目标和驱动源文件，提取使能状态和依赖关系并输出结构化 JSON。",
+      "tags": ["model-scan", "linux-kernel", "makefile-parsing", "dependency-analysis"],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_linux_scann.py:HdfLinuxScan",
+      "type": "class",
+      "name": "HdfLinuxScan",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_linux_scann.py",
+      "lineRange": [22, 444],
+      "summary": "Linux 扫描器，通过解析 Makefile 的 obj- 定义和 defconfig 使能状态，递归分析嵌套 ifeq/endif 条件块，构建模块-驱动-源文件的完整映射。",
+      "tags": ["model-scan", "linux-kernel", "makefile-parsing", "recursive-parsing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_kconfig_file.py",
+      "type": "file",
+      "name": "hdf_lite_kconfig_file.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_kconfig_file.py",
+      "summary": "LiteOS 内核 Kconfig 文件管理类，负责 vendor 切换时注释其他 vendor 的 source 行并设置当前 vendor 的 Kconfig 引用路径。",
+      "tags": ["kconfig", "liteos", "vendor-management", "config-switch"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_kconfig_file.py:HdfLiteKconfigFile",
+      "type": "class",
+      "name": "HdfLiteKconfigFile",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_kconfig_file.py",
+      "lineRange": [18, 65],
+      "summary": "LiteOS Kconfig 文件管理器，扫描所有 vendor source 行，注释非当前 vendor 的引用并插入/更新当前 vendor 的 Kconfig source 路径。",
+      "tags": ["kconfig", "liteos", "vendor-management", "regex-matching"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_mk_file.py",
+      "type": "file",
+      "name": "hdf_lite_mk_file.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_mk_file.py",
+      "summary": "LiteOS hdf_lite.mk 文件管理类，负责 vendor 切换时更新 include vendor mk 引用，并支持从文件中解析当前 vendor 名称。",
+      "tags": ["makefile", "liteos", "vendor-management", "config-switch"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_mk_file.py:HdfLiteMkFile",
+      "type": "class",
+      "name": "HdfLiteMkFile",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_mk_file.py",
+      "lineRange": [18, 82],
+      "summary": "LiteOS mk 文件管理器，维护 vendor include 行列表，注释非当前 vendor 引用并插入/更新当前 vendor 的 hdf_vendor.mk include。",
+      "tags": ["makefile", "liteos", "vendor-management", "regex-matching"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_settings_mk_file.py",
+      "type": "file",
+      "name": "hdf_lite_settings_mk_file.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_settings_mk_file.py",
+      "summary": "LiteOS settings.mk 文件管理类，维护 HDF_COMPILE_VENDOR 和 HDF_SET_BOARD_VENDOR_PATH 两个关键变量，支持 vendor 设置和查询。",
+      "tags": ["makefile", "liteos", "settings", "vendor-management"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_settings_mk_file.py:HdfLiteSettingsMkFile",
+      "type": "class",
+      "name": "HdfLiteSettingsMkFile",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_settings_mk_file.py",
+      "lineRange": [19, 87],
+      "summary": "LiteOS 编译设置管理器，通过正则匹配和替换操作维护 HDF_COMPILE_VENDOR 变量值，支持 vendor 有效性校验和板级路径设置。",
+      "tags": ["makefile", "liteos", "settings", "variable-management"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_liteos_scann.py",
+      "type": "file",
+      "name": "hdf_liteos_scann.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_liteos_scann.py",
+      "summary": "LiteOS HDF 模型扫描器，解析 BUILD.gn 构建体系中的模块定义、编译开关和驱动源文件，通过 GN 变量宏替换和 import 链追踪提取完整依赖关系。",
+      "tags": ["model-scan", "liteos", "gn-build", "dependency-analysis"],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_liteos_scann.py:HdfLiteScan",
+      "type": "class",
+      "name": "HdfLiteScan",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_liteos_scann.py",
+      "lineRange": [23, 436],
+      "summary": "LiteOS 扫描器，解析 vendor BUILD.gn 中的 modules 列表，遍历各模块 BUILD.gn 中的 hdf_driver 和 if 条件块，通过 import gni 链追踪宏变量并完成路径替换。",
+      "tags": ["model-scan", "liteos", "gn-parsing", "macro-resolution"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_manager_config_file.py",
+      "type": "file",
+      "name": "hdf_manager_config_file.py",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_manager_config_file.py",
+      "summary": "HDF 驱动管理器 HCS 配置文件管理类，负责 device_info 节点的设备（device）和主机（host）段添加与删除，通过 begin/end 标记进行精准的段级操作。",
+      "tags": ["hcs-config", "manager-config", "device-management", "section-manipulation"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_manager_config_file.py:HdfManagerConfigFile",
+      "type": "class",
+      "name": "HdfManagerConfigFile",
+      "filePath": "framework/tools/hdf_dev_eco_tool/command_line/hdf_manager_config_file.py",
+      "lineRange": [20, 151],
+      "summary": "驱动管理器配置管理类，通过大括号匹配解析 device_info HCS 结构，使用模板生成设备/主机配置段，支持增删 device 和 host 节点。",
+      "tags": ["hcs-config", "manager-config", "brace-matching", "template-rendering"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_dot_config_file.py", "target": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_exception.py", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_dot_config_file.py", "target": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_driver_config_file.py", "target": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_exception.py", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_get_handler.py", "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_command_error_code.py", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_get_handler.py", "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_command_handler_base.py", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_get_handler.py", "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_device_info_hcs.py", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_get_handler.py", "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_hcs_file.py", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_get_handler.py", "target": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_manager_config_file.py", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_get_handler.py", "target": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_hcs_file.py", "target": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_exception.py", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_linux_scann.py", "target": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_exception.py", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_linux_scann.py", "target": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_kconfig_file.py", "target": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_exception.py", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_mk_file.py", "target": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_exception.py", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_settings_mk_file.py", "target": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_exception.py", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_liteos_scann.py", "target": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_exception.py", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_liteos_scann.py", "target": "file:framework/tools/hdf_dev_eco_tool/hdf_utils.py", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_manager_config_file.py", "target": "file:framework/tools/hdf_dev_eco_tool/hdf_tool_exception.py", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_device_info_hcs.py", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_device_info_hcs.py:HdfDeviceInfoHcsFile", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_dot_config_file.py", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_dot_config_file.py:ConfigItem", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_dot_config_file.py", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_dot_config_file.py:HdfDotConfigFile", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_driver_config_file.py", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_driver_config_file.py:HdfDriverConfigFile", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_get_handler.py", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_get_handler.py:HdfGetHandler", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_hcs_file.py", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_hcs_file.py:HdfHcsFile", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_linux_scann.py", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_linux_scann.py:HdfLinuxScan", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_kconfig_file.py", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_kconfig_file.py:HdfLiteKconfigFile", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_mk_file.py", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_mk_file.py:HdfLiteMkFile", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_settings_mk_file.py", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_settings_mk_file.py:HdfLiteSettingsMkFile", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_liteos_scann.py", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_liteos_scann.py:HdfLiteScan", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:framework/tools/hdf_dev_eco_tool/command_line/hdf_manager_config_file.py", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_manager_config_file.py:HdfManagerConfigFile", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_get_handler.py:HdfGetHandler", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_command_handler_base.py:HdfCommandHandlerBase", "type": "inherits", "direction": "forward", "weight": 0.9},
+    {"source": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_get_handler.py:HdfGetHandler", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_linux_scann.py:HdfLinuxScan", "type": "calls", "direction": "forward", "weight": 0.8},
+    {"source": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_get_handler.py:HdfGetHandler", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_liteos_scann.py:HdfLiteScan", "type": "calls", "direction": "forward", "weight": 0.8},
+    {"source": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_get_handler.py:HdfGetHandler", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_lite_mk_file.py:HdfLiteMkFile", "type": "calls", "direction": "forward", "weight": 0.8},
+    {"source": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_get_handler.py:HdfGetHandler", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_driver_config_file.py:HdfDriverConfigFile", "type": "calls", "direction": "forward", "weight": 0.8},
+    {"source": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_get_handler.py:HdfGetHandler", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_device_info_hcs.py:HdfDeviceInfoHcsFile", "type": "calls", "direction": "forward", "weight": 0.8},
+    {"source": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_device_info_hcs.py:HdfDeviceInfoHcsFile", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_manager_config_file.py:HdfManagerConfigFile", "type": "calls", "direction": "forward", "weight": 0.8},
+    {"source": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_driver_config_file.py:HdfDriverConfigFile", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_manager_config_file.py:HdfManagerConfigFile", "type": "calls", "direction": "forward", "weight": 0.8},
+    {"source": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_driver_config_file.py:HdfDriverConfigFile", "target": "class:framework/tools/hdf_dev_eco_tool/command_line/hdf_hcs_file.py:HdfHcsFile", "type": "calls", "direction": "forward", "weight": 0.8}
+  ]
+}

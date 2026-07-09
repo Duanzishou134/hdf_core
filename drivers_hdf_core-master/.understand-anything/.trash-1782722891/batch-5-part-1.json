@@ -1,0 +1,980 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/test/unittest/platform/common/can_test.c",
+      "type": "file",
+      "name": "can_test.c",
+      "filePath": "framework/test/unittest/platform/common/can_test.c",
+      "summary": "CAN总线接口的单元测试实现，覆盖消息收发、过滤器增删、阻塞/非阻塞读取、多线程并发及可靠性等11个测试用例。",
+      "tags": ["test", "can-bus", "multi-thread", "unit-test"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/can_test.h",
+      "type": "file",
+      "name": "can_test.h",
+      "filePath": "framework/test/unittest/platform/common/can_test.h",
+      "summary": "CAN测试的头文件，定义测试命令枚举、CanTestConfig和CanTester结构体，以及CanTestExecute入口函数声明。",
+      "tags": ["test", "header", "can-bus", "type-definition"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/i2c_driver_test.c",
+      "type": "file",
+      "name": "i2c_driver_test.c",
+      "filePath": "framework/test/unittest/platform/common/i2c_driver_test.c",
+      "summary": "I2C测试驱动实现，作为HDF设备驱动注册，负责从HCS配置读取I2C测试参数并通过Dispatch接口分发给上层测试程序。",
+      "tags": ["test", "driver", "i2c", "hdf-driver", "unit-test"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/i2c_test.c",
+      "type": "file",
+      "name": "i2c_test.c",
+      "filePath": "framework/test/unittest/platform/common/i2c_test.c",
+      "summary": "I2C总线接口的单元测试实现，覆盖传输、多线程并发、可靠性、性能测试及mini读写等9个测试用例。",
+      "tags": ["test", "i2c", "multi-thread", "performance", "unit-test"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/i2c_test.h",
+      "type": "file",
+      "name": "i2c_test.h",
+      "filePath": "framework/test/unittest/platform/common/i2c_test.h",
+      "summary": "I2C测试的头文件，定义测试命令枚举、I2cTestConfig和I2cTester结构体，以及I2cTestExecute和I2cTestExecuteAll入口函数声明。",
+      "tags": ["test", "header", "i2c", "type-definition"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/platform_assert.h",
+      "type": "file",
+      "name": "platform_assert.h",
+      "filePath": "framework/test/unittest/platform/common/platform_assert.h",
+      "summary": "平台层测试断言宏定义头文件，提供CHECK系列和CHECK_AND_RETURN系列宏，用于单元测试中的条件验证、错误日志记录和提前返回。",
+      "tags": ["test", "assertion", "macro", "utility"],
+      "complexity": "simple",
+      "languageNotes": "使用GNU C扩展的语句表达式（statement expression）({ ... })实现CHECK宏，在表达式为假时自动记录日志。"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/platform_device_test.c",
+      "type": "file",
+      "name": "platform_device_test.c",
+      "filePath": "framework/test/unittest/platform/common/platform_device_test.c",
+      "summary": "平台设备（PlatformDevice）的单元测试实现，覆盖设备命名、引用计数、事件等待、设备添加/删除、服务创建、设备绑定及可靠性等7个测试用例。",
+      "tags": ["test", "platform-device", "reference-count", "unit-test"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/platform_device_test.h",
+      "type": "file",
+      "name": "platform_device_test.h",
+      "filePath": "framework/test/unittest/platform/common/platform_device_test.h",
+      "summary": "平台设备测试的头文件，定义测试命令枚举及PlatformDeviceTestExecute、ExecuteAll、SetUpAll、TearDownAll入口函数声明。",
+      "tags": ["test", "header", "platform-device", "type-definition"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/platform_driver_test.c",
+      "type": "file",
+      "name": "platform_driver_test.c",
+      "filePath": "framework/test/unittest/platform/common/platform_driver_test.c",
+      "summary": "平台层测试总驱动，作为HDF设备驱动入口，在Bind阶段依次调用所有平台子系统的测试套件（Event、Queue、Manager、Device、I2C等）。",
+      "tags": ["test", "driver", "entry-point", "hdf-driver", "orchestration"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/can_test.c:CanMsgInitByParms",
+      "type": "function",
+      "name": "CanMsgInitByParms",
+      "filePath": "framework/test/unittest/platform/common/can_test.c",
+      "lineRange": [65, 75],
+      "summary": "根据参数初始化CAN消息结构体，填充ID、帧格式、数据等字段。",
+      "tags": ["utility", "can", "initialization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/can_test.c:CanTestGetConfig",
+      "type": "function",
+      "name": "CanTestGetConfig",
+      "filePath": "framework/test/unittest/platform/common/can_test.c",
+      "lineRange": [77, 130],
+      "summary": "通过HDF IoService远程调用获取CAN测试配置参数（总线号、波特率、工作模式）。",
+      "tags": ["config", "can", "hdf-service", "io"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/can_test.c:CanTestSetUpByConfig",
+      "type": "function",
+      "name": "CanTestSetUpByConfig",
+      "filePath": "framework/test/unittest/platform/common/can_test.c",
+      "lineRange": [132, 146],
+      "summary": "根据配置打开CAN总线并设置波特率和工作模式，初始化测试用的CAN消息。",
+      "tags": ["setup", "can", "configuration"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/can_test.c:CanTestSetUpEveryCase",
+      "type": "function",
+      "name": "CanTestSetUpEveryCase",
+      "filePath": "framework/test/unittest/platform/common/can_test.c",
+      "lineRange": [148, 163],
+      "summary": "每个测试用例的通用初始化函数，获取配置或使用默认值，初始化虚拟CAN驱动并配置总线。",
+      "tags": ["setup", "can", "virtual-driver"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/can_test.c:CanTestTearDownEveryCase",
+      "type": "function",
+      "name": "CanTestTearDownEveryCase",
+      "filePath": "framework/test/unittest/platform/common/can_test.c",
+      "lineRange": [165, 173],
+      "summary": "每个测试用例的通用清理函数，关闭CAN总线并释放虚拟驱动。",
+      "tags": ["teardown", "can", "cleanup"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/can_test.c:CanMsgEquals",
+      "type": "function",
+      "name": "CanMsgEquals",
+      "filePath": "framework/test/unittest/platform/common/can_test.c",
+      "lineRange": [175, 196],
+      "summary": "比较两个CAN消息是否相等，逐字段比对ID、帧格式、RTR、DLC及数据内容。",
+      "tags": ["utility", "comparison", "can"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/can_test.c:CanTestAddAndDelFilter",
+      "type": "function",
+      "name": "CanTestAddAndDelFilter",
+      "filePath": "framework/test/unittest/platform/common/can_test.c",
+      "lineRange": [240, 252],
+      "summary": "测试CAN总线过滤器的添加和删除功能：添加过滤器后仅接收匹配消息，删除后恢复全接收。",
+      "tags": ["test-case", "can", "filter"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/can_test.c:CanTestAddMultiFilter",
+      "type": "function",
+      "name": "CanTestAddMultiFilter",
+      "filePath": "framework/test/unittest/platform/common/can_test.c",
+      "lineRange": [254, 272],
+      "summary": "测试CAN总线多过滤器场景：同时添加多个过滤器，验证仅匹配的消息被接收。",
+      "tags": ["test-case", "can", "filter", "multi-filter"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/can_test.c:CanTestGetBusState",
+      "type": "function",
+      "name": "CanTestGetBusState",
+      "filePath": "framework/test/unittest/platform/common/can_test.c",
+      "lineRange": [274, 283],
+      "summary": "测试获取CAN总线状态，验证返回值在有效范围内或返回不支持。",
+      "tags": ["test-case", "can", "bus-state"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/can_test.c:CanTestStartTestThread",
+      "type": "function",
+      "name": "CanTestStartTestThread",
+      "filePath": "framework/test/unittest/platform/common/can_test.c",
+      "lineRange": [285, 317],
+      "summary": "创建并启动一个CAN测试辅助线程，分配线程资源并配置栈大小和优先级。",
+      "tags": ["utility", "thread", "can"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/can_test.c:CanTestMultiThreadReadSameHandle",
+      "type": "function",
+      "name": "CanTestMultiThreadReadSameHandle",
+      "filePath": "framework/test/unittest/platform/common/can_test.c",
+      "lineRange": [346, 357],
+      "summary": "测试多线程使用同一句柄读取CAN消息：辅助线程和主线程共享句柄，验证数据正确性。",
+      "tags": ["test-case", "can", "multi-thread", "read"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/can_test.c:CanTestMultiThreadReadMultiHandle",
+      "type": "function",
+      "name": "CanTestMultiThreadReadMultiHandle",
+      "filePath": "framework/test/unittest/platform/common/can_test.c",
+      "lineRange": [359, 374],
+      "summary": "测试多线程使用不同句柄读取CAN消息：辅助线程使用独立句柄，验证数据隔离与正确性。",
+      "tags": ["test-case", "can", "multi-thread", "multi-handle", "read"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/can_test.c:CanTestMultiThreadSendSameHandle",
+      "type": "function",
+      "name": "CanTestMultiThreadSendSameHandle",
+      "filePath": "framework/test/unittest/platform/common/can_test.c",
+      "lineRange": [376, 386],
+      "summary": "测试多线程使用同一句柄发送CAN消息：辅助线程发送，主线程接收验证。",
+      "tags": ["test-case", "can", "multi-thread", "send"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/can_test.c:CanTestMultiThreadSendMultiHandle",
+      "type": "function",
+      "name": "CanTestMultiThreadSendMultiHandle",
+      "filePath": "framework/test/unittest/platform/common/can_test.c",
+      "lineRange": [388, 402],
+      "summary": "测试多线程使用不同句柄发送CAN消息：辅助线程发送，两个独立句柄分别接收验证。",
+      "tags": ["test-case", "can", "multi-thread", "multi-handle", "send"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/can_test.c:CanTestReliability",
+      "type": "function",
+      "name": "CanTestReliability",
+      "filePath": "framework/test/unittest/platform/common/can_test.c",
+      "lineRange": [404, 447],
+      "summary": "CAN总线接口的可靠性测试：传入NULL句柄和非法参数调用所有CAN API，验证防御性编程的正确性。",
+      "tags": ["test-case", "can", "reliability", "null-check", "defensive"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/can_test.c:CanTestExecute",
+      "type": "function",
+      "name": "CanTestExecute",
+      "filePath": "framework/test/unittest/platform/common/can_test.c",
+      "lineRange": [473, 503],
+      "summary": "CAN测试的入口分发函数：根据cmd命令号查找对应的测试用例并执行，包含setup和teardown。",
+      "tags": ["entry-point", "dispatcher", "can", "test"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/i2c_driver_test.c:I2cTestDispatch",
+      "type": "function",
+      "name": "I2cTestDispatch",
+      "filePath": "framework/test/unittest/platform/common/i2c_driver_test.c",
+      "lineRange": [17, 38],
+      "summary": "I2C测试驱动的Dispatch回调，处理cmd=0时将配置数据写入reply缓冲区返回给调用方。",
+      "tags": ["driver", "dispatch", "i2c", "hdf-service"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/i2c_driver_test.c:I2cTestReadConfig",
+      "type": "function",
+      "name": "I2cTestReadConfig",
+      "filePath": "framework/test/unittest/platform/common/i2c_driver_test.c",
+      "lineRange": [40, 82],
+      "summary": "从HCS设备资源配置节点读取I2C测试参数（总线号、设备地址、寄存器地址、寄存器长度、缓冲区大小）。",
+      "tags": ["config", "i2c", "hcs", "driver"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/i2c_driver_test.c:I2cTestBind",
+      "type": "function",
+      "name": "I2cTestBind",
+      "filePath": "framework/test/unittest/platform/common/i2c_driver_test.c",
+      "lineRange": [84, 104],
+      "summary": "I2C测试驱动的Bind入口，读取HCS配置并注册Dispatch服务接口。",
+      "tags": ["driver", "bind", "i2c", "hdf"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestGetConfig",
+      "type": "function",
+      "name": "I2cTestGetConfig",
+      "filePath": "framework/test/unittest/platform/common/i2c_test.c",
+      "lineRange": [34, 84],
+      "summary": "通过HDF IoService远程调用获取I2C测试配置（总线号、设备地址、寄存器规格等）。",
+      "tags": ["config", "i2c", "hdf-service"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTesterGet",
+      "type": "function",
+      "name": "I2cTesterGet",
+      "filePath": "framework/test/unittest/platform/common/i2c_test.c",
+      "lineRange": [86, 110],
+      "summary": "单例模式获取I2C测试器实例：首次调用时读取配置并打开I2C总线句柄。",
+      "tags": ["singleton", "i2c", "initialization"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestMallocBuf",
+      "type": "function",
+      "name": "I2cTestMallocBuf",
+      "filePath": "framework/test/unittest/platform/common/i2c_test.c",
+      "lineRange": [112, 141],
+      "summary": "为I2C测试分配缓冲区并初始化I2C消息数组（一条写寄存器消息和一条读数据消息）。",
+      "tags": ["setup", "i2c", "buffer", "memory"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestSetUpAll",
+      "type": "function",
+      "name": "I2cTestSetUpAll",
+      "filePath": "framework/test/unittest/platform/common/i2c_test.c",
+      "lineRange": [143, 165],
+      "summary": "I2C测试全局初始化：获取测试器实例、记录配置信息、分配测试缓冲区。",
+      "tags": ["setup", "i2c", "initialization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestTransfer",
+      "type": "function",
+      "name": "I2cTestTransfer",
+      "filePath": "framework/test/unittest/platform/common/i2c_test.c",
+      "lineRange": [187, 218],
+      "summary": "测试I2C传输功能：单独写、单独读、混合读写三种传输模式的消息数量验证。",
+      "tags": ["test-case", "i2c", "transfer"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestThreadFunc",
+      "type": "function",
+      "name": "I2cTestThreadFunc",
+      "filePath": "framework/test/unittest/platform/common/i2c_test.c",
+      "lineRange": [220, 245],
+      "summary": "I2C多线程测试的线程入口函数，循环执行1000次I2C混合传输。",
+      "tags": ["thread", "i2c", "multi-thread"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestStartThread",
+      "type": "function",
+      "name": "I2cTestStartThread",
+      "filePath": "framework/test/unittest/platform/common/i2c_test.c",
+      "lineRange": [247, 285],
+      "summary": "启动两个I2C测试线程并等待执行完成，设置线程参数（名称、优先级、栈大小）。",
+      "tags": ["thread", "i2c", "utility"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestMultiThread",
+      "type": "function",
+      "name": "I2cTestMultiThread",
+      "filePath": "framework/test/unittest/platform/common/i2c_test.c",
+      "lineRange": [287, 316],
+      "summary": "I2C多线程并发测试：创建两个线程同时执行I2C传输，验证并发安全性。",
+      "tags": ["test-case", "i2c", "multi-thread", "concurrency"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestReliability",
+      "type": "function",
+      "name": "I2cTestReliability",
+      "filePath": "framework/test/unittest/platform/common/i2c_test.c",
+      "lineRange": [318, 335],
+      "summary": "I2C接口的可靠性（防御性）测试：传入NULL句柄、空消息数组、负数消息数量等非法参数。",
+      "tags": ["test-case", "i2c", "reliability", "null-check"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestPeformance",
+      "type": "function",
+      "name": "I2cTestPeformance",
+      "filePath": "framework/test/unittest/platform/common/i2c_test.c",
+      "lineRange": [337, 368],
+      "summary": "I2C接口性能测试：测量I2cOpen调用的耗时，判断是否在1ms以内。LiteOS平台跳过此测试。",
+      "tags": ["test-case", "i2c", "performance", "benchmark"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/i2c_test.c:I2cMiniWriteReadTest",
+      "type": "function",
+      "name": "I2cMiniWriteReadTest",
+      "filePath": "framework/test/unittest/platform/common/i2c_test.c",
+      "lineRange": [370, 398],
+      "summary": "I2C微型读写测试：在内核态下使用I2cWrite和I2cRead简化接口进行单字节读写验证。",
+      "tags": ["test-case", "i2c", "kernel", "read-write"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestExecute",
+      "type": "function",
+      "name": "I2cTestExecute",
+      "filePath": "framework/test/unittest/platform/common/i2c_test.c",
+      "lineRange": [418, 440],
+      "summary": "I2C测试的入口分发函数：根据cmd命令号查找对应的测试用例并执行。",
+      "tags": ["entry-point", "dispatcher", "i2c", "test"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestExecuteAll",
+      "type": "function",
+      "name": "I2cTestExecuteAll",
+      "filePath": "framework/test/unittest/platform/common/i2c_test.c",
+      "lineRange": [442, 461],
+      "summary": "依次执行所有I2C测试用例（setup + 前4个测试 + teardown），统计通过和失败数量。",
+      "tags": ["entry-point", "test-suite", "i2c", "runner"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestSetName",
+      "type": "function",
+      "name": "PlatformDeviceTestSetName",
+      "filePath": "framework/test/unittest/platform/common/platform_device_test.c",
+      "lineRange": [25, 51],
+      "summary": "测试平台设备的命名功能：设置格式化名称、清除名称、重新设置，验证名称字符串正确性。",
+      "tags": ["test-case", "platform-device", "name"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestGetDevice",
+      "type": "function",
+      "name": "PlatformDeviceTestGetDevice",
+      "filePath": "framework/test/unittest/platform/common/platform_device_test.c",
+      "lineRange": [53, 90],
+      "summary": "测试平台设备的引用计数机制：多次Get/Put操作后验证引用计数的增减正确性。",
+      "tags": ["test-case", "platform-device", "reference-count"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestWaitEvent",
+      "type": "function",
+      "name": "PlatformDeviceTestWaitEvent",
+      "filePath": "framework/test/unittest/platform/common/platform_device_test.c",
+      "lineRange": [92, 118],
+      "summary": "测试平台设备的事件等待与投递：Post事件后Wait能正确获取，验证事件掩码匹配。",
+      "tags": ["test-case", "platform-device", "event"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestAddDevice",
+      "type": "function",
+      "name": "PlatformDeviceTestAddDevice",
+      "filePath": "framework/test/unittest/platform/common/platform_device_test.c",
+      "lineRange": [120, 150],
+      "summary": "测试平台设备的添加和删除：将设备添加到Manager后能通过编号查询，删除后查询返回NULL。",
+      "tags": ["test-case", "platform-device", "manager", "add-delete"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestCreateService",
+      "type": "function",
+      "name": "PlatformDeviceTestCreateService",
+      "filePath": "framework/test/unittest/platform/common/platform_device_test.c",
+      "lineRange": [161, 178],
+      "summary": "测试平台设备服务创建与销毁：创建后device->service指向有效服务，销毁后置NULL。",
+      "tags": ["test-case", "platform-device", "service"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestBindDevice",
+      "type": "function",
+      "name": "PlatformDeviceTestBindDevice",
+      "filePath": "framework/test/unittest/platform/common/platform_device_test.c",
+      "lineRange": [180, 204],
+      "summary": "测试平台设备与HDF设备对象的绑定/解绑：验证双向关联（hdfDev和device->hdfDev）的正确性。",
+      "tags": ["test-case", "platform-device", "bind", "hdf"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestReliability",
+      "type": "function",
+      "name": "PlatformDeviceTestReliability",
+      "filePath": "framework/test/unittest/platform/common/platform_device_test.c",
+      "lineRange": [206, 260],
+      "summary": "平台设备接口的可靠性测试：对所有平台设备API传入NULL参数，验证防御性处理。",
+      "tags": ["test-case", "platform-device", "reliability", "null-check"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestExecute",
+      "type": "function",
+      "name": "PlatformDeviceTestExecute",
+      "filePath": "framework/test/unittest/platform/common/platform_device_test.c",
+      "lineRange": [278, 315],
+      "summary": "平台设备测试的入口分发函数：初始化设备后根据cmd匹配测试用例并执行，最后清理设备。",
+      "tags": ["entry-point", "dispatcher", "platform-device", "test"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestExecuteAll",
+      "type": "function",
+      "name": "PlatformDeviceTestExecuteAll",
+      "filePath": "framework/test/unittest/platform/common/platform_device_test.c",
+      "lineRange": [317, 330],
+      "summary": "依次执行所有平台设备测试用例，统计通过和失败数量。",
+      "tags": ["entry-point", "test-suite", "platform-device", "runner"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_driver_test.c:DoAllPlatformTest",
+      "type": "function",
+      "name": "DoAllPlatformTest",
+      "filePath": "framework/test/unittest/platform/common/platform_driver_test.c",
+      "lineRange": [19, 31],
+      "summary": "平台层测试总调度函数：按顺序执行Event、Queue、Manager、Device及I2C所有测试套件的ExecuteAll。",
+      "tags": ["orchestration", "test-suite", "runner"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_driver_test.c:PlatformTestBind",
+      "type": "function",
+      "name": "PlatformTestBind",
+      "filePath": "framework/test/unittest/platform/common/platform_driver_test.c",
+      "lineRange": [33, 46],
+      "summary": "平台测试总驱动的Bind入口：在绑定阶段调用DoAllPlatformTest运行所有平台测试，注册空服务。",
+      "tags": ["driver", "bind", "hdf", "entry-point"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "file:framework/test/unittest/platform/common/can_test.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "file:framework/test/unittest/platform/common/platform_assert.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_driver_test.c",
+      "target": "file:framework/test/unittest/platform/common/platform_assert.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.c",
+      "target": "file:framework/test/unittest/platform/common/i2c_test.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.c",
+      "target": "file:framework/test/unittest/platform/common/platform_assert.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_device_test.c",
+      "target": "file:framework/test/unittest/platform/common/platform_device_test.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_device_test.c",
+      "target": "file:framework/test/unittest/platform/common/platform_assert.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_driver_test.c",
+      "target": "file:framework/test/unittest/platform/common/platform_assert.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "function:framework/test/unittest/platform/common/can_test.c:CanMsgInitByParms",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "function:framework/test/unittest/platform/common/can_test.c:CanTestGetConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "function:framework/test/unittest/platform/common/can_test.c:CanTestSetUpByConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "function:framework/test/unittest/platform/common/can_test.c:CanTestSetUpEveryCase",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "function:framework/test/unittest/platform/common/can_test.c:CanTestTearDownEveryCase",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "function:framework/test/unittest/platform/common/can_test.c:CanMsgEquals",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "function:framework/test/unittest/platform/common/can_test.c:CanTestAddAndDelFilter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "function:framework/test/unittest/platform/common/can_test.c:CanTestAddMultiFilter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "function:framework/test/unittest/platform/common/can_test.c:CanTestGetBusState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "function:framework/test/unittest/platform/common/can_test.c:CanTestStartTestThread",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "function:framework/test/unittest/platform/common/can_test.c:CanTestMultiThreadReadSameHandle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "function:framework/test/unittest/platform/common/can_test.c:CanTestMultiThreadReadMultiHandle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "function:framework/test/unittest/platform/common/can_test.c:CanTestMultiThreadSendSameHandle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "function:framework/test/unittest/platform/common/can_test.c:CanTestMultiThreadSendMultiHandle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "function:framework/test/unittest/platform/common/can_test.c:CanTestReliability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "function:framework/test/unittest/platform/common/can_test.c:CanTestExecute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_driver_test.c",
+      "target": "function:framework/test/unittest/platform/common/i2c_driver_test.c:I2cTestDispatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_driver_test.c",
+      "target": "function:framework/test/unittest/platform/common/i2c_driver_test.c:I2cTestReadConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_driver_test.c",
+      "target": "function:framework/test/unittest/platform/common/i2c_driver_test.c:I2cTestBind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.c",
+      "target": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestGetConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.c",
+      "target": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTesterGet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.c",
+      "target": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestMallocBuf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.c",
+      "target": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestSetUpAll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.c",
+      "target": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestTransfer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.c",
+      "target": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestThreadFunc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.c",
+      "target": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestStartThread",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.c",
+      "target": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestMultiThread",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.c",
+      "target": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestReliability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.c",
+      "target": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestPeformance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.c",
+      "target": "function:framework/test/unittest/platform/common/i2c_test.c:I2cMiniWriteReadTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.c",
+      "target": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestExecute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.c",
+      "target": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestExecuteAll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_device_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestSetName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_device_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestGetDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_device_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestWaitEvent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_device_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestAddDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_device_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestCreateService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_device_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestBindDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_device_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestReliability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_device_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestExecute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_device_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestExecuteAll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_driver_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_driver_test.c:DoAllPlatformTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_driver_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_driver_test.c:PlatformTestBind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.h",
+      "target": "function:framework/test/unittest/platform/common/can_test.c:CanTestExecute",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.h",
+      "target": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestExecute",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.h",
+      "target": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestExecuteAll",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_device_test.h",
+      "target": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestExecute",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_device_test.h",
+      "target": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestExecuteAll",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/test/unittest/platform/common/platform_driver_test.c:DoAllPlatformTest",
+      "target": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestExecuteAll",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/test/unittest/platform/common/platform_driver_test.c:DoAllPlatformTest",
+      "target": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestExecuteAll",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/test/unittest/platform/common/platform_driver_test.c:DoAllPlatformTest",
+      "target": "function:framework/test/unittest/platform/common/platform_event_test.c:PlatformEventTestExecuteAll",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/test/unittest/platform/common/platform_driver_test.c:DoAllPlatformTest",
+      "target": "function:framework/test/unittest/platform/common/platform_queue_test.c:PlatformQueueTestExecuteAll",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/test/unittest/platform/common/platform_driver_test.c:DoAllPlatformTest",
+      "target": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestExecuteAll",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/can_test.c",
+      "target": "function:framework/test/unittest/platform/common/can_test.c:CanTestExecute",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.c",
+      "target": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestExecute",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/i2c_test.c",
+      "target": "function:framework/test/unittest/platform/common/i2c_test.c:I2cTestExecuteAll",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_device_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestExecute",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_device_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_device_test.c:PlatformDeviceTestExecuteAll",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

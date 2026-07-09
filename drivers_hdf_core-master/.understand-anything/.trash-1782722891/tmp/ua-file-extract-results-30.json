@@ -1,0 +1,865 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/test/unittest/platform/common/pin_driver_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 128,
+      "nonEmptyLines": 113,
+      "functions": [
+        {
+          "name": "PinTestDispatch",
+          "startLine": 21,
+          "endLine": 40,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "PinTestReadConfig",
+          "startLine": 41,
+          "endLine": 85,
+          "params": [
+            "config",
+            "node"
+          ]
+        },
+        {
+          "name": "PinTestBind",
+          "startLine": 87,
+          "endLine": 104,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PinTestInit",
+          "startLine": 106,
+          "endLine": 110,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PinTestRelease",
+          "startLine": 112,
+          "endLine": 119,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PinTestConfig",
+          "startLine": 19,
+          "endLine": 19,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 121,
+          "endLine": 121,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "PinTestConfig",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 121,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PinTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 27
+        },
+        {
+          "caller": "PinTestDispatch",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 30
+        },
+        {
+          "caller": "PinTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 31
+        },
+        {
+          "caller": "PinTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 35
+        },
+        {
+          "caller": "PinTestReadConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 47
+        },
+        {
+          "caller": "PinTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 49
+        },
+        {
+          "caller": "PinTestReadConfig",
+          "callee": "GetString",
+          "lineNumber": 52
+        },
+        {
+          "caller": "PinTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 54
+        },
+        {
+          "caller": "PinTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 58
+        },
+        {
+          "caller": "PinTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 60
+        },
+        {
+          "caller": "PinTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 64
+        },
+        {
+          "caller": "PinTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 66
+        },
+        {
+          "caller": "PinTestReadConfig",
+          "callee": "GetString",
+          "lineNumber": 70
+        },
+        {
+          "caller": "PinTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 72
+        },
+        {
+          "caller": "PinTestReadConfig",
+          "callee": "strcpy_s",
+          "lineNumber": 75
+        },
+        {
+          "caller": "PinTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 76
+        },
+        {
+          "caller": "PinTestReadConfig",
+          "callee": "strcpy_s",
+          "lineNumber": 80
+        },
+        {
+          "caller": "PinTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 81
+        },
+        {
+          "caller": "PinTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 93
+        },
+        {
+          "caller": "PinTestBind",
+          "callee": "PinTestReadConfig",
+          "lineNumber": 96
+        },
+        {
+          "caller": "PinTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 98
+        },
+        {
+          "caller": "PinTestRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 117
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 5,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/pin_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 378,
+      "nonEmptyLines": 335,
+      "functions": [
+        {
+          "name": "PinTestGetTestConfig",
+          "startLine": 34,
+          "endLine": 88,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "PinSetGetPullTest",
+          "startLine": 117,
+          "endLine": 147,
+          "params": []
+        },
+        {
+          "name": "PinSetGetStrengthTest",
+          "startLine": 149,
+          "endLine": 178,
+          "params": []
+        },
+        {
+          "name": "PinSetGetFuncTest",
+          "startLine": 180,
+          "endLine": 212,
+          "params": []
+        },
+        {
+          "name": "PinTestSetUpAll",
+          "startLine": 214,
+          "endLine": 250,
+          "params": []
+        },
+        {
+          "name": "PinTestTearDownAll",
+          "startLine": 252,
+          "endLine": 281,
+          "params": []
+        },
+        {
+          "name": "PinTestSetUpSingle",
+          "startLine": 283,
+          "endLine": 286,
+          "params": []
+        },
+        {
+          "name": "PinTestTearDownSingle",
+          "startLine": 288,
+          "endLine": 291,
+          "params": []
+        },
+        {
+          "name": "PinTestReliability",
+          "startLine": 293,
+          "endLine": 318,
+          "params": []
+        },
+        {
+          "name": "PinTestExecute",
+          "startLine": 329,
+          "endLine": 351,
+          "params": [
+            "cmd"
+          ]
+        },
+        {
+          "name": "PinTestExecuteAll",
+          "startLine": 353,
+          "endLine": 378,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "PinCfgs",
+          "startLine": 22,
+          "endLine": 26,
+          "methods": [],
+          "properties": [
+            "pullTypeNum",
+            "strengthNum",
+            "funcName"
+          ]
+        },
+        {
+          "name": "PinTestEntry",
+          "startLine": 28,
+          "endLine": 32,
+          "methods": [
+            "(*func)"
+          ],
+          "properties": [
+            "cmd",
+            "name"
+          ]
+        },
+        {
+          "name": "PinTestEntry",
+          "startLine": 320,
+          "endLine": 320,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "PinCfgs",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "(*func)",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "PinTestEntry",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "PinTestSetUpSingle",
+          "line": 283,
+          "isDefault": false
+        },
+        {
+          "name": "PinTestTearDownSingle",
+          "line": 288,
+          "isDefault": false
+        },
+        {
+          "name": "PinTestEntry",
+          "line": 320,
+          "isDefault": false
+        },
+        {
+          "name": "PinTestExecute",
+          "line": 329,
+          "isDefault": false
+        },
+        {
+          "name": "PinTestExecuteAll",
+          "line": 353,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 42
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HdfIoServiceBind",
+          "lineNumber": 43
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HdfSbufObtain",
+          "lineNumber": 48
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 51
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "Dispatch",
+          "lineNumber": 55
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 58
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 59
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 63
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 64
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 65
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 66
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 71
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 72
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 73
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "memcpy_s",
+          "lineNumber": 77
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 78
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 79
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 80
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 84
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 85
+        },
+        {
+          "caller": "PinTestGetTestConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 86
+        },
+        {
+          "caller": "PinSetGetPullTest",
+          "callee": "PinTesterGet",
+          "lineNumber": 124
+        },
+        {
+          "caller": "PinSetGetPullTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 126
+        },
+        {
+          "caller": "PinSetGetPullTest",
+          "callee": "PinSetPull",
+          "lineNumber": 129
+        },
+        {
+          "caller": "PinSetGetPullTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 131
+        },
+        {
+          "caller": "PinSetGetPullTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 134
+        },
+        {
+          "caller": "PinSetGetPullTest",
+          "callee": "PinGetPull",
+          "lineNumber": 135
+        },
+        {
+          "caller": "PinSetGetPullTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 137
+        },
+        {
+          "caller": "PinSetGetPullTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 141
+        },
+        {
+          "caller": "PinSetGetPullTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 145
+        },
+        {
+          "caller": "PinSetGetStrengthTest",
+          "callee": "PinTesterGet",
+          "lineNumber": 156
+        },
+        {
+          "caller": "PinSetGetStrengthTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 158
+        },
+        {
+          "caller": "PinSetGetStrengthTest",
+          "callee": "PinSetStrength",
+          "lineNumber": 161
+        },
+        {
+          "caller": "PinSetGetStrengthTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 163
+        },
+        {
+          "caller": "PinSetGetStrengthTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 166
+        },
+        {
+          "caller": "PinSetGetStrengthTest",
+          "callee": "PinGetStrength",
+          "lineNumber": 167
+        },
+        {
+          "caller": "PinSetGetStrengthTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 169
+        },
+        {
+          "caller": "PinSetGetStrengthTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 173
+        },
+        {
+          "caller": "PinSetGetStrengthTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 176
+        },
+        {
+          "caller": "PinSetGetFuncTest",
+          "callee": "PinTesterGet",
+          "lineNumber": 185
+        },
+        {
+          "caller": "PinSetGetFuncTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 187
+        },
+        {
+          "caller": "PinSetGetFuncTest",
+          "callee": "PinSetFunc",
+          "lineNumber": 190
+        },
+        {
+          "caller": "PinSetGetFuncTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 192
+        },
+        {
+          "caller": "PinSetGetFuncTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 196
+        },
+        {
+          "caller": "PinSetGetFuncTest",
+          "callee": "PinGetFunc",
+          "lineNumber": 198
+        },
+        {
+          "caller": "PinSetGetFuncTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 200
+        },
+        {
+          "caller": "PinSetGetFuncTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 204
+        },
+        {
+          "caller": "PinSetGetFuncTest",
+          "callee": "strcmp",
+          "lineNumber": 206
+        },
+        {
+          "caller": "PinSetGetFuncTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 207
+        },
+        {
+          "caller": "PinSetGetFuncTest",
+          "callee": "HDF_LOGD",
+          "lineNumber": 210
+        },
+        {
+          "caller": "PinTestSetUpAll",
+          "callee": "HDF_LOGD",
+          "lineNumber": 220
+        },
+        {
+          "caller": "PinTestSetUpAll",
+          "callee": "PinTesterGet",
+          "lineNumber": 221
+        },
+        {
+          "caller": "PinTestSetUpAll",
+          "callee": "HDF_LOGE",
+          "lineNumber": 223
+        },
+        {
+          "caller": "PinTestSetUpAll",
+          "callee": "HDF_LOGD",
+          "lineNumber": 230
+        },
+        {
+          "caller": "PinTestSetUpAll",
+          "callee": "PinGetPull",
+          "lineNumber": 232
+        },
+        {
+          "caller": "PinTestSetUpAll",
+          "callee": "HDF_LOGE",
+          "lineNumber": 234
+        },
+        {
+          "caller": "PinTestSetUpAll",
+          "callee": "PinGetStrength",
+          "lineNumber": 237
+        },
+        {
+          "caller": "PinTestSetUpAll",
+          "callee": "HDF_LOGE",
+          "lineNumber": 239
+        },
+        {
+          "caller": "PinTestSetUpAll",
+          "callee": "PinGetFunc",
+          "lineNumber": 242
+        },
+        {
+          "caller": "PinTestSetUpAll",
+          "callee": "HDF_LOGE",
+          "lineNumber": 244
+        },
+        {
+          "caller": "PinTestSetUpAll",
+          "callee": "HDF_LOGI",
+          "lineNumber": 247
+        },
+        {
+          "caller": "PinTestSetUpAll",
+          "callee": "HDF_LOGD",
+          "lineNumber": 248
+        },
+        {
+          "caller": "PinTestTearDownAll",
+          "callee": "HDF_LOGD",
+          "lineNumber": 257
+        },
+        {
+          "caller": "PinTestTearDownAll",
+          "callee": "PinTesterGet",
+          "lineNumber": 258
+        },
+        {
+          "caller": "PinTestTearDownAll",
+          "callee": "HDF_LOGE",
+          "lineNumber": 260
+        },
+        {
+          "caller": "PinTestTearDownAll",
+          "callee": "PinSetPull",
+          "lineNumber": 263
+        },
+        {
+          "caller": "PinTestTearDownAll",
+          "callee": "HDF_LOGE",
+          "lineNumber": 265
+        },
+        {
+          "caller": "PinTestTearDownAll",
+          "callee": "PinSetStrength",
+          "lineNumber": 268
+        },
+        {
+          "caller": "PinTestTearDownAll",
+          "callee": "HDF_LOGE",
+          "lineNumber": 270
+        },
+        {
+          "caller": "PinTestTearDownAll",
+          "callee": "PinSetFunc",
+          "lineNumber": 273
+        },
+        {
+          "caller": "PinTestTearDownAll",
+          "callee": "HDF_LOGE",
+          "lineNumber": 275
+        },
+        {
+          "caller": "PinTestTearDownAll",
+          "callee": "HDF_LOGD",
+          "lineNumber": 279
+        },
+        {
+          "caller": "PinTestReliability",
+          "callee": "HDF_LOGI",
+          "lineNumber": 297
+        },
+        {
+          "caller": "PinTestReliability",
+          "callee": "PinTesterGet",
+          "lineNumber": 298
+        },
+        {
+          "caller": "PinTestReliability",
+          "callee": "HDF_LOGD",
+          "lineNumber": 302
+        },
+        {
+          "caller": "PinTestReliability",
+          "callee": "PinSetPull",
+          "lineNumber": 304
+        },
+        {
+          "caller": "PinTestReliability",
+          "callee": "PinGetPull",
+          "lineNumber": 305
+        },
+        {
+          "caller": "PinTestReliability",
+          "callee": "PinSetStrength",
+          "lineNumber": 306
+        },
+        {
+          "caller": "PinTestReliability",
+          "callee": "PinGetStrength",
+          "lineNumber": 307
+        },
+        {
+          "caller": "PinTestReliability",
+          "callee": "PinSetFunc",
+          "lineNumber": 308
+        },
+        {
+          "caller": "PinTestReliability",
+          "callee": "PinGetFunc",
+          "lineNumber": 309
+        },
+        {
+          "caller": "PinTestReliability",
+          "callee": "PinSetStrength",
+          "lineNumber": 311
+        },
+        {
+          "caller": "PinTestReliability",
+          "callee": "PinGetStrength",
+          "lineNumber": 312
+        },
+        {
+          "caller": "PinTestReliability",
+          "callee": "PinSetFunc",
+          "lineNumber": 314
+        },
+        {
+          "caller": "PinTestReliability",
+          "callee": "HDF_LOGD",
+          "lineNumber": 315
+        },
+        {
+          "caller": "PinTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 335
+        },
+        {
+          "caller": "PinTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 337
+        },
+        {
+          "caller": "PinTestExecute",
+          "callee": "func",
+          "lineNumber": 345
+        },
+        {
+          "caller": "PinTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 349
+        },
+        {
+          "caller": "PinTestExecuteAll",
+          "callee": "PinTestExecute",
+          "lineNumber": 360
+        },
+        {
+          "caller": "PinTestExecuteAll",
+          "callee": "HDF_LOGE",
+          "lineNumber": 362
+        },
+        {
+          "caller": "PinTestExecuteAll",
+          "callee": "PinTestExecute",
+          "lineNumber": 366
+        },
+        {
+          "caller": "PinTestExecuteAll",
+          "callee": "PinTestExecute",
+          "lineNumber": 371
+        },
+        {
+          "caller": "PinTestExecuteAll",
+          "callee": "HDF_LOGE",
+          "lineNumber": 373
+        },
+        {
+          "caller": "PinTestExecuteAll",
+          "callee": "HDF_LOGI",
+          "lineNumber": 376
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 8,
+        "functionCount": 11,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/pin_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 61,
+      "nonEmptyLines": 51,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

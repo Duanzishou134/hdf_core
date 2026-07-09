@@ -1,0 +1,895 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "type": "file",
+      "name": "platform_dumper_test.c",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "summary": "平台转储器（PlatformDumper）的单元测试实现，覆盖18个测试用例：各种数据类型（Uint8~Int64、Float、Double、Char、String、Register）的添加与转储、数组数据添加、操作方法设置、多线程并发、数据删除及可靠性测试。",
+      "tags": ["test", "platform-dumper", "debug", "data-dump", "unit-test"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/platform_dumper_test.h",
+      "type": "file",
+      "name": "platform_dumper_test.h",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.h",
+      "summary": "平台转储器测试的头文件，定义测试命令枚举（涵盖各类型数据添加、操作方法设置、多线程、删除及可靠性），以及PlatformDumperTestExecute和ExecuteAll入口函数声明。",
+      "tags": ["test", "header", "platform-dumper", "type-definition"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/platform_event_test.c",
+      "type": "file",
+      "name": "platform_event_test.c",
+      "filePath": "framework/test/unittest/platform/common/platform_event_test.c",
+      "summary": "平台事件（PlatformEvent）的单元测试实现，覆盖初始化/去初始化、投递与等待（超时、掩码匹配、AND/OR模式）、监听回调及可靠性等4个测试用例。",
+      "tags": ["test", "platform-event", "synchronization", "unit-test"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/platform_event_test.h",
+      "type": "file",
+      "name": "platform_event_test.h",
+      "filePath": "framework/test/unittest/platform/common/platform_event_test.h",
+      "summary": "平台事件测试的头文件，定义测试命令枚举及PlatformEventTestExecute和ExecuteAll入口函数声明。",
+      "tags": ["test", "header", "platform-event", "type-definition"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/platform_manager_test.c",
+      "type": "file",
+      "name": "platform_manager_test.c",
+      "filePath": "framework/test/unittest/platform/common/platform_manager_test.c",
+      "summary": "平台管理器（PlatformManager）的单元测试实现，覆盖设备添加/删除（含重复编号和名称冲突）、按编号/名称获取设备（引用计数验证）及可靠性等测试用例。",
+      "tags": ["test", "platform-manager", "device-management", "unit-test"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/platform_manager_test.h",
+      "type": "file",
+      "name": "platform_manager_test.h",
+      "filePath": "framework/test/unittest/platform/common/platform_manager_test.h",
+      "summary": "平台管理器测试的头文件，定义测试命令枚举及PlatformManagerTestExecute和ExecuteAll入口函数声明。",
+      "tags": ["test", "header", "platform-manager", "type-definition"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/platform_queue_test.c",
+      "type": "file",
+      "name": "platform_queue_test.c",
+      "filePath": "framework/test/unittest/platform/common/platform_queue_test.c",
+      "summary": "平台消息队列（PlatformQueue）的单元测试实现，覆盖消息添加与等待处理、暂停/恢复及可靠性等测试用例。",
+      "tags": ["test", "platform-queue", "message-queue", "unit-test"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/platform_queue_test.h",
+      "type": "file",
+      "name": "platform_queue_test.h",
+      "filePath": "framework/test/unittest/platform/common/platform_queue_test.h",
+      "summary": "平台消息队列测试的头文件，定义测试命令枚举及PlatformQueueTestExecute和ExecuteAll入口函数声明。",
+      "tags": ["test", "header", "platform-queue", "type-definition"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAdd",
+      "type": "function",
+      "name": "PlatformDumperTestAdd",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [25, 50],
+      "summary": "通用的转储器数据添加辅助函数：构造PlatformDumperData并调用PlatformDumperAddData和PlatformDumperDump。",
+      "tags": ["utility", "platform-dumper", "helper"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddatas",
+      "type": "function",
+      "name": "PlatformDumperTestAddatas",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [79, 97],
+      "summary": "测试批量添加转储数据：通过PlatformDumperAddDatas批量添加多种类型数据后触发转储输出。",
+      "tags": ["test-case", "platform-dumper", "batch"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddUint8",
+      "type": "function",
+      "name": "PlatformDumperTestAddUint8",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [99, 109],
+      "summary": "测试添加Uint8类型数据到转储器并触发转储输出。",
+      "tags": ["test-case", "platform-dumper", "uint8"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddUint16",
+      "type": "function",
+      "name": "PlatformDumperTestAddUint16",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [111, 121],
+      "summary": "测试添加Uint16类型数据到转储器并触发转储输出。",
+      "tags": ["test-case", "platform-dumper", "uint16"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddUint32",
+      "type": "function",
+      "name": "PlatformDumperTestAddUint32",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [123, 133],
+      "summary": "测试添加Uint32类型数据到转储器并触发转储输出。",
+      "tags": ["test-case", "platform-dumper", "uint32"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddUint64",
+      "type": "function",
+      "name": "PlatformDumperTestAddUint64",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [135, 145],
+      "summary": "测试添加Uint64类型数据到转储器并触发转储输出。",
+      "tags": ["test-case", "platform-dumper", "uint64"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddInt8",
+      "type": "function",
+      "name": "PlatformDumperTestAddInt8",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [147, 157],
+      "summary": "测试添加Int8类型数据到转储器并触发转储输出。",
+      "tags": ["test-case", "platform-dumper", "int8"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddInt16",
+      "type": "function",
+      "name": "PlatformDumperTestAddInt16",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [159, 169],
+      "summary": "测试添加Int16类型数据到转储器并触发转储输出。",
+      "tags": ["test-case", "platform-dumper", "int16"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddInt32",
+      "type": "function",
+      "name": "PlatformDumperTestAddInt32",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [171, 181],
+      "summary": "测试添加Int32类型数据到转储器并触发转储输出。",
+      "tags": ["test-case", "platform-dumper", "int32"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddInt64",
+      "type": "function",
+      "name": "PlatformDumperTestAddInt64",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [183, 193],
+      "summary": "测试添加Int64类型数据到转储器并触发转储输出。",
+      "tags": ["test-case", "platform-dumper", "int64"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddFloat",
+      "type": "function",
+      "name": "PlatformDumperTestAddFloat",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [195, 205],
+      "summary": "测试添加Float类型数据到转储器并触发转储输出。",
+      "tags": ["test-case", "platform-dumper", "float"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddDouble",
+      "type": "function",
+      "name": "PlatformDumperTestAddDouble",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [207, 217],
+      "summary": "测试添加Double类型数据到转储器并触发转储输出。",
+      "tags": ["test-case", "platform-dumper", "double"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddChar",
+      "type": "function",
+      "name": "PlatformDumperTestAddChar",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [219, 229],
+      "summary": "测试添加Char类型数据到转储器并触发转储输出。",
+      "tags": ["test-case", "platform-dumper", "char"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddString",
+      "type": "function",
+      "name": "PlatformDumperTestAddString",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [231, 241],
+      "summary": "测试添加String类型数据到转储器并触发转储输出。",
+      "tags": ["test-case", "platform-dumper", "string"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddRegister",
+      "type": "function",
+      "name": "PlatformDumperTestAddRegister",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [246, 275],
+      "summary": "测试添加寄存器类型数据到转储器：通过OsalIoRemap映射硬件寄存器地址后添加L/W/B三种寄存器数据。",
+      "tags": ["test-case", "platform-dumper", "register", "io-mapping"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestSetOps",
+      "type": "function",
+      "name": "PlatformDumperTestSetOps",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [314, 328],
+      "summary": "测试设置转储器操作方法：配置cfgInfo、statusInfo、statisInfo、registerInfo四个回调函数。",
+      "tags": ["test-case", "platform-dumper", "callback", "ops"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestStartThread",
+      "type": "function",
+      "name": "PlatformDumperTestStartThread",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [337, 375],
+      "summary": "启动两个转储器测试线程并等待完成，配置线程名称、优先级和栈大小。",
+      "tags": ["thread", "platform-dumper", "utility"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestMultiThread",
+      "type": "function",
+      "name": "PlatformDumperTestMultiThread",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [377, 406],
+      "summary": "转储器多线程并发测试：创建两个线程同时执行数据添加，验证并发安全性。",
+      "tags": ["test-case", "platform-dumper", "multi-thread", "concurrency"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestDelData",
+      "type": "function",
+      "name": "PlatformDumperTestDelData",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [408, 433],
+      "summary": "测试转储器数据删除功能：单独删除数据后验证转储输出，以及清空全部数据后验证。",
+      "tags": ["test-case", "platform-dumper", "delete", "cleanup"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestClear",
+      "type": "function",
+      "name": "PlatformDumperTestClear",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [465, 481],
+      "summary": "转储器测试清理函数：销毁转储器实例并取消所有寄存器地址映射。",
+      "tags": ["cleanup", "platform-dumper", "teardown"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestExecute",
+      "type": "function",
+      "name": "PlatformDumperTestExecute",
+      "filePath": "framework/test/unittest/platform/common/platform_dumper_test.c",
+      "lineRange": [483, 523],
+      "summary": "转储器测试的入口分发函数：惰性创建转储器实例，根据cmd查找测试用例并执行。",
+      "tags": ["entry-point", "dispatcher", "platform-dumper", "test"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_event_test.c:PlatformEventTestInitAndUninit",
+      "type": "function",
+      "name": "PlatformEventTestInitAndUninit",
+      "filePath": "framework/test/unittest/platform/common/platform_event_test.c",
+      "lineRange": [28, 52],
+      "summary": "测试平台事件的初始化和去初始化：验证初始化后eventsWord为0，自旋锁和信号量可用。",
+      "tags": ["test-case", "platform-event", "init"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_event_test.c:PlatformEventTestPostAndWait",
+      "type": "function",
+      "name": "PlatformEventTestPostAndWait",
+      "filePath": "framework/test/unittest/platform/common/platform_event_test.c",
+      "lineRange": [54, 100],
+      "summary": "测试平台事件的投递与等待：验证超时、单事件Post/Wait、多事件AND/OR模式匹配及事件消费后超时。",
+      "tags": ["test-case", "platform-event", "post-wait", "synchronization"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_event_test.c:PlatformEventTestListenAndUnliten",
+      "type": "function",
+      "name": "PlatformEventTestListenAndUnliten",
+      "filePath": "framework/test/unittest/platform/common/platform_event_test.c",
+      "lineRange": [110, 148],
+      "summary": "测试平台事件的监听回调机制：注册监听器后Post事件验证回调正确收到事件掩码。",
+      "tags": ["test-case", "platform-event", "listener", "callback"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_event_test.c:PlatformEventTestReliability",
+      "type": "function",
+      "name": "PlatformEventTestReliability",
+      "filePath": "framework/test/unittest/platform/common/platform_event_test.c",
+      "lineRange": [150, 183],
+      "summary": "平台事件接口的可靠性测试：传入NULL事件实例、NULL事件指针、mask为0等非法参数验证防御性处理。",
+      "tags": ["test-case", "platform-event", "reliability", "null-check"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_event_test.c:PlatformEventTestExecute",
+      "type": "function",
+      "name": "PlatformEventTestExecute",
+      "filePath": "framework/test/unittest/platform/common/platform_event_test.c",
+      "lineRange": [198, 235],
+      "summary": "平台事件测试的入口分发函数：初始化事件实例后根据cmd匹配测试用例并执行，最后去初始化。",
+      "tags": ["entry-point", "dispatcher", "platform-event", "test"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_event_test.c:PlatformEventTestExecuteAll",
+      "type": "function",
+      "name": "PlatformEventTestExecuteAll",
+      "filePath": "framework/test/unittest/platform/common/platform_event_test.c",
+      "lineRange": [237, 250],
+      "summary": "依次执行所有平台事件测试用例，统计通过和失败数量。",
+      "tags": ["entry-point", "test-suite", "platform-event", "runner"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestCreateDevices",
+      "type": "function",
+      "name": "PlatformManagerTestCreateDevices",
+      "filePath": "framework/test/unittest/platform/common/platform_manager_test.c",
+      "lineRange": [24, 57],
+      "summary": "创建3个测试用平台设备实例并初始化，分配不同编号，失败时回滚清理。",
+      "tags": ["setup", "platform-manager", "device"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestDestroyDevices",
+      "type": "function",
+      "name": "PlatformManagerTestDestroyDevices",
+      "filePath": "framework/test/unittest/platform/common/platform_manager_test.c",
+      "lineRange": [59, 68],
+      "summary": "销毁所有测试用平台设备实例：去初始化并释放内存。",
+      "tags": ["teardown", "platform-manager", "cleanup"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestAddAndDel",
+      "type": "function",
+      "name": "PlatformManagerTestAddAndDel",
+      "filePath": "framework/test/unittest/platform/common/platform_manager_test.c",
+      "lineRange": [70, 134],
+      "summary": "测试平台管理器的设备添加与删除：正常添加、重复编号冲突、重复名称冲突、删除后不可查等场景验证。",
+      "tags": ["test-case", "platform-manager", "add-delete", "conflict"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestGetDevice",
+      "type": "function",
+      "name": "PlatformManagerTestGetDevice",
+      "filePath": "framework/test/unittest/platform/common/platform_manager_test.c",
+      "lineRange": [136, 193],
+      "summary": "测试平台管理器的设备获取：按编号和名称获取设备，验证引用计数增减正确性。",
+      "tags": ["test-case", "platform-manager", "get-device", "reference-count"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestReliability",
+      "type": "function",
+      "name": "PlatformManagerTestReliability",
+      "filePath": "framework/test/unittest/platform/common/platform_manager_test.c",
+      "lineRange": [195, 222],
+      "summary": "平台管理器接口的可靠性测试：传入NULL管理器和NULL设备等非法参数验证防御性处理。",
+      "tags": ["test-case", "platform-manager", "reliability", "null-check"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestExecute",
+      "type": "function",
+      "name": "PlatformManagerTestExecute",
+      "filePath": "framework/test/unittest/platform/common/platform_manager_test.c",
+      "lineRange": [236, 282],
+      "summary": "平台管理器测试的入口分发函数：创建管理器、创建测试设备后根据cmd匹配测试用例执行，最后清理。",
+      "tags": ["entry-point", "dispatcher", "platform-manager", "test"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestExecuteAll",
+      "type": "function",
+      "name": "PlatformManagerTestExecuteAll",
+      "filePath": "framework/test/unittest/platform/common/platform_manager_test.c",
+      "lineRange": [284, 297],
+      "summary": "依次执行所有平台管理器测试用例，统计通过和失败数量。",
+      "tags": ["entry-point", "test-suite", "platform-manager", "runner"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_queue_test.c:PlatformQueueTestHandle",
+      "type": "function",
+      "name": "PlatformQueueTestHandle",
+      "filePath": "framework/test/unittest/platform/common/platform_queue_test.c",
+      "lineRange": [25, 55],
+      "summary": "平台队列测试的消息处理回调函数：验证消息的队列指针、数据字段和code字段正确性，通过信号量通知调用方。",
+      "tags": ["callback", "platform-queue", "handler"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_queue_test.c:PlatformQueueTestAddAndWait",
+      "type": "function",
+      "name": "PlatformQueueTestAddAndWait",
+      "filePath": "framework/test/unittest/platform/common/platform_queue_test.c",
+      "lineRange": [57, 89],
+      "summary": "测试消息队列的添加与等待处理：添加消息后通过信号量等待处理完成，验证处理状态为成功。",
+      "tags": ["test-case", "platform-queue", "add-wait"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_queue_test.c:PlatformQueueTestReliability",
+      "type": "function",
+      "name": "PlatformQueueTestReliability",
+      "filePath": "framework/test/unittest/platform/common/platform_queue_test.c",
+      "lineRange": [91, 105],
+      "summary": "消息队列接口的可靠性测试：传入NULL队列和NULL消息验证PlatformQueueAddMsg返回非成功。",
+      "tags": ["test-case", "platform-queue", "reliability", "null-check"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_queue_test.c:PlatformQueueTestExecute",
+      "type": "function",
+      "name": "PlatformQueueTestExecute",
+      "filePath": "framework/test/unittest/platform/common/platform_queue_test.c",
+      "lineRange": [118, 163],
+      "summary": "消息队列测试的入口分发函数：创建队列并启动后根据cmd查找测试用例执行，最后销毁队列。",
+      "tags": ["entry-point", "dispatcher", "platform-queue", "test"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/platform_queue_test.c:PlatformQueueTestExecuteAll",
+      "type": "function",
+      "name": "PlatformQueueTestExecuteAll",
+      "filePath": "framework/test/unittest/platform/common/platform_queue_test.c",
+      "lineRange": [165, 178],
+      "summary": "依次执行所有消息队列测试用例，统计通过和失败数量。",
+      "tags": ["entry-point", "test-suite", "platform-queue", "runner"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "file:framework/test/unittest/platform/common/platform_dumper_test.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "file:framework/test/unittest/platform/common/platform_assert.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_event_test.c",
+      "target": "file:framework/test/unittest/platform/common/platform_event_test.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_event_test.c",
+      "target": "file:framework/test/unittest/platform/common/platform_assert.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_manager_test.c",
+      "target": "file:framework/test/unittest/platform/common/platform_manager_test.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_manager_test.c",
+      "target": "file:framework/test/unittest/platform/common/platform_assert.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_queue_test.c",
+      "target": "file:framework/test/unittest/platform/common/platform_queue_test.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_queue_test.c",
+      "target": "file:framework/test/unittest/platform/common/platform_assert.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAdd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddatas",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddUint8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddUint16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddUint32",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddUint64",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddInt8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddInt16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddInt32",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddInt64",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddFloat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddDouble",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddChar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestAddRegister",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestSetOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestStartThread",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestMultiThread",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestDelData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestClear",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestExecute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_event_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_event_test.c:PlatformEventTestInitAndUninit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_event_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_event_test.c:PlatformEventTestPostAndWait",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_event_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_event_test.c:PlatformEventTestListenAndUnliten",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_event_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_event_test.c:PlatformEventTestReliability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_event_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_event_test.c:PlatformEventTestExecute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_event_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_event_test.c:PlatformEventTestExecuteAll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_manager_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestCreateDevices",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_manager_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestDestroyDevices",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_manager_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestAddAndDel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_manager_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestGetDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_manager_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestReliability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_manager_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestExecute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_manager_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestExecuteAll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_queue_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_queue_test.c:PlatformQueueTestHandle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_queue_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_queue_test.c:PlatformQueueTestAddAndWait",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_queue_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_queue_test.c:PlatformQueueTestReliability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_queue_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_queue_test.c:PlatformQueueTestExecute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_queue_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_queue_test.c:PlatformQueueTestExecuteAll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.h",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestExecute",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_event_test.h",
+      "target": "function:framework/test/unittest/platform/common/platform_event_test.c:PlatformEventTestExecute",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_event_test.h",
+      "target": "function:framework/test/unittest/platform/common/platform_event_test.c:PlatformEventTestExecuteAll",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_manager_test.h",
+      "target": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestExecute",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_manager_test.h",
+      "target": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestExecuteAll",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_queue_test.h",
+      "target": "function:framework/test/unittest/platform/common/platform_queue_test.c:PlatformQueueTestExecute",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_queue_test.h",
+      "target": "function:framework/test/unittest/platform/common/platform_queue_test.c:PlatformQueueTestExecuteAll",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_dumper_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_dumper_test.c:PlatformDumperTestExecute",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_event_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_event_test.c:PlatformEventTestExecute",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_event_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_event_test.c:PlatformEventTestExecuteAll",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_manager_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestExecute",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_manager_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_manager_test.c:PlatformManagerTestExecuteAll",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_queue_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_queue_test.c:PlatformQueueTestExecute",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/platform_queue_test.c",
+      "target": "function:framework/test/unittest/platform/common/platform_queue_test.c:PlatformQueueTestExecuteAll",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

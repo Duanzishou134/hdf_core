@@ -1,0 +1,1353 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/core/manager/test/unittest/common/hdf_sbuf_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 1035,
+      "nonEmptyLines": 949,
+      "functions": [
+        {
+          "name": "SetUp",
+          "startLine": 33,
+          "endLine": 33,
+          "params": []
+        },
+        {
+          "name": "TearDown",
+          "startLine": 35,
+          "endLine": 38,
+          "params": []
+        },
+        {
+          "name": "GenDataTable",
+          "startLine": 40,
+          "endLine": 53,
+          "params": []
+        },
+        {
+          "name": "GenDataSequence",
+          "startLine": 55,
+          "endLine": 62,
+          "params": [
+            "seqSize"
+          ]
+        },
+        {
+          "name": "PushDataSequence",
+          "startLine": 64,
+          "endLine": 108,
+          "params": [
+            "sbuf"
+          ]
+        },
+        {
+          "name": "DataCompare",
+          "startLine": 110,
+          "endLine": 113,
+          "params": [
+            "s",
+            "t",
+            "size"
+          ]
+        },
+        {
+          "name": "PullDataSequence",
+          "startLine": 115,
+          "endLine": 205,
+          "params": [
+            "sbuf"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfSBufTest",
+          "startLine": 31,
+          "endLine": 245,
+          "methods": [
+            "SetUp",
+            "TearDown",
+            "GenDataTable",
+            "GenDataSequence",
+            "PushDataSequence",
+            "DataCompare",
+            "PullDataSequence"
+          ],
+          "properties": [
+            "dataTable",
+            "dataSequence",
+            "rd"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfSBufTest",
+          "line": 31,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "TearDown",
+          "callee": "clear",
+          "lineNumber": 37
+        },
+        {
+          "caller": "GenDataTable",
+          "callee": "std::unique_ptr<SbufData>",
+          "lineNumber": 42
+        },
+        {
+          "caller": "GenDataTable",
+          "callee": "std::unique_ptr<SbufData>",
+          "lineNumber": 43
+        },
+        {
+          "caller": "GenDataTable",
+          "callee": "std::unique_ptr<SbufData>",
+          "lineNumber": 44
+        },
+        {
+          "caller": "GenDataTable",
+          "callee": "std::unique_ptr<SbufData>",
+          "lineNumber": 45
+        },
+        {
+          "caller": "GenDataTable",
+          "callee": "std::unique_ptr<SbufData>",
+          "lineNumber": 46
+        },
+        {
+          "caller": "GenDataTable",
+          "callee": "std::unique_ptr<SbufData>",
+          "lineNumber": 47
+        },
+        {
+          "caller": "GenDataTable",
+          "callee": "std::unique_ptr<SbufData>",
+          "lineNumber": 48
+        },
+        {
+          "caller": "GenDataTable",
+          "callee": "std::unique_ptr<SbufData>",
+          "lineNumber": 49
+        },
+        {
+          "caller": "GenDataTable",
+          "callee": "std::unique_ptr<SbufData>",
+          "lineNumber": 50
+        },
+        {
+          "caller": "GenDataTable",
+          "callee": "rd",
+          "lineNumber": 50
+        },
+        {
+          "caller": "GenDataTable",
+          "callee": "std::unique_ptr<SbufData>",
+          "lineNumber": 51
+        },
+        {
+          "caller": "GenDataTable",
+          "callee": "rd",
+          "lineNumber": 51
+        },
+        {
+          "caller": "GenDataSequence",
+          "callee": "clear",
+          "lineNumber": 57
+        },
+        {
+          "caller": "GenDataSequence",
+          "callee": "push_back",
+          "lineNumber": 60
+        },
+        {
+          "caller": "GenDataSequence",
+          "callee": "rnd",
+          "lineNumber": 60
+        },
+        {
+          "caller": "PushDataSequence",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 70
+        },
+        {
+          "caller": "PushDataSequence",
+          "callee": "HdfSbufWriteUint16",
+          "lineNumber": 73
+        },
+        {
+          "caller": "PushDataSequence",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 76
+        },
+        {
+          "caller": "PushDataSequence",
+          "callee": "HdfSbufWriteUint64",
+          "lineNumber": 79
+        },
+        {
+          "caller": "PushDataSequence",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 82
+        },
+        {
+          "caller": "PushDataSequence",
+          "callee": "HdfSbufWriteUint16",
+          "lineNumber": 85
+        },
+        {
+          "caller": "PushDataSequence",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 88
+        },
+        {
+          "caller": "PushDataSequence",
+          "callee": "HdfSbufWriteUint64",
+          "lineNumber": 91
+        },
+        {
+          "caller": "PushDataSequence",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 94
+        },
+        {
+          "caller": "PushDataSequence",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 97
+        },
+        {
+          "caller": "DataCompare",
+          "callee": "memcmp",
+          "lineNumber": 112
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "HdfSbufReadUint8",
+          "lineNumber": 122
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 123
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "DataCompare",
+          "lineNumber": 123
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 124
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "HdfSbufReadUint16",
+          "lineNumber": 129
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 130
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "DataCompare",
+          "lineNumber": 130
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 131
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 136
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 137
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "DataCompare",
+          "lineNumber": 137
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 138
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "HdfSbufReadUint64",
+          "lineNumber": 143
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 144
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "DataCompare",
+          "lineNumber": 144
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 145
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "HdfSbufReadInt8",
+          "lineNumber": 150
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 151
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "DataCompare",
+          "lineNumber": 152
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 153
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "HdfSbufReadInt16",
+          "lineNumber": 158
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 159
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "DataCompare",
+          "lineNumber": 159
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 160
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 165
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 166
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "DataCompare",
+          "lineNumber": 166
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 167
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "HdfSbufReadInt64",
+          "lineNumber": 172
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 173
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "DataCompare",
+          "lineNumber": 173
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 174
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 180
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "reinterpret_cast<const void **>",
+          "lineNumber": 180
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 181
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "DataCompare",
+          "lineNumber": 181
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 182
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 186
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_NE",
+          "lineNumber": 187
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 191
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "strlen",
+          "lineNumber": 191
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "EXPECT_EQ",
+          "lineNumber": 192
+        },
+        {
+          "caller": "PullDataSequence",
+          "callee": "DataCompare",
+          "lineNumber": 192
+        },
+        {
+          "caller": "SbufData",
+          "callee": "rnd",
+          "lineNumber": 228
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/core/sec/include/hdf_sec.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 56,
+      "nonEmptyLines": 46,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/include/devhost_service_if.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 26,
+      "nonEmptyLines": 22,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/include/device_token_if.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/include/devmgr_service_if.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 30,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/include/devsvc_manager_if.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 33,
+      "nonEmptyLines": 29,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/include/hdf_attribute_macro.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 99,
+      "nonEmptyLines": 87,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/include/hdf_attribute_manager.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 19,
+      "nonEmptyLines": 15,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/include/hdf_object_manager.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 43,
+      "nonEmptyLines": 36,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/include/hdf_power_state.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 25,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/include/hdf_service_info.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 31,
+      "nonEmptyLines": 26,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/include/hdf_service_record.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 24,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/include/hdf_service_status_inner.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 24,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/include/power_state_token_if.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 31,
+      "nonEmptyLines": 25,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/src/hdf_device_info.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 59,
+      "nonEmptyLines": 52,
+      "functions": [
+        {
+          "name": "HdfDeviceInfoConstruct",
+          "startLine": 16,
+          "endLine": 33,
+          "params": [
+            "deviceInfo"
+          ]
+        },
+        {
+          "name": "HdfDeviceInfoFreeInstance",
+          "startLine": 47,
+          "endLine": 52,
+          "params": [
+            "deviceInfo"
+          ]
+        },
+        {
+          "name": "HdfDeviceInfoDelete",
+          "startLine": 54,
+          "endLine": 58,
+          "params": [
+            "listEntry"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfDeviceInfoConstruct",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDeviceInfoFreeInstance",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDeviceInfoDelete",
+          "line": 54,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfDeviceInfoFreeInstance",
+          "callee": "OsalMemFree",
+          "lineNumber": 50
+        },
+        {
+          "caller": "HdfDeviceInfoDelete",
+          "callee": "HdfDeviceInfoFreeInstance",
+          "lineNumber": 57
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/src/hdf_io_service.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 44,
+      "nonEmptyLines": 36,
+      "functions": [
+        {
+          "name": "HdfIoServiceRecycle",
+          "startLine": 16,
+          "endLine": 19,
+          "params": [
+            "service"
+          ]
+        },
+        {
+          "name": "HdfIoServiceRemove",
+          "startLine": 30,
+          "endLine": 35,
+          "params": [
+            "service"
+          ]
+        },
+        {
+          "name": "HdfIoServiceDispatch",
+          "startLine": 37,
+          "endLine": 44,
+          "params": [
+            "ioService",
+            "cmdId",
+            "data",
+            "reply"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfIoServiceRecycle",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "HdfIoServiceRemove",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "HdfIoServiceDispatch",
+          "line": 37,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfIoServiceRecycle",
+          "callee": "HdfIoServiceAdapterRecycle",
+          "lineNumber": 18
+        },
+        {
+          "caller": "HdfIoServiceRemove",
+          "callee": "HdfIoServiceAdapterRemove",
+          "lineNumber": 33
+        },
+        {
+          "caller": "HdfIoServiceDispatch",
+          "callee": "Dispatch",
+          "lineNumber": 43
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/src/hdf_object_manager.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 35,
+      "nonEmptyLines": 32,
+      "functions": [
+        {
+          "name": "HdfObjectManagerFreeObject",
+          "startLine": 24,
+          "endLine": 35,
+          "params": [
+            "object"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfObjectManagerFreeObject",
+          "line": 24,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfObjectManagerFreeObject",
+          "callee": "HdfObjectManagerGetCreators",
+          "lineNumber": 30
+        },
+        {
+          "caller": "HdfObjectManagerFreeObject",
+          "callee": "Release",
+          "lineNumber": 34
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/src/hdf_service_record.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 26,
+      "nonEmptyLines": 22,
+      "functions": [
+        {
+          "name": "DevSvcRecordFreeInstance",
+          "startLine": 17,
+          "endLine": 25,
+          "params": [
+            "inst"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DevSvcRecordFreeInstance",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DevSvcRecordFreeInstance",
+          "callee": "OsalMemFree",
+          "lineNumber": 20
+        },
+        {
+          "caller": "DevSvcRecordFreeInstance",
+          "callee": "OsalMemFree",
+          "lineNumber": 21
+        },
+        {
+          "caller": "DevSvcRecordFreeInstance",
+          "callee": "OsalMemFree",
+          "lineNumber": 22
+        },
+        {
+          "caller": "DevSvcRecordFreeInstance",
+          "callee": "OsalMemFree",
+          "lineNumber": 23
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/src/ioserstat_listener.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 55,
+      "nonEmptyLines": 47,
+      "functions": [
+        {
+          "name": "OnIoServiceEventReceive",
+          "startLine": 13,
+          "endLine": 32,
+          "params": [
+            "listener",
+            "service",
+            "id",
+            "data"
+          ]
+        },
+        {
+          "name": "IoServiceStatusListenerFree",
+          "startLine": 47,
+          "endLine": 55,
+          "params": [
+            "listener"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IoServiceStatusListenerFree",
+          "line": 47,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OnIoServiceEventReceive",
+          "callee": "ServiceStatusUnMarshalling",
+          "lineNumber": 21
+        },
+        {
+          "caller": "OnIoServiceEventReceive",
+          "callee": "callback",
+          "lineNumber": 28
+        },
+        {
+          "caller": "IoServiceStatusListenerFree",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 53
+        },
+        {
+          "caller": "IoServiceStatusListenerFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 54
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/src/service_status.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 47,
+      "nonEmptyLines": 41,
+      "functions": [
+        {
+          "name": "ServiceStatusMarshalling",
+          "startLine": 13,
+          "endLine": 27,
+          "params": [
+            "status",
+            "buf"
+          ]
+        },
+        {
+          "name": "ServiceStatusUnMarshalling",
+          "startLine": 29,
+          "endLine": 47,
+          "params": [
+            "status",
+            "buf"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ServiceStatusMarshalling",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "ServiceStatusUnMarshalling",
+          "line": 29,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ServiceStatusMarshalling",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 18
+        },
+        {
+          "caller": "ServiceStatusMarshalling",
+          "callee": "HdfSbufWriteUint16",
+          "lineNumber": 19
+        },
+        {
+          "caller": "ServiceStatusMarshalling",
+          "callee": "HdfSbufWriteUint16",
+          "lineNumber": 20
+        },
+        {
+          "caller": "ServiceStatusMarshalling",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 21
+        },
+        {
+          "caller": "ServiceStatusMarshalling",
+          "callee": "HDF_LOGI",
+          "lineNumber": 22
+        },
+        {
+          "caller": "ServiceStatusUnMarshalling",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 34
+        },
+        {
+          "caller": "ServiceStatusUnMarshalling",
+          "callee": "HDF_LOGI",
+          "lineNumber": 36
+        },
+        {
+          "caller": "ServiceStatusUnMarshalling",
+          "callee": "HdfSbufReadUint16",
+          "lineNumber": 40
+        },
+        {
+          "caller": "ServiceStatusUnMarshalling",
+          "callee": "HdfSbufReadUint16",
+          "lineNumber": 40
+        },
+        {
+          "caller": "ServiceStatusUnMarshalling",
+          "callee": "HDF_LOGI",
+          "lineNumber": 41
+        },
+        {
+          "caller": "ServiceStatusUnMarshalling",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 45
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/shared/src/svcmgr_ioservice.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 127,
+      "nonEmptyLines": 108,
+      "functions": [
+        {
+          "name": "ProcessListenClass",
+          "startLine": 24,
+          "endLine": 41,
+          "params": [
+            "svcmgrInst",
+            "devClass",
+            "cmdId"
+          ]
+        },
+        {
+          "name": "SetListenClass",
+          "startLine": 43,
+          "endLine": 46,
+          "params": [
+            "svcmgrInst",
+            "devClass"
+          ]
+        },
+        {
+          "name": "UnSetListenClass",
+          "startLine": 48,
+          "endLine": 51,
+          "params": [
+            "svcmgrInst",
+            "devClass"
+          ]
+        },
+        {
+          "name": "SvcMgrIoserviceRegSvcStatListener",
+          "startLine": 53,
+          "endLine": 72,
+          "params": [
+            "self",
+            "listener",
+            "deviceClass"
+          ]
+        },
+        {
+          "name": "SvcMgrIoserviceUnRegSvcStatListener",
+          "startLine": 74,
+          "endLine": 94,
+          "params": [
+            "self",
+            "listener"
+          ]
+        },
+        {
+          "name": "SvcMgrIoserviceConstruct",
+          "startLine": 96,
+          "endLine": 100,
+          "params": [
+            "svcmgrInst"
+          ]
+        },
+        {
+          "name": "SvcMgrIoserviceRelease",
+          "startLine": 119,
+          "endLine": 127,
+          "params": [
+            "svcmgr"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SvcMgrIoservice",
+          "startLine": 18,
+          "endLine": 22,
+          "methods": [],
+          "properties": [
+            "svcmgr",
+            "iosvc",
+            "listeners"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SvcMgrIoservice",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "SvcMgrIoserviceRegSvcStatListener",
+          "line": 53,
+          "isDefault": false
+        },
+        {
+          "name": "SvcMgrIoserviceUnRegSvcStatListener",
+          "line": 74,
+          "isDefault": false
+        },
+        {
+          "name": "SvcMgrIoserviceRelease",
+          "line": 119,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ProcessListenClass",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 26
+        },
+        {
+          "caller": "ProcessListenClass",
+          "callee": "HdfSbufWriteUint16",
+          "lineNumber": 31
+        },
+        {
+          "caller": "ProcessListenClass",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 34
+        },
+        {
+          "caller": "ProcessListenClass",
+          "callee": "Dispatch",
+          "lineNumber": 37
+        },
+        {
+          "caller": "ProcessListenClass",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 39
+        },
+        {
+          "caller": "SetListenClass",
+          "callee": "ProcessListenClass",
+          "lineNumber": 45
+        },
+        {
+          "caller": "UnSetListenClass",
+          "callee": "ProcessListenClass",
+          "lineNumber": 50
+        },
+        {
+          "caller": "SvcMgrIoserviceRegSvcStatListener",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 60
+        },
+        {
+          "caller": "SvcMgrIoserviceRegSvcStatListener",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 62
+        },
+        {
+          "caller": "SvcMgrIoserviceRegSvcStatListener",
+          "callee": "SetListenClass",
+          "lineNumber": 65
+        },
+        {
+          "caller": "SvcMgrIoserviceRegSvcStatListener",
+          "callee": "HDF_LOGE",
+          "lineNumber": 67
+        },
+        {
+          "caller": "SvcMgrIoserviceRegSvcStatListener",
+          "callee": "HdfDeviceRegisterEventListener",
+          "lineNumber": 71
+        },
+        {
+          "caller": "SvcMgrIoserviceUnRegSvcStatListener",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 80
+        },
+        {
+          "caller": "SvcMgrIoserviceUnRegSvcStatListener",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 82
+        },
+        {
+          "caller": "SvcMgrIoserviceUnRegSvcStatListener",
+          "callee": "HdfDeviceUnregisterEventListener",
+          "lineNumber": 84
+        },
+        {
+          "caller": "SvcMgrIoserviceUnRegSvcStatListener",
+          "callee": "HdfIoserviceGetListenerCount",
+          "lineNumber": 89
+        },
+        {
+          "caller": "SvcMgrIoserviceUnRegSvcStatListener",
+          "callee": "UnSetListenClass",
+          "lineNumber": 90
+        },
+        {
+          "caller": "SvcMgrIoserviceRelease",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 124
+        },
+        {
+          "caller": "SvcMgrIoserviceRelease",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 125
+        },
+        {
+          "caller": "SvcMgrIoserviceRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 126
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/core/shared/test/unittest/common/hdf_core_shared_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 99,
+      "nonEmptyLines": 87,
+      "functions": [
+        {
+          "name": "SetUpTestCase",
+          "startLine": 30,
+          "endLine": 30,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 31,
+          "endLine": 31,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfCoreSharedTest",
+          "startLine": 28,
+          "endLine": 35,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetUpTestCase",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "HdfCoreSharedTest",
+          "line": 28,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/include/audio/audio_codec_if.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 115,
+      "nonEmptyLines": 103,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/include/audio/audio_dai_if.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 193,
+      "nonEmptyLines": 176,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/include/audio/audio_dsp_if.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 187,
+      "nonEmptyLines": 173,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,970 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/test/unittest/platform/common/i3c_driver_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 129,
+      "nonEmptyLines": 110,
+      "functions": [
+        {
+          "name": "I3cTestDispatch",
+          "startLine": 19,
+          "endLine": 40,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "I3cTestReadConfig",
+          "startLine": 42,
+          "endLine": 83,
+          "params": [
+            "config",
+            "node"
+          ]
+        },
+        {
+          "name": "I3cTestBind",
+          "startLine": 85,
+          "endLine": 104,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "I3cTestInit",
+          "startLine": 106,
+          "endLine": 111,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "I3cTestRelease",
+          "startLine": 113,
+          "endLine": 120,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "I3cTestConfig",
+          "startLine": 17,
+          "endLine": 17,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 122,
+          "endLine": 122,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "I3cTestConfig",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 122,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "I3cTestDispatch",
+          "callee": "HDF_LOGD",
+          "lineNumber": 21
+        },
+        {
+          "caller": "I3cTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 27
+        },
+        {
+          "caller": "I3cTestDispatch",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 30
+        },
+        {
+          "caller": "I3cTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 31
+        },
+        {
+          "caller": "I3cTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 35
+        },
+        {
+          "caller": "I3cTestReadConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 47
+        },
+        {
+          "caller": "I3cTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 49
+        },
+        {
+          "caller": "I3cTestReadConfig",
+          "callee": "GetUint16",
+          "lineNumber": 53
+        },
+        {
+          "caller": "I3cTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 55
+        },
+        {
+          "caller": "I3cTestReadConfig",
+          "callee": "GetUint16",
+          "lineNumber": 59
+        },
+        {
+          "caller": "I3cTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 61
+        },
+        {
+          "caller": "I3cTestReadConfig",
+          "callee": "GetUint16",
+          "lineNumber": 65
+        },
+        {
+          "caller": "I3cTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 67
+        },
+        {
+          "caller": "I3cTestReadConfig",
+          "callee": "GetUint16",
+          "lineNumber": 71
+        },
+        {
+          "caller": "I3cTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 73
+        },
+        {
+          "caller": "I3cTestReadConfig",
+          "callee": "GetUint16",
+          "lineNumber": 77
+        },
+        {
+          "caller": "I3cTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 79
+        },
+        {
+          "caller": "I3cTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 91
+        },
+        {
+          "caller": "I3cTestBind",
+          "callee": "I3cTestReadConfig",
+          "lineNumber": 95
+        },
+        {
+          "caller": "I3cTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 97
+        },
+        {
+          "caller": "I3cTestBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 102
+        },
+        {
+          "caller": "I3cTestInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 109
+        },
+        {
+          "caller": "I3cTestRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 118
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 5,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/i3c_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 541,
+      "nonEmptyLines": 466,
+      "functions": [
+        {
+          "name": "I3cTestGetTestConfig",
+          "startLine": 39,
+          "endLine": 90,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "I3cTestMallocBuf",
+          "startLine": 116,
+          "endLine": 145,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "I3cTestSetUpAll",
+          "startLine": 147,
+          "endLine": 174,
+          "params": [
+            "param"
+          ]
+        },
+        {
+          "name": "I3cTestTearDownAll",
+          "startLine": 176,
+          "endLine": 185,
+          "params": [
+            "param"
+          ]
+        },
+        {
+          "name": "I3cTestSetUpSingle",
+          "startLine": 187,
+          "endLine": 190,
+          "params": []
+        },
+        {
+          "name": "I3cTestTearDownSingle",
+          "startLine": 192,
+          "endLine": 195,
+          "params": []
+        },
+        {
+          "name": "I3cTestTransfer",
+          "startLine": 197,
+          "endLine": 234,
+          "params": [
+            "param"
+          ]
+        },
+        {
+          "name": "I3cTestSetConfig",
+          "startLine": 236,
+          "endLine": 271,
+          "params": [
+            "param"
+          ]
+        },
+        {
+          "name": "I3cTestGetConfig",
+          "startLine": 273,
+          "endLine": 307,
+          "params": [
+            "param"
+          ]
+        },
+        {
+          "name": "TestI3cIbiFunc",
+          "startLine": 309,
+          "endLine": 316,
+          "params": [
+            "handle",
+            "addr",
+            "data"
+          ]
+        },
+        {
+          "name": "I3cTestRequestIbi",
+          "startLine": 318,
+          "endLine": 340,
+          "params": [
+            "param"
+          ]
+        },
+        {
+          "name": "I3cTestFreeIbi",
+          "startLine": 342,
+          "endLine": 364,
+          "params": [
+            "param"
+          ]
+        },
+        {
+          "name": "I3cTestStartThread",
+          "startLine": 366,
+          "endLine": 404,
+          "params": [
+            "thread1",
+            "thread2",
+            "count1",
+            "count2"
+          ]
+        },
+        {
+          "name": "I3cTestThreadFunc",
+          "startLine": 406,
+          "endLine": 435,
+          "params": [
+            "func"
+          ]
+        },
+        {
+          "name": "I3cTestMultiThread",
+          "startLine": 445,
+          "endLine": 465,
+          "params": [
+            "param"
+          ]
+        },
+        {
+          "name": "I3cTestReliability",
+          "startLine": 467,
+          "endLine": 503,
+          "params": [
+            "param"
+          ]
+        },
+        {
+          "name": "I3cTestExecute",
+          "startLine": 517,
+          "endLine": 541,
+          "params": [
+            "cmd"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "I3cMsg",
+          "startLine": 29,
+          "endLine": 29,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "I3cTestEntry",
+          "startLine": 33,
+          "endLine": 37,
+          "methods": [
+            "(*func)"
+          ],
+          "properties": [
+            "cmd",
+            "name"
+          ]
+        },
+        {
+          "name": "I3cTestEntry",
+          "startLine": 437,
+          "endLine": 437,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "I3cTestEntry",
+          "startLine": 505,
+          "endLine": 505,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "I3cMsg",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "(*func)",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "I3cTestEntry",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "I3cTestSetUpSingle",
+          "line": 187,
+          "isDefault": false
+        },
+        {
+          "name": "I3cTestTearDownSingle",
+          "line": 192,
+          "isDefault": false
+        },
+        {
+          "name": "I3cTestEntry",
+          "line": 437,
+          "isDefault": false
+        },
+        {
+          "name": "I3cTestEntry",
+          "line": 505,
+          "isDefault": false
+        },
+        {
+          "name": "I3cTestExecute",
+          "line": 517,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "I3cTestGetTestConfig",
+          "callee": "HdfIoServiceBind",
+          "lineNumber": 47
+        },
+        {
+          "caller": "I3cTestGetTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 49
+        },
+        {
+          "caller": "I3cTestGetTestConfig",
+          "callee": "HdfSbufObtain",
+          "lineNumber": 54
+        },
+        {
+          "caller": "I3cTestGetTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "I3cTestGetTestConfig",
+          "callee": "Dispatch",
+          "lineNumber": 61
+        },
+        {
+          "caller": "I3cTestGetTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 63
+        },
+        {
+          "caller": "I3cTestGetTestConfig",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 67
+        },
+        {
+          "caller": "I3cTestGetTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 68
+        },
+        {
+          "caller": "I3cTestGetTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 74
+        },
+        {
+          "caller": "I3cTestGetTestConfig",
+          "callee": "memcpy_s",
+          "lineNumber": 79
+        },
+        {
+          "caller": "I3cTestGetTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 80
+        },
+        {
+          "caller": "I3cTestGetTestConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 84
+        },
+        {
+          "caller": "I3cTestGetTestConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 87
+        },
+        {
+          "caller": "I3cTestGetTestConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 88
+        },
+        {
+          "caller": "I3cTestMallocBuf",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 121
+        },
+        {
+          "caller": "I3cTestMallocBuf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 123
+        },
+        {
+          "caller": "I3cTestSetUpAll",
+          "callee": "HDF_LOGD",
+          "lineNumber": 154
+        },
+        {
+          "caller": "I3cTestSetUpAll",
+          "callee": "I3cTesterGet",
+          "lineNumber": 155
+        },
+        {
+          "caller": "I3cTestSetUpAll",
+          "callee": "HDF_LOGE",
+          "lineNumber": 157
+        },
+        {
+          "caller": "I3cTestSetUpAll",
+          "callee": "HDF_LOGD",
+          "lineNumber": 164
+        },
+        {
+          "caller": "I3cTestSetUpAll",
+          "callee": "I3cTestMallocBuf",
+          "lineNumber": 166
+        },
+        {
+          "caller": "I3cTestSetUpAll",
+          "callee": "HDF_LOGE",
+          "lineNumber": 168
+        },
+        {
+          "caller": "I3cTestSetUpAll",
+          "callee": "HDF_LOGD",
+          "lineNumber": 171
+        },
+        {
+          "caller": "I3cTestTearDownAll",
+          "callee": "OsalMemFree",
+          "lineNumber": 179
+        },
+        {
+          "caller": "I3cTestTransfer",
+          "callee": "I3cTesterGet",
+          "lineNumber": 202
+        },
+        {
+          "caller": "I3cTestTransfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 204
+        },
+        {
+          "caller": "I3cTestTransfer",
+          "callee": "I3cTransfer",
+          "lineNumber": 209
+        },
+        {
+          "caller": "I3cTestTransfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 211
+        },
+        {
+          "caller": "I3cTestTransfer",
+          "callee": "I3cTransfer",
+          "lineNumber": 217
+        },
+        {
+          "caller": "I3cTestTransfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 219
+        },
+        {
+          "caller": "I3cTestTransfer",
+          "callee": "I3cTransfer",
+          "lineNumber": 225
+        },
+        {
+          "caller": "I3cTestTransfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 227
+        },
+        {
+          "caller": "I3cTestTransfer",
+          "callee": "HDF_LOGD",
+          "lineNumber": 232
+        },
+        {
+          "caller": "I3cTestSetConfig",
+          "callee": "I3cTesterGet",
+          "lineNumber": 242
+        },
+        {
+          "caller": "I3cTestSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 244
+        },
+        {
+          "caller": "I3cTestSetConfig",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 249
+        },
+        {
+          "caller": "I3cTestSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 251
+        },
+        {
+          "caller": "I3cTestSetConfig",
+          "callee": "I3cSetConfig",
+          "lineNumber": 258
+        },
+        {
+          "caller": "I3cTestSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 260
+        },
+        {
+          "caller": "I3cTestSetConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 261
+        },
+        {
+          "caller": "I3cTestSetConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 265
+        },
+        {
+          "caller": "I3cTestSetConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 267
+        },
+        {
+          "caller": "I3cTestGetConfig",
+          "callee": "I3cTesterGet",
+          "lineNumber": 279
+        },
+        {
+          "caller": "I3cTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 281
+        },
+        {
+          "caller": "I3cTestGetConfig",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 286
+        },
+        {
+          "caller": "I3cTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 288
+        },
+        {
+          "caller": "I3cTestGetConfig",
+          "callee": "I3cGetConfig",
+          "lineNumber": 293
+        },
+        {
+          "caller": "I3cTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 295
+        },
+        {
+          "caller": "I3cTestGetConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 296
+        },
+        {
+          "caller": "I3cTestGetConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 301
+        },
+        {
+          "caller": "I3cTestGetConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 304
+        },
+        {
+          "caller": "TestI3cIbiFunc",
+          "callee": "HDF_LOGD",
+          "lineNumber": 313
+        },
+        {
+          "caller": "I3cTestRequestIbi",
+          "callee": "I3cTesterGet",
+          "lineNumber": 323
+        },
+        {
+          "caller": "I3cTestRequestIbi",
+          "callee": "HDF_LOGE",
+          "lineNumber": 325
+        },
+        {
+          "caller": "I3cTestRequestIbi",
+          "callee": "I3cRequestIbi",
+          "lineNumber": 330
+        },
+        {
+          "caller": "I3cTestRequestIbi",
+          "callee": "HDF_LOGE",
+          "lineNumber": 333
+        },
+        {
+          "caller": "I3cTestRequestIbi",
+          "callee": "HDF_LOGD",
+          "lineNumber": 337
+        },
+        {
+          "caller": "I3cTestFreeIbi",
+          "callee": "I3cTesterGet",
+          "lineNumber": 347
+        },
+        {
+          "caller": "I3cTestFreeIbi",
+          "callee": "HDF_LOGE",
+          "lineNumber": 349
+        },
+        {
+          "caller": "I3cTestFreeIbi",
+          "callee": "I3cFreeIbi",
+          "lineNumber": 354
+        },
+        {
+          "caller": "I3cTestFreeIbi",
+          "callee": "HDF_LOGE",
+          "lineNumber": 356
+        },
+        {
+          "caller": "I3cTestFreeIbi",
+          "callee": "HDF_LOGD",
+          "lineNumber": 361
+        },
+        {
+          "caller": "I3cTestStartThread",
+          "callee": "memset_s",
+          "lineNumber": 374
+        },
+        {
+          "caller": "I3cTestStartThread",
+          "callee": "memset_s",
+          "lineNumber": 375
+        },
+        {
+          "caller": "I3cTestStartThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 376
+        },
+        {
+          "caller": "I3cTestStartThread",
+          "callee": "OsalThreadStart",
+          "lineNumber": 384
+        },
+        {
+          "caller": "I3cTestStartThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 386
+        },
+        {
+          "caller": "I3cTestStartThread",
+          "callee": "OsalThreadStart",
+          "lineNumber": 390
+        },
+        {
+          "caller": "I3cTestStartThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 392
+        },
+        {
+          "caller": "I3cTestStartThread",
+          "callee": "HDF_LOGV",
+          "lineNumber": 396
+        },
+        {
+          "caller": "I3cTestStartThread",
+          "callee": "OsalMSleep",
+          "lineNumber": 397
+        },
+        {
+          "caller": "I3cTestThreadFunc",
+          "callee": "OsalThreadCreate",
+          "lineNumber": 414
+        },
+        {
+          "caller": "I3cTestThreadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 416
+        },
+        {
+          "caller": "I3cTestThreadFunc",
+          "callee": "OsalThreadCreate",
+          "lineNumber": 420
+        },
+        {
+          "caller": "I3cTestThreadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 422
+        },
+        {
+          "caller": "I3cTestThreadFunc",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 423
+        },
+        {
+          "caller": "I3cTestThreadFunc",
+          "callee": "I3cTestStartThread",
+          "lineNumber": 427
+        },
+        {
+          "caller": "I3cTestThreadFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 429
+        },
+        {
+          "caller": "I3cTestThreadFunc",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 432
+        },
+        {
+          "caller": "I3cTestThreadFunc",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 433
+        },
+        {
+          "caller": "I3cTestMultiThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 452
+        },
+        {
+          "caller": "I3cTestMultiThread",
+          "callee": "HDF_LOGI",
+          "lineNumber": 455
+        },
+        {
+          "caller": "I3cTestMultiThread",
+          "callee": "I3cTestThreadFunc",
+          "lineNumber": 456
+        },
+        {
+          "caller": "I3cTestMultiThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 458
+        },
+        {
+          "caller": "I3cTestReliability",
+          "callee": "I3cTesterGet",
+          "lineNumber": 473
+        },
+        {
+          "caller": "I3cTestReliability",
+          "callee": "HDF_LOGE",
+          "lineNumber": 475
+        },
+        {
+          "caller": "I3cTestReliability",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 478
+        },
+        {
+          "caller": "I3cTestReliability",
+          "callee": "HDF_LOGE",
+          "lineNumber": 480
+        },
+        {
+          "caller": "I3cTestReliability",
+          "callee": "I3cTransfer",
+          "lineNumber": 486
+        },
+        {
+          "caller": "I3cTestReliability",
+          "callee": "I3cSetConfig",
+          "lineNumber": 487
+        },
+        {
+          "caller": "I3cTestReliability",
+          "callee": "I3cGetConfig",
+          "lineNumber": 488
+        },
+        {
+          "caller": "I3cTestReliability",
+          "callee": "I3cRequestIbi",
+          "lineNumber": 489
+        },
+        {
+          "caller": "I3cTestReliability",
+          "callee": "I3cFreeIbi",
+          "lineNumber": 490
+        },
+        {
+          "caller": "I3cTestReliability",
+          "callee": "I3cTransfer",
+          "lineNumber": 492
+        },
+        {
+          "caller": "I3cTestReliability",
+          "callee": "I3cSetConfig",
+          "lineNumber": 494
+        },
+        {
+          "caller": "I3cTestReliability",
+          "callee": "I3cGetConfig",
+          "lineNumber": 495
+        },
+        {
+          "caller": "I3cTestReliability",
+          "callee": "I3cRequestIbi",
+          "lineNumber": 497
+        },
+        {
+          "caller": "I3cTestReliability",
+          "callee": "I3cTransfer",
+          "lineNumber": 499
+        },
+        {
+          "caller": "I3cTestReliability",
+          "callee": "HDF_LOGD",
+          "lineNumber": 500
+        },
+        {
+          "caller": "I3cTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 524
+        },
+        {
+          "caller": "I3cTestExecute",
+          "callee": "HDF_LOGI",
+          "lineNumber": 526
+        },
+        {
+          "caller": "I3cTestExecute",
+          "callee": "func",
+          "lineNumber": 535
+        },
+        {
+          "caller": "I3cTestExecute",
+          "callee": "HDF_LOGI",
+          "lineNumber": 539
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 8,
+        "functionCount": 17,
+        "classCount": 4
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/i3c_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 60,
+      "nonEmptyLines": 51,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

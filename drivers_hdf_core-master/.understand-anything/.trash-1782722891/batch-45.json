@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "document:framework/tools/hcs-view/hcsVSCode/CHANGELOG.md",
+      "type": "document",
+      "name": "CHANGELOG.md",
+      "filePath": "framework/tools/hcs-view/hcsVSCode/CHANGELOG.md",
+      "summary": "HCS VS Code插件变更日志，记录版本更新内容和未发布的功能变更。",
+      "tags": ["documentation", "changelog", "vscode插件", "版本记录"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:framework/tools/hcs-view/hcsVSCode/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "framework/tools/hcs-view/hcsVSCode/README.md",
+      "summary": "HCS VS Code可视化工具使用说明，介绍工具简介、约束条件和操作指导。",
+      "tags": ["documentation", "vscode插件", "hcs", "可视化工具"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hcs-view/hcsVSCode/editor.html",
+      "type": "file",
+      "name": "editor.html",
+      "filePath": "framework/tools/hcs-view/hcsVSCode/editor.html",
+      "summary": "HCS可视化编辑器的HTML前端页面，提供HCS配置文件的图形化编辑界面，支持节点树形展示和属性编辑。",
+      "tags": ["html", "可视化编辑器", "hcs", "前端界面", "配置编辑"],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:framework/tools/hcs-view/hcsVSCode/jsconfig.json",
+      "type": "config",
+      "name": "jsconfig.json",
+      "filePath": "framework/tools/hcs-view/hcsVSCode/jsconfig.json",
+      "summary": "JavaScript项目配置文件，定义VS Code插件的编译器选项和文件排除规则。",
+      "tags": ["configuration", "javascript", "vscode插件", "项目配置"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:framework/tools/hcs-view/hcsVSCode/package.json",
+      "type": "config",
+      "name": "package.json",
+      "filePath": "framework/tools/hcs-view/hcsVSCode/package.json",
+      "summary": "HCS VS Code插件的包配置文件，定义插件元数据、激活事件、贡献点、脚本命令和依赖项。",
+      "tags": ["configuration", "vscode插件", "npm包", "元数据"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:framework/tools/hcs-view/hcsVSCode/vsc-extension-quickstart.md",
+      "type": "document",
+      "name": "vsc-extension-quickstart.md",
+      "filePath": "framework/tools/hcs-view/hcsVSCode/vsc-extension-quickstart.md",
+      "summary": "VS Code扩展快速入门指南，介绍扩展项目的文件夹结构、运行方式、代码修改和API探索的基本操作。",
+      "tags": ["documentation", "vscode插件", "快速入门", "开发指南"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:framework/tools/hcs-view/hcsVSCode/README.md",
+      "target": "config:framework/tools/hcs-view/hcsVSCode/package.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:framework/tools/hcs-view/hcsVSCode/package.json",
+      "target": "file:framework/tools/hcs-view/hcsVSCode/editor.html",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:framework/tools/hcs-view/hcsVSCode/vsc-extension-quickstart.md",
+      "target": "config:framework/tools/hcs-view/hcsVSCode/package.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:framework/tools/hcs-view/hcsVSCode/README.md",
+      "target": "document:framework/tools/hcs-view/hcsVSCode/vsc-extension-quickstart.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:framework/tools/hcs-view/hcsVSCode/jsconfig.json",
+      "target": "file:framework/tools/hcs-view/hcsVSCode/editor.html",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

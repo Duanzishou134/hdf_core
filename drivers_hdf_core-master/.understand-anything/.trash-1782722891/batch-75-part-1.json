@@ -1,0 +1,1987 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_adapter.c",
+      "type": "file",
+      "name": "audio_hdmi_codec_adapter.c",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_adapter.c",
+      "summary": "HDMI音频编解码器驱动适配层，实现HDF驱动框架的Bind/Init/Release生命周期接口，注册HDMI音频Codec和Dai设备。",
+      "tags": [
+        "audio-driver",
+        "hdmi-codec",
+        "driver-adapter",
+        "hdf-entry"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_adapter.c:AudioHdmiCodecDriverBind",
+      "type": "function",
+      "name": "AudioHdmiCodecDriverBind",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_adapter.c",
+      "lineRange": [
+        37,
+        57
+      ],
+      "summary": "AudioHdmiCodecDriverBind——生命周期函数，位于audio_hdmi_codec_adapter.c第37-57行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_adapter.c:AudioHdmiCodecDriverInit",
+      "type": "function",
+      "name": "AudioHdmiCodecDriverInit",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_adapter.c",
+      "lineRange": [
+        59,
+        104
+      ],
+      "summary": "AudioHdmiCodecDriverInit——生命周期函数，位于audio_hdmi_codec_adapter.c第59-104行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_adapter.c:AudioHdmiCodecDriverRelease",
+      "type": "function",
+      "name": "AudioHdmiCodecDriverRelease",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_adapter.c",
+      "lineRange": [
+        106,
+        122
+      ],
+      "summary": "AudioHdmiCodecDriverRelease——生命周期函数，位于audio_hdmi_codec_adapter.c第106-122行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_linux.c",
+      "type": "file",
+      "name": "audio_hdmi_codec_linux.c",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_linux.c",
+      "summary": "HDMI音频Codec的Linux平台适配层，实现platform_driver结构的probe函数，负责HDMI音频设备的探测与初始化。",
+      "tags": [
+        "audio-driver",
+        "hdmi-codec",
+        "linux-platform",
+        "device-probe"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_linux.c:HdmiCodecProbe",
+      "type": "function",
+      "name": "HdmiCodecProbe",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_linux.c",
+      "lineRange": [
+        26,
+        63
+      ],
+      "summary": "HdmiCodecProbe——工具函数函数，位于audio_hdmi_codec_linux.c第26-63行。",
+      "tags": [
+        "device-probe"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "type": "file",
+      "name": "audio_hdmi_codec_ops.c",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "summary": "HDMI音频Codec核心操作实现，包含设备初始化、DAI启动/关闭、硬件参数配置、静音流控制、寄存器读写以及CEA声道分配表解析。",
+      "tags": [
+        "audio-driver",
+        "hdmi-codec",
+        "dai-ops",
+        "codec-operations",
+        "cea-speaker-allocation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDeviceInit",
+      "type": "function",
+      "name": "AudioHdmiCodecDeviceInit",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "lineRange": [
+        143,
+        173
+      ],
+      "summary": "AudioHdmiCodecDeviceInit——生命周期函数，位于audio_hdmi_codec_ops.c第143-173行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiDeviceInit",
+      "type": "function",
+      "name": "AudioHdmiCodecDaiDeviceInit",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "lineRange": [
+        175,
+        194
+      ],
+      "summary": "AudioHdmiCodecDaiDeviceInit——生命周期函数，位于audio_hdmi_codec_ops.c第175-194行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiStartup",
+      "type": "function",
+      "name": "AudioHdmiCodecDaiStartup",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "lineRange": [
+        196,
+        235
+      ],
+      "summary": "AudioHdmiCodecDaiStartup——设备控制函数，位于audio_hdmi_codec_ops.c第196-235行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiShutdown",
+      "type": "function",
+      "name": "AudioHdmiCodecDaiShutdown",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "lineRange": [
+        237,
+        262
+      ],
+      "summary": "AudioHdmiCodecDaiShutdown——工具函数函数，位于audio_hdmi_codec_ops.c第237-262行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:HdmiCodecSpkMaskFromAlloc",
+      "type": "function",
+      "name": "HdmiCodecSpkMaskFromAlloc",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "lineRange": [
+        264,
+        280
+      ],
+      "summary": "HdmiCodecSpkMaskFromAlloc——工具函数函数，位于audio_hdmi_codec_ops.c第264-280行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:HdmiCodecGetChAllocTableIdx",
+      "type": "function",
+      "name": "HdmiCodecGetChAllocTableIdx",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "lineRange": [
+        282,
+        306
+      ],
+      "summary": "HdmiCodecGetChAllocTableIdx——寄存器操作函数，位于audio_hdmi_codec_ops.c第282-306行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiHwParams",
+      "type": "function",
+      "name": "AudioHdmiCodecDaiHwParams",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "lineRange": [
+        308,
+        365
+      ],
+      "summary": "AudioHdmiCodecDaiHwParams——工具函数函数，位于audio_hdmi_codec_ops.c第308-365行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiMuteStream",
+      "type": "function",
+      "name": "AudioHdmiCodecDaiMuteStream",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "lineRange": [
+        367,
+        396
+      ],
+      "summary": "AudioHdmiCodecDaiMuteStream——工具函数函数，位于audio_hdmi_codec_ops.c第367-396行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecReadReg",
+      "type": "function",
+      "name": "AudioHdmiCodecReadReg",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "lineRange": [
+        398,
+        406
+      ],
+      "summary": "AudioHdmiCodecReadReg——寄存器操作函数，位于audio_hdmi_codec_ops.c第398-406行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecWriteReg",
+      "type": "function",
+      "name": "AudioHdmiCodecWriteReg",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "lineRange": [
+        408,
+        416
+      ],
+      "summary": "AudioHdmiCodecWriteReg——寄存器操作函数，位于audio_hdmi_codec_ops.c第408-416行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiReadReg",
+      "type": "function",
+      "name": "AudioHdmiCodecDaiReadReg",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "lineRange": [
+        418,
+        426
+      ],
+      "summary": "AudioHdmiCodecDaiReadReg——寄存器操作函数，位于audio_hdmi_codec_ops.c第418-426行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiWriteReg",
+      "type": "function",
+      "name": "AudioHdmiCodecDaiWriteReg",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "lineRange": [
+        428,
+        436
+      ],
+      "summary": "AudioHdmiCodecDaiWriteReg——寄存器操作函数，位于audio_hdmi_codec_ops.c第428-436行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:HdmiCodecCeaSpkAlloc",
+      "type": "class",
+      "name": "HdmiCodecCeaSpkAlloc",
+      "filePath": "framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "lineRange": [
+        72,
+        76
+      ],
+      "summary": "HdmiCodecCeaSpkAlloc——结构体/类型定义，位于audio_hdmi_codec_ops.c。",
+      "tags": [
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/audio/sapm/include/audio_sapm.h",
+      "type": "file",
+      "name": "audio_sapm.h",
+      "filePath": "framework/model/audio/sapm/include/audio_sapm.h",
+      "summary": "音频SAPM（系统音频电源管理）模块头文件，定义音频组件、路径、控件、电源序列等核心数据结构与宏。",
+      "tags": [
+        "audio-power-management",
+        "sapm",
+        "header-only",
+        "type-definition"
+      ],
+      "complexity": "simple",
+      "languageNotes": "使用C语言实现的音频电源管理框架，采用组件树和路径图模型来管理音频子系统的上下电序列。"
+    },
+    {
+      "id": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "type": "file",
+      "name": "audio_sapm.c",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "summary": "音频SAPM核心实现，提供音频组件电源管理、路径状态切换、Mixer/Mux控件管理、电源序列调度及休眠/待机状态转换。",
+      "tags": [
+        "audio-power-management",
+        "sapm",
+        "power-sequencing",
+        "mixer-control",
+        "core-implementation"
+      ],
+      "complexity": "complex",
+      "languageNotes": "实现了完整的音频电源管理状态机，支持动态路径检测、组件电源监控和定时器驱动的电源序列执行。"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:ConnectedInputEndPoint",
+      "type": "function",
+      "name": "ConnectedInputEndPoint",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        81,
+        109
+      ],
+      "summary": "ConnectedInputEndPoint——工具函数函数，位于audio_sapm.c第81-109行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:ConnectedOutputEndPoint",
+      "type": "function",
+      "name": "ConnectedOutputEndPoint",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        111,
+        140
+      ],
+      "summary": "ConnectedOutputEndPoint——工具函数函数，位于audio_sapm.c第111-140行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmGenericCheckPower",
+      "type": "function",
+      "name": "AudioSapmGenericCheckPower",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        142,
+        168
+      ],
+      "summary": "AudioSapmGenericCheckPower——电源管理函数，位于audio_sapm.c第142-168行。",
+      "tags": [
+        "power-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmAdcPowerClock",
+      "type": "function",
+      "name": "AudioSapmAdcPowerClock",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        170,
+        179
+      ],
+      "summary": "AudioSapmAdcPowerClock——电源管理函数，位于audio_sapm.c第170-179行。",
+      "tags": [
+        "power-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmDacPowerClock",
+      "type": "function",
+      "name": "AudioSapmDacPowerClock",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        181,
+        190
+      ],
+      "summary": "AudioSapmDacPowerClock——电源管理函数，位于audio_sapm.c第181-190行。",
+      "tags": [
+        "power-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmAdcCheckPower",
+      "type": "function",
+      "name": "AudioSapmAdcCheckPower",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        192,
+        211
+      ],
+      "summary": "AudioSapmAdcCheckPower——电源管理函数，位于audio_sapm.c第192-211行。",
+      "tags": [
+        "power-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmDacCheckPower",
+      "type": "function",
+      "name": "AudioSapmDacCheckPower",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        213,
+        232
+      ],
+      "summary": "AudioSapmDacCheckPower——电源管理函数，位于audio_sapm.c第213-232行。",
+      "tags": [
+        "power-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampCheckPowerCallback",
+      "type": "function",
+      "name": "AudioSampCheckPowerCallback",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        234,
+        277
+      ],
+      "summary": "AudioSampCheckPowerCallback——电源管理函数，位于audio_sapm.c第234-277行。",
+      "tags": [
+        "power-management",
+        "async"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampPowerClockCallback",
+      "type": "function",
+      "name": "AudioSampPowerClockCallback",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        279,
+        322
+      ],
+      "summary": "AudioSampPowerClockCallback——电源管理函数，位于audio_sapm.c第279-322行。",
+      "tags": [
+        "power-management",
+        "async"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewComponent",
+      "type": "function",
+      "name": "AudioSapmNewComponent",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        324,
+        378
+      ],
+      "summary": "AudioSapmNewComponent——工具函数函数，位于audio_sapm.c第324-378行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewComponents",
+      "type": "function",
+      "name": "AudioSapmNewComponents",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        380,
+        405
+      ],
+      "summary": "AudioSapmNewComponents——工具函数函数，位于audio_sapm.c第380-405行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:MuxSetPathStatus",
+      "type": "function",
+      "name": "MuxSetPathStatus",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        407,
+        456
+      ],
+      "summary": "MuxSetPathStatus——寄存器操作函数，位于audio_sapm.c第407-456行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:MuxValueSetPathStatus",
+      "type": "function",
+      "name": "MuxValueSetPathStatus",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        458,
+        509
+      ],
+      "summary": "MuxValueSetPathStatus——寄存器操作函数，位于audio_sapm.c第458-509行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:MixerSetPathStatus",
+      "type": "function",
+      "name": "MixerSetPathStatus",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        511,
+        558
+      ],
+      "summary": "MixerSetPathStatus——寄存器操作函数，位于audio_sapm.c第511-558行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSetPathStatus",
+      "type": "function",
+      "name": "AudioSapmSetPathStatus",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        560,
+        588
+      ],
+      "summary": "AudioSapmSetPathStatus——寄存器操作函数，位于audio_sapm.c第560-588行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmConnectMux",
+      "type": "function",
+      "name": "AudioSapmConnectMux",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        590,
+        625
+      ],
+      "summary": "AudioSapmConnectMux——工具函数函数，位于audio_sapm.c第590-625行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmConnectMixer",
+      "type": "function",
+      "name": "AudioSapmConnectMixer",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        627,
+        666
+      ],
+      "summary": "AudioSapmConnectMixer——工具函数函数，位于audio_sapm.c第627-666行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampStaticOrDynamicPath",
+      "type": "function",
+      "name": "AudioSampStaticOrDynamicPath",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        668,
+        720
+      ],
+      "summary": "AudioSampStaticOrDynamicPath——工具函数函数，位于audio_sapm.c第668-720行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampExtComponentsCheck",
+      "type": "function",
+      "name": "AudioSampExtComponentsCheck",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        722,
+        744
+      ],
+      "summary": "AudioSampExtComponentsCheck——工具函数函数，位于audio_sapm.c第722-744行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmAddRoute",
+      "type": "function",
+      "name": "AudioSapmAddRoute",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        746,
+        800
+      ],
+      "summary": "AudioSapmAddRoute——工具函数函数，位于audio_sapm.c第746-800行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmAddRoutes",
+      "type": "function",
+      "name": "AudioSapmAddRoutes",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        802,
+        825
+      ],
+      "summary": "AudioSapmAddRoutes——工具函数函数，位于audio_sapm.c第802-825行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewMixerControls",
+      "type": "function",
+      "name": "AudioSapmNewMixerControls",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        827,
+        864
+      ],
+      "summary": "AudioSapmNewMixerControls——工具函数函数，位于audio_sapm.c第827-864行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewMuxControls",
+      "type": "function",
+      "name": "AudioSapmNewMuxControls",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        866,
+        896
+      ],
+      "summary": "AudioSapmNewMuxControls——工具函数函数，位于audio_sapm.c第866-896行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerSeqInsert",
+      "type": "function",
+      "name": "AudioSapmPowerSeqInsert",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        898,
+        925
+      ],
+      "summary": "AudioSapmPowerSeqInsert——电源管理函数，位于audio_sapm.c第898-925行。",
+      "tags": [
+        "power-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSetPower",
+      "type": "function",
+      "name": "AudioSapmSetPower",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        927,
+        963
+      ],
+      "summary": "AudioSapmSetPower——电源管理、寄存器操作函数，位于audio_sapm.c第927-963行。",
+      "tags": [
+        "power-management",
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerUpSeqRun",
+      "type": "function",
+      "name": "AudioSapmPowerUpSeqRun",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        965,
+        995
+      ],
+      "summary": "AudioSapmPowerUpSeqRun——电源管理函数，位于audio_sapm.c第965-995行。",
+      "tags": [
+        "power-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerDownSeqRun",
+      "type": "function",
+      "name": "AudioSapmPowerDownSeqRun",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        997,
+        1029
+      ],
+      "summary": "AudioSapmPowerDownSeqRun——电源管理函数，位于audio_sapm.c第997-1029行。",
+      "tags": [
+        "power-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerComponents",
+      "type": "function",
+      "name": "AudioSapmPowerComponents",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1031,
+        1070
+      ],
+      "summary": "AudioSapmPowerComponents——电源管理函数，位于audio_sapm.c第1031-1070行。",
+      "tags": [
+        "power-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:ReadInitComponentPowerStatus",
+      "type": "function",
+      "name": "ReadInitComponentPowerStatus",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1072,
+        1102
+      ],
+      "summary": "ReadInitComponentPowerStatus——生命周期、电源管理、寄存器操作函数，位于audio_sapm.c第1072-1102行。",
+      "tags": [
+        "lifecycle",
+        "power-management",
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmThread",
+      "type": "function",
+      "name": "AudioSapmThread",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1104,
+        1116
+      ],
+      "summary": "AudioSapmThread——工具函数函数，位于audio_sapm.c第1104-1116行。",
+      "tags": [
+        "async"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSleep",
+      "type": "function",
+      "name": "AudioSapmSleep",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1118,
+        1166
+      ],
+      "summary": "AudioSapmSleep——电源管理函数，位于audio_sapm.c第1118-1166行。",
+      "tags": [
+        "power-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewControls",
+      "type": "function",
+      "name": "AudioSapmNewControls",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1168,
+        1219
+      ],
+      "summary": "AudioSapmNewControls——工具函数函数，位于audio_sapm.c第1168-1219行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:MixerUpdatePowerStatus",
+      "type": "function",
+      "name": "MixerUpdatePowerStatus",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1221,
+        1258
+      ],
+      "summary": "MixerUpdatePowerStatus——电源管理函数，位于audio_sapm.c第1221-1258行。",
+      "tags": [
+        "power-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:MuxUpdatePowerStatus",
+      "type": "function",
+      "name": "MuxUpdatePowerStatus",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1260,
+        1301
+      ],
+      "summary": "MuxUpdatePowerStatus——电源管理函数，位于audio_sapm.c第1260-1301行。",
+      "tags": [
+        "power-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecSapmGetCtrlOps",
+      "type": "function",
+      "name": "AudioCodecSapmGetCtrlOps",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1303,
+        1311
+      ],
+      "summary": "AudioCodecSapmGetCtrlOps——寄存器操作函数，位于audio_sapm.c第1303-1311行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSetCtrlOps",
+      "type": "function",
+      "name": "AudioSapmSetCtrlOps",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1314,
+        1343
+      ],
+      "summary": "AudioSapmSetCtrlOps——寄存器操作函数，位于audio_sapm.c第1314-1343行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecSapmSetCtrlOps",
+      "type": "function",
+      "name": "AudioCodecSapmSetCtrlOps",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1345,
+        1377
+      ],
+      "summary": "AudioCodecSapmSetCtrlOps——寄存器操作函数，位于audio_sapm.c第1345-1377行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecCheckRegIsChange",
+      "type": "function",
+      "name": "AudioCodecCheckRegIsChange",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1379,
+        1426
+      ],
+      "summary": "AudioCodecCheckRegIsChange——工具函数函数，位于audio_sapm.c第1379-1426行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecSapmSetEnumCtrlOps",
+      "type": "function",
+      "name": "AudioCodecSapmSetEnumCtrlOps",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1428,
+        1474
+      ],
+      "summary": "AudioCodecSapmSetEnumCtrlOps——寄存器操作函数，位于audio_sapm.c第1428-1474行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecSapmGetEnumCtrlOps",
+      "type": "function",
+      "name": "AudioCodecSapmGetEnumCtrlOps",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1476,
+        1484
+      ],
+      "summary": "AudioCodecSapmGetEnumCtrlOps——寄存器操作函数，位于audio_sapm.c第1476-1484行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmRefreshTime",
+      "type": "function",
+      "name": "AudioSapmRefreshTime",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1486,
+        1497
+      ],
+      "summary": "AudioSapmRefreshTime——工具函数函数，位于audio_sapm.c第1486-1497行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmCheckTime",
+      "type": "function",
+      "name": "AudioSapmCheckTime",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1499,
+        1516
+      ],
+      "summary": "AudioSapmCheckTime——工具函数函数，位于audio_sapm.c第1499-1516行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampPowerUp",
+      "type": "function",
+      "name": "AudioSampPowerUp",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1518,
+        1540
+      ],
+      "summary": "AudioSampPowerUp——电源管理函数，位于audio_sapm.c第1518-1540行。",
+      "tags": [
+        "power-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampSetPowerMonitor",
+      "type": "function",
+      "name": "AudioSampSetPowerMonitor",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1542,
+        1557
+      ],
+      "summary": "AudioSampSetPowerMonitor——电源管理、寄存器操作函数，位于audio_sapm.c第1542-1557行。",
+      "tags": [
+        "power-management",
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmEnterSleep",
+      "type": "function",
+      "name": "AudioSapmEnterSleep",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1559,
+        1581
+      ],
+      "summary": "AudioSapmEnterSleep——电源管理函数，位于audio_sapm.c第1559-1581行。",
+      "tags": [
+        "power-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmEnterStandby",
+      "type": "function",
+      "name": "AudioSapmEnterStandby",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1583,
+        1622
+      ],
+      "summary": "AudioSapmEnterStandby——电源管理函数，位于audio_sapm.c第1583-1622行。",
+      "tags": [
+        "power-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmTimerCallback",
+      "type": "function",
+      "name": "AudioSapmTimerCallback",
+      "filePath": "framework/model/audio/sapm/src/audio_sapm.c",
+      "lineRange": [
+        1624,
+        1666
+      ],
+      "summary": "AudioSapmTimerCallback——工具函数函数，位于audio_sapm.c第1624-1666行。",
+      "tags": [
+        "async"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_adapter.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_adapter.c:AudioHdmiCodecDriverBind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_adapter.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_adapter.c:AudioHdmiCodecDriverInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_adapter.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_adapter.c:AudioHdmiCodecDriverRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_linux.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_linux.c:HdmiCodecProbe",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDeviceInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDeviceInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiDeviceInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiDeviceInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiStartup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiStartup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiShutdown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiShutdown",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:HdmiCodecSpkMaskFromAlloc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:HdmiCodecGetChAllocTableIdx",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiHwParams",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiHwParams",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiMuteStream",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiMuteStream",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecReadReg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecReadReg",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecWriteReg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecWriteReg",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiReadReg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiReadReg",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiWriteReg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiWriteReg",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "class:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:HdmiCodecCeaSpkAlloc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c",
+      "target": "class:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:HdmiCodecCeaSpkAlloc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:HdmiCodecGetChAllocTableIdx",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:HdmiCodecSpkMaskFromAlloc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:AudioHdmiCodecDaiHwParams",
+      "target": "function:framework/model/audio/hdmi/src/audio_hdmi_codec_ops.c:HdmiCodecGetChAllocTableIdx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:ConnectedInputEndPoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:ConnectedOutputEndPoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmGenericCheckPower",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmAdcPowerClock",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmDacPowerClock",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmAdcCheckPower",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmDacCheckPower",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampCheckPowerCallback",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampPowerClockCallback",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewComponent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewComponents",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewComponents",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:MuxSetPathStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:MuxValueSetPathStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:MixerSetPathStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSetPathStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmConnectMux",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmConnectMixer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampStaticOrDynamicPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampExtComponentsCheck",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmAddRoute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmAddRoutes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmAddRoutes",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewMixerControls",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewMuxControls",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerSeqInsert",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSetPower",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerUpSeqRun",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerDownSeqRun",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerComponents",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:ReadInitComponentPowerStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmThread",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSleep",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSleep",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewControls",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewControls",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:MixerUpdatePowerStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:MuxUpdatePowerStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecSapmGetCtrlOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecSapmGetCtrlOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSetCtrlOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecSapmSetCtrlOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecSapmSetCtrlOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecCheckRegIsChange",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecSapmSetEnumCtrlOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecSapmSetEnumCtrlOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecSapmGetEnumCtrlOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecSapmGetEnumCtrlOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmRefreshTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmCheckTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampPowerUp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampPowerUp",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampSetPowerMonitor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampSetPowerMonitor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmEnterSleep",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmEnterStandby",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/sapm/src/audio_sapm.c",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmTimerCallback",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmGenericCheckPower",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:ConnectedInputEndPoint",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmGenericCheckPower",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:ConnectedOutputEndPoint",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmAdcCheckPower",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmGenericCheckPower",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmAdcCheckPower",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:ConnectedInputEndPoint",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmDacCheckPower",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmGenericCheckPower",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmDacCheckPower",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:ConnectedOutputEndPoint",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewComponent",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampCheckPowerCallback",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewComponent",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampPowerClockCallback",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewComponents",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewComponent",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSetPathStatus",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:MixerSetPathStatus",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSetPathStatus",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:MuxSetPathStatus",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSetPathStatus",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:MuxValueSetPathStatus",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmConnectMux",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSetPathStatus",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmConnectMixer",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSetPathStatus",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampStaticOrDynamicPath",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmConnectMux",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampStaticOrDynamicPath",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmConnectMixer",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmAddRoute",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampExtComponentsCheck",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmAddRoute",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampStaticOrDynamicPath",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmAddRoutes",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmAddRoute",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSetPower",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerSeqInsert",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSetPower",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerSeqInsert",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerComponents",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSetPower",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerComponents",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerDownSeqRun",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerComponents",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerUpSeqRun",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmThread",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmTimerCallback",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSleep",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmRefreshTime",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewControls",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewMixerControls",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewControls",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewMuxControls",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewControls",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:ReadInitComponentPowerStatus",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmNewControls",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerComponents",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:MixerUpdatePowerStatus",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerComponents",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:MuxUpdatePowerStatus",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerComponents",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecSapmSetCtrlOps",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmSetCtrlOps",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecSapmSetCtrlOps",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:MixerUpdatePowerStatus",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecSapmSetEnumCtrlOps",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecCheckRegIsChange",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioCodecSapmSetEnumCtrlOps",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:MuxUpdatePowerStatus",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmCheckTime",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmRefreshTime",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampPowerUp",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerSeqInsert",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSampPowerUp",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerUpSeqRun",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmEnterSleep",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerSeqInsert",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmEnterSleep",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmPowerDownSeqRun",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmEnterStandby",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmRefreshTime",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmEnterStandby",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmCheckTime",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmTimerCallback",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmEnterStandby",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmTimerCallback",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmRefreshTime",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmTimerCallback",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmCheckTime",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmTimerCallback",
+      "target": "function:framework/model/audio/sapm/src/audio_sapm.c:AudioSapmEnterSleep",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

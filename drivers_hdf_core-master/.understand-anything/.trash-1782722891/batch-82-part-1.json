@@ -1,0 +1,1093 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "type": "file",
+      "name": "sensor_proximity_driver.c",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "summary": "接近光传感器驱动实现，提供接近/远离事件的定时检测和数据上报功能。",
+      "tags": [
+        "驱动实现",
+        "c-source",
+        "传感器",
+        "设备驱动"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityRegisterChipOps",
+      "type": "function",
+      "name": "ProximityRegisterChipOps",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "lineRange": [
+        32,
+        43
+      ],
+      "summary": "注册芯片厂商提供的底层操作函数集。",
+      "tags": [
+        "操作接口",
+        "注册"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityDataWorkEntry",
+      "type": "function",
+      "name": "ProximityDataWorkEntry",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "lineRange": [
+        45,
+        57
+      ],
+      "summary": "数据采集工作队列回调入口，读取数据并上报事件。",
+      "tags": [
+        "数据处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityTimerEntry",
+      "type": "function",
+      "name": "ProximityTimerEntry",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "lineRange": [
+        59,
+        76
+      ],
+      "summary": "定时器触发回调，启动下一次数据采集周期。",
+      "tags": [
+        "定时器"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:InitProximityData",
+      "type": "function",
+      "name": "InitProximityData",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "lineRange": [
+        78,
+        95
+      ],
+      "summary": "初始化传感器驱动的工作队列和定时器。",
+      "tags": [
+        "初始化",
+        "数据处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:SetProximityEnable",
+      "type": "function",
+      "name": "SetProximityEnable",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "lineRange": [
+        97,
+        130
+      ],
+      "summary": "使能传感器，下发寄存器配置并启动定时采样。",
+      "tags": [
+        "配置设置",
+        "使能"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:SetProximityDisable",
+      "type": "function",
+      "name": "SetProximityDisable",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "lineRange": [
+        132,
+        159
+      ],
+      "summary": "禁用传感器，停止定时采样并清理寄存器配置。",
+      "tags": [
+        "配置设置",
+        "禁用"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:SetProximityBatch",
+      "type": "function",
+      "name": "SetProximityBatch",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "lineRange": [
+        161,
+        173
+      ],
+      "summary": "设置传感器采样间隔参数。",
+      "tags": [
+        "配置设置",
+        "批量处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:DispatchProximity",
+      "type": "function",
+      "name": "DispatchProximity",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "lineRange": [
+        191,
+        200
+      ],
+      "summary": "传感器命令分发入口。",
+      "tags": [
+        "命令分发"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityBindDriver",
+      "type": "function",
+      "name": "ProximityBindDriver",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "lineRange": [
+        202,
+        219
+      ],
+      "summary": "绑定传感器驱动设备。",
+      "tags": [
+        "绑定",
+        "驱动管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:InitProximityOps",
+      "type": "function",
+      "name": "InitProximityOps",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "lineRange": [
+        221,
+        240
+      ],
+      "summary": "初始化传感器操作接口（从芯片ops拷贝）。",
+      "tags": [
+        "初始化",
+        "操作接口"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:InitProximityAfterDetected",
+      "type": "function",
+      "name": "InitProximityAfterDetected",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "lineRange": [
+        242,
+        264
+      ],
+      "summary": "设备检测成功后初始化传感器配置和操作接口。",
+      "tags": [
+        "初始化",
+        "设备检测"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityReleaseCfgData",
+      "type": "function",
+      "name": "ProximityReleaseCfgData",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "lineRange": [
+        314,
+        326
+      ],
+      "summary": "释放传感器配置数据和资源。",
+      "tags": [
+        "资源释放",
+        "数据处理",
+        "配置管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityInitDriver",
+      "type": "function",
+      "name": "ProximityInitDriver",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "lineRange": [
+        328,
+        349
+      ],
+      "summary": "传感器驱动初始化入口。",
+      "tags": [
+        "初始化",
+        "驱动管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityReleaseDriver",
+      "type": "function",
+      "name": "ProximityReleaseDriver",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "lineRange": [
+        351,
+        369
+      ],
+      "summary": "传感器驱动资源释放。",
+      "tags": [
+        "资源释放",
+        "驱动管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityDrvData",
+      "type": "class",
+      "name": "ProximityDrvData",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "lineRange": [
+        23,
+        23
+      ],
+      "summary": "ProximityDrvData数据结构，用于sensor_proximity_driver驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:SensorRegCfgGroupNode",
+      "type": "class",
+      "name": "SensorRegCfgGroupNode",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "lineRange": [
+        30,
+        30
+      ],
+      "summary": "SensorRegCfgGroupNode数据结构，用于sensor_proximity_driver驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:HdfDriverEntry",
+      "type": "class",
+      "name": "HdfDriverEntry",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "lineRange": [
+        371,
+        371
+      ],
+      "summary": "HdfDriverEntry数据结构，用于sensor_proximity_driver驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.h",
+      "type": "file",
+      "name": "sensor_proximity_driver.h",
+      "filePath": "framework/model/sensor/driver/proximity/sensor_proximity_driver.h",
+      "summary": "接近光传感器驱动头文件，定义接近光驱动数据结构和接口。",
+      "tags": [
+        "头文件",
+        "接口定义",
+        "传感器",
+        "设备驱动"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "type": "file",
+      "name": "sensor_temperature_driver.c",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "summary": "温度传感器驱动实现，支持环境温度数据周期性采样和事件上报功能。",
+      "tags": [
+        "驱动实现",
+        "c-source",
+        "传感器",
+        "设备驱动"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureRegisterChipOps",
+      "type": "function",
+      "name": "TemperatureRegisterChipOps",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "lineRange": [
+        32,
+        42
+      ],
+      "summary": "注册芯片厂商提供的底层操作函数集。",
+      "tags": [
+        "操作接口",
+        "注册"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureDataWorkEntry",
+      "type": "function",
+      "name": "TemperatureDataWorkEntry",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "lineRange": [
+        44,
+        58
+      ],
+      "summary": "数据采集工作队列回调入口，读取数据并上报事件。",
+      "tags": [
+        "数据处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureTimerEntry",
+      "type": "function",
+      "name": "TemperatureTimerEntry",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "lineRange": [
+        60,
+        77
+      ],
+      "summary": "定时器触发回调，启动下一次数据采集周期。",
+      "tags": [
+        "定时器"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:InitTemperatureData",
+      "type": "function",
+      "name": "InitTemperatureData",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "lineRange": [
+        79,
+        96
+      ],
+      "summary": "初始化传感器驱动的工作队列和定时器。",
+      "tags": [
+        "初始化",
+        "数据处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:SetTemperatureEnable",
+      "type": "function",
+      "name": "SetTemperatureEnable",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "lineRange": [
+        98,
+        132
+      ],
+      "summary": "使能传感器，下发寄存器配置并启动定时采样。",
+      "tags": [
+        "配置设置",
+        "使能"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:SetTemperatureDisable",
+      "type": "function",
+      "name": "SetTemperatureDisable",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "lineRange": [
+        134,
+        162
+      ],
+      "summary": "禁用传感器，停止定时采样并清理寄存器配置。",
+      "tags": [
+        "配置设置",
+        "禁用"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:SetTemperatureBatch",
+      "type": "function",
+      "name": "SetTemperatureBatch",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "lineRange": [
+        164,
+        176
+      ],
+      "summary": "设置传感器采样间隔参数。",
+      "tags": [
+        "配置设置",
+        "批量处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:DispatchTemperature",
+      "type": "function",
+      "name": "DispatchTemperature",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "lineRange": [
+        195,
+        204
+      ],
+      "summary": "传感器命令分发入口。",
+      "tags": [
+        "命令分发"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureBindDriver",
+      "type": "function",
+      "name": "TemperatureBindDriver",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "lineRange": [
+        206,
+        222
+      ],
+      "summary": "绑定传感器驱动设备。",
+      "tags": [
+        "绑定",
+        "驱动管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:InitTemperatureOps",
+      "type": "function",
+      "name": "InitTemperatureOps",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "lineRange": [
+        224,
+        241
+      ],
+      "summary": "初始化传感器操作接口（从芯片ops拷贝）。",
+      "tags": [
+        "初始化",
+        "操作接口"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:InitTemperatureAfterDetected",
+      "type": "function",
+      "name": "InitTemperatureAfterDetected",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "lineRange": [
+        243,
+        267
+      ],
+      "summary": "设备检测成功后初始化传感器配置和操作接口。",
+      "tags": [
+        "初始化",
+        "设备检测"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureReleaseCfgData",
+      "type": "function",
+      "name": "TemperatureReleaseCfgData",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "lineRange": [
+        327,
+        340
+      ],
+      "summary": "释放传感器配置数据和资源。",
+      "tags": [
+        "资源释放",
+        "数据处理",
+        "配置管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureInitDriver",
+      "type": "function",
+      "name": "TemperatureInitDriver",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "lineRange": [
+        342,
+        363
+      ],
+      "summary": "传感器驱动初始化入口。",
+      "tags": [
+        "初始化",
+        "驱动管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureReleaseDriver",
+      "type": "function",
+      "name": "TemperatureReleaseDriver",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "lineRange": [
+        365,
+        382
+      ],
+      "summary": "传感器驱动资源释放。",
+      "tags": [
+        "资源释放",
+        "驱动管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureDrvData",
+      "type": "class",
+      "name": "TemperatureDrvData",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "lineRange": [
+        23,
+        23
+      ],
+      "summary": "TemperatureDrvData数据结构，用于sensor_temperature_driver驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:SensorRegCfgGroupNode",
+      "type": "class",
+      "name": "SensorRegCfgGroupNode",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "lineRange": [
+        30,
+        30
+      ],
+      "summary": "SensorRegCfgGroupNode数据结构，用于sensor_temperature_driver驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:HdfDriverEntry",
+      "type": "class",
+      "name": "HdfDriverEntry",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "lineRange": [
+        384,
+        384
+      ],
+      "summary": "HdfDriverEntry数据结构，用于sensor_temperature_driver驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.h",
+      "type": "file",
+      "name": "sensor_temperature_driver.h",
+      "filePath": "framework/model/sensor/driver/temperature/sensor_temperature_driver.h",
+      "summary": "温度传感器驱动头文件，定义温度驱动数据结构和初始化接口。",
+      "tags": [
+        "头文件",
+        "接口定义",
+        "传感器",
+        "设备驱动"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/storage/include/mmc/mmc_block.h",
+      "type": "file",
+      "name": "mmc_block.h",
+      "filePath": "framework/model/storage/include/mmc/mmc_block.h",
+      "summary": "MMC块设备头文件，定义eMMC/SD块设备操作的数据结构和接口。",
+      "tags": [
+        "头文件",
+        "接口定义",
+        "存储",
+        "mmc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/storage/include/mmc/mmc_caps.h",
+      "type": "file",
+      "name": "mmc_caps.h",
+      "filePath": "framework/model/storage/include/mmc/mmc_caps.h",
+      "summary": "MMC能力集定义头文件，声明MMC控制器和设备的硬件能力标志位与特性集合。",
+      "tags": [
+        "头文件",
+        "接口定义",
+        "存储",
+        "mmc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/storage/include/mmc/mmc_corex.h",
+      "type": "file",
+      "name": "mmc_corex.h",
+      "filePath": "framework/model/storage/include/mmc/mmc_corex.h",
+      "summary": "MMC核心扩展头文件，定义MMC子系统扩展的数据结构、CMD队列和DMA操作接口。",
+      "tags": [
+        "头文件",
+        "接口定义",
+        "存储",
+        "mmc"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/model/storage/include/mmc/mmc_dispatch.h",
+      "type": "file",
+      "name": "mmc_dispatch.h",
+      "filePath": "framework/model/storage/include/mmc/mmc_dispatch.h",
+      "summary": "MMC命令分发头文件，声明MMC请求分发的回调接口。",
+      "tags": [
+        "头文件",
+        "接口定义",
+        "存储",
+        "mmc"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/storage/include/mmc/mmc_emmc.h",
+      "type": "file",
+      "name": "mmc_emmc.h",
+      "filePath": "framework/model/storage/include/mmc/mmc_emmc.h",
+      "summary": "eMMC协议头文件，定义eMMC特有命令、寄存器和扩展功能接口。",
+      "tags": [
+        "头文件",
+        "接口定义",
+        "存储",
+        "mmc"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/storage/include/mmc/mmc_protocol.h",
+      "type": "file",
+      "name": "mmc_protocol.h",
+      "filePath": "framework/model/storage/include/mmc/mmc_protocol.h",
+      "summary": "MMC协议定义头文件，声明MMC/eMMC/SD协议的命令码、响应类型、寄存器地址和时序参数。",
+      "tags": [
+        "头文件",
+        "接口定义",
+        "存储",
+        "mmc",
+        "协议层"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/model/storage/include/mmc/mmc_sd.h",
+      "type": "file",
+      "name": "mmc_sd.h",
+      "filePath": "framework/model/storage/include/mmc/mmc_sd.h",
+      "summary": "SD卡协议头文件，定义SD卡特有命令、寄存器偏移和应用命令接口。",
+      "tags": [
+        "头文件",
+        "接口定义",
+        "存储",
+        "mmc"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/storage/include/mmc/mmc_sdio.h",
+      "type": "file",
+      "name": "mmc_sdio.h",
+      "filePath": "framework/model/storage/include/mmc/mmc_sdio.h",
+      "summary": "SDIO协议头文件，定义SDIO设备命令、功能号和I/O操作接口。",
+      "tags": [
+        "头文件",
+        "接口定义",
+        "存储",
+        "mmc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/storage/include/mtd/mtd_block.h",
+      "type": "file",
+      "name": "mtd_block.h",
+      "filePath": "framework/model/storage/include/mtd/mtd_block.h",
+      "summary": "MTD块设备头文件，定义MTD块设备转换层的数据结构和操作接口。",
+      "tags": [
+        "头文件",
+        "接口定义",
+        "存储",
+        "mtd"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityRegisterChipOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityDataWorkEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityTimerEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:InitProximityData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:SetProximityEnable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:SetProximityDisable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:SetProximityBatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:DispatchProximity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityBindDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:InitProximityOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:InitProximityAfterDetected",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityReleaseCfgData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityInitDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityReleaseDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "class:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityDrvData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "class:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:SensorRegCfgGroupNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "class:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:HdfDriverEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "class:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityDrvData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "class:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:SensorRegCfgGroupNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityRegisterChipOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityBindDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityReleaseCfgData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityInitDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "function:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:ProximityReleaseDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "class:framework/model/sensor/driver/proximity/sensor_proximity_driver.c:HdfDriverEntry",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.c",
+      "target": "file:framework/model/sensor/driver/proximity/sensor_proximity_driver.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureRegisterChipOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureDataWorkEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureTimerEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:InitTemperatureData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:SetTemperatureEnable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:SetTemperatureDisable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:SetTemperatureBatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:DispatchTemperature",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureBindDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:InitTemperatureOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:InitTemperatureAfterDetected",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureReleaseCfgData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureInitDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureReleaseDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "class:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureDrvData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "class:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:SensorRegCfgGroupNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "class:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:HdfDriverEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "class:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureDrvData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "class:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:SensorRegCfgGroupNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureRegisterChipOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureBindDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureReleaseCfgData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureInitDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "function:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:TemperatureReleaseDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "class:framework/model/sensor/driver/temperature/sensor_temperature_driver.c:HdfDriverEntry",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.c",
+      "target": "file:framework/model/sensor/driver/temperature/sensor_temperature_driver.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

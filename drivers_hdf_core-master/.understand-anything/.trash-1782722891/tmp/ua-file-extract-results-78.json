@@ -1,0 +1,5614 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/model/input/driver/touchscreen/touch_ft5x06.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 421,
+      "nonEmptyLines": 360,
+      "functions": [
+        {
+          "name": "ChipInit",
+          "startLine": 27,
+          "endLine": 30,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ChipResume",
+          "startLine": 32,
+          "endLine": 35,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ChipSuspend",
+          "startLine": 37,
+          "endLine": 40,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "Ft5x06_EP00",
+          "startLine": 42,
+          "endLine": 61,
+          "params": [
+            "device",
+            "rdbuf"
+          ]
+        },
+        {
+          "name": "Ft5x06_EP01",
+          "startLine": 63,
+          "endLine": 84,
+          "params": [
+            "device",
+            "rdbuf"
+          ]
+        },
+        {
+          "name": "Ft5x06_Identify",
+          "startLine": 86,
+          "endLine": 139,
+          "params": [
+            "device",
+            "i2cClient"
+          ]
+        },
+        {
+          "name": "ChipDetect",
+          "startLine": 141,
+          "endLine": 163,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "SetAbility",
+          "startLine": 165,
+          "endLine": 187,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "SelectDataPin",
+          "startLine": 189,
+          "endLine": 208,
+          "params": [
+            "version",
+            "offset",
+            "tpLen",
+            "crcLen"
+          ]
+        },
+        {
+          "name": "ParsePointData",
+          "startLine": 210,
+          "endLine": 262,
+          "params": [
+            "device",
+            "frame",
+            "buf",
+            "pointNum",
+            "version"
+          ]
+        },
+        {
+          "name": "ChipDataHandle",
+          "startLine": 264,
+          "endLine": 318,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "FreeChipConfig",
+          "startLine": 329,
+          "endLine": 348,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "EdtFocalChipInit",
+          "startLine": 378,
+          "endLine": 412,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "TouchChipOps",
+          "startLine": 320,
+          "endLine": 320,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 414,
+          "endLine": 414,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "TouchChipOps",
+          "line": 320,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 414,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Ft5x06_EP00",
+          "callee": "HDF_LOGI",
+          "lineNumber": 47
+        },
+        {
+          "caller": "Ft5x06_EP00",
+          "callee": "strchr",
+          "lineNumber": 54
+        },
+        {
+          "caller": "Ft5x06_EP00",
+          "callee": "strlcpy",
+          "lineNumber": 58
+        },
+        {
+          "caller": "Ft5x06_EP01",
+          "callee": "HDF_LOGI",
+          "lineNumber": 68
+        },
+        {
+          "caller": "Ft5x06_EP01",
+          "callee": "strchr",
+          "lineNumber": 77
+        },
+        {
+          "caller": "Ft5x06_EP01",
+          "callee": "strlcpy",
+          "lineNumber": 81
+        },
+        {
+          "caller": "Ft5x06_Identify",
+          "callee": "memset_s",
+          "lineNumber": 89
+        },
+        {
+          "caller": "Ft5x06_Identify",
+          "callee": "memset_s",
+          "lineNumber": 90
+        },
+        {
+          "caller": "Ft5x06_Identify",
+          "callee": "InputI2cRead",
+          "lineNumber": 91
+        },
+        {
+          "caller": "Ft5x06_Identify",
+          "callee": "strncasecmp",
+          "lineNumber": 99
+        },
+        {
+          "caller": "Ft5x06_Identify",
+          "callee": "Ft5x06_EP00",
+          "lineNumber": 100
+        },
+        {
+          "caller": "Ft5x06_Identify",
+          "callee": "strncasecmp",
+          "lineNumber": 101
+        },
+        {
+          "caller": "Ft5x06_Identify",
+          "callee": "Ft5x06_EP01",
+          "lineNumber": 102
+        },
+        {
+          "caller": "Ft5x06_Identify",
+          "callee": "HDF_LOGI",
+          "lineNumber": 105
+        },
+        {
+          "caller": "Ft5x06_Identify",
+          "callee": "InputI2cRead",
+          "lineNumber": 106
+        },
+        {
+          "caller": "Ft5x06_Identify",
+          "callee": "strlcpy",
+          "lineNumber": 110
+        },
+        {
+          "caller": "Ft5x06_Identify",
+          "callee": "InputI2cRead",
+          "lineNumber": 111
+        },
+        {
+          "caller": "Ft5x06_Identify",
+          "callee": "HDF_LOGI",
+          "lineNumber": 123
+        },
+        {
+          "caller": "Ft5x06_Identify",
+          "callee": "HDF_LOGI",
+          "lineNumber": 127
+        },
+        {
+          "caller": "Ft5x06_Identify",
+          "callee": "InputI2cRead",
+          "lineNumber": 128
+        },
+        {
+          "caller": "Ft5x06_Identify",
+          "callee": "strlcpy",
+          "lineNumber": 131
+        },
+        {
+          "caller": "Ft5x06_Identify",
+          "callee": "HDF_LOGI",
+          "lineNumber": 137
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "InputI2cWrite",
+          "lineNumber": 150
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "CHIP_CHECK_RETURN",
+          "lineNumber": 151
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "InputI2cRead",
+          "lineNumber": 152
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "CHIP_CHECK_RETURN",
+          "lineNumber": 153
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "HDF_LOGI",
+          "lineNumber": 154
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "Ft5x06_Identify",
+          "lineNumber": 156
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "ChipInit",
+          "lineNumber": 158
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "ChipResume",
+          "lineNumber": 159
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "ChipSuspend",
+          "lineNumber": 160
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 167
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 168
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 169
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 169
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 170
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 170
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 171
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 172
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 172
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 173
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 173
+        },
+        {
+          "caller": "ParsePointData",
+          "callee": "SelectDataPin",
+          "lineNumber": 220
+        },
+        {
+          "caller": "ParsePointData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 221
+        },
+        {
+          "caller": "ParsePointData",
+          "callee": "get_unaligned_be16",
+          "lineNumber": 242
+        },
+        {
+          "caller": "ParsePointData",
+          "callee": "get_unaligned_be16",
+          "lineNumber": 243
+        },
+        {
+          "caller": "ParsePointData",
+          "callee": "swap",
+          "lineNumber": 246
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "InputI2cRead",
+          "lineNumber": 277
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "InputI2cRead",
+          "lineNumber": 284
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "CHIP_CHECK_RETURN",
+          "lineNumber": 290
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "OsalMutexLock",
+          "lineNumber": 292
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "memset_s",
+          "lineNumber": 293
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "HDF_LOGI",
+          "lineNumber": 297
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 298
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 305
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "ParsePointData",
+          "lineNumber": 310
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 312
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 316
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 332
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 336
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 340
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 344
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 347
+        },
+        {
+          "caller": "EdtFocalChipInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 382
+        },
+        {
+          "caller": "EdtFocalChipInit",
+          "callee": "ChipConfigInstance",
+          "lineNumber": 387
+        },
+        {
+          "caller": "EdtFocalChipInit",
+          "callee": "ChipDeviceInstance",
+          "lineNumber": 392
+        },
+        {
+          "caller": "EdtFocalChipInit",
+          "callee": "FreeChipConfig",
+          "lineNumber": 394
+        },
+        {
+          "caller": "EdtFocalChipInit",
+          "callee": "RegisterTouchChipDevice",
+          "lineNumber": 403
+        },
+        {
+          "caller": "EdtFocalChipInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 404
+        },
+        {
+          "caller": "EdtFocalChipInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 405
+        },
+        {
+          "caller": "EdtFocalChipInit",
+          "callee": "FreeChipConfig",
+          "lineNumber": 406
+        },
+        {
+          "caller": "EdtFocalChipInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 410
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 13,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/model/input/driver/touchscreen/touch_ft5x06.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 52,
+      "nonEmptyLines": 41,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/input/driver/touchscreen/touch_ft6336.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 219,
+      "nonEmptyLines": 187,
+      "functions": [
+        {
+          "name": "ChipInit",
+          "startLine": 17,
+          "endLine": 20,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ChipResume",
+          "startLine": 22,
+          "endLine": 25,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ChipSuspend",
+          "startLine": 27,
+          "endLine": 30,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ChipDetect",
+          "startLine": 32,
+          "endLine": 64,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ParsePointData",
+          "startLine": 66,
+          "endLine": 88,
+          "params": [
+            "frame",
+            "buf",
+            "pointNum"
+          ]
+        },
+        {
+          "name": "ChipDataHandle",
+          "startLine": 90,
+          "endLine": 117,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "FreeChipConfig",
+          "startLine": 127,
+          "endLine": 146,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "HdfFocalChipInit",
+          "startLine": 176,
+          "endLine": 211,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "TouchChipOps",
+          "startLine": 119,
+          "endLine": 119,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 213,
+          "endLine": 213,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "TouchChipOps",
+          "line": 119,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 213,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ChipDetect",
+          "callee": "InputI2cWrite",
+          "lineNumber": 40
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "CHIP_CHECK_RETURN",
+          "lineNumber": 41
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "InputI2cRead",
+          "lineNumber": 42
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "CHIP_CHECK_RETURN",
+          "lineNumber": 43
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "HDF_LOGI",
+          "lineNumber": 44
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "InputI2cWrite",
+          "lineNumber": 47
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "CHIP_CHECK_RETURN",
+          "lineNumber": 48
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "InputI2cRead",
+          "lineNumber": 49
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "CHIP_CHECK_RETURN",
+          "lineNumber": 50
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "HDF_LOGI",
+          "lineNumber": 51
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "InputI2cWrite",
+          "lineNumber": 54
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "CHIP_CHECK_RETURN",
+          "lineNumber": 55
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "InputI2cRead",
+          "lineNumber": 56
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "CHIP_CHECK_RETURN",
+          "lineNumber": 57
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "HDF_LOGI",
+          "lineNumber": 58
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "ChipInit",
+          "lineNumber": 60
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "ChipResume",
+          "lineNumber": 61
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "ChipSuspend",
+          "lineNumber": 62
+        },
+        {
+          "caller": "ParsePointData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 80
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "InputI2cRead",
+          "lineNumber": 99
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "CHIP_CHECK_RETURN",
+          "lineNumber": 100
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "OsalMutexLock",
+          "lineNumber": 102
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "memset_s",
+          "lineNumber": 103
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "ParsePointData",
+          "lineNumber": 110
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 112
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 115
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 130
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 134
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 138
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 142
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 145
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 180
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "ChipConfigInstance",
+          "lineNumber": 185
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "ChipDeviceInstance",
+          "lineNumber": 190
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "RegisterTouchChipDevice",
+          "lineNumber": 200
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 203
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 207
+        },
+        {
+          "caller": "HdfFocalChipInit",
+          "callee": "FreeChipConfig",
+          "lineNumber": 209
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 8,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/model/input/driver/touchscreen/touch_ft6336.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 37,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/input/driver/touchscreen/touch_gt911.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 419,
+      "nonEmptyLines": 375,
+      "functions": [
+        {
+          "name": "ChipInit",
+          "startLine": 27,
+          "endLine": 30,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ChipResume",
+          "startLine": 32,
+          "endLine": 35,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ChipSuspend",
+          "startLine": 37,
+          "endLine": 40,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ChipDetect",
+          "startLine": 42,
+          "endLine": 89,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ChipCleanBuffer",
+          "startLine": 91,
+          "endLine": 103,
+          "params": [
+            "i2cClient"
+          ]
+        },
+        {
+          "name": "ChipVersionDefault",
+          "startLine": 107,
+          "endLine": 151,
+          "params": [
+            "device",
+            "frame",
+            "buf",
+            "pointNum"
+          ]
+        },
+        {
+          "name": "ChipVersionIsOne",
+          "startLine": 153,
+          "endLine": 164,
+          "params": [
+            "device",
+            "frame",
+            "buf",
+            "pointNum"
+          ]
+        },
+        {
+          "name": "ChipVersionIsExt",
+          "startLine": 166,
+          "endLine": 177,
+          "params": [
+            "device",
+            "frame",
+            "buf",
+            "pointNum"
+          ]
+        },
+        {
+          "name": "ParsePointData",
+          "startLine": 179,
+          "endLine": 189,
+          "params": [
+            "device",
+            "frame",
+            "buf",
+            "pointNum"
+          ]
+        },
+        {
+          "name": "ChipDataHandle",
+          "startLine": 191,
+          "endLine": 236,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "UpdateFirmware",
+          "startLine": 238,
+          "endLine": 266,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "SetAbility",
+          "startLine": 268,
+          "endLine": 299,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "FreeChipConfig",
+          "startLine": 339,
+          "endLine": 362,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "HdfGoodixChipInit",
+          "startLine": 364,
+          "endLine": 401,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HdfGoodixChipRelease",
+          "startLine": 403,
+          "endLine": 410,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "TouchChipOps",
+          "startLine": 301,
+          "endLine": 301,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 412,
+          "endLine": 412,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "TouchChipOps",
+          "line": 301,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 412,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ChipDetect",
+          "callee": "InputI2cRead",
+          "lineNumber": 54
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "HDF_LOGI",
+          "lineNumber": 64
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "HDF_LOGI",
+          "lineNumber": 67
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "HDF_LOGI",
+          "lineNumber": 71
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "HDF_LOGE",
+          "lineNumber": 74
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "HDF_LOGI",
+          "lineNumber": 78
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "HDF_LOGI",
+          "lineNumber": 81
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "ChipInit",
+          "lineNumber": 85
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "ChipResume",
+          "lineNumber": 86
+        },
+        {
+          "caller": "ChipDetect",
+          "callee": "ChipSuspend",
+          "lineNumber": 87
+        },
+        {
+          "caller": "ChipCleanBuffer",
+          "callee": "InputI2cWrite",
+          "lineNumber": 98
+        },
+        {
+          "caller": "ChipCleanBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 100
+        },
+        {
+          "caller": "ParsePointData",
+          "callee": "ChipVersionDefault",
+          "lineNumber": 183
+        },
+        {
+          "caller": "ParsePointData",
+          "callee": "ChipVersionIsOne",
+          "lineNumber": 185
+        },
+        {
+          "caller": "ParsePointData",
+          "callee": "ChipVersionIsExt",
+          "lineNumber": 187
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "InputI2cRead",
+          "lineNumber": 203
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "OsalMutexLock",
+          "lineNumber": 208
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "memset_s",
+          "lineNumber": 209
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "HDF_LOGE",
+          "lineNumber": 220
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "ChipCleanBuffer",
+          "lineNumber": 221
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 222
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "InputI2cRead",
+          "lineNumber": 227
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "ParsePointData",
+          "lineNumber": 228
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 231
+        },
+        {
+          "caller": "ChipDataHandle",
+          "callee": "ChipCleanBuffer",
+          "lineNumber": 232
+        },
+        {
+          "caller": "UpdateFirmware",
+          "callee": "InputI2cRead",
+          "lineNumber": 248
+        },
+        {
+          "caller": "UpdateFirmware",
+          "callee": "HDF_LOGE",
+          "lineNumber": 250
+        },
+        {
+          "caller": "UpdateFirmware",
+          "callee": "HDF_LOGI",
+          "lineNumber": 254
+        },
+        {
+          "caller": "UpdateFirmware",
+          "callee": "HDF_LOGI",
+          "lineNumber": 256
+        },
+        {
+          "caller": "UpdateFirmware",
+          "callee": "InputI2cWrite",
+          "lineNumber": 260
+        },
+        {
+          "caller": "UpdateFirmware",
+          "callee": "HDF_LOGI",
+          "lineNumber": 264
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 270
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 271
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 272
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 272
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 274
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 274
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 275
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 279
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 279
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 281
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 281
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 282
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 283
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 283
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 285
+        },
+        {
+          "caller": "SetAbility",
+          "callee": "SET_BIT",
+          "lineNumber": 285
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 342
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 346
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 350
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 354
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 358
+        },
+        {
+          "caller": "FreeChipConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 361
+        },
+        {
+          "caller": "HdfGoodixChipInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 369
+        },
+        {
+          "caller": "HdfGoodixChipInit",
+          "callee": "ChipConfigInstance",
+          "lineNumber": 374
+        },
+        {
+          "caller": "HdfGoodixChipInit",
+          "callee": "ChipDeviceInstance",
+          "lineNumber": 379
+        },
+        {
+          "caller": "HdfGoodixChipInit",
+          "callee": "RegisterTouchChipDevice",
+          "lineNumber": 390
+        },
+        {
+          "caller": "HdfGoodixChipInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 393
+        },
+        {
+          "caller": "HdfGoodixChipInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 397
+        },
+        {
+          "caller": "HdfGoodixChipInit",
+          "callee": "FreeChipConfig",
+          "lineNumber": 399
+        },
+        {
+          "caller": "HdfGoodixChipRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 406
+        },
+        {
+          "caller": "HdfGoodixChipRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 409
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 15,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/model/input/driver/touchscreen/touch_gt911.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 106,
+      "nonEmptyLines": 103,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/misc/dsoftbus/include/hdf_dsoftbus_driver.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 19,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/misc/dsoftbus/include/module_manager.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 36,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/misc/dsoftbus/include/wlan_param_monitor.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 27,
+      "nonEmptyLines": 21,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/misc/dsoftbus/src/hdf_dsoftbus_driver.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 74,
+      "nonEmptyLines": 63,
+      "functions": [
+        {
+          "name": "HdfSoftbusBroadcastEvent",
+          "startLine": 18,
+          "endLine": 24,
+          "params": [
+            "moudleId",
+            "data"
+          ]
+        },
+        {
+          "name": "DispatchCommand",
+          "startLine": 26,
+          "endLine": 32,
+          "params": [
+            "client",
+            "moduleId",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "HdfSoftbusDriverBind",
+          "startLine": 34,
+          "endLine": 48,
+          "params": [
+            "dev"
+          ]
+        },
+        {
+          "name": "HdfSoftbusDriverInit",
+          "startLine": 50,
+          "endLine": 58,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HdfSoftbusDriverRelease",
+          "startLine": 60,
+          "endLine": 64,
+          "params": [
+            "object"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfDeviceObject",
+          "startLine": 16,
+          "endLine": 16,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 66,
+          "endLine": 66,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfDeviceObject",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "HdfSoftbusBroadcastEvent",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 66,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfSoftbusBroadcastEvent",
+          "callee": "HdfDeviceSendEvent",
+          "lineNumber": 23
+        },
+        {
+          "caller": "DispatchCommand",
+          "callee": "SoftbusDispatchModuleCommand",
+          "lineNumber": 30
+        },
+        {
+          "caller": "HdfSoftbusDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 42
+        },
+        {
+          "caller": "HdfSoftbusDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 46
+        },
+        {
+          "caller": "HdfSoftbusDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 53
+        },
+        {
+          "caller": "HdfSoftbusDriverInit",
+          "callee": "SoftbusModuleManagerInit",
+          "lineNumber": 57
+        },
+        {
+          "caller": "HdfSoftbusDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 63
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 5,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/model/misc/dsoftbus/src/module_manager.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 94,
+      "nonEmptyLines": 84,
+      "functions": [
+        {
+          "name": "SoftbusDispatchModuleCommand",
+          "startLine": 38,
+          "endLine": 54,
+          "params": [
+            "moduleId",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "SoftbusModuleManagerInit",
+          "startLine": 56,
+          "endLine": 81,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "SoftbusModuleManagerDeinit",
+          "startLine": 83,
+          "endLine": 94,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SoftbusDispatchModuleCommand",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "SoftbusModuleManagerInit",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "SoftbusModuleManagerDeinit",
+          "line": 83,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SoftbusDispatchModuleCommand",
+          "callee": "HDF_ARRAY_SIZE",
+          "lineNumber": 42
+        },
+        {
+          "caller": "SoftbusDispatchModuleCommand",
+          "callee": "HDF_LOGE",
+          "lineNumber": 47
+        },
+        {
+          "caller": "SoftbusDispatchModuleCommand",
+          "callee": "process",
+          "lineNumber": 50
+        },
+        {
+          "caller": "SoftbusDispatchModuleCommand",
+          "callee": "HDF_LOGE",
+          "lineNumber": 53
+        },
+        {
+          "caller": "SoftbusModuleManagerInit",
+          "callee": "HDF_ARRAY_SIZE",
+          "lineNumber": 60
+        },
+        {
+          "caller": "SoftbusModuleManagerInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 62
+        },
+        {
+          "caller": "SoftbusModuleManagerInit",
+          "callee": "init",
+          "lineNumber": 65
+        },
+        {
+          "caller": "SoftbusModuleManagerInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 66
+        },
+        {
+          "caller": "SoftbusModuleManagerInit",
+          "callee": "HDF_ARRAY_SIZE",
+          "lineNumber": 70
+        },
+        {
+          "caller": "SoftbusModuleManagerInit",
+          "callee": "deinit",
+          "lineNumber": 75
+        },
+        {
+          "caller": "SoftbusModuleManagerInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 79
+        },
+        {
+          "caller": "SoftbusModuleManagerDeinit",
+          "callee": "HDF_ARRAY_SIZE",
+          "lineNumber": 87
+        },
+        {
+          "caller": "SoftbusModuleManagerDeinit",
+          "callee": "deinit",
+          "lineNumber": 91
+        },
+        {
+          "caller": "SoftbusModuleManagerDeinit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 93
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/misc/dsoftbus/src/wlan_param_monitor.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 83,
+      "nonEmptyLines": 71,
+      "functions": [
+        {
+          "name": "ProcessRequestParam",
+          "startLine": 35,
+          "endLine": 54,
+          "params": []
+        },
+        {
+          "name": "SoftbusWlanParamMonitorInit",
+          "startLine": 56,
+          "endLine": 61,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "SoftbusWlanParamMonitorProcess",
+          "startLine": 63,
+          "endLine": 83,
+          "params": [
+            "reqData",
+            "rspData"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SoftbusWlanParamMonitorInit",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "SoftbusWlanParamMonitorProcess",
+          "line": 63,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ProcessRequestParam",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 41
+        },
+        {
+          "caller": "ProcessRequestParam",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 42
+        },
+        {
+          "caller": "ProcessRequestParam",
+          "callee": "HDF_LOGE",
+          "lineNumber": 44
+        },
+        {
+          "caller": "ProcessRequestParam",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 47
+        },
+        {
+          "caller": "ProcessRequestParam",
+          "callee": "HDF_LOGE",
+          "lineNumber": 48
+        },
+        {
+          "caller": "ProcessRequestParam",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 49
+        },
+        {
+          "caller": "ProcessRequestParam",
+          "callee": "HdfSoftbusBroadcastEvent",
+          "lineNumber": 52
+        },
+        {
+          "caller": "ProcessRequestParam",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 53
+        },
+        {
+          "caller": "SoftbusWlanParamMonitorInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 59
+        },
+        {
+          "caller": "SoftbusWlanParamMonitorProcess",
+          "callee": "HDF_LOGE",
+          "lineNumber": 71
+        },
+        {
+          "caller": "SoftbusWlanParamMonitorProcess",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 74
+        },
+        {
+          "caller": "SoftbusWlanParamMonitorProcess",
+          "callee": "HDF_LOGE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "SoftbusWlanParamMonitorProcess",
+          "callee": "HDF_LOGI",
+          "lineNumber": 79
+        },
+        {
+          "caller": "SoftbusWlanParamMonitorProcess",
+          "callee": "ProcessRequestParam",
+          "lineNumber": 81
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/misc/light/driver/include/light_driver.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 172,
+      "nonEmptyLines": 144,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/misc/light/driver/src/light_driver.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 637,
+      "nonEmptyLines": 512,
+      "functions": [
+        {
+          "name": "GetAllLightInfo",
+          "startLine": 27,
+          "endLine": 78,
+          "params": [
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "WriteGpio",
+          "startLine": 80,
+          "endLine": 96,
+          "params": [
+            "busNum",
+            "lightOn"
+          ]
+        },
+        {
+          "name": "UpdateLight",
+          "startLine": 98,
+          "endLine": 138,
+          "params": [
+            "lightId",
+            "lightOn"
+          ]
+        },
+        {
+          "name": "StartLight",
+          "startLine": 140,
+          "endLine": 143,
+          "params": [
+            "lightId"
+          ]
+        },
+        {
+          "name": "StopLight",
+          "startLine": 145,
+          "endLine": 148,
+          "params": [
+            "lightId"
+          ]
+        },
+        {
+          "name": "LightTimerEntry",
+          "startLine": 150,
+          "endLine": 185,
+          "params": [
+            "para"
+          ]
+        },
+        {
+          "name": "TurnOnLight",
+          "startLine": 187,
+          "endLine": 241,
+          "params": [
+            "lightId",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "TurnOnMultiLights",
+          "startLine": 243,
+          "endLine": 250,
+          "params": [
+            "lightId",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "TurnOffLight",
+          "startLine": 252,
+          "endLine": 282,
+          "params": [
+            "lightId",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "DispatchCmdHandle",
+          "startLine": 290,
+          "endLine": 316,
+          "params": [
+            "lightId",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "DispatchLight",
+          "startLine": 318,
+          "endLine": 357,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "GetLightBaseConfigData",
+          "startLine": 359,
+          "endLine": 416,
+          "params": [
+            "node",
+            "parser",
+            "lightId"
+          ]
+        },
+        {
+          "name": "ParseLightInfo",
+          "startLine": 418,
+          "endLine": 457,
+          "params": [
+            "node",
+            "parser"
+          ]
+        },
+        {
+          "name": "GetLightConfigData",
+          "startLine": 459,
+          "endLine": 482,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "SetLightGpioDir",
+          "startLine": 484,
+          "endLine": 515,
+          "params": [
+            "drvData"
+          ]
+        },
+        {
+          "name": "BindLightDriver",
+          "startLine": 517,
+          "endLine": 532,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "LightWorkEntry",
+          "startLine": 534,
+          "endLine": 561,
+          "params": [
+            "para"
+          ]
+        },
+        {
+          "name": "InitLightDriver",
+          "startLine": 563,
+          "endLine": 597,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ReleaseLightDriver",
+          "startLine": 599,
+          "endLine": 627,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "LightDriverData",
+          "startLine": 20,
+          "endLine": 20,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "LightCmdHandleList",
+          "startLine": 284,
+          "endLine": 284,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 629,
+          "endLine": 629,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "LightDriverData",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "StartLight",
+          "line": 140,
+          "isDefault": false
+        },
+        {
+          "name": "StopLight",
+          "line": 145,
+          "isDefault": false
+        },
+        {
+          "name": "LightTimerEntry",
+          "line": 150,
+          "isDefault": false
+        },
+        {
+          "name": "LightCmdHandleList",
+          "line": 284,
+          "isDefault": false
+        },
+        {
+          "name": "BindLightDriver",
+          "line": 517,
+          "isDefault": false
+        },
+        {
+          "name": "InitLightDriver",
+          "line": 563,
+          "isDefault": false
+        },
+        {
+          "name": "ReleaseLightDriver",
+          "line": 599,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 629,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GetAllLightInfo",
+          "callee": "GetLightDrvData",
+          "lineNumber": 34
+        },
+        {
+          "caller": "GetAllLightInfo",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 35
+        },
+        {
+          "caller": "GetAllLightInfo",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 36
+        },
+        {
+          "caller": "GetAllLightInfo",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 38
+        },
+        {
+          "caller": "GetAllLightInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 39
+        },
+        {
+          "caller": "GetAllLightInfo",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 49
+        },
+        {
+          "caller": "GetAllLightInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "GetAllLightInfo",
+          "callee": "strcpy_s",
+          "lineNumber": 54
+        },
+        {
+          "caller": "GetAllLightInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 55
+        },
+        {
+          "caller": "GetAllLightInfo",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 59
+        },
+        {
+          "caller": "GetAllLightInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 60
+        },
+        {
+          "caller": "GetAllLightInfo",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 65
+        },
+        {
+          "caller": "GetAllLightInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 66
+        },
+        {
+          "caller": "GetAllLightInfo",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 71
+        },
+        {
+          "caller": "GetAllLightInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 72
+        },
+        {
+          "caller": "WriteGpio",
+          "callee": "HDF_LOGE",
+          "lineNumber": 85
+        },
+        {
+          "caller": "WriteGpio",
+          "callee": "GpioWrite",
+          "lineNumber": 95
+        },
+        {
+          "caller": "UpdateLight",
+          "callee": "GetLightDrvData",
+          "lineNumber": 104
+        },
+        {
+          "caller": "UpdateLight",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 105
+        },
+        {
+          "caller": "UpdateLight",
+          "callee": "WriteGpio",
+          "lineNumber": 114
+        },
+        {
+          "caller": "UpdateLight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 116
+        },
+        {
+          "caller": "UpdateLight",
+          "callee": "WriteGpio",
+          "lineNumber": 122
+        },
+        {
+          "caller": "UpdateLight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 124
+        },
+        {
+          "caller": "UpdateLight",
+          "callee": "WriteGpio",
+          "lineNumber": 130
+        },
+        {
+          "caller": "UpdateLight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 132
+        },
+        {
+          "caller": "StartLight",
+          "callee": "UpdateLight",
+          "lineNumber": 142
+        },
+        {
+          "caller": "StopLight",
+          "callee": "UpdateLight",
+          "lineNumber": 147
+        },
+        {
+          "caller": "LightTimerEntry",
+          "callee": "GetLightDrvData",
+          "lineNumber": 156
+        },
+        {
+          "caller": "LightTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 158
+        },
+        {
+          "caller": "LightTimerEntry",
+          "callee": "HdfAddWork",
+          "lineNumber": 172
+        },
+        {
+          "caller": "LightTimerEntry",
+          "callee": "OsalTimerSetTimeout",
+          "lineNumber": 174
+        },
+        {
+          "caller": "LightTimerEntry",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 179
+        },
+        {
+          "caller": "LightTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 180
+        },
+        {
+          "caller": "TurnOnLight",
+          "callee": "GetLightDrvData",
+          "lineNumber": 194
+        },
+        {
+          "caller": "TurnOnLight",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 195
+        },
+        {
+          "caller": "TurnOnLight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 198
+        },
+        {
+          "caller": "TurnOnLight",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 202
+        },
+        {
+          "caller": "TurnOnLight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 203
+        },
+        {
+          "caller": "TurnOnLight",
+          "callee": "UpdateLight",
+          "lineNumber": 220
+        },
+        {
+          "caller": "TurnOnLight",
+          "callee": "OsalTimerCreate",
+          "lineNumber": 229
+        },
+        {
+          "caller": "TurnOnLight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 230
+        },
+        {
+          "caller": "TurnOnLight",
+          "callee": "OsalTimerStartLoop",
+          "lineNumber": 234
+        },
+        {
+          "caller": "TurnOnLight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 235
+        },
+        {
+          "caller": "TurnOnMultiLights",
+          "callee": "HDF_LOGI",
+          "lineNumber": 248
+        },
+        {
+          "caller": "TurnOffLight",
+          "callee": "GetLightDrvData",
+          "lineNumber": 258
+        },
+        {
+          "caller": "TurnOffLight",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 259
+        },
+        {
+          "caller": "TurnOffLight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 262
+        },
+        {
+          "caller": "TurnOffLight",
+          "callee": "UpdateLight",
+          "lineNumber": 266
+        },
+        {
+          "caller": "TurnOffLight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 267
+        },
+        {
+          "caller": "TurnOffLight",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 275
+        },
+        {
+          "caller": "TurnOffLight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 276
+        },
+        {
+          "caller": "DispatchCmdHandle",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 296
+        },
+        {
+          "caller": "DispatchCmdHandle",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 298
+        },
+        {
+          "caller": "DispatchCmdHandle",
+          "callee": "HDF_LOGE",
+          "lineNumber": 299
+        },
+        {
+          "caller": "DispatchCmdHandle",
+          "callee": "HDF_LOGE",
+          "lineNumber": 304
+        },
+        {
+          "caller": "DispatchCmdHandle",
+          "callee": "func",
+          "lineNumber": 311
+        },
+        {
+          "caller": "DispatchLight",
+          "callee": "GetLightDrvData",
+          "lineNumber": 325
+        },
+        {
+          "caller": "DispatchLight",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 326
+        },
+        {
+          "caller": "DispatchLight",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 327
+        },
+        {
+          "caller": "DispatchLight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 330
+        },
+        {
+          "caller": "DispatchLight",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 335
+        },
+        {
+          "caller": "DispatchLight",
+          "callee": "GetAllLightInfo",
+          "lineNumber": 336
+        },
+        {
+          "caller": "DispatchLight",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 339
+        },
+        {
+          "caller": "DispatchLight",
+          "callee": "OsalMutexLock",
+          "lineNumber": 340
+        },
+        {
+          "caller": "DispatchLight",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 341
+        },
+        {
+          "caller": "DispatchLight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 342
+        },
+        {
+          "caller": "DispatchLight",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 343
+        },
+        {
+          "caller": "DispatchLight",
+          "callee": "HDF_LOGE",
+          "lineNumber": 348
+        },
+        {
+          "caller": "DispatchLight",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 349
+        },
+        {
+          "caller": "DispatchLight",
+          "callee": "DispatchCmdHandle",
+          "lineNumber": 353
+        },
+        {
+          "caller": "DispatchLight",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 354
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "GetLightDrvData",
+          "lineNumber": 367
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 368
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 369
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 370
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 372
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 374
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "GetUint32",
+          "lineNumber": 378
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "CHECK_LIGHT_PARSER_NUM_RETURN_VALUE",
+          "lineNumber": 379
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "GetUint32",
+          "lineNumber": 381
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "CHECK_LIGHT_PARSER_NUM_RETURN_VALUE",
+          "lineNumber": 382
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "GetUint32",
+          "lineNumber": 384
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "CHECK_LIGHT_PARSER_NUM_RETURN_VALUE",
+          "lineNumber": 385
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "GetString",
+          "lineNumber": 387
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 389
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "strcpy_s",
+          "lineNumber": 393
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 394
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "GetUint32",
+          "lineNumber": 398
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 400
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "GetUint32",
+          "lineNumber": 405
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "CHECK_LIGHT_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 406
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "GetUint32",
+          "lineNumber": 407
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "CHECK_LIGHT_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 408
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "GetUint32",
+          "lineNumber": 409
+        },
+        {
+          "caller": "GetLightBaseConfigData",
+          "callee": "CHECK_LIGHT_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 410
+        },
+        {
+          "caller": "ParseLightInfo",
+          "callee": "GetLightDrvData",
+          "lineNumber": 425
+        },
+        {
+          "caller": "ParseLightInfo",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 426
+        },
+        {
+          "caller": "ParseLightInfo",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 427
+        },
+        {
+          "caller": "ParseLightInfo",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 428
+        },
+        {
+          "caller": "ParseLightInfo",
+          "callee": "GetElemNum",
+          "lineNumber": 430
+        },
+        {
+          "caller": "ParseLightInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 432
+        },
+        {
+          "caller": "ParseLightInfo",
+          "callee": "memset_s",
+          "lineNumber": 436
+        },
+        {
+          "caller": "ParseLightInfo",
+          "callee": "CHECK_LIGHT_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 438
+        },
+        {
+          "caller": "ParseLightInfo",
+          "callee": "GetUint32ArrayElem",
+          "lineNumber": 441
+        },
+        {
+          "caller": "ParseLightInfo",
+          "callee": "CHECK_LIGHT_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 442
+        },
+        {
+          "caller": "ParseLightInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 445
+        },
+        {
+          "caller": "ParseLightInfo",
+          "callee": "GetLightBaseConfigData",
+          "lineNumber": 449
+        },
+        {
+          "caller": "ParseLightInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 451
+        },
+        {
+          "caller": "GetLightConfigData",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 465
+        },
+        {
+          "caller": "GetLightConfigData",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 467
+        },
+        {
+          "caller": "GetLightConfigData",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 468
+        },
+        {
+          "caller": "GetLightConfigData",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 469
+        },
+        {
+          "caller": "GetLightConfigData",
+          "callee": "GetChildNode",
+          "lineNumber": 471
+        },
+        {
+          "caller": "GetLightConfigData",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 472
+        },
+        {
+          "caller": "GetLightConfigData",
+          "callee": "GetChildNode",
+          "lineNumber": 473
+        },
+        {
+          "caller": "GetLightConfigData",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 474
+        },
+        {
+          "caller": "GetLightConfigData",
+          "callee": "ParseLightInfo",
+          "lineNumber": 476
+        },
+        {
+          "caller": "GetLightConfigData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 477
+        },
+        {
+          "caller": "SetLightGpioDir",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 487
+        },
+        {
+          "caller": "SetLightGpioDir",
+          "callee": "GpioSetDir",
+          "lineNumber": 495
+        },
+        {
+          "caller": "SetLightGpioDir",
+          "callee": "HDF_LOGE",
+          "lineNumber": 496
+        },
+        {
+          "caller": "SetLightGpioDir",
+          "callee": "GpioSetDir",
+          "lineNumber": 501
+        },
+        {
+          "caller": "SetLightGpioDir",
+          "callee": "HDF_LOGE",
+          "lineNumber": 502
+        },
+        {
+          "caller": "SetLightGpioDir",
+          "callee": "GpioSetDir",
+          "lineNumber": 507
+        },
+        {
+          "caller": "SetLightGpioDir",
+          "callee": "HDF_LOGE",
+          "lineNumber": 508
+        },
+        {
+          "caller": "BindLightDriver",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 521
+        },
+        {
+          "caller": "BindLightDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 523
+        },
+        {
+          "caller": "BindLightDriver",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 524
+        },
+        {
+          "caller": "LightWorkEntry",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN",
+          "lineNumber": 538
+        },
+        {
+          "caller": "LightWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 542
+        },
+        {
+          "caller": "LightWorkEntry",
+          "callee": "StopLight",
+          "lineNumber": 547
+        },
+        {
+          "caller": "LightWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 548
+        },
+        {
+          "caller": "LightWorkEntry",
+          "callee": "StartLight",
+          "lineNumber": 555
+        },
+        {
+          "caller": "LightWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 556
+        },
+        {
+          "caller": "InitLightDriver",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 567
+        },
+        {
+          "caller": "InitLightDriver",
+          "callee": "CHECK_LIGHT_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 569
+        },
+        {
+          "caller": "InitLightDriver",
+          "callee": "OsalMutexInit",
+          "lineNumber": 571
+        },
+        {
+          "caller": "InitLightDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 572
+        },
+        {
+          "caller": "InitLightDriver",
+          "callee": "HdfWorkQueueInit",
+          "lineNumber": 576
+        },
+        {
+          "caller": "InitLightDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 577
+        },
+        {
+          "caller": "InitLightDriver",
+          "callee": "HdfWorkInit",
+          "lineNumber": 581
+        },
+        {
+          "caller": "InitLightDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 582
+        },
+        {
+          "caller": "InitLightDriver",
+          "callee": "GetLightConfigData",
+          "lineNumber": 586
+        },
+        {
+          "caller": "InitLightDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 587
+        },
+        {
+          "caller": "InitLightDriver",
+          "callee": "SetLightGpioDir",
+          "lineNumber": 591
+        },
+        {
+          "caller": "InitLightDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 592
+        },
+        {
+          "caller": "ReleaseLightDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 605
+        },
+        {
+          "caller": "ReleaseLightDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 611
+        },
+        {
+          "caller": "ReleaseLightDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 617
+        },
+        {
+          "caller": "ReleaseLightDriver",
+          "callee": "HdfWorkDestroy",
+          "lineNumber": 622
+        },
+        {
+          "caller": "ReleaseLightDriver",
+          "callee": "HdfWorkQueueDestroy",
+          "lineNumber": 623
+        },
+        {
+          "caller": "ReleaseLightDriver",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 624
+        },
+        {
+          "caller": "ReleaseLightDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 625
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 19,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/model/misc/vibrator/driver/include/vibrator_driver_type.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 102,
+      "nonEmptyLines": 86,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/misc/vibrator/driver/include/vibrator_driver.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 50,
+      "nonEmptyLines": 42,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/misc/vibrator/driver/include/vibrator_haptic.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 63,
+      "nonEmptyLines": 53,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/misc/vibrator/driver/include/vibrator_parser.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 19,
+      "nonEmptyLines": 15,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 456,
+      "nonEmptyLines": 366,
+      "functions": [
+        {
+          "name": "RegisterVibratorOps",
+          "startLine": 28,
+          "endLine": 44,
+          "params": [
+            "ops"
+          ]
+        },
+        {
+          "name": "RegisterVibratorInfo",
+          "startLine": 46,
+          "endLine": 63,
+          "params": [
+            "vibratorInfo"
+          ]
+        },
+        {
+          "name": "StartVibrator",
+          "startLine": 65,
+          "endLine": 74,
+          "params": []
+        },
+        {
+          "name": "StopVibrator",
+          "startLine": 76,
+          "endLine": 84,
+          "params": []
+        },
+        {
+          "name": "SetEffectVibrator",
+          "startLine": 86,
+          "endLine": 102,
+          "params": [
+            "type"
+          ]
+        },
+        {
+          "name": "VibratorWorkEntry",
+          "startLine": 104,
+          "endLine": 127,
+          "params": [
+            "para"
+          ]
+        },
+        {
+          "name": "StartOnce",
+          "startLine": 129,
+          "endLine": 171,
+          "params": [
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "IsVibratorRunning",
+          "startLine": 173,
+          "endLine": 190,
+          "params": [
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "StartEffect",
+          "startLine": 192,
+          "endLine": 232,
+          "params": [
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "Stop",
+          "startLine": 234,
+          "endLine": 271,
+          "params": [
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "GetVibratorInfo",
+          "startLine": 273,
+          "endLine": 289,
+          "params": [
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "EnableModulationParameter",
+          "startLine": 291,
+          "endLine": 348,
+          "params": [
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "DispatchVibrator",
+          "startLine": 358,
+          "endLine": 372,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "BindVibratorDriver",
+          "startLine": 374,
+          "endLine": 389,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "InitVibratorDriver",
+          "startLine": 391,
+          "endLine": 424,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ReleaseVibratorDriver",
+          "startLine": 426,
+          "endLine": 446,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "VibratorDriverData",
+          "startLine": 21,
+          "endLine": 21,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "VibratorCmdHandleList",
+          "startLine": 349,
+          "endLine": 349,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 448,
+          "endLine": 448,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "VibratorDriverData",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "RegisterVibratorOps",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "RegisterVibratorInfo",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "StartVibrator",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "StopVibrator",
+          "line": 76,
+          "isDefault": false
+        },
+        {
+          "name": "SetEffectVibrator",
+          "line": 86,
+          "isDefault": false
+        },
+        {
+          "name": "VibratorCmdHandleList",
+          "line": 349,
+          "isDefault": false
+        },
+        {
+          "name": "BindVibratorDriver",
+          "line": 374,
+          "isDefault": false
+        },
+        {
+          "name": "InitVibratorDriver",
+          "line": 391,
+          "isDefault": false
+        },
+        {
+          "name": "ReleaseVibratorDriver",
+          "line": 426,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 448,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "RegisterVibratorOps",
+          "callee": "HDF_LOGI",
+          "lineNumber": 30
+        },
+        {
+          "caller": "RegisterVibratorOps",
+          "callee": "GetVibratorDrvData",
+          "lineNumber": 31
+        },
+        {
+          "caller": "RegisterVibratorOps",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 33
+        },
+        {
+          "caller": "RegisterVibratorOps",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 34
+        },
+        {
+          "caller": "RegisterVibratorOps",
+          "callee": "OsalMutexLock",
+          "lineNumber": 36
+        },
+        {
+          "caller": "RegisterVibratorOps",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 41
+        },
+        {
+          "caller": "RegisterVibratorInfo",
+          "callee": "HDF_LOGI",
+          "lineNumber": 48
+        },
+        {
+          "caller": "RegisterVibratorInfo",
+          "callee": "GetVibratorDrvData",
+          "lineNumber": 49
+        },
+        {
+          "caller": "RegisterVibratorInfo",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 51
+        },
+        {
+          "caller": "RegisterVibratorInfo",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 52
+        },
+        {
+          "caller": "RegisterVibratorInfo",
+          "callee": "OsalMutexLock",
+          "lineNumber": 54
+        },
+        {
+          "caller": "RegisterVibratorInfo",
+          "callee": "memcpy_s",
+          "lineNumber": 55
+        },
+        {
+          "caller": "RegisterVibratorInfo",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 56
+        },
+        {
+          "caller": "RegisterVibratorInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "RegisterVibratorInfo",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 60
+        },
+        {
+          "caller": "StartVibrator",
+          "callee": "HDF_LOGI",
+          "lineNumber": 67
+        },
+        {
+          "caller": "StartVibrator",
+          "callee": "GetVibratorDrvData",
+          "lineNumber": 68
+        },
+        {
+          "caller": "StartVibrator",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN",
+          "lineNumber": 70
+        },
+        {
+          "caller": "StartVibrator",
+          "callee": "HdfAddWork",
+          "lineNumber": 73
+        },
+        {
+          "caller": "StopVibrator",
+          "callee": "HDF_LOGI",
+          "lineNumber": 78
+        },
+        {
+          "caller": "StopVibrator",
+          "callee": "GetVibratorDrvData",
+          "lineNumber": 79
+        },
+        {
+          "caller": "StopVibrator",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN",
+          "lineNumber": 80
+        },
+        {
+          "caller": "StopVibrator",
+          "callee": "HdfAddWork",
+          "lineNumber": 83
+        },
+        {
+          "caller": "SetEffectVibrator",
+          "callee": "HDF_LOGI",
+          "lineNumber": 88
+        },
+        {
+          "caller": "SetEffectVibrator",
+          "callee": "GetVibratorDrvData",
+          "lineNumber": 90
+        },
+        {
+          "caller": "SetEffectVibrator",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN",
+          "lineNumber": 92
+        },
+        {
+          "caller": "SetEffectVibrator",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN",
+          "lineNumber": 93
+        },
+        {
+          "caller": "SetEffectVibrator",
+          "callee": "StartEffect",
+          "lineNumber": 95
+        },
+        {
+          "caller": "SetEffectVibrator",
+          "callee": "HDF_LOGE",
+          "lineNumber": 97
+        },
+        {
+          "caller": "VibratorWorkEntry",
+          "callee": "HDF_LOGI",
+          "lineNumber": 106
+        },
+        {
+          "caller": "VibratorWorkEntry",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN",
+          "lineNumber": 110
+        },
+        {
+          "caller": "VibratorWorkEntry",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN",
+          "lineNumber": 111
+        },
+        {
+          "caller": "VibratorWorkEntry",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN",
+          "lineNumber": 112
+        },
+        {
+          "caller": "VibratorWorkEntry",
+          "callee": "Start",
+          "lineNumber": 115
+        },
+        {
+          "caller": "VibratorWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 117
+        },
+        {
+          "caller": "VibratorWorkEntry",
+          "callee": "Stop",
+          "lineNumber": 122
+        },
+        {
+          "caller": "VibratorWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 124
+        },
+        {
+          "caller": "StartOnce",
+          "callee": "HDF_LOGI",
+          "lineNumber": 131
+        },
+        {
+          "caller": "StartOnce",
+          "callee": "GetVibratorDrvData",
+          "lineNumber": 135
+        },
+        {
+          "caller": "StartOnce",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 138
+        },
+        {
+          "caller": "StartOnce",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 139
+        },
+        {
+          "caller": "StartOnce",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 141
+        },
+        {
+          "caller": "StartOnce",
+          "callee": "HDF_LOGE",
+          "lineNumber": 142
+        },
+        {
+          "caller": "StartOnce",
+          "callee": "HDF_LOGI",
+          "lineNumber": 147
+        },
+        {
+          "caller": "StartOnce",
+          "callee": "StopHaptic",
+          "lineNumber": 148
+        },
+        {
+          "caller": "StartOnce",
+          "callee": "HDF_LOGE",
+          "lineNumber": 150
+        },
+        {
+          "caller": "StartOnce",
+          "callee": "OsalMutexLock",
+          "lineNumber": 155
+        },
+        {
+          "caller": "StartOnce",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 157
+        },
+        {
+          "caller": "StartOnce",
+          "callee": "StartHaptic",
+          "lineNumber": 164
+        },
+        {
+          "caller": "StartOnce",
+          "callee": "HDF_LOGE",
+          "lineNumber": 166
+        },
+        {
+          "caller": "IsVibratorRunning",
+          "callee": "HDF_LOGI",
+          "lineNumber": 175
+        },
+        {
+          "caller": "IsVibratorRunning",
+          "callee": "GetVibratorDrvData",
+          "lineNumber": 177
+        },
+        {
+          "caller": "IsVibratorRunning",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 178
+        },
+        {
+          "caller": "IsVibratorRunning",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 179
+        },
+        {
+          "caller": "IsVibratorRunning",
+          "callee": "HDF_LOGI",
+          "lineNumber": 182
+        },
+        {
+          "caller": "IsVibratorRunning",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 184
+        },
+        {
+          "caller": "IsVibratorRunning",
+          "callee": "HDF_LOGE",
+          "lineNumber": 185
+        },
+        {
+          "caller": "StartEffect",
+          "callee": "HDF_LOGI",
+          "lineNumber": 194
+        },
+        {
+          "caller": "StartEffect",
+          "callee": "GetVibratorDrvData",
+          "lineNumber": 198
+        },
+        {
+          "caller": "StartEffect",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 201
+        },
+        {
+          "caller": "StartEffect",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 202
+        },
+        {
+          "caller": "StartEffect",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 204
+        },
+        {
+          "caller": "StartEffect",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 205
+        },
+        {
+          "caller": "StartEffect",
+          "callee": "HDF_LOGI",
+          "lineNumber": 208
+        },
+        {
+          "caller": "StartEffect",
+          "callee": "StopHaptic",
+          "lineNumber": 209
+        },
+        {
+          "caller": "StartEffect",
+          "callee": "HDF_LOGE",
+          "lineNumber": 211
+        },
+        {
+          "caller": "StartEffect",
+          "callee": "OsalMutexLock",
+          "lineNumber": 216
+        },
+        {
+          "caller": "StartEffect",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 218
+        },
+        {
+          "caller": "StartEffect",
+          "callee": "StartHaptic",
+          "lineNumber": 225
+        },
+        {
+          "caller": "StartEffect",
+          "callee": "HDF_LOGE",
+          "lineNumber": 227
+        },
+        {
+          "caller": "Stop",
+          "callee": "HDF_LOGI",
+          "lineNumber": 236
+        },
+        {
+          "caller": "Stop",
+          "callee": "GetVibratorDrvData",
+          "lineNumber": 239
+        },
+        {
+          "caller": "Stop",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 242
+        },
+        {
+          "caller": "Stop",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 243
+        },
+        {
+          "caller": "Stop",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 245
+        },
+        {
+          "caller": "Stop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 246
+        },
+        {
+          "caller": "Stop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 251
+        },
+        {
+          "caller": "Stop",
+          "callee": "HDF_LOGD",
+          "lineNumber": 256
+        },
+        {
+          "caller": "Stop",
+          "callee": "StopHaptic",
+          "lineNumber": 260
+        },
+        {
+          "caller": "Stop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 262
+        },
+        {
+          "caller": "Stop",
+          "callee": "OsalMutexLock",
+          "lineNumber": 266
+        },
+        {
+          "caller": "Stop",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 268
+        },
+        {
+          "caller": "GetVibratorInfo",
+          "callee": "HDF_LOGI",
+          "lineNumber": 275
+        },
+        {
+          "caller": "GetVibratorInfo",
+          "callee": "GetVibratorDrvData",
+          "lineNumber": 279
+        },
+        {
+          "caller": "GetVibratorInfo",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 280
+        },
+        {
+          "caller": "GetVibratorInfo",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 281
+        },
+        {
+          "caller": "GetVibratorInfo",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 283
+        },
+        {
+          "caller": "GetVibratorInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 284
+        },
+        {
+          "caller": "EnableModulationParameter",
+          "callee": "HDF_LOGI",
+          "lineNumber": 293
+        },
+        {
+          "caller": "EnableModulationParameter",
+          "callee": "GetVibratorDrvData",
+          "lineNumber": 302
+        },
+        {
+          "caller": "EnableModulationParameter",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 303
+        },
+        {
+          "caller": "EnableModulationParameter",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 304
+        },
+        {
+          "caller": "EnableModulationParameter",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 305
+        },
+        {
+          "caller": "EnableModulationParameter",
+          "callee": "HDF_LOGE",
+          "lineNumber": 308
+        },
+        {
+          "caller": "EnableModulationParameter",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 312
+        },
+        {
+          "caller": "EnableModulationParameter",
+          "callee": "HDF_LOGE",
+          "lineNumber": 313
+        },
+        {
+          "caller": "EnableModulationParameter",
+          "callee": "HdfSbufReadUint16",
+          "lineNumber": 317
+        },
+        {
+          "caller": "EnableModulationParameter",
+          "callee": "HDF_LOGE",
+          "lineNumber": 318
+        },
+        {
+          "caller": "EnableModulationParameter",
+          "callee": "HdfSbufReadInt16",
+          "lineNumber": 322
+        },
+        {
+          "caller": "EnableModulationParameter",
+          "callee": "HDF_LOGE",
+          "lineNumber": 323
+        },
+        {
+          "caller": "EnableModulationParameter",
+          "callee": "OsalMutexLock",
+          "lineNumber": 327
+        },
+        {
+          "caller": "EnableModulationParameter",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 329
+        },
+        {
+          "caller": "EnableModulationParameter",
+          "callee": "SetParameter",
+          "lineNumber": 331
+        },
+        {
+          "caller": "EnableModulationParameter",
+          "callee": "HDF_LOGE",
+          "lineNumber": 333
+        },
+        {
+          "caller": "EnableModulationParameter",
+          "callee": "StartHaptic",
+          "lineNumber": 341
+        },
+        {
+          "caller": "EnableModulationParameter",
+          "callee": "HDF_LOGE",
+          "lineNumber": 343
+        },
+        {
+          "caller": "DispatchVibrator",
+          "callee": "HDF_LOGI",
+          "lineNumber": 361
+        },
+        {
+          "caller": "DispatchVibrator",
+          "callee": "func",
+          "lineNumber": 367
+        },
+        {
+          "caller": "BindVibratorDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 376
+        },
+        {
+          "caller": "BindVibratorDriver",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 378
+        },
+        {
+          "caller": "BindVibratorDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 380
+        },
+        {
+          "caller": "BindVibratorDriver",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 381
+        },
+        {
+          "caller": "InitVibratorDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 393
+        },
+        {
+          "caller": "InitVibratorDriver",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 396
+        },
+        {
+          "caller": "InitVibratorDriver",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 398
+        },
+        {
+          "caller": "InitVibratorDriver",
+          "callee": "OsalMutexInit",
+          "lineNumber": 403
+        },
+        {
+          "caller": "InitVibratorDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 404
+        },
+        {
+          "caller": "InitVibratorDriver",
+          "callee": "HdfWorkQueueInit",
+          "lineNumber": 408
+        },
+        {
+          "caller": "InitVibratorDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 409
+        },
+        {
+          "caller": "InitVibratorDriver",
+          "callee": "HdfWorkInit",
+          "lineNumber": 413
+        },
+        {
+          "caller": "InitVibratorDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 414
+        },
+        {
+          "caller": "InitVibratorDriver",
+          "callee": "CreateVibratorHaptic",
+          "lineNumber": 418
+        },
+        {
+          "caller": "InitVibratorDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 419
+        },
+        {
+          "caller": "ReleaseVibratorDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 428
+        },
+        {
+          "caller": "ReleaseVibratorDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 432
+        },
+        {
+          "caller": "ReleaseVibratorDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 438
+        },
+        {
+          "caller": "ReleaseVibratorDriver",
+          "callee": "DestroyVibratorHaptic",
+          "lineNumber": 442
+        },
+        {
+          "caller": "ReleaseVibratorDriver",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 443
+        },
+        {
+          "caller": "ReleaseVibratorDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 444
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 11,
+        "functionCount": 16,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 426,
+      "nonEmptyLines": 351,
+      "functions": [
+        {
+          "name": "ParserHapticEffect",
+          "startLine": 60,
+          "endLine": 118,
+          "params": [
+            "parser",
+            "hapticNode"
+          ]
+        },
+        {
+          "name": "ParserVibratorHapticConfig",
+          "startLine": 120,
+          "endLine": 159,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "ProcessHapticTime",
+          "startLine": 161,
+          "endLine": 186,
+          "params": [
+            "hapticData"
+          ]
+        },
+        {
+          "name": "ProcessHapticEffect",
+          "startLine": 188,
+          "endLine": 214,
+          "params": [
+            "hapticData"
+          ]
+        },
+        {
+          "name": "HapticTimerEntry",
+          "startLine": 216,
+          "endLine": 248,
+          "params": [
+            "para"
+          ]
+        },
+        {
+          "name": "GetHapticSeqByEffect",
+          "startLine": 250,
+          "endLine": 297,
+          "params": [
+            "effectCfg"
+          ]
+        },
+        {
+          "name": "StartHaptic",
+          "startLine": 299,
+          "endLine": 334,
+          "params": [
+            "effectCfg"
+          ]
+        },
+        {
+          "name": "StopHaptic",
+          "startLine": 336,
+          "endLine": 357,
+          "params": []
+        },
+        {
+          "name": "CreateVibratorHaptic",
+          "startLine": 359,
+          "endLine": 387,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "FreeHapticConfig",
+          "startLine": 389,
+          "endLine": 411,
+          "params": []
+        },
+        {
+          "name": "DestroyVibratorHaptic",
+          "startLine": 413,
+          "endLine": 426,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "VibratorHapticData",
+          "startLine": 25,
+          "endLine": 25,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "VibratorHapticData",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "HapticTimerEntry",
+          "line": 216,
+          "isDefault": false
+        },
+        {
+          "name": "StartHaptic",
+          "line": 299,
+          "isDefault": false
+        },
+        {
+          "name": "StopHaptic",
+          "line": 336,
+          "isDefault": false
+        },
+        {
+          "name": "CreateVibratorHaptic",
+          "line": 359,
+          "isDefault": false
+        },
+        {
+          "name": "DestroyVibratorHaptic",
+          "line": 413,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ParserHapticEffect",
+          "callee": "GetHapticData",
+          "lineNumber": 66
+        },
+        {
+          "caller": "ParserHapticEffect",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 68
+        },
+        {
+          "caller": "ParserHapticEffect",
+          "callee": "OsalMutexLock",
+          "lineNumber": 70
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "GetElemNum",
+          "lineNumber": 76
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "HDF_LOGE",
+          "lineNumber": 78
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "MallocEffectNode",
+          "lineNumber": 82
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "GetString",
+          "lineNumber": 88
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "HDF_LOGE",
+          "lineNumber": 90
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "GetUint32",
+          "lineNumber": 93
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "HDF_LOGE",
+          "lineNumber": 95
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "GetUint32Array",
+          "lineNumber": 99
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "HDF_LOGE",
+          "lineNumber": 101
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "DListInsertTail",
+          "lineNumber": 105
+        },
+        {
+          "caller": "ParserHapticEffect",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 107
+        },
+        {
+          "caller": "ParserHapticEffect",
+          "callee": "DListIsEmpty",
+          "lineNumber": 109
+        },
+        {
+          "caller": "ParserHapticEffect",
+          "callee": "OsalMemFree",
+          "lineNumber": 115
+        },
+        {
+          "caller": "ParserHapticEffect",
+          "callee": "OsalMemFree",
+          "lineNumber": 116
+        },
+        {
+          "caller": "ParserVibratorHapticConfig",
+          "callee": "HDF_LOGI",
+          "lineNumber": 122
+        },
+        {
+          "caller": "ParserVibratorHapticConfig",
+          "callee": "GetHapticData",
+          "lineNumber": 127
+        },
+        {
+          "caller": "ParserVibratorHapticConfig",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 129
+        },
+        {
+          "caller": "ParserVibratorHapticConfig",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 130
+        },
+        {
+          "caller": "ParserVibratorHapticConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 132
+        },
+        {
+          "caller": "ParserVibratorHapticConfig",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 133
+        },
+        {
+          "caller": "ParserVibratorHapticConfig",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 134
+        },
+        {
+          "caller": "ParserVibratorHapticConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 137
+        },
+        {
+          "caller": "ParserVibratorHapticConfig",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 138
+        },
+        {
+          "caller": "ParserVibratorHapticConfig",
+          "callee": "GetBool",
+          "lineNumber": 139
+        },
+        {
+          "caller": "ParserVibratorHapticConfig",
+          "callee": "OsalMutexLock",
+          "lineNumber": 141
+        },
+        {
+          "caller": "ParserVibratorHapticConfig",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 143
+        },
+        {
+          "caller": "ParserVibratorHapticConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 146
+        },
+        {
+          "caller": "ParserVibratorHapticConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 151
+        },
+        {
+          "caller": "ParserVibratorHapticConfig",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 152
+        },
+        {
+          "caller": "ParserVibratorHapticConfig",
+          "callee": "ParserHapticEffect",
+          "lineNumber": 153
+        },
+        {
+          "caller": "ParserVibratorHapticConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 154
+        },
+        {
+          "caller": "ProcessHapticTime",
+          "callee": "HDF_LOGI",
+          "lineNumber": 163
+        },
+        {
+          "caller": "ProcessHapticTime",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 167
+        },
+        {
+          "caller": "ProcessHapticTime",
+          "callee": "StartVibrator",
+          "lineNumber": 173
+        },
+        {
+          "caller": "ProcessHapticTime",
+          "callee": "StopVibrator",
+          "lineNumber": 175
+        },
+        {
+          "caller": "ProcessHapticEffect",
+          "callee": "HDF_LOGI",
+          "lineNumber": 190
+        },
+        {
+          "caller": "ProcessHapticEffect",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 194
+        },
+        {
+          "caller": "ProcessHapticEffect",
+          "callee": "HDF_LOGE",
+          "lineNumber": 197
+        },
+        {
+          "caller": "ProcessHapticEffect",
+          "callee": "SetEffectVibrator",
+          "lineNumber": 203
+        },
+        {
+          "caller": "ProcessHapticEffect",
+          "callee": "HDF_LOGE",
+          "lineNumber": 207
+        },
+        {
+          "caller": "HapticTimerEntry",
+          "callee": "HDF_LOGI",
+          "lineNumber": 218
+        },
+        {
+          "caller": "HapticTimerEntry",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN",
+          "lineNumber": 224
+        },
+        {
+          "caller": "HapticTimerEntry",
+          "callee": "ProcessHapticTime",
+          "lineNumber": 227
+        },
+        {
+          "caller": "HapticTimerEntry",
+          "callee": "ProcessHapticEffect",
+          "lineNumber": 231
+        },
+        {
+          "caller": "HapticTimerEntry",
+          "callee": "HDF_LOGI",
+          "lineNumber": 235
+        },
+        {
+          "caller": "HapticTimerEntry",
+          "callee": "OsalTimerSetTimeout",
+          "lineNumber": 236
+        },
+        {
+          "caller": "HapticTimerEntry",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 241
+        },
+        {
+          "caller": "HapticTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 243
+        },
+        {
+          "caller": "GetHapticSeqByEffect",
+          "callee": "HDF_LOGI",
+          "lineNumber": 252
+        },
+        {
+          "caller": "GetHapticSeqByEffect",
+          "callee": "GetHapticData",
+          "lineNumber": 257
+        },
+        {
+          "caller": "GetHapticSeqByEffect",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 258
+        },
+        {
+          "caller": "GetHapticSeqByEffect",
+          "callee": "OsalMutexLock",
+          "lineNumber": 260
+        },
+        {
+          "caller": "GetHapticSeqByEffect",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 271
+        },
+        {
+          "caller": "GetHapticSeqByEffect",
+          "callee": "DLIST_FOR_EACH_ENTRY_SAFE",
+          "lineNumber": 276
+        },
+        {
+          "caller": "GetHapticSeqByEffect",
+          "callee": "strcmp",
+          "lineNumber": 277
+        },
+        {
+          "caller": "GetHapticSeqByEffect",
+          "callee": "HDF_LOGE",
+          "lineNumber": 279
+        },
+        {
+          "caller": "GetHapticSeqByEffect",
+          "callee": "HDF_LOGE",
+          "lineNumber": 286
+        },
+        {
+          "caller": "GetHapticSeqByEffect",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 287
+        },
+        {
+          "caller": "GetHapticSeqByEffect",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 290
+        },
+        {
+          "caller": "GetHapticSeqByEffect",
+          "callee": "HDF_LOGE",
+          "lineNumber": 294
+        },
+        {
+          "caller": "GetHapticSeqByEffect",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 295
+        },
+        {
+          "caller": "StartHaptic",
+          "callee": "HDF_LOGI",
+          "lineNumber": 301
+        },
+        {
+          "caller": "StartHaptic",
+          "callee": "GetHapticData",
+          "lineNumber": 304
+        },
+        {
+          "caller": "StartHaptic",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 305
+        },
+        {
+          "caller": "StartHaptic",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 306
+        },
+        {
+          "caller": "StartHaptic",
+          "callee": "HDF_LOGE",
+          "lineNumber": 309
+        },
+        {
+          "caller": "StartHaptic",
+          "callee": "GetHapticSeqByEffect",
+          "lineNumber": 313
+        },
+        {
+          "caller": "StartHaptic",
+          "callee": "HDF_LOGE",
+          "lineNumber": 315
+        },
+        {
+          "caller": "StartHaptic",
+          "callee": "HDF_LOGI",
+          "lineNumber": 322
+        },
+        {
+          "caller": "StartHaptic",
+          "callee": "OsalTimerCreate",
+          "lineNumber": 323
+        },
+        {
+          "caller": "StartHaptic",
+          "callee": "HDF_LOGE",
+          "lineNumber": 324
+        },
+        {
+          "caller": "StartHaptic",
+          "callee": "OsalTimerStartLoop",
+          "lineNumber": 328
+        },
+        {
+          "caller": "StartHaptic",
+          "callee": "HDF_LOGE",
+          "lineNumber": 329
+        },
+        {
+          "caller": "StopHaptic",
+          "callee": "HDF_LOGI",
+          "lineNumber": 338
+        },
+        {
+          "caller": "StopHaptic",
+          "callee": "GetHapticData",
+          "lineNumber": 340
+        },
+        {
+          "caller": "StopHaptic",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 342
+        },
+        {
+          "caller": "StopHaptic",
+          "callee": "HDF_LOGE",
+          "lineNumber": 345
+        },
+        {
+          "caller": "StopHaptic",
+          "callee": "OsalMutexLock",
+          "lineNumber": 346
+        },
+        {
+          "caller": "StopHaptic",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 347
+        },
+        {
+          "caller": "StopHaptic",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 348
+        },
+        {
+          "caller": "StopHaptic",
+          "callee": "HDF_LOGE",
+          "lineNumber": 350
+        },
+        {
+          "caller": "StopHaptic",
+          "callee": "StopVibrator",
+          "lineNumber": 355
+        },
+        {
+          "caller": "CreateVibratorHaptic",
+          "callee": "HDF_LOGI",
+          "lineNumber": 361
+        },
+        {
+          "caller": "CreateVibratorHaptic",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 363
+        },
+        {
+          "caller": "CreateVibratorHaptic",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 365
+        },
+        {
+          "caller": "CreateVibratorHaptic",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 366
+        },
+        {
+          "caller": "CreateVibratorHaptic",
+          "callee": "OsalMutexInit",
+          "lineNumber": 370
+        },
+        {
+          "caller": "CreateVibratorHaptic",
+          "callee": "HDF_LOGE",
+          "lineNumber": 371
+        },
+        {
+          "caller": "CreateVibratorHaptic",
+          "callee": "DListHeadInit",
+          "lineNumber": 375
+        },
+        {
+          "caller": "CreateVibratorHaptic",
+          "callee": "ParserVibratorHapticConfig",
+          "lineNumber": 378
+        },
+        {
+          "caller": "CreateVibratorHaptic",
+          "callee": "HDF_LOGE",
+          "lineNumber": 379
+        },
+        {
+          "caller": "CreateVibratorHaptic",
+          "callee": "OsalMemFree",
+          "lineNumber": 385
+        },
+        {
+          "caller": "FreeHapticConfig",
+          "callee": "HDF_LOGI",
+          "lineNumber": 391
+        },
+        {
+          "caller": "FreeHapticConfig",
+          "callee": "GetHapticData",
+          "lineNumber": 392
+        },
+        {
+          "caller": "FreeHapticConfig",
+          "callee": "OsalMutexLock",
+          "lineNumber": 400
+        },
+        {
+          "caller": "FreeHapticConfig",
+          "callee": "DLIST_FOR_EACH_ENTRY_SAFE",
+          "lineNumber": 401
+        },
+        {
+          "caller": "FreeHapticConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 403
+        },
+        {
+          "caller": "FreeHapticConfig",
+          "callee": "DListRemove",
+          "lineNumber": 407
+        },
+        {
+          "caller": "FreeHapticConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 408
+        },
+        {
+          "caller": "FreeHapticConfig",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 410
+        },
+        {
+          "caller": "DestroyVibratorHaptic",
+          "callee": "HDF_LOGI",
+          "lineNumber": 415
+        },
+        {
+          "caller": "DestroyVibratorHaptic",
+          "callee": "GetHapticData",
+          "lineNumber": 416
+        },
+        {
+          "caller": "DestroyVibratorHaptic",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 417
+        },
+        {
+          "caller": "DestroyVibratorHaptic",
+          "callee": "FreeHapticConfig",
+          "lineNumber": 420
+        },
+        {
+          "caller": "DestroyVibratorHaptic",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 423
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 11,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/model/misc/vibrator/driver/src/vibrator_parser.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 121,
+      "nonEmptyLines": 102,
+      "functions": [
+        {
+          "name": "ParseVibratorAttr",
+          "startLine": 15,
+          "endLine": 33,
+          "params": [
+            "parser",
+            "attrNode",
+            "config"
+          ]
+        },
+        {
+          "name": "ParseVibratorInfo",
+          "startLine": 35,
+          "endLine": 57,
+          "params": [
+            "parser",
+            "infoNode",
+            "config"
+          ]
+        },
+        {
+          "name": "ParseVibratorBus",
+          "startLine": 60,
+          "endLine": 84,
+          "params": [
+            "parser",
+            "busNode",
+            "config"
+          ]
+        },
+        {
+          "name": "GetVibratorBaseConfigData",
+          "startLine": 86,
+          "endLine": 121,
+          "params": [
+            "node",
+            "config"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "GetVibratorBaseConfigData",
+          "line": 86,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ParseVibratorAttr",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 19
+        },
+        {
+          "caller": "ParseVibratorAttr",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 20
+        },
+        {
+          "caller": "ParseVibratorAttr",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 21
+        },
+        {
+          "caller": "ParseVibratorAttr",
+          "callee": "GetUint16",
+          "lineNumber": 23
+        },
+        {
+          "caller": "ParseVibratorAttr",
+          "callee": "CHECK_VIBRATOR_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 24
+        },
+        {
+          "caller": "ParseVibratorAttr",
+          "callee": "GetUint16",
+          "lineNumber": 25
+        },
+        {
+          "caller": "ParseVibratorAttr",
+          "callee": "CHECK_VIBRATOR_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 26
+        },
+        {
+          "caller": "ParseVibratorAttr",
+          "callee": "GetUint16",
+          "lineNumber": 27
+        },
+        {
+          "caller": "ParseVibratorAttr",
+          "callee": "CHECK_VIBRATOR_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 28
+        },
+        {
+          "caller": "ParseVibratorAttr",
+          "callee": "GetUint16",
+          "lineNumber": 29
+        },
+        {
+          "caller": "ParseVibratorAttr",
+          "callee": "CHECK_VIBRATOR_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 30
+        },
+        {
+          "caller": "ParseVibratorInfo",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 39
+        },
+        {
+          "caller": "ParseVibratorInfo",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 40
+        },
+        {
+          "caller": "ParseVibratorInfo",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 41
+        },
+        {
+          "caller": "ParseVibratorInfo",
+          "callee": "GetBool",
+          "lineNumber": 43
+        },
+        {
+          "caller": "ParseVibratorInfo",
+          "callee": "CHECK_VIBRATOR_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 44
+        },
+        {
+          "caller": "ParseVibratorInfo",
+          "callee": "GetBool",
+          "lineNumber": 45
+        },
+        {
+          "caller": "ParseVibratorInfo",
+          "callee": "CHECK_VIBRATOR_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 46
+        },
+        {
+          "caller": "ParseVibratorInfo",
+          "callee": "GetUint16",
+          "lineNumber": 47
+        },
+        {
+          "caller": "ParseVibratorInfo",
+          "callee": "CHECK_VIBRATOR_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 48
+        },
+        {
+          "caller": "ParseVibratorInfo",
+          "callee": "GetUint16",
+          "lineNumber": 49
+        },
+        {
+          "caller": "ParseVibratorInfo",
+          "callee": "CHECK_VIBRATOR_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "ParseVibratorInfo",
+          "callee": "GetUint16",
+          "lineNumber": 51
+        },
+        {
+          "caller": "ParseVibratorInfo",
+          "callee": "CHECK_VIBRATOR_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 52
+        },
+        {
+          "caller": "ParseVibratorInfo",
+          "callee": "GetUint16",
+          "lineNumber": 53
+        },
+        {
+          "caller": "ParseVibratorInfo",
+          "callee": "CHECK_VIBRATOR_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 54
+        },
+        {
+          "caller": "ParseVibratorBus",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 64
+        },
+        {
+          "caller": "ParseVibratorBus",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 65
+        },
+        {
+          "caller": "ParseVibratorBus",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 66
+        },
+        {
+          "caller": "ParseVibratorBus",
+          "callee": "GetUint8",
+          "lineNumber": 68
+        },
+        {
+          "caller": "ParseVibratorBus",
+          "callee": "CHECK_VIBRATOR_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 69
+        },
+        {
+          "caller": "ParseVibratorBus",
+          "callee": "GetUint16",
+          "lineNumber": 72
+        },
+        {
+          "caller": "ParseVibratorBus",
+          "callee": "CHECK_VIBRATOR_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 73
+        },
+        {
+          "caller": "ParseVibratorBus",
+          "callee": "GetUint16",
+          "lineNumber": 74
+        },
+        {
+          "caller": "ParseVibratorBus",
+          "callee": "CHECK_VIBRATOR_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "ParseVibratorBus",
+          "callee": "GetUint16",
+          "lineNumber": 76
+        },
+        {
+          "caller": "ParseVibratorBus",
+          "callee": "CHECK_VIBRATOR_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 77
+        },
+        {
+          "caller": "ParseVibratorBus",
+          "callee": "GetUint32",
+          "lineNumber": 79
+        },
+        {
+          "caller": "ParseVibratorBus",
+          "callee": "CHECK_VIBRATOR_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 80
+        },
+        {
+          "caller": "GetVibratorBaseConfigData",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 94
+        },
+        {
+          "caller": "GetVibratorBaseConfigData",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 95
+        },
+        {
+          "caller": "GetVibratorBaseConfigData",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 97
+        },
+        {
+          "caller": "GetVibratorBaseConfigData",
+          "callee": "CHECK_VIBRATOR_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 98
+        },
+        {
+          "caller": "GetVibratorBaseConfigData",
+          "callee": "GetChildNode",
+          "lineNumber": 100
+        },
+        {
+          "caller": "GetVibratorBaseConfigData",
+          "callee": "ParseVibratorBus",
+          "lineNumber": 102
+        },
+        {
+          "caller": "GetVibratorBaseConfigData",
+          "callee": "CHECK_VIBRATOR_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "GetVibratorBaseConfigData",
+          "callee": "GetChildNode",
+          "lineNumber": 107
+        },
+        {
+          "caller": "GetVibratorBaseConfigData",
+          "callee": "ParseVibratorAttr",
+          "lineNumber": 109
+        },
+        {
+          "caller": "GetVibratorBaseConfigData",
+          "callee": "CHECK_VIBRATOR_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 110
+        },
+        {
+          "caller": "GetVibratorBaseConfigData",
+          "callee": "GetChildNode",
+          "lineNumber": 114
+        },
+        {
+          "caller": "GetVibratorBaseConfigData",
+          "callee": "ParseVibratorInfo",
+          "lineNumber": 116
+        },
+        {
+          "caller": "GetVibratorBaseConfigData",
+          "callee": "CHECK_VIBRATOR_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 117
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/common/netdevice/net_device_impl.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 64,
+      "nonEmptyLines": 58,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/common/netdevice/net_device.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 613,
+      "nonEmptyLines": 535,
+      "functions": [
+        {
+          "name": "FindAvailableTable",
+          "startLine": 20,
+          "endLine": 35,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "AddNetDeviceImplToTable",
+          "startLine": 37,
+          "endLine": 45,
+          "params": [
+            "index",
+            "netDeviceImpl"
+          ]
+        },
+        {
+          "name": "DeleteNetDeviceImplFromTable",
+          "startLine": 47,
+          "endLine": 58,
+          "params": [
+            "netDeviceImpl"
+          ]
+        },
+        {
+          "name": "DeInitNetDeviceImpl",
+          "startLine": 81,
+          "endLine": 104,
+          "params": [
+            "netDeviceImpl"
+          ]
+        },
+        {
+          "name": "NetDeviceDeInit",
+          "startLine": 198,
+          "endLine": 215,
+          "params": [
+            "netDevice"
+          ]
+        },
+        {
+          "name": "NetDeviceAdd",
+          "startLine": 217,
+          "endLine": 232,
+          "params": [
+            "netDevice"
+          ]
+        },
+        {
+          "name": "NetDeviceDelete",
+          "startLine": 234,
+          "endLine": 249,
+          "params": [
+            "netDevice"
+          ]
+        },
+        {
+          "name": "NetDeviceIsAnyInstRunning",
+          "startLine": 270,
+          "endLine": 284,
+          "params": []
+        },
+        {
+          "name": "NetDeviceIsInstRunning",
+          "startLine": 286,
+          "endLine": 295,
+          "params": [
+            "netDevice"
+          ]
+        },
+        {
+          "name": "NetDevGetRegisterCount",
+          "startLine": 297,
+          "endLine": 308,
+          "params": []
+        },
+        {
+          "name": "NetDeviceGetCap",
+          "startLine": 310,
+          "endLine": 313,
+          "params": []
+        },
+        {
+          "name": "NetIfSetAddr",
+          "startLine": 327,
+          "endLine": 336,
+          "params": [
+            "netDevice",
+            "ipAddr",
+            "netMask",
+            "gw"
+          ]
+        },
+        {
+          "name": "NetIfRxImpl",
+          "startLine": 338,
+          "endLine": 362,
+          "params": [
+            "netDevice",
+            "buff",
+            "flag"
+          ]
+        },
+        {
+          "name": "NetIfSetMacAddr",
+          "startLine": 364,
+          "endLine": 389,
+          "params": [
+            "netDevice",
+            "macAddr",
+            "length"
+          ]
+        },
+        {
+          "name": "NetIfRx",
+          "startLine": 391,
+          "endLine": 394,
+          "params": [
+            "netDevice",
+            "buff"
+          ]
+        },
+        {
+          "name": "NetIfRxNi",
+          "startLine": 396,
+          "endLine": 399,
+          "params": [
+            "netDevice",
+            "buff"
+          ]
+        },
+        {
+          "name": "NetIfSetStatus",
+          "startLine": 401,
+          "endLine": 409,
+          "params": [
+            "netDevice",
+            "status"
+          ]
+        },
+        {
+          "name": "NetIfSetLinkStatus",
+          "startLine": 513,
+          "endLine": 521,
+          "params": [
+            "netDevice",
+            "status"
+          ]
+        },
+        {
+          "name": "NetIfGetLinkStatus",
+          "startLine": 523,
+          "endLine": 531,
+          "params": [
+            "netDevice",
+            "status"
+          ]
+        },
+        {
+          "name": "NetIfDhcpsStart",
+          "startLine": 533,
+          "endLine": 541,
+          "params": [
+            "netDevice",
+            "ip",
+            "ipNum"
+          ]
+        },
+        {
+          "name": "NetIfDhcpsStop",
+          "startLine": 543,
+          "endLine": 551,
+          "params": [
+            "netDevice"
+          ]
+        },
+        {
+          "name": "NetIfDhcpStart",
+          "startLine": 553,
+          "endLine": 561,
+          "params": [
+            "netDevice"
+          ]
+        },
+        {
+          "name": "NetIfDhcpStop",
+          "startLine": 563,
+          "endLine": 571,
+          "params": [
+            "netDevice"
+          ]
+        },
+        {
+          "name": "NetIfDhcpIsBound",
+          "startLine": 573,
+          "endLine": 581,
+          "params": [
+            "netDevice"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "NetDeviceImpl",
+          "startLine": 18,
+          "endLine": 18,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "NetDeviceImpl",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "NetDeviceDeInit",
+          "line": 198,
+          "isDefault": false
+        },
+        {
+          "name": "NetDeviceAdd",
+          "line": 217,
+          "isDefault": false
+        },
+        {
+          "name": "NetDeviceDelete",
+          "line": 234,
+          "isDefault": false
+        },
+        {
+          "name": "NetDeviceIsAnyInstRunning",
+          "line": 270,
+          "isDefault": false
+        },
+        {
+          "name": "NetDeviceIsInstRunning",
+          "line": 286,
+          "isDefault": false
+        },
+        {
+          "name": "NetDevGetRegisterCount",
+          "line": 297,
+          "isDefault": false
+        },
+        {
+          "name": "NetDeviceGetCap",
+          "line": 310,
+          "isDefault": false
+        },
+        {
+          "name": "NetIfSetAddr",
+          "line": 327,
+          "isDefault": false
+        },
+        {
+          "name": "NetIfSetMacAddr",
+          "line": 364,
+          "isDefault": false
+        },
+        {
+          "name": "NetIfRx",
+          "line": 391,
+          "isDefault": false
+        },
+        {
+          "name": "NetIfRxNi",
+          "line": 396,
+          "isDefault": false
+        },
+        {
+          "name": "NetIfSetStatus",
+          "line": 401,
+          "isDefault": false
+        },
+        {
+          "name": "NetIfSetLinkStatus",
+          "line": 513,
+          "isDefault": false
+        },
+        {
+          "name": "NetIfGetLinkStatus",
+          "line": 523,
+          "isDefault": false
+        },
+        {
+          "name": "NetIfDhcpsStart",
+          "line": 533,
+          "isDefault": false
+        },
+        {
+          "name": "NetIfDhcpsStop",
+          "line": 543,
+          "isDefault": false
+        },
+        {
+          "name": "NetIfDhcpStart",
+          "line": 553,
+          "isDefault": false
+        },
+        {
+          "name": "NetIfDhcpStop",
+          "line": 563,
+          "isDefault": false
+        },
+        {
+          "name": "NetIfDhcpIsBound",
+          "line": 573,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "FindAvailableTable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 25
+        },
+        {
+          "caller": "AddNetDeviceImplToTable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 40
+        },
+        {
+          "caller": "DeInitNetDeviceImpl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "DeInitNetDeviceImpl",
+          "callee": "deInit",
+          "lineNumber": 90
+        },
+        {
+          "caller": "DeInitNetDeviceImpl",
+          "callee": "UnRegisterNetDeviceImpl",
+          "lineNumber": 95
+        },
+        {
+          "caller": "DeInitNetDeviceImpl",
+          "callee": "OsalMemFree",
+          "lineNumber": 96
+        },
+        {
+          "caller": "DeInitNetDeviceImpl",
+          "callee": "OsalMemFree",
+          "lineNumber": 101
+        },
+        {
+          "caller": "DeInitNetDeviceImpl",
+          "callee": "HDF_LOGI",
+          "lineNumber": 102
+        },
+        {
+          "caller": "NetDeviceDeInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 203
+        },
+        {
+          "caller": "NetDeviceDeInit",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 206
+        },
+        {
+          "caller": "NetDeviceDeInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 208
+        },
+        {
+          "caller": "NetDeviceDeInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 209
+        },
+        {
+          "caller": "NetDeviceDeInit",
+          "callee": "DeleteNetDeviceImplFromTable",
+          "lineNumber": 212
+        },
+        {
+          "caller": "NetDeviceDeInit",
+          "callee": "DeInitNetDeviceImpl",
+          "lineNumber": 213
+        },
+        {
+          "caller": "NetDeviceAdd",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 220
+        },
+        {
+          "caller": "NetDeviceAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 223
+        },
+        {
+          "caller": "NetDeviceAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 228
+        },
+        {
+          "caller": "NetDeviceAdd",
+          "callee": "add",
+          "lineNumber": 231
+        },
+        {
+          "caller": "NetDeviceDelete",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 237
+        },
+        {
+          "caller": "NetDeviceDelete",
+          "callee": "HDF_LOGE",
+          "lineNumber": 240
+        },
+        {
+          "caller": "NetDeviceDelete",
+          "callee": "HDF_LOGE",
+          "lineNumber": 245
+        },
+        {
+          "caller": "NetDeviceDelete",
+          "callee": "delete",
+          "lineNumber": 248
+        },
+        {
+          "caller": "NetDeviceIsAnyInstRunning",
+          "callee": "GET_NET_DEV_FLAGS",
+          "lineNumber": 278
+        },
+        {
+          "caller": "NetDeviceIsInstRunning",
+          "callee": "GET_NET_DEV_FLAGS",
+          "lineNumber": 291
+        },
+        {
+          "caller": "NetIfSetAddr",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 330
+        },
+        {
+          "caller": "NetIfSetAddr",
+          "callee": "setIpAddr",
+          "lineNumber": 332
+        },
+        {
+          "caller": "NetIfSetAddr",
+          "callee": "HDF_LOGE",
+          "lineNumber": 334
+        },
+        {
+          "caller": "NetIfRxImpl",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 340
+        },
+        {
+          "caller": "NetIfRxImpl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 344
+        },
+        {
+          "caller": "NetIfRxImpl",
+          "callee": "specialEtherTypeProcess",
+          "lineNumber": 350
+        },
+        {
+          "caller": "NetIfRxImpl",
+          "callee": "receive",
+          "lineNumber": 354
+        },
+        {
+          "caller": "NetIfRxImpl",
+          "callee": "HDF_LOGI",
+          "lineNumber": 356
+        },
+        {
+          "caller": "NetIfRxImpl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 359
+        },
+        {
+          "caller": "NetIfSetMacAddr",
+          "callee": "HDF_LOGE",
+          "lineNumber": 370
+        },
+        {
+          "caller": "NetIfSetMacAddr",
+          "callee": "memcpy_s",
+          "lineNumber": 373
+        },
+        {
+          "caller": "NetIfSetMacAddr",
+          "callee": "HDF_LOGE",
+          "lineNumber": 374
+        },
+        {
+          "caller": "NetIfSetMacAddr",
+          "callee": "setMacAddr",
+          "lineNumber": 378
+        },
+        {
+          "caller": "NetIfSetMacAddr",
+          "callee": "HDF_LOGE",
+          "lineNumber": 380
+        },
+        {
+          "caller": "NetIfSetMacAddr",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 384
+        },
+        {
+          "caller": "NetIfSetMacAddr",
+          "callee": "changeMacAddr",
+          "lineNumber": 386
+        },
+        {
+          "caller": "NetIfRx",
+          "callee": "NetIfRxImpl",
+          "lineNumber": 393
+        },
+        {
+          "caller": "NetIfRxNi",
+          "callee": "NetIfRxImpl",
+          "lineNumber": 398
+        },
+        {
+          "caller": "NetIfSetStatus",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 403
+        },
+        {
+          "caller": "NetIfSetStatus",
+          "callee": "setStatus",
+          "lineNumber": 405
+        },
+        {
+          "caller": "NetIfSetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 407
+        },
+        {
+          "caller": "NetIfNapiAdd",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 416
+        },
+        {
+          "caller": "NetIfNapiAdd",
+          "callee": "netif_napi_add",
+          "lineNumber": 419
+        },
+        {
+          "caller": "NetIfNapiAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 421
+        },
+        {
+          "caller": "NetIfTypeTrans",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 437
+        },
+        {
+          "caller": "NetIfTypeTrans",
+          "callee": "type_trans",
+          "lineNumber": 440
+        },
+        {
+          "caller": "NetIfTypeTrans",
+          "callee": "HDF_LOGE",
+          "lineNumber": 442
+        },
+        {
+          "caller": "NetIfStartQueue",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 459
+        },
+        {
+          "caller": "NetIfStartQueue",
+          "callee": "start_queue",
+          "lineNumber": 462
+        },
+        {
+          "caller": "NetIfStartQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 464
+        },
+        {
+          "caller": "NetIfDisableTx",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 469
+        },
+        {
+          "caller": "NetIfDisableTx",
+          "callee": "disable_tx",
+          "lineNumber": 472
+        },
+        {
+          "caller": "NetIfDisableTx",
+          "callee": "HDF_LOGE",
+          "lineNumber": 474
+        },
+        {
+          "caller": "NetIfSetDev",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 479
+        },
+        {
+          "caller": "NetIfSetDev",
+          "callee": "set_dev",
+          "lineNumber": 482
+        },
+        {
+          "caller": "NetIfSetDev",
+          "callee": "HDF_LOGE",
+          "lineNumber": 484
+        },
+        {
+          "caller": "NetIfWakeQueue",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 489
+        },
+        {
+          "caller": "NetIfWakeQueue",
+          "callee": "wake_queue",
+          "lineNumber": 492
+        },
+        {
+          "caller": "NetIfWakeQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 494
+        },
+        {
+          "caller": "NetIfSetLinkStatus",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 515
+        },
+        {
+          "caller": "NetIfSetLinkStatus",
+          "callee": "setLinkStatus",
+          "lineNumber": 517
+        },
+        {
+          "caller": "NetIfSetLinkStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 519
+        },
+        {
+          "caller": "NetIfGetLinkStatus",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 525
+        },
+        {
+          "caller": "NetIfGetLinkStatus",
+          "callee": "getLinkStatus",
+          "lineNumber": 527
+        },
+        {
+          "caller": "NetIfGetLinkStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 529
+        },
+        {
+          "caller": "NetIfDhcpsStart",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 535
+        },
+        {
+          "caller": "NetIfDhcpsStart",
+          "callee": "dhcpsStart",
+          "lineNumber": 537
+        },
+        {
+          "caller": "NetIfDhcpsStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 539
+        },
+        {
+          "caller": "NetIfDhcpsStop",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 545
+        },
+        {
+          "caller": "NetIfDhcpsStop",
+          "callee": "dhcpsStop",
+          "lineNumber": 547
+        },
+        {
+          "caller": "NetIfDhcpsStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 549
+        },
+        {
+          "caller": "NetIfDhcpStart",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 555
+        },
+        {
+          "caller": "NetIfDhcpStart",
+          "callee": "dhcpStart",
+          "lineNumber": 557
+        },
+        {
+          "caller": "NetIfDhcpStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 559
+        },
+        {
+          "caller": "NetIfDhcpStop",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 565
+        },
+        {
+          "caller": "NetIfDhcpStop",
+          "callee": "dhcpStop",
+          "lineNumber": 567
+        },
+        {
+          "caller": "NetIfDhcpStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 569
+        },
+        {
+          "caller": "NetIfDhcpIsBound",
+          "callee": "GetImplByNetDevice",
+          "lineNumber": 575
+        },
+        {
+          "caller": "NetIfDhcpIsBound",
+          "callee": "dhcpIsBound",
+          "lineNumber": 577
+        },
+        {
+          "caller": "NetIfDhcpIsBound",
+          "callee": "HDF_LOGE",
+          "lineNumber": 579
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 20,
+        "functionCount": 24,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/model/network/ethernet/include/eth_device.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 74,
+      "nonEmptyLines": 62,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/ethernet/src/eth_chip_driver.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 73,
+      "nonEmptyLines": 66,
+      "functions": [
+        {
+          "name": "HdfEthRegChipDriver",
+          "startLine": 39,
+          "endLine": 62,
+          "params": [
+            "obj"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfEthChipDriverFactory",
+          "startLine": 16,
+          "endLine": 16,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfEthChipDriverManager",
+          "startLine": 64,
+          "endLine": 64,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfEthChipDriverFactory",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "HdfEthChipDriverManager",
+          "line": 64,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfEthRegChipDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 43
+        },
+        {
+          "caller": "HdfEthRegChipDriver",
+          "callee": "HdfEthGetChipDriverByName",
+          "lineNumber": 46
+        },
+        {
+          "caller": "HdfEthRegChipDriver",
+          "callee": "HDF_LOGW",
+          "lineNumber": 47
+        },
+        {
+          "caller": "HdfEthRegChipDriver",
+          "callee": "pthread_mutex_lock",
+          "lineNumber": 50
+        },
+        {
+          "caller": "HdfEthRegChipDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 54
+        },
+        {
+          "caller": "HdfEthRegChipDriver",
+          "callee": "pthread_mutex_unlock",
+          "lineNumber": 55
+        },
+        {
+          "caller": "HdfEthRegChipDriver",
+          "callee": "pthread_mutex_unlock",
+          "lineNumber": 59
+        },
+        {
+          "caller": "HdfEthRegChipDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 60
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 2
+      }
+    }
+  ]
+}

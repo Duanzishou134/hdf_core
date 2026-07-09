@@ -1,0 +1,1253 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/test/fuzztest/servmgr_cpp_fuzzer/unregisterservicestatuslistener_fuzzer/project.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 17,
+      "nonEmptyLines": 16,
+      "metrics": {}
+    },
+    {
+      "path": "framework/test/fuzztest/servmgr_cpp_fuzzer/unregisterservicestatuslistener_fuzzer/unregisterservicestatuslistener_fuzzer.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 78,
+      "nonEmptyLines": 68,
+      "functions": [
+        {
+          "name": "OnReceive",
+          "startLine": 28,
+          "endLine": 31,
+          "params": [
+            "status"
+          ]
+        },
+        {
+          "name": "UnregisterServiceStatusListenerFuzzTest",
+          "startLine": 44,
+          "endLine": 67,
+          "params": [
+            "data",
+            "size"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "OnReceive",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "UnregisterServiceStatusListenerFuzzTest",
+          "line": 44,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "UnregisterServiceStatusListenerFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 48
+        },
+        {
+          "caller": "UnregisterServiceStatusListenerFuzzTest",
+          "callee": "WriteBuffer",
+          "lineNumber": 53
+        },
+        {
+          "caller": "UnregisterServiceStatusListenerFuzzTest",
+          "callee": "ReadUint16",
+          "lineNumber": 54
+        },
+        {
+          "caller": "UnregisterServiceStatusListenerFuzzTest",
+          "callee": "RegisterServiceStatusListener",
+          "lineNumber": 56
+        },
+        {
+          "caller": "UnregisterServiceStatusListenerFuzzTest",
+          "callee": "UnregisterServiceStatusListener",
+          "lineNumber": 57
+        },
+        {
+          "caller": "UnregisterServiceStatusListenerFuzzTest",
+          "callee": "OsalMSleep",
+          "lineNumber": 60
+        },
+        {
+          "caller": "UnregisterServiceStatusListenerFuzzTest",
+          "callee": "OsalUSleep",
+          "lineNumber": 61
+        },
+        {
+          "caller": "UnregisterServiceStatusListenerFuzzTest",
+          "callee": "OsalUDelay",
+          "lineNumber": 62
+        },
+        {
+          "caller": "UnregisterServiceStatusListenerFuzzTest",
+          "callee": "OsalMDelay",
+          "lineNumber": 63
+        },
+        {
+          "caller": "UnregisterServiceStatusListenerFuzzTest",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 64
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "OHOS::UnregisterServiceStatusListenerFuzzTest",
+          "lineNumber": 76
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/fuzztest/servmgr_cpp_fuzzer/unregisterservicestatuslistener_fuzzer/unregisterservicestatuslistener_fuzzer.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 31,
+      "nonEmptyLines": 25,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/fuzztest/syscall_fuzzer/syscall_fuzzer/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 41,
+      "nonEmptyLines": 32,
+      "metrics": {}
+    },
+    {
+      "path": "framework/test/fuzztest/syscall_fuzzer/syscall_fuzzer/corpus/init",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 7,
+      "nonEmptyLines": 6,
+      "metrics": {}
+    },
+    {
+      "path": "framework/test/fuzztest/syscall_fuzzer/syscall_fuzzer/project.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 17,
+      "nonEmptyLines": 16,
+      "metrics": {}
+    },
+    {
+      "path": "framework/test/fuzztest/syscall_fuzzer/syscall_fuzzer/syscall_fuzzer.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 64,
+      "nonEmptyLines": 60,
+      "functions": [
+        {
+          "name": "SyscallFuzzTest",
+          "startLine": 20,
+          "endLine": 55,
+          "params": [
+            "data",
+            "size"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 23
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 26
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "HdfListAllDevice",
+          "lineNumber": 27
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "HdfListAllService",
+          "lineNumber": 28
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "WriteBuffer",
+          "lineNumber": 31
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 33
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "ReadCString",
+          "lineNumber": 34
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "HdfIoServiceBind",
+          "lineNumber": 35
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "HdfDeviceRegisterEventListener",
+          "lineNumber": 39
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "HdfDeviceUnregisterEventListener",
+          "lineNumber": 40
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 42
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "HdfIoserviceGetListenerCount",
+          "lineNumber": 45
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "HdfIoServiceGroupObtain",
+          "lineNumber": 46
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "HdfIoServiceGroupAddService",
+          "lineNumber": 47
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "HdfIoServiceGroupAddService",
+          "lineNumber": 48
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "HdfIoserviceGroupGetListenerCount",
+          "lineNumber": 49
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "HdfIoserviceGroupGetServiceCount",
+          "lineNumber": 50
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "HdfIoServiceGroupRemoveService",
+          "lineNumber": 51
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "HdfIoServiceGroupRecycle",
+          "lineNumber": 52
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "OsalMemFree",
+          "lineNumber": 53
+        },
+        {
+          "caller": "SyscallFuzzTest",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 54
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "OHOS::SyscallFuzzTest",
+          "lineNumber": 62
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/fuzztest/syscall_fuzzer/syscall_fuzzer/syscall_fuzzer.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 14,
+      "nonEmptyLines": 11,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/common/hdf_common_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 89,
+      "nonEmptyLines": 79,
+      "functions": [
+        {
+          "name": "HdfTestOpenService",
+          "startLine": 18,
+          "endLine": 36,
+          "params": []
+        },
+        {
+          "name": "HdfTestCloseService",
+          "startLine": 38,
+          "endLine": 52,
+          "params": []
+        },
+        {
+          "name": "HdfTestSendMsgToService",
+          "startLine": 54,
+          "endLine": 88,
+          "params": [
+            "msg"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfIoService",
+          "startLine": 14,
+          "endLine": 14,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfSBuf",
+          "startLine": 15,
+          "endLine": 15,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfSBuf",
+          "startLine": 16,
+          "endLine": 16,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfIoService",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "HdfSBuf",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "HdfSBuf",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "HdfTestOpenService",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "HdfTestCloseService",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "HdfTestSendMsgToService",
+          "line": 54,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfTestOpenService",
+          "callee": "HdfIoServiceBind",
+          "lineNumber": 20
+        },
+        {
+          "caller": "HdfTestOpenService",
+          "callee": "printf",
+          "lineNumber": 22
+        },
+        {
+          "caller": "HdfTestOpenService",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 25
+        },
+        {
+          "caller": "HdfTestOpenService",
+          "callee": "printf",
+          "lineNumber": 27
+        },
+        {
+          "caller": "HdfTestOpenService",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 30
+        },
+        {
+          "caller": "HdfTestOpenService",
+          "callee": "printf",
+          "lineNumber": 32
+        },
+        {
+          "caller": "HdfTestOpenService",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 33
+        },
+        {
+          "caller": "HdfTestCloseService",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 41
+        },
+        {
+          "caller": "HdfTestCloseService",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 45
+        },
+        {
+          "caller": "HdfTestCloseService",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 49
+        },
+        {
+          "caller": "HdfTestSendMsgToService",
+          "callee": "CHECK_TEST_NULL_PTR_RETURN",
+          "lineNumber": 59
+        },
+        {
+          "caller": "HdfTestSendMsgToService",
+          "callee": "CHECK_TEST_NULL_PTR_RETURN",
+          "lineNumber": 60
+        },
+        {
+          "caller": "HdfTestSendMsgToService",
+          "callee": "CHECK_TEST_NULL_PTR_RETURN",
+          "lineNumber": 61
+        },
+        {
+          "caller": "HdfTestSendMsgToService",
+          "callee": "CHECK_TEST_NULL_PTR_RETURN",
+          "lineNumber": 62
+        },
+        {
+          "caller": "HdfTestSendMsgToService",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 64
+        },
+        {
+          "caller": "HdfTestSendMsgToService",
+          "callee": "printf",
+          "lineNumber": 65
+        },
+        {
+          "caller": "HdfTestSendMsgToService",
+          "callee": "Dispatch",
+          "lineNumber": 68
+        },
+        {
+          "caller": "HdfTestSendMsgToService",
+          "callee": "printf",
+          "lineNumber": 70
+        },
+        {
+          "caller": "HdfTestSendMsgToService",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 74
+        },
+        {
+          "caller": "HdfTestSendMsgToService",
+          "callee": "printf",
+          "lineNumber": 75
+        },
+        {
+          "caller": "HdfTestSendMsgToService",
+          "callee": "printf",
+          "lineNumber": 79
+        },
+        {
+          "caller": "HdfTestSendMsgToService",
+          "callee": "HdfSbufFlush",
+          "lineNumber": 84
+        },
+        {
+          "caller": "HdfTestSendMsgToService",
+          "callee": "HdfSbufFlush",
+          "lineNumber": 85
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 3,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/test/unittest/common/hdf_main_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 290,
+      "nonEmptyLines": 267,
+      "callGraph": [
+        {
+          "caller": "HdfTestCaseProcess",
+          "callee": "HDF_LOGE",
+          "lineNumber": 205
+        },
+        {
+          "caller": "HdfTestCaseProcess",
+          "callee": "HDF_LOGE",
+          "lineNumber": 210
+        },
+        {
+          "caller": "HdfTestCaseProcess",
+          "callee": "HDF_LOGE",
+          "lineNumber": 216
+        },
+        {
+          "caller": "HdfTestCaseProcess",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 220
+        },
+        {
+          "caller": "HdfTestCaseProcess",
+          "callee": "HDF_LOGE",
+          "lineNumber": 221
+        },
+        {
+          "caller": "HdfTestCaseProcess",
+          "callee": "HDF_LOGE",
+          "lineNumber": 228
+        },
+        {
+          "caller": "HdfTestCaseProcess",
+          "callee": "testFunc",
+          "lineNumber": 233
+        },
+        {
+          "caller": "HdfTestCaseProcess",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 238
+        },
+        {
+          "caller": "HdfTestCaseProcess",
+          "callee": "HDF_LOGE",
+          "lineNumber": 239
+        },
+        {
+          "caller": "HdfTestDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 275
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/common/hdf_main_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 91,
+      "nonEmptyLines": 83,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/include/hdf_uhdf_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 92,
+      "nonEmptyLines": 83,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/manager/sample_driver_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 304,
+      "nonEmptyLines": 265,
+      "functions": [
+        {
+          "name": "SaveRegistedDevice",
+          "startLine": 33,
+          "endLine": 39,
+          "params": [
+            "sampleDev"
+          ]
+        },
+        {
+          "name": "HdfSampleDriverRelease",
+          "startLine": 60,
+          "endLine": 64,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "SampleDriverRegisterDevice",
+          "startLine": 66,
+          "endLine": 118,
+          "params": [
+            "dev",
+            "data"
+          ]
+        },
+        {
+          "name": "SampleDriverUnregisterDevice",
+          "startLine": 120,
+          "endLine": 147,
+          "params": [
+            "data"
+          ]
+        },
+        {
+          "name": "SampleDriverSendEvent",
+          "startLine": 149,
+          "endLine": 152,
+          "params": [
+            "client",
+            "id",
+            "data",
+            "broadcast"
+          ]
+        },
+        {
+          "name": "SampleDriverPowerStateInject",
+          "startLine": 154,
+          "endLine": 165,
+          "params": [
+            "powerState"
+          ]
+        },
+        {
+          "name": "SampleDriverUpdateService",
+          "startLine": 167,
+          "endLine": 183,
+          "params": [
+            "client",
+            "data"
+          ]
+        },
+        {
+          "name": "SampleDriverDispatch",
+          "startLine": 185,
+          "endLine": 222,
+          "params": [
+            "client",
+            "cmdId",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "HdfSampleDriverBind",
+          "startLine": 224,
+          "endLine": 238,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfSampleDozeResume",
+          "startLine": 240,
+          "endLine": 245,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfSampleDozeSuspend",
+          "startLine": 247,
+          "endLine": 252,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfSampleResume",
+          "startLine": 254,
+          "endLine": 259,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfSampleSuspend",
+          "startLine": 261,
+          "endLine": 266,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfSampleDriverInit",
+          "startLine": 273,
+          "endLine": 293,
+          "params": [
+            "deviceObject"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SampleTestDevice",
+          "startLine": 23,
+          "endLine": 26,
+          "methods": [],
+          "properties": [
+            "listNode",
+            "devobj"
+          ]
+        },
+        {
+          "name": "DListHead",
+          "startLine": 28,
+          "endLine": 28,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDeviceObject",
+          "startLine": 31,
+          "endLine": 31,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "SampleDriverPmListener",
+          "startLine": 268,
+          "endLine": 271,
+          "methods": [],
+          "properties": [
+            "powerListener",
+            "p"
+          ]
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 295,
+          "endLine": 295,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SampleTestDevice",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "DListHead",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDeviceObject",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "SampleDriverPmListener",
+          "line": 268,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 295,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SaveRegistedDevice",
+          "callee": "DListHeadInit",
+          "lineNumber": 36
+        },
+        {
+          "caller": "SaveRegistedDevice",
+          "callee": "DListInsertTail",
+          "lineNumber": 38
+        },
+        {
+          "caller": "SampleDriverRegisterDevice",
+          "callee": "HDF_LOGI",
+          "lineNumber": 74
+        },
+        {
+          "caller": "SampleDriverRegisterDevice",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 79
+        },
+        {
+          "caller": "SampleDriverRegisterDevice",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 83
+        },
+        {
+          "caller": "SampleDriverRegisterDevice",
+          "callee": "HdfDeviceObjectAlloc",
+          "lineNumber": 88
+        },
+        {
+          "caller": "SampleDriverRegisterDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 90
+        },
+        {
+          "caller": "SampleDriverRegisterDevice",
+          "callee": "HdfDeviceObjectRegister",
+          "lineNumber": 94
+        },
+        {
+          "caller": "SampleDriverRegisterDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 96
+        },
+        {
+          "caller": "SampleDriverRegisterDevice",
+          "callee": "HdfDeviceObjectRelease",
+          "lineNumber": 97
+        },
+        {
+          "caller": "SampleDriverRegisterDevice",
+          "callee": "HdfDeviceObjectPublishService",
+          "lineNumber": 101
+        },
+        {
+          "caller": "SampleDriverRegisterDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "SampleDriverRegisterDevice",
+          "callee": "HdfDeviceObjectRelease",
+          "lineNumber": 105
+        },
+        {
+          "caller": "SampleDriverRegisterDevice",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 109
+        },
+        {
+          "caller": "SampleDriverRegisterDevice",
+          "callee": "HdfDeviceObjectRelease",
+          "lineNumber": 111
+        },
+        {
+          "caller": "SampleDriverRegisterDevice",
+          "callee": "SaveRegistedDevice",
+          "lineNumber": 115
+        },
+        {
+          "caller": "SampleDriverRegisterDevice",
+          "callee": "HDF_LOGI",
+          "lineNumber": 116
+        },
+        {
+          "caller": "SampleDriverUnregisterDevice",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 129
+        },
+        {
+          "caller": "SampleDriverUnregisterDevice",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 133
+        },
+        {
+          "caller": "SampleDriverUnregisterDevice",
+          "callee": "GetRegistedDevice",
+          "lineNumber": 137
+        },
+        {
+          "caller": "SampleDriverUnregisterDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 139
+        },
+        {
+          "caller": "SampleDriverUnregisterDevice",
+          "callee": "HdfDeviceObjectRelease",
+          "lineNumber": 142
+        },
+        {
+          "caller": "SampleDriverUnregisterDevice",
+          "callee": "DListRemove",
+          "lineNumber": 143
+        },
+        {
+          "caller": "SampleDriverUnregisterDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 144
+        },
+        {
+          "caller": "SampleDriverUnregisterDevice",
+          "callee": "HDF_LOGI",
+          "lineNumber": 145
+        },
+        {
+          "caller": "SampleDriverSendEvent",
+          "callee": "HdfDeviceSendEvent",
+          "lineNumber": 151
+        },
+        {
+          "caller": "SampleDriverSendEvent",
+          "callee": "HdfDeviceSendEventToClient",
+          "lineNumber": 151
+        },
+        {
+          "caller": "SampleDriverPowerStateInject",
+          "callee": "DevmgrServiceGetInstance",
+          "lineNumber": 157
+        },
+        {
+          "caller": "SampleDriverPowerStateInject",
+          "callee": "PowerStateChange",
+          "lineNumber": 161
+        },
+        {
+          "caller": "SampleDriverPowerStateInject",
+          "callee": "HDF_LOGI",
+          "lineNumber": 163
+        },
+        {
+          "caller": "SampleDriverUpdateService",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 169
+        },
+        {
+          "caller": "SampleDriverUpdateService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 172
+        },
+        {
+          "caller": "SampleDriverUpdateService",
+          "callee": "HdfDeviceObjectSetServInfo",
+          "lineNumber": 176
+        },
+        {
+          "caller": "SampleDriverUpdateService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 177
+        },
+        {
+          "caller": "SampleDriverUpdateService",
+          "callee": "HdfDeviceObjectUpdate",
+          "lineNumber": 180
+        },
+        {
+          "caller": "SampleDriverUpdateService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 181
+        },
+        {
+          "caller": "SampleDriverDispatch",
+          "callee": "SampleDriverRegisterDevice",
+          "lineNumber": 195
+        },
+        {
+          "caller": "SampleDriverDispatch",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 196
+        },
+        {
+          "caller": "SampleDriverDispatch",
+          "callee": "SampleDriverUnregisterDevice",
+          "lineNumber": 200
+        },
+        {
+          "caller": "SampleDriverDispatch",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 201
+        },
+        {
+          "caller": "SampleDriverDispatch",
+          "callee": "SampleDriverUpdateService",
+          "lineNumber": 204
+        },
+        {
+          "caller": "SampleDriverDispatch",
+          "callee": "SampleDriverSendEvent",
+          "lineNumber": 207
+        },
+        {
+          "caller": "SampleDriverDispatch",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 208
+        },
+        {
+          "caller": "SampleDriverDispatch",
+          "callee": "SampleDriverSendEvent",
+          "lineNumber": 211
+        },
+        {
+          "caller": "SampleDriverDispatch",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 212
+        },
+        {
+          "caller": "SampleDriverDispatch",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 215
+        },
+        {
+          "caller": "SampleDriverDispatch",
+          "callee": "SampleDriverPowerStateInject",
+          "lineNumber": 216
+        },
+        {
+          "caller": "HdfSampleDriverBind",
+          "callee": "HDF_LOGD",
+          "lineNumber": 231
+        },
+        {
+          "caller": "HdfSampleDozeResume",
+          "callee": "HDF_LOGI",
+          "lineNumber": 243
+        },
+        {
+          "caller": "HdfSampleDozeSuspend",
+          "callee": "HDF_LOGI",
+          "lineNumber": 250
+        },
+        {
+          "caller": "HdfSampleResume",
+          "callee": "HDF_LOGI",
+          "lineNumber": 257
+        },
+        {
+          "caller": "HdfSampleSuspend",
+          "callee": "HDF_LOGI",
+          "lineNumber": 264
+        },
+        {
+          "caller": "HdfSampleDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 277
+        },
+        {
+          "caller": "HdfSampleDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 279
+        },
+        {
+          "caller": "HdfSampleDriverInit",
+          "callee": "HDF_LOGD",
+          "lineNumber": 282
+        },
+        {
+          "caller": "HdfSampleDriverInit",
+          "callee": "HdfDeviceObjectSetServInfo",
+          "lineNumber": 283
+        },
+        {
+          "caller": "HdfSampleDriverInit",
+          "callee": "HdfPmRegisterPowerListener",
+          "lineNumber": 289
+        },
+        {
+          "caller": "HdfSampleDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 290
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 5,
+        "functionCount": 14,
+        "classCount": 5
+      }
+    },
+    {
+      "path": "framework/test/unittest/manager/sample_driver_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 28,
+      "nonEmptyLines": 21,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/model/audio/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 59,
+      "nonEmptyLines": 53,
+      "metrics": {}
+    },
+    {
+      "path": "framework/test/unittest/model/audio/include/audio_codec_base_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 32,
+      "nonEmptyLines": 26,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/model/audio/include/audio_core_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 53,
+      "nonEmptyLines": 47,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/model/audio/include/audio_dai_base_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 31,
+      "nonEmptyLines": 25,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/model/audio/include/audio_dma_base_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 37,
+      "nonEmptyLines": 31,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/model/audio/include/audio_dsp_base_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 29,
+      "nonEmptyLines": 23,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/model/audio/include/audio_host_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 29,
+      "nonEmptyLines": 23,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/model/audio/include/audio_parse_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 29,
+      "nonEmptyLines": 23,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/model/audio/include/audio_platform_base_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 48,
+      "nonEmptyLines": 42,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/model/audio/include/audio_sapm_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 36,
+      "nonEmptyLines": 30,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/unittest/model/audio/include/hdf_audio_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 130,
+      "nonEmptyLines": 114,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

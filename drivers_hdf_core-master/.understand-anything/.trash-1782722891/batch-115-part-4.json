@@ -1,0 +1,1050 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_smq_type.h",
+      "type": "file",
+      "name": "ast_smq_type.h",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.h",
+      "summary": "HDI代码生成器中SMQ类型AST节点的头文件声明，包含SmqType和AshmemType两种共享内存类型接口。",
+      "tags": ["ast节点", "类型定义", "头文件", "共享内存", "hdi"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "type": "file",
+      "name": "ast_string_type.cpp",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "summary": "HDI代码生成器中字符串类型AST节点的实现文件，提供跨语言类型发射、序列化/反序列化、输出变量处理及内存回收代码生成。",
+      "tags": ["ast节点", "类型定义", "代码生成", "序列化", "字符串", "hdi"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_string_type.h",
+      "type": "file",
+      "name": "ast_string_type.h",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.h",
+      "summary": "HDI代码生成器中字符串类型AST节点的头文件声明，定义字符串类型的接口。",
+      "tags": ["ast节点", "类型定义", "头文件", "hdi"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "type": "file",
+      "name": "ast_struct_type.cpp",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "summary": "HDI代码生成器中结构体类型AST节点的实现文件，提供成员管理、父类型继承和跨语言类型声明与代码发射功能。",
+      "tags": ["ast节点", "类型定义", "代码生成", "序列化", "结构体", "hdi"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:IsStringType",
+      "type": "function",
+      "name": "IsStringType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [13, 16],
+      "summary": "判断当前AST节点是否为字符串类型。",
+      "tags": ["类型判断", "查询"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:ToString",
+      "type": "function",
+      "name": "ToString",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [18, 21],
+      "summary": "返回字符串类型AST节点的字符串表示形式。",
+      "tags": ["序列化", "字符串转换"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:GetTypeKind",
+      "type": "function",
+      "name": "GetTypeKind",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [23, 26],
+      "summary": "获取字符串类型的类型种类枚举值。",
+      "tags": ["类型查询", "枚举"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCType",
+      "type": "function",
+      "name": "EmitCType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [28, 42],
+      "summary": "根据模式参数发射字符串类型的C语言类型声明代码。",
+      "tags": ["代码生成", "c语言", "类型发射"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCppType",
+      "type": "function",
+      "name": "EmitCppType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [44, 58],
+      "summary": "根据模式参数发射字符串类型的C++语言类型声明代码。",
+      "tags": ["代码生成", "c++语言", "类型发射"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitJavaType",
+      "type": "function",
+      "name": "EmitJavaType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [60, 63],
+      "summary": "根据模式和内部类型标志发射字符串类型的Java语言类型声明代码。",
+      "tags": ["代码生成", "java语言", "类型发射"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCWriteVar",
+      "type": "function",
+      "name": "EmitCWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [65, 73],
+      "summary": "发射字符串类型的C语言向Parcel写入变量的代码。",
+      "tags": ["代码生成", "c语言", "序列化", "parcel写入"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCProxyWriteOutVar",
+      "type": "function",
+      "name": "EmitCProxyWriteOutVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [75, 89],
+      "summary": "发射字符串类型的C语言代理端输出变量写入代码，处理字符串长度和缓冲区。",
+      "tags": ["代码生成", "c语言", "序列化", "代理端"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCProxyReadVar",
+      "type": "function",
+      "name": "EmitCProxyReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [91, 100],
+      "summary": "发射字符串类型的C语言代理端从Parcel读取变量的代码，支持内部类型处理。",
+      "tags": ["代码生成", "c语言", "反序列化", "parcel读取"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCStubReadVar",
+      "type": "function",
+      "name": "EmitCStubReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [102, 111],
+      "summary": "发射字符串类型的C语言存根端从Parcel读取变量的代码。",
+      "tags": ["代码生成", "c语言", "反序列化", "parcel读取"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCStubReadOutVar",
+      "type": "function",
+      "name": "EmitCStubReadOutVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [113, 151],
+      "summary": "发射字符串类型的C语言存根端输出变量读取代码，处理缓冲区大小和内存标志。",
+      "tags": ["代码生成", "c语言", "反序列化", "存根端"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCppWriteVar",
+      "type": "function",
+      "name": "EmitCppWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [153, 160],
+      "summary": "发射字符串类型的C++语言向Parcel写入变量的代码，支持嵌套层级。",
+      "tags": ["代码生成", "c++语言", "序列化", "parcel写入"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCppReadVar",
+      "type": "function",
+      "name": "EmitCppReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [162, 175],
+      "summary": "发射字符串类型的C++语言从Parcel读取变量的代码，支持变量初始化和嵌套层级。",
+      "tags": ["代码生成", "c++语言", "反序列化", "parcel读取"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCMarshalling",
+      "type": "function",
+      "name": "EmitCMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [177, 183],
+      "summary": "发射字符串类型的C语言编组（序列化）代码。",
+      "tags": ["代码生成", "c语言", "编组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCUnMarshalling",
+      "type": "function",
+      "name": "EmitCUnMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [185, 194],
+      "summary": "发射字符串类型的C语言解组（反序列化）代码，包含内存释放语句。",
+      "tags": ["代码生成", "c语言", "解组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCppMarshalling",
+      "type": "function",
+      "name": "EmitCppMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [196, 203],
+      "summary": "发射字符串类型的C++语言编组（序列化）代码，支持嵌套层级。",
+      "tags": ["代码生成", "c++语言", "编组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCppUnMarshalling",
+      "type": "function",
+      "name": "EmitCppUnMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [205, 213],
+      "summary": "发射字符串类型的C++语言解组（反序列化）代码，支持自定义发射类型和嵌套层级。",
+      "tags": ["代码生成", "c++语言", "解组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitMemoryRecycle",
+      "type": "function",
+      "name": "EmitMemoryRecycle",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [215, 222],
+      "summary": "发射字符串类型的内存回收代码，根据所有权模式决定是否释放内存。",
+      "tags": ["代码生成", "内存管理", "资源回收"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitJavaWriteVar",
+      "type": "function",
+      "name": "EmitJavaWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [224, 228],
+      "summary": "发射字符串类型的Java语言向Parcel写入变量的代码。",
+      "tags": ["代码生成", "java语言", "序列化", "parcel写入"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitJavaReadVar",
+      "type": "function",
+      "name": "EmitJavaReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [230, 234],
+      "summary": "发射字符串类型的Java语言从Parcel读取变量的代码。",
+      "tags": ["代码生成", "java语言", "反序列化", "parcel读取"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitJavaReadInnerVar",
+      "type": "function",
+      "name": "EmitJavaReadInnerVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "lineRange": [236, 241],
+      "summary": "发射字符串类型的Java语言从Parcel读取内部类型变量的代码。",
+      "tags": ["代码生成", "java语言", "反序列化", "parcel读取"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:SetParentType",
+      "type": "function",
+      "name": "SetParentType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [14, 25],
+      "summary": "设置结构体的父类型，并继承父类型的所有成员到当前结构体中。",
+      "tags": ["继承管理", "成员合并"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:AddMember",
+      "type": "function",
+      "name": "AddMember",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [27, 39],
+      "summary": "向结构体添加一个指定类型和名称的成员变量。",
+      "tags": ["成员管理", "ast操作"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:IsStructType",
+      "type": "function",
+      "name": "IsStructType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [41, 44],
+      "summary": "判断当前AST节点是否为结构体类型。",
+      "tags": ["类型判断", "查询"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:Dump",
+      "type": "function",
+      "name": "Dump",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [46, 63],
+      "summary": "调试输出结构体类型AST节点的详细信息，包括命名空间、类型名和成员列表。",
+      "tags": ["调试", "输出"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:GetTypeKind",
+      "type": "function",
+      "name": "GetTypeKind",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [65, 68],
+      "summary": "获取结构体类型的类型种类枚举值。",
+      "tags": ["类型查询", "枚举"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCType",
+      "type": "function",
+      "name": "EmitCType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [70, 84],
+      "summary": "根据模式参数发射结构体类型的C语言类型声明代码，通过回调生成类型名。",
+      "tags": ["代码生成", "c语言", "类型发射"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCppType",
+      "type": "function",
+      "name": "EmitCppType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [86, 100],
+      "summary": "根据模式参数发射结构体类型的C++语言类型声明代码，通过回调生成类型名。",
+      "tags": ["代码生成", "c++语言", "类型发射"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitJavaType",
+      "type": "function",
+      "name": "EmitJavaType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [102, 106],
+      "summary": "根据模式和内部类型标志发射结构体类型的Java语言类型声明代码，通过回调生成类型名。",
+      "tags": ["代码生成", "java语言", "类型发射"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCTypeDecl",
+      "type": "function",
+      "name": "EmitCTypeDecl",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [108, 129],
+      "summary": "发射结构体类型的前向声明和完整C语言类型定义代码，包含序列化标志。",
+      "tags": ["代码生成", "c语言", "类型声明"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCppTypeDecl",
+      "type": "function",
+      "name": "EmitCppTypeDecl",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [131, 148],
+      "summary": "发射结构体类型的C++语言类型声明代码，包含继承关系和序列化支持。",
+      "tags": ["代码生成", "c++语言", "类型声明"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitJavaTypeDecl",
+      "type": "function",
+      "name": "EmitJavaTypeDecl",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [150, 155],
+      "summary": "发射结构体类型的Java语言类型声明代码，包含包名和继承关系。",
+      "tags": ["代码生成", "java语言", "类型声明"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCWriteVar",
+      "type": "function",
+      "name": "EmitCWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [157, 166],
+      "summary": "发射结构体类型的C语言向Parcel写入变量的代码。",
+      "tags": ["代码生成", "c语言", "序列化", "parcel写入"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCProxyReadVar",
+      "type": "function",
+      "name": "EmitCProxyReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [168, 177],
+      "summary": "发射结构体类型的C语言代理端从Parcel读取变量的代码，支持内部类型处理。",
+      "tags": ["代码生成", "c语言", "反序列化", "parcel读取"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCStubReadVar",
+      "type": "function",
+      "name": "EmitCStubReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [179, 188],
+      "summary": "发射结构体类型的C语言存根端从Parcel读取变量的代码。",
+      "tags": ["代码生成", "c语言", "反序列化", "parcel读取"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCppWriteVar",
+      "type": "function",
+      "name": "EmitCppWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [190, 198],
+      "summary": "发射结构体类型的C++语言向Parcel写入变量的代码，支持嵌套层级。",
+      "tags": ["代码生成", "c++语言", "序列化", "parcel写入"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCppReadVar",
+      "type": "function",
+      "name": "EmitCppReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [200, 211],
+      "summary": "发射结构体类型的C++语言从Parcel读取变量的代码，支持变量初始化和嵌套层级。",
+      "tags": ["代码生成", "c++语言", "反序列化", "parcel读取"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCMarshalling",
+      "type": "function",
+      "name": "EmitCMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [213, 219],
+      "summary": "发射结构体类型的C语言编组（序列化）代码。",
+      "tags": ["代码生成", "c语言", "编组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCUnMarshalling",
+      "type": "function",
+      "name": "EmitCUnMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [221, 228],
+      "summary": "发射结构体类型的C语言解组（反序列化）代码，包含内存释放语句。",
+      "tags": ["代码生成", "c语言", "解组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCppMarshalling",
+      "type": "function",
+      "name": "EmitCppMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [230, 238],
+      "summary": "发射结构体类型的C++语言编组（序列化）代码，支持嵌套层级。",
+      "tags": ["代码生成", "c++语言", "编组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCppUnMarshalling",
+      "type": "function",
+      "name": "EmitCppUnMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [240, 247],
+      "summary": "发射结构体类型的C++语言解组（反序列化）代码，支持自定义发射类型。",
+      "tags": ["代码生成", "c++语言", "解组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitMemoryRecycle",
+      "type": "function",
+      "name": "EmitMemoryRecycle",
+      "filePath": "framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "lineRange": [249, 261],
+      "summary": "发射结构体类型的内存回收代码，根据所有权模式决定是否释放成员内存。",
+      "tags": ["代码生成", "内存管理", "资源回收"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:IsStringType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:ToString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:GetTypeKind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCppType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitJavaType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCProxyWriteOutVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCProxyReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCStubReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCStubReadOutVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCppWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCppReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCUnMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCppMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCppUnMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitMemoryRecycle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitJavaWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitJavaReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitJavaReadInnerVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:IsStringType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:ToString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:GetTypeKind",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCppType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitJavaType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCProxyWriteOutVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCProxyReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCStubReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCStubReadOutVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCppWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCppReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCUnMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCppMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitCppUnMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitMemoryRecycle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitJavaWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitJavaReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_string_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_string_type.cpp:EmitJavaReadInnerVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:SetParentType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:AddMember",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:IsStructType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:Dump",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:GetTypeKind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCppType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitJavaType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCTypeDecl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCppTypeDecl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitJavaTypeDecl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCProxyReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCStubReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCppWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCppReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCUnMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCppMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCppUnMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitMemoryRecycle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:SetParentType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:AddMember",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:IsStructType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:Dump",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:GetTypeKind",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCppType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitJavaType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCTypeDecl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCppTypeDecl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitJavaTypeDecl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCProxyReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCStubReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCppWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCppReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCUnMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCppMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitCppUnMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_struct_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_struct_type.cpp:EmitMemoryRecycle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

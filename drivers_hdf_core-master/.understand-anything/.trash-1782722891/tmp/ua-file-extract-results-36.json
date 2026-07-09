@@ -1,0 +1,715 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/test/unittest/platform/common/watchdog_driver_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 116,
+      "nonEmptyLines": 100,
+      "functions": [
+        {
+          "name": "WatchdogTestDispatch",
+          "startLine": 19,
+          "endLine": 39,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "WatchdogTestReadConfig",
+          "startLine": 41,
+          "endLine": 73,
+          "params": [
+            "config",
+            "node"
+          ]
+        },
+        {
+          "name": "WatchdogTestBind",
+          "startLine": 75,
+          "endLine": 92,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "WatchdogTestInit",
+          "startLine": 94,
+          "endLine": 98,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "WatchdogTestRelease",
+          "startLine": 100,
+          "endLine": 107,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "WatchdogTestConfig",
+          "startLine": 17,
+          "endLine": 17,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 109,
+          "endLine": 109,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "WatchdogTestConfig",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 109,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "WatchdogTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 26
+        },
+        {
+          "caller": "WatchdogTestDispatch",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 29
+        },
+        {
+          "caller": "WatchdogTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 30
+        },
+        {
+          "caller": "WatchdogTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 34
+        },
+        {
+          "caller": "WatchdogTestReadConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 47
+        },
+        {
+          "caller": "WatchdogTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 49
+        },
+        {
+          "caller": "WatchdogTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 53
+        },
+        {
+          "caller": "WatchdogTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 55
+        },
+        {
+          "caller": "WatchdogTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 60
+        },
+        {
+          "caller": "WatchdogTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 62
+        },
+        {
+          "caller": "WatchdogTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 66
+        },
+        {
+          "caller": "WatchdogTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 68
+        },
+        {
+          "caller": "WatchdogTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 81
+        },
+        {
+          "caller": "WatchdogTestBind",
+          "callee": "WatchdogTestReadConfig",
+          "lineNumber": 84
+        },
+        {
+          "caller": "WatchdogTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 86
+        },
+        {
+          "caller": "WatchdogTestRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 105
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 5,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/watchdog_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 335,
+      "nonEmptyLines": 287,
+      "functions": [
+        {
+          "name": "WatchdogTestGetTestConfig",
+          "startLine": 26,
+          "endLine": 78,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "WatchdogTesterPut",
+          "startLine": 103,
+          "endLine": 111,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "TestCaseWatchdogSetGetTimeout",
+          "startLine": 113,
+          "endLine": 134,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "TestCaseWatchdogStartStop",
+          "startLine": 136,
+          "endLine": 170,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "TestCaseWatchdogFeed",
+          "startLine": 172,
+          "endLine": 201,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "TestCaseWatchdogBark",
+          "startLine": 203,
+          "endLine": 226,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "TestCaseWatchdogReliability",
+          "startLine": 228,
+          "endLine": 258,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "TestCaseWatchdogIfPerformanceTest",
+          "startLine": 260,
+          "endLine": 289,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "WatchdogTestExecute",
+          "startLine": 300,
+          "endLine": 335,
+          "params": [
+            "cmd"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "WatchdogTestEntry",
+          "startLine": 21,
+          "endLine": 24,
+          "methods": [
+            "(*func)"
+          ],
+          "properties": [
+            "cmd"
+          ]
+        },
+        {
+          "name": "WatchdogTestEntry",
+          "startLine": 291,
+          "endLine": 291,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "(*func)",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogTestEntry",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogTestEntry",
+          "line": 291,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogTestExecute",
+          "line": 300,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HdfIoServiceBind",
+          "lineNumber": 34
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 36
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HdfSbufObtain",
+          "lineNumber": 40
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 42
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 43
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "Dispatch",
+          "lineNumber": 47
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 49
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 50
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 51
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 55
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 57
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 58
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 63
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 64
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 65
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "memcpy_s",
+          "lineNumber": 69
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 70
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 71
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 72
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 75
+        },
+        {
+          "caller": "WatchdogTestGetTestConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 76
+        },
+        {
+          "caller": "WatchdogTesterPut",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "WatchdogTesterPut",
+          "callee": "WatchdogClose",
+          "lineNumber": 109
+        },
+        {
+          "caller": "TestCaseWatchdogSetGetTimeout",
+          "callee": "WatchdogSetTimeout",
+          "lineNumber": 118
+        },
+        {
+          "caller": "TestCaseWatchdogSetGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 120
+        },
+        {
+          "caller": "TestCaseWatchdogSetGetTimeout",
+          "callee": "WatchdogGetTimeout",
+          "lineNumber": 123
+        },
+        {
+          "caller": "TestCaseWatchdogSetGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 125
+        },
+        {
+          "caller": "TestCaseWatchdogSetGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 129
+        },
+        {
+          "caller": "TestCaseWatchdogStartStop",
+          "callee": "WatchdogStart",
+          "lineNumber": 141
+        },
+        {
+          "caller": "TestCaseWatchdogStartStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 143
+        },
+        {
+          "caller": "TestCaseWatchdogStartStop",
+          "callee": "WatchdogGetStatus",
+          "lineNumber": 147
+        },
+        {
+          "caller": "TestCaseWatchdogStartStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 149
+        },
+        {
+          "caller": "TestCaseWatchdogStartStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 153
+        },
+        {
+          "caller": "TestCaseWatchdogStartStop",
+          "callee": "WatchdogStop",
+          "lineNumber": 157
+        },
+        {
+          "caller": "TestCaseWatchdogStartStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 159
+        },
+        {
+          "caller": "TestCaseWatchdogStartStop",
+          "callee": "WatchdogGetStatus",
+          "lineNumber": 163
+        },
+        {
+          "caller": "TestCaseWatchdogStartStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 165
+        },
+        {
+          "caller": "TestCaseWatchdogFeed",
+          "callee": "WatchdogStart",
+          "lineNumber": 177
+        },
+        {
+          "caller": "TestCaseWatchdogFeed",
+          "callee": "HDF_LOGE",
+          "lineNumber": 179
+        },
+        {
+          "caller": "TestCaseWatchdogFeed",
+          "callee": "HDF_LOGE",
+          "lineNumber": 184
+        },
+        {
+          "caller": "TestCaseWatchdogFeed",
+          "callee": "WatchdogFeed",
+          "lineNumber": 185
+        },
+        {
+          "caller": "TestCaseWatchdogFeed",
+          "callee": "HDF_LOGE",
+          "lineNumber": 187
+        },
+        {
+          "caller": "TestCaseWatchdogFeed",
+          "callee": "OsalSleep",
+          "lineNumber": 190
+        },
+        {
+          "caller": "TestCaseWatchdogFeed",
+          "callee": "WatchdogStop",
+          "lineNumber": 193
+        },
+        {
+          "caller": "TestCaseWatchdogFeed",
+          "callee": "HDF_LOGE",
+          "lineNumber": 195
+        },
+        {
+          "caller": "TestCaseWatchdogFeed",
+          "callee": "HDF_LOGD",
+          "lineNumber": 199
+        },
+        {
+          "caller": "TestCaseWatchdogBark",
+          "callee": "WatchdogStart",
+          "lineNumber": 209
+        },
+        {
+          "caller": "TestCaseWatchdogBark",
+          "callee": "HDF_LOGE",
+          "lineNumber": 211
+        },
+        {
+          "caller": "TestCaseWatchdogBark",
+          "callee": "HDF_LOGE",
+          "lineNumber": 216
+        },
+        {
+          "caller": "TestCaseWatchdogBark",
+          "callee": "OsalSleep",
+          "lineNumber": 217
+        },
+        {
+          "caller": "TestCaseWatchdogBark",
+          "callee": "HDF_LOGE",
+          "lineNumber": 220
+        },
+        {
+          "caller": "TestCaseWatchdogReliability",
+          "callee": "HDF_LOGD",
+          "lineNumber": 233
+        },
+        {
+          "caller": "TestCaseWatchdogReliability",
+          "callee": "WatchdogGetStatus",
+          "lineNumber": 235
+        },
+        {
+          "caller": "TestCaseWatchdogReliability",
+          "callee": "WatchdogGetStatus",
+          "lineNumber": 237
+        },
+        {
+          "caller": "TestCaseWatchdogReliability",
+          "callee": "HDF_LOGD",
+          "lineNumber": 239
+        },
+        {
+          "caller": "TestCaseWatchdogReliability",
+          "callee": "WatchdogStart",
+          "lineNumber": 241
+        },
+        {
+          "caller": "TestCaseWatchdogReliability",
+          "callee": "WatchdogStop",
+          "lineNumber": 243
+        },
+        {
+          "caller": "TestCaseWatchdogReliability",
+          "callee": "HDF_LOGD",
+          "lineNumber": 245
+        },
+        {
+          "caller": "TestCaseWatchdogReliability",
+          "callee": "WatchdogSetTimeout",
+          "lineNumber": 247
+        },
+        {
+          "caller": "TestCaseWatchdogReliability",
+          "callee": "WatchdogGetTimeout",
+          "lineNumber": 249
+        },
+        {
+          "caller": "TestCaseWatchdogReliability",
+          "callee": "WatchdogGetTimeout",
+          "lineNumber": 251
+        },
+        {
+          "caller": "TestCaseWatchdogReliability",
+          "callee": "HDF_LOGD",
+          "lineNumber": 253
+        },
+        {
+          "caller": "TestCaseWatchdogReliability",
+          "callee": "WatchdogFeed",
+          "lineNumber": 255
+        },
+        {
+          "caller": "TestCaseWatchdogIfPerformanceTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 265
+        },
+        {
+          "caller": "TestCaseWatchdogIfPerformanceTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 277
+        },
+        {
+          "caller": "TestCaseWatchdogIfPerformanceTest",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 281
+        },
+        {
+          "caller": "TestCaseWatchdogIfPerformanceTest",
+          "callee": "WatchdogGetTimeout",
+          "lineNumber": 282
+        },
+        {
+          "caller": "TestCaseWatchdogIfPerformanceTest",
+          "callee": "OsalGetSysTimeMs",
+          "lineNumber": 283
+        },
+        {
+          "caller": "TestCaseWatchdogIfPerformanceTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 286
+        },
+        {
+          "caller": "WatchdogTestExecute",
+          "callee": "WatchdogTesterGet",
+          "lineNumber": 306
+        },
+        {
+          "caller": "WatchdogTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 309
+        },
+        {
+          "caller": "WatchdogTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 312
+        },
+        {
+          "caller": "WatchdogTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 317
+        },
+        {
+          "caller": "WatchdogTestExecute",
+          "callee": "HDF_LOGI",
+          "lineNumber": 319
+        },
+        {
+          "caller": "WatchdogTestExecute",
+          "callee": "WatchdogTesterPut",
+          "lineNumber": 320
+        },
+        {
+          "caller": "WatchdogTestExecute",
+          "callee": "func",
+          "lineNumber": 328
+        },
+        {
+          "caller": "WatchdogTestExecute",
+          "callee": "HDF_LOGI",
+          "lineNumber": 332
+        },
+        {
+          "caller": "WatchdogTestExecute",
+          "callee": "WatchdogTesterPut",
+          "lineNumber": 333
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 9,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/watchdog_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 36,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

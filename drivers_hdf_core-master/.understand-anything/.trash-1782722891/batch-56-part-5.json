@@ -1,0 +1,356 @@
+{
+  "nodes": [
+    {
+      "id": "file:adapter/khdf/liteos/ndk/BUILD.gn",
+      "type": "file",
+      "name": "BUILD.gn",
+      "filePath": "adapter/khdf/liteos/ndk/BUILD.gn",
+      "summary": "LiteOS平台BUILD.gn构建配置，定义标准系统的编译目标。",
+      "tags": [
+        "构建系统",
+        "gn",
+        "liteos",
+        "编译目标"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "type": "file",
+      "name": "BUILD.gn",
+      "filePath": "adapter/khdf/liteos/network/BUILD.gn",
+      "summary": "LiteOS平台BUILD.gn构建配置，定义标准系统的编译目标。",
+      "tags": [
+        "构建系统",
+        "gn",
+        "liteos",
+        "编译目标"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/network/Kconfig",
+      "type": "file",
+      "name": "Kconfig",
+      "filePath": "adapter/khdf/liteos/network/Kconfig",
+      "summary": "LiteOS平台Kconfig配置，定义标准系统驱动功能的编译选项。",
+      "tags": [
+        "内核配置",
+        "kconfig",
+        "liteos",
+        "编译开关"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/khdf/liteos/network/Kconfig",
+      "target": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "file:adapter/khdf/liteos/network/src/net_device_adapter.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:IsInSystemTaskContext",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:SetNetIfLinkStatus",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LiteNetDevInit",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LiteNetDevDeInit",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LwipSendCheck",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LwipSend",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LwipSetHwaddr",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LwipDrvConfig",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:DestroyLwipNetIf",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:IpV6SpecialProc",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LiteNetifLinkChangeCallback",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:AddP2pNetDev",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LiteNetDevAdd",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LiteNetDevDelete",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LiteNetDevSetStatus",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LiteNetDevSetLinkStatus",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LiteNetDevGetLinkStatus",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LiteNetDevDataFilter",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LiteNetDevDataReceive",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LiteNetDevReceive",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LiteNetSetIpAddr",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LiteNetDhcpsStart",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LiteNetDhcpsStop",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LiteNetDhcpStart",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LiteNetDhcpStop",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LiteNetDhcpIsBound",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:LiteNetChangeMacAddr",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:RegisterNetDeviceImpl",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/net_device_adapter.c:UnRegisterNetDeviceImpl",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "file:adapter/khdf/liteos/network/src/netbuf_adapter.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/netbuf_adapter.c:NetBufQueueInit",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/netbuf_adapter.c:NetBufQueueSize",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/netbuf_adapter.c:NetBufQueueIsEmpty",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/netbuf_adapter.c:NetBufQueueEnqueue",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/netbuf_adapter.c:NetBufQueueEnqueueHead",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/netbuf_adapter.c:NetBufQueueClear",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/netbuf_adapter.c:NetBufQueueConcat",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/netbuf_adapter.c:NetBufFree",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/netbuf_adapter.c:NetBufGetRoom",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/netbuf_adapter.c:NetBufGetDataLen",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/netbuf_adapter.c:NetBufResizeRoom",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos/network/BUILD.gn",
+      "target": "function:adapter/khdf/liteos/network/src/netbuf_adapter.c:NetBufConcat",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

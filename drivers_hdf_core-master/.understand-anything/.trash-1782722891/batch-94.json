@@ -1,0 +1,733 @@
+{
+  "nodes": [
+    {
+      "id": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/loaddevice_fuzzer.cpp",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "cpp",
+      "path": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/loaddevice_fuzzer.cpp",
+      "summary": "LoadDevice模糊测试入口文件，实现LoadDeviceFuzzTest函数，通过LLVMFuzzerTestOneInput接收模糊测试数据，调用LoadDevice进行设备加载模糊测试。",
+      "tags": ["模糊测试", "设备管理器"],
+      "languageNotes": "C++文件，包含模糊测试入口函数LLVMFuzzerTestOneInput和测试核心函数LoadDeviceFuzzTest。",
+      "metrics": { "importCount": 1, "exportCount": 1, "functionCount": 1, "classCount": 0, "totalLines": 50, "nonEmptyLines": 42 }
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/loaddevice_fuzzer.cpp::LoadDeviceFuzzTest",
+      "type": "function",
+      "name": "LoadDeviceFuzzTest",
+      "filePath": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/loaddevice_fuzzer.cpp",
+      "summary": "LoadDevice模糊测试核心函数，解析模糊测试输入数据，写入缓冲区并读取字符串，调用LoadDevice执行设备加载操作。",
+      "tags": ["模糊测试", "设备管理器"],
+      "params": ["data", "size"],
+      "startLine": 24,
+      "endLine": 39
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/loaddevice_fuzzer.h",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "c",
+      "path": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/loaddevice_fuzzer.h",
+      "summary": "LoadDevice模糊测试头文件，声明LoadDeviceFuzzTest函数接口。",
+      "tags": ["模糊测试", "设备管理器", "头文件"],
+      "languageNotes": "C头文件，提供LoadDeviceFuzzTest函数的声明。",
+      "metrics": { "importCount": 0, "exportCount": 0, "functionCount": 0, "classCount": 0, "totalLines": 14, "nonEmptyLines": 11 }
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/project.xml",
+      "type": "config",
+      "fileCategory": "config",
+      "language": "xml",
+      "path": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/project.xml",
+      "summary": "LoadDevice模糊测试项目的XML配置文件，定义项目结构和构建参数。",
+      "tags": ["模糊测试", "设备管理器"],
+      "languageNotes": "XML项目配置文件，用于定义模糊测试项目的元数据和依赖关系。",
+      "metrics": { "totalLines": 17, "nonEmptyLines": 16 }
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/BUILD.gn",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "gn",
+      "path": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/BUILD.gn",
+      "summary": "UnloadDevice模糊测试的GN构建配置文件，定义编译目标、源文件和依赖项。",
+      "tags": ["模糊测试", "设备管理器", "构建配置"],
+      "languageNotes": "GN构建文件，配置模糊测试可执行文件的编译规则和链接依赖。",
+      "metrics": { "totalLines": 53, "nonEmptyLines": 45 }
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/corpus/init",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "unknown",
+      "path": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/corpus/init",
+      "summary": "UnloadDevice模糊测试的初始语料库种子文件，提供初始测试输入数据。",
+      "tags": ["模糊测试", "设备管理器"],
+      "languageNotes": "模糊测试语料库初始化文件，包含种子输入以引导模糊测试引擎。",
+      "metrics": { "totalLines": 7, "nonEmptyLines": 6 }
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/project.xml",
+      "type": "config",
+      "fileCategory": "config",
+      "language": "xml",
+      "path": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/project.xml",
+      "summary": "UnloadDevice模糊测试项目的XML配置文件，定义项目结构和构建参数。",
+      "tags": ["模糊测试", "设备管理器"],
+      "languageNotes": "XML项目配置文件，用于定义模糊测试项目的元数据和依赖关系。",
+      "metrics": { "totalLines": 17, "nonEmptyLines": 16 }
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "cpp",
+      "path": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "summary": "UnloadDevice模糊测试入口文件，实现UnloadDeviceFuzzTest函数，先调用LoadDevice加载设备再调用UnloadDevice卸载设备进行模糊测试。",
+      "tags": ["模糊测试", "设备管理器"],
+      "languageNotes": "C++文件，包含模糊测试入口函数和测试核心函数，覆盖设备加载和卸载的完整流程。",
+      "metrics": { "importCount": 1, "exportCount": 1, "functionCount": 1, "classCount": 0, "totalLines": 57, "nonEmptyLines": 47 }
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp::UnloadDeviceFuzzTest",
+      "type": "function",
+      "name": "UnloadDeviceFuzzTest",
+      "filePath": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "summary": "UnloadDevice模糊测试核心函数，解析输入数据后先加载设备再卸载设备，验证设备卸载流程的健壮性。",
+      "tags": ["模糊测试", "设备管理器"],
+      "params": ["data", "size"],
+      "startLine": 27,
+      "endLine": 46
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.h",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "c",
+      "path": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.h",
+      "summary": "UnloadDevice模糊测试头文件，声明UnloadDeviceFuzzTest函数接口。",
+      "tags": ["模糊测试", "设备管理器", "头文件"],
+      "languageNotes": "C头文件，提供UnloadDeviceFuzzTest函数的声明。",
+      "metrics": { "importCount": 0, "exportCount": 0, "functionCount": 0, "classCount": 0, "totalLines": 14, "nonEmptyLines": 11 }
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_service_fuzzer/BUILD.gn",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "gn",
+      "path": "framework/test/fuzztest/devmgr_service_fuzzer/BUILD.gn",
+      "summary": "DevmgrService模糊测试的GN构建配置文件，定义编译目标、源文件和依赖项。",
+      "tags": ["模糊测试", "设备管理器", "构建配置"],
+      "languageNotes": "GN构建文件，配置设备管理服务模糊测试的编译规则和链接依赖。",
+      "metrics": { "totalLines": 90, "nonEmptyLines": 80 }
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_service_fuzzer/corpus/init",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "unknown",
+      "path": "framework/test/fuzztest/devmgr_service_fuzzer/corpus/init",
+      "summary": "DevmgrService模糊测试的初始语料库种子文件，提供初始测试输入数据。",
+      "tags": ["模糊测试", "设备管理器"],
+      "languageNotes": "模糊测试语料库初始化文件，包含种子输入以引导模糊测试引擎。",
+      "metrics": { "totalLines": 7, "nonEmptyLines": 6 }
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_service_fuzzer/project.xml",
+      "type": "config",
+      "fileCategory": "config",
+      "language": "xml",
+      "path": "framework/test/fuzztest/devmgr_service_fuzzer/project.xml",
+      "summary": "DevmgrService模糊测试项目的XML配置文件，定义项目结构和构建参数。",
+      "tags": ["模糊测试", "设备管理器"],
+      "languageNotes": "XML项目配置文件，用于定义模糊测试项目的元数据和依赖关系。",
+      "metrics": { "totalLines": 17, "nonEmptyLines": 16 }
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "cpp",
+      "path": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp",
+      "summary": "DevmgrService模糊测试入口文件，实现ServiceFuzzTest函数，综合测试设备管理服务的创建、绑定、驱动加载、电源状态变更和释放等完整生命周期。",
+      "tags": ["模糊测试", "设备管理器"],
+      "languageNotes": "C++文件，覆盖DevmgrService的完整服务生命周期模糊测试，包括Create、Bind、LoadLeftDriver、PowerStateChange、Release等关键操作。",
+      "metrics": { "importCount": 1, "exportCount": 0, "functionCount": 0, "classCount": 0, "totalLines": 60, "nonEmptyLines": 51 }
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp::ServiceFuzzTest",
+      "type": "function",
+      "name": "ServiceFuzzTest",
+      "filePath": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp",
+      "summary": "DevmgrService模糊测试核心函数，依次测试服务绑定、创建实例、加载遗留驱动、电源状态变更和服务释放等完整服务生命周期操作。",
+      "tags": ["模糊测试", "设备管理器"],
+      "params": ["data", "size"],
+      "startLine": 30,
+      "endLine": 52
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.h",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "c",
+      "path": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.h",
+      "summary": "DevmgrService模糊测试头文件，声明ServiceFuzzTest函数接口。",
+      "tags": ["模糊测试", "设备管理器", "头文件"],
+      "languageNotes": "C头文件，提供ServiceFuzzTest函数的声明。",
+      "metrics": { "importCount": 0, "exportCount": 0, "functionCount": 0, "classCount": 0, "totalLines": 14, "nonEmptyLines": 11 }
+    },
+    {
+      "id": "framework/test/fuzztest/devmgrservicestub_fuzzer/BUILD.gn",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "gn",
+      "path": "framework/test/fuzztest/devmgrservicestub_fuzzer/BUILD.gn",
+      "summary": "DevmgrServiceStub模糊测试的GN构建配置文件，定义编译目标、源文件和依赖项。",
+      "tags": ["模糊测试", "设备管理器", "构建配置"],
+      "languageNotes": "GN构建文件，配置设备管理服务存根模糊测试的编译规则和链接依赖。",
+      "metrics": { "totalLines": 86, "nonEmptyLines": 78 }
+    },
+    {
+      "id": "framework/test/fuzztest/devmgrservicestub_fuzzer/corpus/init",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "unknown",
+      "path": "framework/test/fuzztest/devmgrservicestub_fuzzer/corpus/init",
+      "summary": "DevmgrServiceStub模糊测试的初始语料库种子文件，提供初始测试输入数据。",
+      "tags": ["模糊测试", "设备管理器"],
+      "languageNotes": "模糊测试语料库初始化文件，包含种子输入以引导模糊测试引擎。",
+      "metrics": { "totalLines": 7, "nonEmptyLines": 6 }
+    },
+    {
+      "id": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "cpp",
+      "path": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp",
+      "summary": "DevmgrServiceStub模糊测试入口文件，实现AttachDeviceHostFuzzTest和DevmgrServiceStubReleaseFuzzTest函数，以及HdfRemoteDispatcher类，测试设备宿主附加和服务存根释放的远程调度。",
+      "tags": ["模糊测试", "设备管理器"],
+      "languageNotes": "C++文件，包含两个模糊测试函数和一个HdfRemoteDispatcher类，覆盖设备宿主附加的远程服务调度和服务存根释放测试。",
+      "metrics": { "importCount": 1, "exportCount": 1, "functionCount": 2, "classCount": 1, "totalLines": 125, "nonEmptyLines": 106 }
+    },
+    {
+      "id": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp::AttachDeviceHostFuzzTest",
+      "type": "function",
+      "name": "AttachDeviceHostFuzzTest",
+      "filePath": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp",
+      "summary": "设备宿主附加模糊测试函数，通过远程服务接口测试设备宿主附加流程，包括Sbuf操作、接口令牌写入和Dispatch调度。",
+      "tags": ["模糊测试", "设备管理器"],
+      "params": ["code", "data", "size"],
+      "startLine": 62,
+      "endLine": 103
+    },
+    {
+      "id": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp::DevmgrServiceStubReleaseFuzzTest",
+      "type": "function",
+      "name": "DevmgrServiceStubReleaseFuzzTest",
+      "filePath": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp",
+      "summary": "设备管理服务存根释放模糊测试函数，调用DevmgrServiceStubRelease测试服务存根的释放操作。",
+      "tags": ["模糊测试", "设备管理器"],
+      "params": [],
+      "startLine": 105,
+      "endLine": 108
+    },
+    {
+      "id": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp::HdfRemoteDispatcher",
+      "type": "class",
+      "name": "HdfRemoteDispatcher",
+      "filePath": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp",
+      "summary": "HDF远程调度器类，用于处理远程服务调度的分发逻辑。",
+      "tags": ["设备管理器"],
+      "startLine": 19,
+      "endLine": 19
+    },
+    {
+      "id": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.h",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "c",
+      "path": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.h",
+      "summary": "DevmgrServiceStub模糊测试头文件，声明AttachDeviceHostFuzzTest和DevmgrServiceStubReleaseFuzzTest函数接口。",
+      "tags": ["模糊测试", "设备管理器", "头文件"],
+      "languageNotes": "C头文件，提供模糊测试函数的声明。",
+      "metrics": { "importCount": 0, "exportCount": 0, "functionCount": 0, "classCount": 0, "totalLines": 14, "nonEmptyLines": 11 }
+    },
+    {
+      "id": "framework/test/fuzztest/devmgrservicestub_fuzzer/project.xml",
+      "type": "config",
+      "fileCategory": "config",
+      "language": "xml",
+      "path": "framework/test/fuzztest/devmgrservicestub_fuzzer/project.xml",
+      "summary": "DevmgrServiceStub模糊测试项目的XML配置文件，定义项目结构和构建参数。",
+      "tags": ["模糊测试", "设备管理器"],
+      "languageNotes": "XML项目配置文件，用于定义模糊测试项目的元数据和依赖关系。",
+      "metrics": { "totalLines": 17, "nonEmptyLines": 16 }
+    },
+    {
+      "id": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/BUILD.gn",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "gn",
+      "path": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/BUILD.gn",
+      "summary": "DevSvcManagerStub模糊测试的GN构建配置文件，定义编译目标、源文件和依赖项。",
+      "tags": ["模糊测试", "设备管理器", "构建配置"],
+      "languageNotes": "GN构建文件，配置设备服务管理器存根模糊测试的编译规则和链接依赖。",
+      "metrics": { "totalLines": 87, "nonEmptyLines": 78 }
+    },
+    {
+      "id": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/corpus/init",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "unknown",
+      "path": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/corpus/init",
+      "summary": "DevSvcManagerStub模糊测试的初始语料库种子文件，提供初始测试输入数据。",
+      "tags": ["模糊测试", "设备管理器"],
+      "languageNotes": "模糊测试语料库初始化文件，包含种子输入以引导模糊测试引擎。",
+      "metrics": { "totalLines": 7, "nonEmptyLines": 6 }
+    },
+    {
+      "id": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "cpp",
+      "path": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp",
+      "summary": "DevSvcManagerStub模糊测试入口文件，实现DevsvcManagerFuzzTest函数和HdfRemoteDispatcher类，测试设备服务管理器存根的远程调度和服务管理功能。",
+      "tags": ["模糊测试", "设备管理器"],
+      "languageNotes": "C++文件，包含模糊测试函数和HdfRemoteDispatcher类，覆盖设备服务管理器的远程服务调度、接口令牌写入和Dispatch操作。",
+      "metrics": { "importCount": 1, "exportCount": 1, "functionCount": 1, "classCount": 1, "totalLines": 126, "nonEmptyLines": 107 }
+    },
+    {
+      "id": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp::DevsvcManagerFuzzTest",
+      "type": "function",
+      "name": "DevsvcManagerFuzzTest",
+      "filePath": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp",
+      "summary": "设备服务管理器模糊测试核心函数，通过远程服务接口测试服务管理器存根操作，包括Sbuf操作、接口令牌写入和多次Dispatch调度。",
+      "tags": ["模糊测试", "设备管理器"],
+      "params": ["code", "data", "size"],
+      "startLine": 65,
+      "endLine": 110
+    },
+    {
+      "id": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp::HdfRemoteDispatcher",
+      "type": "class",
+      "name": "HdfRemoteDispatcher",
+      "filePath": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp",
+      "summary": "HDF远程调度器类，用于处理远程服务调度的分发逻辑。",
+      "tags": ["设备管理器"],
+      "startLine": 19,
+      "endLine": 19
+    },
+    {
+      "id": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.h",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "c",
+      "path": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.h",
+      "summary": "DevSvcManagerStub模糊测试头文件，声明DevsvcManagerFuzzTest函数接口。",
+      "tags": ["模糊测试", "设备管理器", "头文件"],
+      "languageNotes": "C头文件，提供DevsvcManagerFuzzTest函数的声明。",
+      "metrics": { "importCount": 0, "exportCount": 0, "functionCount": 0, "classCount": 0, "totalLines": 14, "nonEmptyLines": 11 }
+    },
+    {
+      "id": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/project.xml",
+      "type": "config",
+      "fileCategory": "config",
+      "language": "xml",
+      "path": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/project.xml",
+      "summary": "DevSvcManagerStub模糊测试项目的XML配置文件，定义项目结构和构建参数。",
+      "tags": ["模糊测试", "设备管理器"],
+      "languageNotes": "XML项目配置文件，用于定义模糊测试项目的元数据和依赖关系。",
+      "metrics": { "totalLines": 17, "nonEmptyLines": 16 }
+    },
+    {
+      "id": "framework/test/fuzztest/ioservice_fuzzer/ioserviceadapterobtain_fuzzer/BUILD.gn",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "gn",
+      "path": "framework/test/fuzztest/ioservice_fuzzer/ioserviceadapterobtain_fuzzer/BUILD.gn",
+      "summary": "IOService适配器获取模糊测试的GN构建配置文件，定义编译目标、源文件和依赖项。",
+      "tags": ["模糊测试", "IO服务", "构建配置"],
+      "languageNotes": "GN构建文件，配置IO服务适配器获取模糊测试的编译规则。对应的cpp实现在batch-95中。",
+      "metrics": { "totalLines": 32, "nonEmptyLines": 24 }
+    },
+    {
+      "id": "framework/test/fuzztest/ioservice_fuzzer/ioserviceadapterobtain_fuzzer/corpus/init",
+      "type": "file",
+      "fileCategory": "code",
+      "language": "unknown",
+      "path": "framework/test/fuzztest/ioservice_fuzzer/ioserviceadapterobtain_fuzzer/corpus/init",
+      "summary": "IOService适配器获取模糊测试的初始语料库种子文件，提供初始测试输入数据。",
+      "tags": ["模糊测试", "IO服务"],
+      "languageNotes": "模糊测试语料库初始化文件，包含种子输入以引导模糊测试引擎。",
+      "metrics": { "totalLines": 7, "nonEmptyLines": 6 }
+    }
+  ],
+  "edges": [
+    {
+      "source": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/loaddevice_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/loaddevice_fuzzer.h",
+      "type": "imports",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.h",
+      "type": "imports",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.h",
+      "type": "imports",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.h",
+      "type": "imports",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.h",
+      "type": "imports",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/project.xml",
+      "target": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/loaddevice_fuzzer.cpp",
+      "type": "configures",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/project.xml",
+      "target": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "type": "configures",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/BUILD.gn",
+      "target": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "type": "configures",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_service_fuzzer/project.xml",
+      "target": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp",
+      "type": "configures",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_service_fuzzer/BUILD.gn",
+      "target": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp",
+      "type": "configures",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgrservicestub_fuzzer/project.xml",
+      "target": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp",
+      "type": "configures",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgrservicestub_fuzzer/BUILD.gn",
+      "target": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp",
+      "type": "configures",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/project.xml",
+      "target": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp",
+      "type": "configures",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/BUILD.gn",
+      "target": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp",
+      "type": "configures",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/loaddevice_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/loaddevice_fuzzer.cpp::LoadDeviceFuzzTest",
+      "type": "contains",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp::UnloadDeviceFuzzTest",
+      "type": "contains",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp::ServiceFuzzTest",
+      "type": "contains",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp::AttachDeviceHostFuzzTest",
+      "type": "contains",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp::DevmgrServiceStubReleaseFuzzTest",
+      "type": "contains",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp::HdfRemoteDispatcher",
+      "type": "contains",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp::DevsvcManagerFuzzTest",
+      "type": "contains",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp::HdfRemoteDispatcher",
+      "type": "contains",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/loaddevice_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/loaddevice_fuzzer.cpp::LoadDeviceFuzzTest",
+      "type": "exports",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp::UnloadDeviceFuzzTest",
+      "type": "exports",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp::HdfRemoteDispatcher",
+      "type": "exports",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp::HdfRemoteDispatcher",
+      "type": "exports",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/loaddevice_fuzzer.cpp::LoadDeviceFuzzTest",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/loaddevice_fuzzer.cpp::LoadDeviceFuzzTest",
+      "target": "WriteBuffer",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/loaddevice_fuzzer.cpp::LoadDeviceFuzzTest",
+      "target": "ReadString",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/loaddevice_fuzzer.cpp::LoadDeviceFuzzTest",
+      "target": "LoadDevice",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp::UnloadDeviceFuzzTest",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp::UnloadDeviceFuzzTest",
+      "target": "WriteBuffer",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp::UnloadDeviceFuzzTest",
+      "target": "ReadString",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp::UnloadDeviceFuzzTest",
+      "target": "LoadDevice",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_cpp_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp::UnloadDeviceFuzzTest",
+      "target": "UnloadDevice",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp::ServiceFuzzTest",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp::ServiceFuzzTest",
+      "target": "WriteBuffer",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp::ServiceFuzzTest",
+      "target": "ReadCString",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp::ServiceFuzzTest",
+      "target": "HdfIoServiceBind",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp::ServiceFuzzTest",
+      "target": "DevmgrServiceCreate",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp::ServiceFuzzTest",
+      "target": "DevmgrServiceGetInstance",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp::ServiceFuzzTest",
+      "target": "reinterpret_cast<struct DevmgrService *>",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp::ServiceFuzzTest",
+      "target": "DevmgrServiceLoadLeftDriver",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp::ServiceFuzzTest",
+      "target": "PowerStateChange",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_service_fuzzer/service_fuzzer.cpp::ServiceFuzzTest",
+      "target": "DevmgrServiceRelease",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp::AttachDeviceHostFuzzTest",
+      "target": "GetDevmgrServiceStubInstance",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp::AttachDeviceHostFuzzTest",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp::AttachDeviceHostFuzzTest",
+      "target": "HdfSbufTypedObtain",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp::AttachDeviceHostFuzzTest",
+      "target": "HdfSbufRecycle",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp::AttachDeviceHostFuzzTest",
+      "target": "HdfRemoteServiceWriteInterfaceToken",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp::AttachDeviceHostFuzzTest",
+      "target": "HdfSbufWriteBuffer",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp::AttachDeviceHostFuzzTest",
+      "target": "Dispatch",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp::AttachDeviceHostFuzzTest",
+      "target": "reinterpret_cast<HdfRemoteService *>",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgrservicestub_fuzzer/devmgrservicestub_fuzzer.cpp::DevmgrServiceStubReleaseFuzzTest",
+      "target": "DevmgrServiceStubRelease",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp::DevsvcManagerFuzzTest",
+      "target": "GetDevSvcManagerStubInstance",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp::DevsvcManagerFuzzTest",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp::DevsvcManagerFuzzTest",
+      "target": "HdfSbufTypedObtain",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp::DevsvcManagerFuzzTest",
+      "target": "HdfSbufRecycle",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp::DevsvcManagerFuzzTest",
+      "target": "HdfRemoteServiceWriteInterfaceToken",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp::DevsvcManagerFuzzTest",
+      "target": "HdfSbufWriteBuffer",
+      "type": "calls",
+      "direction": "forward"
+    },
+    {
+      "source": "framework/test/fuzztest/devsvcmanagerstub_fuzzer/devsvcmanagerstub_fuzzer.cpp::DevsvcManagerFuzzTest",
+      "target": "Dispatch",
+      "type": "calls",
+      "direction": "forward"
+    }
+  ]
+}

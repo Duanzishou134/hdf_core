@@ -1,0 +1,1035 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "adapter/khdf/linux/test/Makefile",
+      "language": "makefile",
+      "fileCategory": "infra",
+      "totalLines": 137,
+      "nonEmptyLines": 126,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "stepCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/test/osal/include/osal_test_type.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/test/platform/i2c/i2c_adapter_dummy.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 131,
+      "nonEmptyLines": 115,
+      "functions": [
+        {
+          "name": "EchoI2cMsgs",
+          "startLine": 30,
+          "endLine": 53,
+          "params": [
+            "msgs",
+            "count"
+          ]
+        },
+        {
+          "name": "DummyI2cTransEcho",
+          "startLine": 55,
+          "endLine": 67,
+          "params": [
+            "cntlr",
+            "msgs",
+            "count"
+          ]
+        },
+        {
+          "name": "DummyI2cBind",
+          "startLine": 73,
+          "endLine": 77,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "DummyI2cInit",
+          "startLine": 79,
+          "endLine": 106,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "DummyI2cRelease",
+          "startLine": 108,
+          "endLine": 122,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "I2cMethod",
+          "startLine": 69,
+          "endLine": 69,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 124,
+          "endLine": 124,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "I2cMethod",
+          "line": 69,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 124,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "EchoI2cMsgs",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 40
+        },
+        {
+          "caller": "EchoI2cMsgs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 42
+        },
+        {
+          "caller": "EchoI2cMsgs",
+          "callee": "memcpy_s",
+          "lineNumber": 46
+        },
+        {
+          "caller": "EchoI2cMsgs",
+          "callee": "memset_s",
+          "lineNumber": 48
+        },
+        {
+          "caller": "EchoI2cMsgs",
+          "callee": "OsalMemFree",
+          "lineNumber": 50
+        },
+        {
+          "caller": "DummyI2cTransEcho",
+          "callee": "HDF_LOGE",
+          "lineNumber": 58
+        },
+        {
+          "caller": "DummyI2cTransEcho",
+          "callee": "HDF_LOGE",
+          "lineNumber": 62
+        },
+        {
+          "caller": "DummyI2cTransEcho",
+          "callee": "EchoI2cMsgs",
+          "lineNumber": 66
+        },
+        {
+          "caller": "DummyI2cInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 87
+        },
+        {
+          "caller": "DummyI2cInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 89
+        },
+        {
+          "caller": "DummyI2cInit",
+          "callee": "I2cCntlrAdd",
+          "lineNumber": 97
+        },
+        {
+          "caller": "DummyI2cInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 99
+        },
+        {
+          "caller": "DummyI2cInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 100
+        },
+        {
+          "caller": "DummyI2cInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "DummyI2cRelease",
+          "callee": "I2cCntlrPut",
+          "lineNumber": 117
+        },
+        {
+          "caller": "DummyI2cRelease",
+          "callee": "I2cCntlrRemove",
+          "lineNumber": 118
+        },
+        {
+          "caller": "DummyI2cRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 119
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 5,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/test/test_helper_driver/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 41,
+      "nonEmptyLines": 37,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/linux/test/test_helper_driver/src/Makefile",
+      "language": "makefile",
+      "fileCategory": "infra",
+      "totalLines": 44,
+      "nonEmptyLines": 35,
+      "steps": [
+        {
+          "name": "default",
+          "startLine": 35,
+          "endLine": 37
+        },
+        {
+          "name": "clean",
+          "startLine": 38,
+          "endLine": 45
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "stepCount": 2
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/test/test_helper_driver/src/test_helper_driver.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 91,
+      "nonEmptyLines": 79,
+      "functions": [
+        {
+          "name": "HelperDriverDispatch",
+          "startLine": 31,
+          "endLine": 52,
+          "params": [
+            "client",
+            "cmdId",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "HdfHelperDriverBind",
+          "startLine": 54,
+          "endLine": 68,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfHelperDriverInit",
+          "startLine": 70,
+          "endLine": 75,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfHelperDriverRelease",
+          "startLine": 77,
+          "endLine": 81,
+          "params": [
+            "deviceObject"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 83,
+          "endLine": 83,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfDriverEntry",
+          "line": 83,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HelperDriverDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 38
+        },
+        {
+          "caller": "HelperDriverDispatch",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 41
+        },
+        {
+          "caller": "HelperDriverDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 42
+        },
+        {
+          "caller": "HelperDriverDispatch",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 46
+        },
+        {
+          "caller": "HelperDriverDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 47
+        },
+        {
+          "caller": "HdfHelperDriverBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 61
+        },
+        {
+          "caller": "HdfHelperDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 73
+        },
+        {
+          "caller": "HdfHelperDriverRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 80
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/test/test_khdf.mk",
+      "language": "mk",
+      "fileCategory": "code",
+      "totalLines": 84,
+      "nonEmptyLines": 82,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "stepCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/utils/Makefile",
+      "language": "makefile",
+      "fileCategory": "infra",
+      "totalLines": 32,
+      "nonEmptyLines": 31,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "stepCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos_m/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 93,
+      "nonEmptyLines": 88,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos_m/core/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 79,
+      "nonEmptyLines": 76,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos_m/core/common/src/devmgr_service_start.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 163,
+      "nonEmptyLines": 142,
+      "functions": [
+        {
+          "name": "HdfGetServiceNameByDeviceClass",
+          "startLine": 46,
+          "endLine": 56,
+          "params": [
+            "deviceClass",
+            "reply"
+          ]
+        },
+        {
+          "name": "HdfLoadDriverByServiceName",
+          "startLine": 58,
+          "endLine": 69,
+          "params": [
+            "svcName"
+          ]
+        },
+        {
+          "name": "DeviceManagerUnloadService",
+          "startLine": 71,
+          "endLine": 78,
+          "params": [
+            "svcName"
+          ]
+        },
+        {
+          "name": "DeviceManagerSetQuickLoad",
+          "startLine": 80,
+          "endLine": 83,
+          "params": [
+            "loadFlag"
+          ]
+        },
+        {
+          "name": "DeviceManagerIsQuickLoad",
+          "startLine": 85,
+          "endLine": 88,
+          "params": []
+        },
+        {
+          "name": "DevmgrPmSuspend",
+          "startLine": 90,
+          "endLine": 110,
+          "params": [
+            "mode"
+          ]
+        },
+        {
+          "name": "DevmgrPmResume",
+          "startLine": 112,
+          "endLine": 126,
+          "params": [
+            "mode"
+          ]
+        },
+        {
+          "name": "DeviceManagerStart",
+          "startLine": 128,
+          "endLine": 153,
+          "params": []
+        },
+        {
+          "name": "DeviceManagerStartStep2",
+          "startLine": 155,
+          "endLine": 163,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfGetServiceNameByDeviceClass",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "HdfLoadDriverByServiceName",
+          "line": 58,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceManagerUnloadService",
+          "line": 71,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceManagerSetQuickLoad",
+          "line": 80,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceManagerIsQuickLoad",
+          "line": 85,
+          "isDefault": false
+        },
+        {
+          "name": "DevmgrPmSuspend",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "DevmgrPmResume",
+          "line": 112,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceManagerStart",
+          "line": 128,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceManagerStartStep2",
+          "line": 155,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfGetServiceNameByDeviceClass",
+          "callee": "HdfSbufFlush",
+          "lineNumber": 52
+        },
+        {
+          "caller": "HdfGetServiceNameByDeviceClass",
+          "callee": "DevSvcManagerListService",
+          "lineNumber": 53
+        },
+        {
+          "caller": "HdfGetServiceNameByDeviceClass",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 54
+        },
+        {
+          "caller": "HdfLoadDriverByServiceName",
+          "callee": "HDF_LOGE",
+          "lineNumber": 61
+        },
+        {
+          "caller": "HdfLoadDriverByServiceName",
+          "callee": "DevSvcManagerClntSubscribeService",
+          "lineNumber": 68
+        },
+        {
+          "caller": "DeviceManagerUnloadService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 74
+        },
+        {
+          "caller": "DeviceManagerUnloadService",
+          "callee": "DevSvcManagerClntUnsubscribeService",
+          "lineNumber": 77
+        },
+        {
+          "caller": "DevmgrPmSuspend",
+          "callee": "HDF_LOGI",
+          "lineNumber": 96
+        },
+        {
+          "caller": "DevmgrPmSuspend",
+          "callee": "DevmgrServiceGetInstance",
+          "lineNumber": 97
+        },
+        {
+          "caller": "DevmgrPmSuspend",
+          "callee": "PowerStateChange",
+          "lineNumber": 102
+        },
+        {
+          "caller": "DevmgrPmSuspend",
+          "callee": "HDF_LOGE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "DevmgrPmSuspend",
+          "callee": "PowerStateChange",
+          "lineNumber": 104
+        },
+        {
+          "caller": "DevmgrPmSuspend",
+          "callee": "HDF_LOGI",
+          "lineNumber": 108
+        },
+        {
+          "caller": "DevmgrPmResume",
+          "callee": "HDF_LOGI",
+          "lineNumber": 118
+        },
+        {
+          "caller": "DevmgrPmResume",
+          "callee": "DevmgrServiceGetInstance",
+          "lineNumber": 119
+        },
+        {
+          "caller": "DevmgrPmResume",
+          "callee": "PowerStateChange",
+          "lineNumber": 124
+        },
+        {
+          "caller": "DevmgrPmResume",
+          "callee": "HDF_LOGI",
+          "lineNumber": 125
+        },
+        {
+          "caller": "DeviceManagerStart",
+          "callee": "DevmgrServiceGetInstance",
+          "lineNumber": 130
+        },
+        {
+          "caller": "DeviceManagerStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 131
+        },
+        {
+          "caller": "DeviceManagerStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 133
+        },
+        {
+          "caller": "DeviceManagerStart",
+          "callee": "StartService",
+          "lineNumber": 136
+        },
+        {
+          "caller": "DeviceManagerStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 138
+        },
+        {
+          "caller": "DeviceManagerStart",
+          "callee": "LOS_PmRegister",
+          "lineNumber": 147
+        },
+        {
+          "caller": "DeviceManagerStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 148
+        },
+        {
+          "caller": "DeviceManagerStartStep2",
+          "callee": "DeviceManagerIsQuickLoad",
+          "lineNumber": 157
+        },
+        {
+          "caller": "DeviceManagerStartStep2",
+          "callee": "HDF_LOGW",
+          "lineNumber": 158
+        },
+        {
+          "caller": "DeviceManagerStartStep2",
+          "callee": "DevmgrServiceGetInstance",
+          "lineNumber": 161
+        },
+        {
+          "caller": "DeviceManagerStartStep2",
+          "callee": "DevmgrServiceLoadLeftDriver",
+          "lineNumber": 162
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 9,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos_m/core/common/src/devsmall_object_config.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 92,
+      "nonEmptyLines": 89,
+      "classes": [
+        {
+          "name": "HdfObjectCreator",
+          "startLine": 42,
+          "endLine": 42,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfObjectCreator",
+          "line": 42,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos_m/core/common/src/hdf_device_node_ext.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 85,
+      "nonEmptyLines": 76,
+      "functions": [
+        {
+          "name": "DeviceNodeExtPublishService",
+          "startLine": 42,
+          "endLine": 55,
+          "params": [
+            "inst"
+          ]
+        },
+        {
+          "name": "DeviceNodeExtConstruct",
+          "startLine": 57,
+          "endLine": 64,
+          "params": [
+            "inst"
+          ]
+        },
+        {
+          "name": "DeviceNodeExtRelease",
+          "startLine": 77,
+          "endLine": 84,
+          "params": [
+            "object"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DeviceNodeExtRelease",
+          "line": 77,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DeviceNodeExtPublishService",
+          "callee": "HdfDeviceNodePublishPublicService",
+          "lineNumber": 49
+        },
+        {
+          "caller": "DeviceNodeExtPublishService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 51
+        },
+        {
+          "caller": "DeviceNodeExtConstruct",
+          "callee": "HdfDeviceNodeConstruct",
+          "lineNumber": 61
+        },
+        {
+          "caller": "DeviceNodeExtRelease",
+          "callee": "HdfDeviceNodeDestruct",
+          "lineNumber": 81
+        },
+        {
+          "caller": "DeviceNodeExtRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 82
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos_m/hdf.gni",
+      "language": "gni",
+      "fileCategory": "code",
+      "totalLines": 114,
+      "nonEmptyLines": 103,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos_m/hdi_mini.gni",
+      "language": "gni",
+      "fileCategory": "code",
+      "totalLines": 133,
+      "nonEmptyLines": 115,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos_m/Kconfig",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 189,
+      "nonEmptyLines": 168,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos_m/model/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 33,
+      "nonEmptyLines": 31,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos_m/model/storage/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 66,
+      "nonEmptyLines": 59,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos_m/model/storage/include/mmc/ff_gen_drv.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 36,
+      "nonEmptyLines": 33,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos_m/model/storage/include/mmc/mmc_block_lite.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 54,
+      "nonEmptyLines": 48,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos_m/model/storage/Kconfig",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 33,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos_m/model/storage/src/mmc/mmc_block_lite.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 231,
+      "nonEmptyLines": 197,
+      "functions": [
+        {
+          "name": "DiskMmcInit",
+          "startLine": 36,
+          "endLine": 46,
+          "params": [
+            "pd"
+          ]
+        },
+        {
+          "name": "DiskMmcStatus",
+          "startLine": 48,
+          "endLine": 70,
+          "params": [
+            "pd"
+          ]
+        },
+        {
+          "name": "DisckMmcRead",
+          "startLine": 72,
+          "endLine": 97,
+          "params": [
+            "pd",
+            "buffer",
+            "startSector",
+            "nSectors"
+          ]
+        },
+        {
+          "name": "DiskMmcWrite",
+          "startLine": 99,
+          "endLine": 124,
+          "params": [
+            "pd",
+            "buffer",
+            "startSector",
+            "nSectors"
+          ]
+        },
+        {
+          "name": "DiskMmcIoctl",
+          "startLine": 126,
+          "endLine": 159,
+          "params": [
+            "pd",
+            "cmd",
+            "buffer"
+          ]
+        },
+        {
+          "name": "MmcBlockAdd",
+          "startLine": 169,
+          "endLine": 188,
+          "params": [
+            "mmcDevice",
+            "mb"
+          ]
+        },
+        {
+          "name": "MmcBlockOsInit",
+          "startLine": 190,
+          "endLine": 205,
+          "params": [
+            "mmcDevice"
+          ]
+        },
+        {
+          "name": "MmcBlockRemove",
+          "startLine": 207,
+          "endLine": 223,
+          "params": [
+            "mmcDevice"
+          ]
+        },
+        {
+          "name": "MmcBlockOsUninit",
+          "startLine": 225,
+          "endLine": 231,
+          "params": [
+            "mmcDevice"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "DiskioMmcHandler",
+          "startLine": 34,
+          "endLine": 34,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "DiskioMmcOps",
+          "startLine": 161,
+          "endLine": 161,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "DiskioMmcHandler",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "DiskioMmcOps",
+          "line": 161,
+          "isDefault": false
+        },
+        {
+          "name": "MmcBlockOsInit",
+          "line": 190,
+          "isDefault": false
+        },
+        {
+          "name": "MmcBlockOsUninit",
+          "line": 225,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DiskMmcStatus",
+          "callee": "MmcDeviceIsPresent",
+          "lineNumber": 65
+        },
+        {
+          "caller": "DisckMmcRead",
+          "callee": "MmcDeviceRead",
+          "lineNumber": 92
+        },
+        {
+          "caller": "DiskMmcWrite",
+          "callee": "MmcDeviceWrite",
+          "lineNumber": 119
+        },
+        {
+          "caller": "MmcBlockOsInit",
+          "callee": "MmcBlockAdd",
+          "lineNumber": 200
+        },
+        {
+          "caller": "MmcBlockOsUninit",
+          "callee": "MmcBlockRemove",
+          "lineNumber": 230
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 9,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos_m/network/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 41,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos_m/network/include/net_device_adapter.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 49,
+      "nonEmptyLines": 44,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos_m/network/include/net_device_types_adapter.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 46,
+      "nonEmptyLines": 42,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

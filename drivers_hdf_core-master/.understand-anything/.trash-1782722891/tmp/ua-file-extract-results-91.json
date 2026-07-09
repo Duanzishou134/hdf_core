@@ -1,0 +1,1826 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/support/platform/test/fuzztest/rtc_fuzzer/rtc_fuzzer.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 85,
+      "nonEmptyLines": 77,
+      "functions": [
+        {
+          "name": "RtcFuzzTest",
+          "startLine": 34,
+          "endLine": 67,
+          "params": [
+            "data",
+            "size"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AllParameters",
+          "startLine": 25,
+          "endLine": 31,
+          "methods": [],
+          "properties": [
+            "desFreq",
+            "desValue",
+            "desEnable",
+            "paraTime",
+            "paraAlarmIndex"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AllParameters",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "RtcFuzzTest",
+          "callee": "reinterpret_cast<const struct AllParameters *>",
+          "lineNumber": 38
+        },
+        {
+          "caller": "RtcFuzzTest",
+          "callee": "randNum",
+          "lineNumber": 40
+        },
+        {
+          "caller": "RtcFuzzTest",
+          "callee": "RtcOpen",
+          "lineNumber": 41
+        },
+        {
+          "caller": "RtcFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 43
+        },
+        {
+          "caller": "RtcFuzzTest",
+          "callee": "static_cast<ApiTestCmd>",
+          "lineNumber": 46
+        },
+        {
+          "caller": "RtcFuzzTest",
+          "callee": "RtcWriteTime",
+          "lineNumber": 48
+        },
+        {
+          "caller": "RtcFuzzTest",
+          "callee": "RtcWriteAlarm",
+          "lineNumber": 51
+        },
+        {
+          "caller": "RtcFuzzTest",
+          "callee": "RtcAlarmInterruptEnable",
+          "lineNumber": 54
+        },
+        {
+          "caller": "RtcFuzzTest",
+          "callee": "RtcSetFreq",
+          "lineNumber": 57
+        },
+        {
+          "caller": "RtcFuzzTest",
+          "callee": "RtcWriteReg",
+          "lineNumber": 60
+        },
+        {
+          "caller": "RtcFuzzTest",
+          "callee": "RtcClose",
+          "lineNumber": 65
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "HDF_LOGE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "HDF_LOGE",
+          "lineNumber": 80
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "OHOS::RtcFuzzTest",
+          "lineNumber": 83
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/rtc_fuzzer/rtc_fuzzer.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/spi_fuzzer/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 18,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/spi_fuzzer/corpus/init",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 7,
+      "nonEmptyLines": 6,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/spi_fuzzer/project.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 18,
+      "nonEmptyLines": 17,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/spi_fuzzer/spi_fuzzer.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 127,
+      "nonEmptyLines": 117,
+      "functions": [
+        {
+          "name": "SpiFuzzDoTest",
+          "startLine": 39,
+          "endLine": 57,
+          "params": [
+            "handle",
+            "info",
+            "msg",
+            "cfg"
+          ]
+        },
+        {
+          "name": "SpiFuzzTest",
+          "startLine": 59,
+          "endLine": 109,
+          "params": [
+            "data",
+            "size"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AllParameters",
+          "startLine": 27,
+          "endLine": 36,
+          "methods": [],
+          "properties": [
+            "descSpeed",
+            "descDelay",
+            "descKeep",
+            "desMaxSpeedHz",
+            "desMode",
+            "desTransferMode",
+            "desBitsPerWord",
+            "buf"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AllParameters",
+          "line": 27,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SpiFuzzDoTest",
+          "callee": "randNum",
+          "lineNumber": 43
+        },
+        {
+          "caller": "SpiFuzzDoTest",
+          "callee": "static_cast<ApiNumber>",
+          "lineNumber": 44
+        },
+        {
+          "caller": "SpiFuzzDoTest",
+          "callee": "SpiTransfer",
+          "lineNumber": 46
+        },
+        {
+          "caller": "SpiFuzzDoTest",
+          "callee": "SpiWrite",
+          "lineNumber": 49
+        },
+        {
+          "caller": "SpiFuzzDoTest",
+          "callee": "SpiSetCfg",
+          "lineNumber": 52
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "reinterpret_cast<const struct AllParameters *>",
+          "lineNumber": 65
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "reinterpret_cast<uint8_t *>",
+          "lineNumber": 73
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "malloc",
+          "lineNumber": 73
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "reinterpret_cast<uint8_t *>",
+          "lineNumber": 78
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "malloc",
+          "lineNumber": 78
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 80
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "free",
+          "lineNumber": 81
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "memcpy_s",
+          "lineNumber": 85
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "reinterpret_cast<void *>",
+          "lineNumber": 85
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "free",
+          "lineNumber": 86
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "free",
+          "lineNumber": 88
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 90
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "SpiOpen",
+          "lineNumber": 97
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 99
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "SpiFuzzDoTest",
+          "lineNumber": 102
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "free",
+          "lineNumber": 103
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "free",
+          "lineNumber": 105
+        },
+        {
+          "caller": "SpiFuzzTest",
+          "callee": "SpiClose",
+          "lineNumber": 107
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "HDF_LOGE",
+          "lineNumber": 117
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "HDF_LOGE",
+          "lineNumber": 122
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "OHOS::SpiFuzzTest",
+          "lineNumber": 125
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/spi_fuzzer/spi_fuzzer.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 20,
+      "nonEmptyLines": 16,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/uart_fuzzer/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 18,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/uart_fuzzer/corpus/init",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 7,
+      "nonEmptyLines": 6,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/uart_fuzzer/project.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 18,
+      "nonEmptyLines": 17,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/uart_fuzzer/uart_fuzzer.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 77,
+      "nonEmptyLines": 69,
+      "functions": [
+        {
+          "name": "UartFuzzTest",
+          "startLine": 32,
+          "endLine": 59,
+          "params": [
+            "data",
+            "size"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AllParameters",
+          "startLine": 25,
+          "endLine": 29,
+          "methods": [],
+          "properties": [
+            "desBaudRate",
+            "paraAttribute",
+            "paraMode"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AllParameters",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "UartFuzzTest",
+          "callee": "reinterpret_cast<const struct AllParameters *>",
+          "lineNumber": 36
+        },
+        {
+          "caller": "UartFuzzTest",
+          "callee": "randNum",
+          "lineNumber": 38
+        },
+        {
+          "caller": "UartFuzzTest",
+          "callee": "UartOpen",
+          "lineNumber": 39
+        },
+        {
+          "caller": "UartFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 41
+        },
+        {
+          "caller": "UartFuzzTest",
+          "callee": "static_cast<ApiTestCmd>",
+          "lineNumber": 44
+        },
+        {
+          "caller": "UartFuzzTest",
+          "callee": "UartSetBaud",
+          "lineNumber": 46
+        },
+        {
+          "caller": "UartFuzzTest",
+          "callee": "UartSetAttribute",
+          "lineNumber": 49
+        },
+        {
+          "caller": "UartFuzzTest",
+          "callee": "const_cast<struct UartAttribute *>",
+          "lineNumber": 49
+        },
+        {
+          "caller": "UartFuzzTest",
+          "callee": "UartSetTransMode",
+          "lineNumber": 52
+        },
+        {
+          "caller": "UartFuzzTest",
+          "callee": "static_cast<enum UartTransMode>",
+          "lineNumber": 52
+        },
+        {
+          "caller": "UartFuzzTest",
+          "callee": "UartClose",
+          "lineNumber": 57
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "HDF_LOGE",
+          "lineNumber": 67
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "HDF_LOGE",
+          "lineNumber": 72
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "OHOS::UartFuzzTest",
+          "lineNumber": 75
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/uart_fuzzer/uart_fuzzer.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 20,
+      "nonEmptyLines": 16,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/watchdog_fuzzer/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 18,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/watchdog_fuzzer/corpus/init",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 7,
+      "nonEmptyLines": 6,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/watchdog_fuzzer/project.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 18,
+      "nonEmptyLines": 17,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/watchdog_fuzzer/watchdog_fuzzer.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 38,
+      "nonEmptyLines": 33,
+      "functions": [
+        {
+          "name": "WatchdogFuzzTest",
+          "startLine": 14,
+          "endLine": 29,
+          "params": [
+            "data",
+            "size"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "WatchdogFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 19
+        },
+        {
+          "caller": "WatchdogFuzzTest",
+          "callee": "WatchdogOpen",
+          "lineNumber": 22
+        },
+        {
+          "caller": "WatchdogFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 23
+        },
+        {
+          "caller": "WatchdogFuzzTest",
+          "callee": "WatchdogSetTimeout",
+          "lineNumber": 26
+        },
+        {
+          "caller": "WatchdogFuzzTest",
+          "callee": "reinterpret_cast<const uint32_t *>",
+          "lineNumber": 26
+        },
+        {
+          "caller": "WatchdogFuzzTest",
+          "callee": "WatchdogClose",
+          "lineNumber": 27
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "OHOS::WatchdogFuzzTest",
+          "lineNumber": 36
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/watchdog_fuzzer/watchdog_fuzzer.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 19,
+      "nonEmptyLines": 15,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/test/unittest/common/hdf_adc_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 96,
+      "nonEmptyLines": 85,
+      "functions": [
+        {
+          "name": "SetUpTestCase",
+          "startLine": 30,
+          "endLine": 33,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 35,
+          "endLine": 38,
+          "params": []
+        },
+        {
+          "name": "SetUp",
+          "startLine": 40,
+          "endLine": 42,
+          "params": []
+        },
+        {
+          "name": "TearDown",
+          "startLine": 44,
+          "endLine": 46,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfAdcTest",
+          "startLine": 22,
+          "endLine": 28,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetUpTestCase",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "HdfAdcTest",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "SetUpTestCase",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 44,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SetUpTestCase",
+          "callee": "HdfTestOpenService",
+          "lineNumber": 32
+        },
+        {
+          "caller": "TearDownTestCase",
+          "callee": "HdfTestCloseService",
+          "lineNumber": 37
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/support/platform/test/unittest/common/hdf_can_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 162,
+      "nonEmptyLines": 144,
+      "functions": [
+        {
+          "name": "SetUpTestCase",
+          "startLine": 30,
+          "endLine": 33,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 35,
+          "endLine": 38,
+          "params": []
+        },
+        {
+          "name": "SetUp",
+          "startLine": 40,
+          "endLine": 40,
+          "params": []
+        },
+        {
+          "name": "TearDown",
+          "startLine": 42,
+          "endLine": 42,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfCanTest",
+          "startLine": 22,
+          "endLine": 28,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetUpTestCase",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "HdfCanTest",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "SetUpTestCase",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 42,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SetUpTestCase",
+          "callee": "HdfTestOpenService",
+          "lineNumber": 32
+        },
+        {
+          "caller": "TearDownTestCase",
+          "callee": "HdfTestCloseService",
+          "lineNumber": 37
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/support/platform/test/unittest/common/hdf_clock_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 164,
+      "nonEmptyLines": 147,
+      "functions": [
+        {
+          "name": "SetUpTestCase",
+          "startLine": 30,
+          "endLine": 33,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 35,
+          "endLine": 38,
+          "params": []
+        },
+        {
+          "name": "SetUp",
+          "startLine": 40,
+          "endLine": 42,
+          "params": []
+        },
+        {
+          "name": "TearDown",
+          "startLine": 44,
+          "endLine": 46,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfClockTest",
+          "startLine": 22,
+          "endLine": 28,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetUpTestCase",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "HdfClockTest",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "SetUpTestCase",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 44,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SetUpTestCase",
+          "callee": "HdfTestOpenService",
+          "lineNumber": 32
+        },
+        {
+          "caller": "TearDownTestCase",
+          "callee": "HdfTestCloseService",
+          "lineNumber": 37
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/support/platform/test/unittest/common/hdf_dac_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 96,
+      "nonEmptyLines": 85,
+      "functions": [
+        {
+          "name": "SetUpTestCase",
+          "startLine": 30,
+          "endLine": 33,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 35,
+          "endLine": 38,
+          "params": []
+        },
+        {
+          "name": "SetUp",
+          "startLine": 40,
+          "endLine": 42,
+          "params": []
+        },
+        {
+          "name": "TearDown",
+          "startLine": 44,
+          "endLine": 46,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfLiteDacTest",
+          "startLine": 22,
+          "endLine": 28,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetUpTestCase",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "HdfLiteDacTest",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "SetUpTestCase",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 44,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SetUpTestCase",
+          "callee": "HdfTestOpenService",
+          "lineNumber": 32
+        },
+        {
+          "caller": "TearDownTestCase",
+          "callee": "HdfTestCloseService",
+          "lineNumber": 37
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/support/platform/test/unittest/common/hdf_emmc_mini_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 143,
+      "nonEmptyLines": 126,
+      "functions": [
+        {
+          "name": "SetUpTestCase",
+          "startLine": 23,
+          "endLine": 25,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 27,
+          "endLine": 29,
+          "params": []
+        },
+        {
+          "name": "SetUp",
+          "startLine": 31,
+          "endLine": 33,
+          "params": []
+        },
+        {
+          "name": "TearDown",
+          "startLine": 35,
+          "endLine": 37,
+          "params": []
+        },
+        {
+          "name": "EmmcMiniGetCardStateTest",
+          "startLine": 39,
+          "endLine": 61,
+          "params": []
+        },
+        {
+          "name": "EmmcMiniGetCardCsdTest",
+          "startLine": 63,
+          "endLine": 84,
+          "params": []
+        },
+        {
+          "name": "EmmcMiniGetCardInfoTest",
+          "startLine": 86,
+          "endLine": 107,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfEmmcMiniTest",
+          "startLine": 15,
+          "endLine": 21,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetUpTestCase",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "HdfEmmcMiniTest",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "SetUpTestCase",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 35,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "EmmcMiniGetCardStateTest",
+          "callee": "EmmcOpen",
+          "lineNumber": 46
+        },
+        {
+          "caller": "EmmcMiniGetCardStateTest",
+          "callee": "printf",
+          "lineNumber": 48
+        },
+        {
+          "caller": "EmmcMiniGetCardStateTest",
+          "callee": "EmmcGetCardState",
+          "lineNumber": 52
+        },
+        {
+          "caller": "EmmcMiniGetCardStateTest",
+          "callee": "printf",
+          "lineNumber": 54
+        },
+        {
+          "caller": "EmmcMiniGetCardStateTest",
+          "callee": "EmmcClose",
+          "lineNumber": 55
+        },
+        {
+          "caller": "EmmcMiniGetCardStateTest",
+          "callee": "EmmcClose",
+          "lineNumber": 58
+        },
+        {
+          "caller": "EmmcMiniGetCardStateTest",
+          "callee": "printf",
+          "lineNumber": 59
+        },
+        {
+          "caller": "EmmcMiniGetCardCsdTest",
+          "callee": "EmmcOpen",
+          "lineNumber": 70
+        },
+        {
+          "caller": "EmmcMiniGetCardCsdTest",
+          "callee": "printf",
+          "lineNumber": 72
+        },
+        {
+          "caller": "EmmcMiniGetCardCsdTest",
+          "callee": "EmmcGetCardCsd",
+          "lineNumber": 75
+        },
+        {
+          "caller": "EmmcMiniGetCardCsdTest",
+          "callee": "printf",
+          "lineNumber": 77
+        },
+        {
+          "caller": "EmmcMiniGetCardCsdTest",
+          "callee": "EmmcClose",
+          "lineNumber": 78
+        },
+        {
+          "caller": "EmmcMiniGetCardCsdTest",
+          "callee": "EmmcClose",
+          "lineNumber": 81
+        },
+        {
+          "caller": "EmmcMiniGetCardCsdTest",
+          "callee": "printf",
+          "lineNumber": 82
+        },
+        {
+          "caller": "EmmcMiniGetCardInfoTest",
+          "callee": "EmmcOpen",
+          "lineNumber": 93
+        },
+        {
+          "caller": "EmmcMiniGetCardInfoTest",
+          "callee": "printf",
+          "lineNumber": 95
+        },
+        {
+          "caller": "EmmcMiniGetCardInfoTest",
+          "callee": "EmmcGetCardInfo",
+          "lineNumber": 98
+        },
+        {
+          "caller": "EmmcMiniGetCardInfoTest",
+          "callee": "printf",
+          "lineNumber": 100
+        },
+        {
+          "caller": "EmmcMiniGetCardInfoTest",
+          "callee": "EmmcClose",
+          "lineNumber": 101
+        },
+        {
+          "caller": "EmmcMiniGetCardInfoTest",
+          "callee": "EmmcClose",
+          "lineNumber": 104
+        },
+        {
+          "caller": "EmmcMiniGetCardInfoTest",
+          "callee": "printf",
+          "lineNumber": 105
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/support/platform/test/unittest/common/hdf_emmc_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 74,
+      "nonEmptyLines": 63,
+      "functions": [
+        {
+          "name": "SetUpTestCase",
+          "startLine": 34,
+          "endLine": 37,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 39,
+          "endLine": 42,
+          "params": []
+        },
+        {
+          "name": "SetUp",
+          "startLine": 44,
+          "endLine": 46,
+          "params": []
+        },
+        {
+          "name": "TearDown",
+          "startLine": 48,
+          "endLine": 50,
+          "params": []
+        },
+        {
+          "name": "TestUserEmmcGetCid",
+          "startLine": 52,
+          "endLine": 61,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfEmmcTest",
+          "startLine": 26,
+          "endLine": 32,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetUpTestCase",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "HdfEmmcTest",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "SetUpTestCase",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 48,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SetUpTestCase",
+          "callee": "HdfTestOpenService",
+          "lineNumber": 36
+        },
+        {
+          "caller": "TearDownTestCase",
+          "callee": "HdfTestCloseService",
+          "lineNumber": 41
+        },
+        {
+          "caller": "TestUserEmmcGetCid",
+          "callee": "EmmcGetHuid",
+          "lineNumber": 57
+        },
+        {
+          "caller": "TestUserEmmcGetCid",
+          "callee": "printf",
+          "lineNumber": 59
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/support/platform/test/unittest/common/hdf_gpio_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 122,
+      "nonEmptyLines": 109,
+      "functions": [
+        {
+          "name": "SetUpTestCase",
+          "startLine": 30,
+          "endLine": 33,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 35,
+          "endLine": 38,
+          "params": []
+        },
+        {
+          "name": "SetUp",
+          "startLine": 40,
+          "endLine": 42,
+          "params": []
+        },
+        {
+          "name": "TearDown",
+          "startLine": 44,
+          "endLine": 46,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfGpioTest",
+          "startLine": 22,
+          "endLine": 28,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetUpTestCase",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "HdfGpioTest",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "SetUpTestCase",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 44,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SetUpTestCase",
+          "callee": "HdfTestOpenService",
+          "lineNumber": 32
+        },
+        {
+          "caller": "TearDownTestCase",
+          "callee": "HdfTestCloseService",
+          "lineNumber": 37
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/support/platform/test/unittest/common/hdf_hdmi_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 257,
+      "nonEmptyLines": 234,
+      "functions": [
+        {
+          "name": "SetUpTestCase",
+          "startLine": 41,
+          "endLine": 44,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 46,
+          "endLine": 49,
+          "params": []
+        },
+        {
+          "name": "SetUp",
+          "startLine": 51,
+          "endLine": 53,
+          "params": []
+        },
+        {
+          "name": "TearDown",
+          "startLine": 55,
+          "endLine": 57,
+          "params": []
+        },
+        {
+          "name": "HdmiUserHpdHandle",
+          "startLine": 59,
+          "endLine": 69,
+          "params": [
+            "data",
+            "hpd"
+          ]
+        },
+        {
+          "name": "HdmiUserSetAttrCaseTest",
+          "startLine": 71,
+          "endLine": 104,
+          "params": [
+            "handle"
+          ]
+        },
+        {
+          "name": "HdmiUserTest",
+          "startLine": 107,
+          "endLine": 160,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfLiteHdmiTest",
+          "startLine": 33,
+          "endLine": 39,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetUpTestCase",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "HdfLiteHdmiTest",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "SetUpTestCase",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 55,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SetUpTestCase",
+          "callee": "HdfTestOpenService",
+          "lineNumber": 43
+        },
+        {
+          "caller": "TearDownTestCase",
+          "callee": "HdfTestCloseService",
+          "lineNumber": 48
+        },
+        {
+          "caller": "HdmiUserHpdHandle",
+          "callee": "printf",
+          "lineNumber": 62
+        },
+        {
+          "caller": "HdmiUserHpdHandle",
+          "callee": "printf",
+          "lineNumber": 65
+        },
+        {
+          "caller": "HdmiUserHpdHandle",
+          "callee": "printf",
+          "lineNumber": 67
+        },
+        {
+          "caller": "HdmiUserSetAttrCaseTest",
+          "callee": "HdmiSetVideoAttribute",
+          "lineNumber": 82
+        },
+        {
+          "caller": "HdmiUserSetAttrCaseTest",
+          "callee": "printf",
+          "lineNumber": 84
+        },
+        {
+          "caller": "HdmiUserSetAttrCaseTest",
+          "callee": "HdmiSetAudioAttribute",
+          "lineNumber": 91
+        },
+        {
+          "caller": "HdmiUserSetAttrCaseTest",
+          "callee": "printf",
+          "lineNumber": 93
+        },
+        {
+          "caller": "HdmiUserSetAttrCaseTest",
+          "callee": "HdmiSetHdrAttribute",
+          "lineNumber": 100
+        },
+        {
+          "caller": "HdmiUserSetAttrCaseTest",
+          "callee": "printf",
+          "lineNumber": 102
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "HdmiOpen",
+          "lineNumber": 115
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "printf",
+          "lineNumber": 117
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "HdmiRegisterHpdCallbackFunc",
+          "lineNumber": 121
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "printf",
+          "lineNumber": 123
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "HdmiAvmuteSet",
+          "lineNumber": 125
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "printf",
+          "lineNumber": 127
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "HdmiDeepColorSet",
+          "lineNumber": 129
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "printf",
+          "lineNumber": 131
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "HdmiDeepColorGet",
+          "lineNumber": 133
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "printf",
+          "lineNumber": 135
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "printf",
+          "lineNumber": 137
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "HdmiUserSetAttrCaseTest",
+          "lineNumber": 139
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "HdmiStart",
+          "lineNumber": 141
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "printf",
+          "lineNumber": 143
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "HdmiReadSinkEdid",
+          "lineNumber": 145
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "printf",
+          "lineNumber": 147
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "printf",
+          "lineNumber": 150
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "HdmiStop",
+          "lineNumber": 151
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "printf",
+          "lineNumber": 153
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "HdmiUnregisterHpdCallbackFunc",
+          "lineNumber": 155
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "printf",
+          "lineNumber": 157
+        },
+        {
+          "caller": "HdmiUserTest",
+          "callee": "HdmiClose",
+          "lineNumber": 159
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    }
+  ]
+}

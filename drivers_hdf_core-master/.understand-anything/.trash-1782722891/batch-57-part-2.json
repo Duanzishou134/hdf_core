@@ -1,0 +1,1523 @@
+{
+  "nodes": [
+    {
+      "id": "file:adapter/khdf/liteos/osal/src/osal_sem.c",
+      "type": "file",
+      "name": "osal_sem.c",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_sem.c",
+      "summary": "实现信号量的初始化、等待、发送和销毁。",
+      "tags": [
+        "信号量",
+        "同步原语",
+        "操作系统抽象",
+        "liteos"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_sem.c:OsalSemInit",
+      "type": "function",
+      "name": "OsalSemInit",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_sem.c",
+      "lineRange": [
+        40,
+        59
+      ],
+      "summary": "初始化/创建 OsalSemInit，分配资源并设置初始状态。",
+      "tags": [
+        "信号量",
+        "初始化"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_sem.c:OsalSemWait",
+      "type": "function",
+      "name": "OsalSemWait",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_sem.c",
+      "lineRange": [
+        61,
+        80
+      ],
+      "summary": "等待 OsalSemWait 信号。",
+      "tags": [
+        "信号量"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_sem.c:OsalSemPost",
+      "type": "function",
+      "name": "OsalSemPost",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_sem.c",
+      "lineRange": [
+        82,
+        98
+      ],
+      "summary": "发送 OsalSemPost 信号。",
+      "tags": [
+        "信号量"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_sem.c:OsalSemDestroy",
+      "type": "function",
+      "name": "OsalSemDestroy",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_sem.c",
+      "lineRange": [
+        100,
+        116
+      ],
+      "summary": "销毁/注销 OsalSemDestroy，释放资源并清理状态。",
+      "tags": [
+        "信号量",
+        "销毁"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "type": "file",
+      "name": "osal_spinlock.c",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "summary": "实现自旋锁的完整操作集（含中断安全变体），封装LiteOS自旋锁接口。",
+      "tags": [
+        "自旋锁",
+        "同步原语",
+        "中断安全",
+        "liteos"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinInit",
+      "type": "function",
+      "name": "OsalSpinInit",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "lineRange": [
+        38,
+        58
+      ],
+      "summary": "初始化/创建 OsalSpinInit，分配资源并设置初始状态。",
+      "tags": [
+        "自旋锁",
+        "初始化"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinDestroy",
+      "type": "function",
+      "name": "OsalSpinDestroy",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "lineRange": [
+        60,
+        71
+      ],
+      "summary": "销毁/注销 OsalSpinDestroy，释放资源并清理状态。",
+      "tags": [
+        "自旋锁",
+        "销毁"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinLock",
+      "type": "function",
+      "name": "OsalSpinLock",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "lineRange": [
+        73,
+        83
+      ],
+      "summary": "获取 OsalSpinLock 锁，阻塞等待直至获得锁。",
+      "tags": [
+        "自旋锁",
+        "加锁"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinUnlock",
+      "type": "function",
+      "name": "OsalSpinUnlock",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "lineRange": [
+        85,
+        95
+      ],
+      "summary": "释放 OsalSpinUnlock 锁，恢复资源访问。",
+      "tags": [
+        "自旋锁",
+        "解锁"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinLockIrq",
+      "type": "function",
+      "name": "OsalSpinLockIrq",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "lineRange": [
+        97,
+        112
+      ],
+      "summary": "中断相关的 OsalSpinLockIrq 操作。",
+      "tags": [
+        "自旋锁",
+        "加锁"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinUnlockIrq",
+      "type": "function",
+      "name": "OsalSpinUnlockIrq",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "lineRange": [
+        114,
+        130
+      ],
+      "summary": "中断相关的 OsalSpinUnlockIrq 操作。",
+      "tags": [
+        "自旋锁",
+        "解锁"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinLockIrqSave",
+      "type": "function",
+      "name": "OsalSpinLockIrqSave",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "lineRange": [
+        132,
+        143
+      ],
+      "summary": "中断相关的 OsalSpinLockIrqSave 操作。",
+      "tags": [
+        "自旋锁",
+        "加锁"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinUnlockIrqRestore",
+      "type": "function",
+      "name": "OsalSpinUnlockIrqRestore",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "lineRange": [
+        145,
+        154
+      ],
+      "summary": "中断相关的 OsalSpinUnlockIrqRestore 操作。",
+      "tags": [
+        "自旋锁",
+        "解锁"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/osal/src/osal_thread.c",
+      "type": "file",
+      "name": "osal_thread.c",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_thread.c",
+      "summary": "实现线程创建、启动、挂起、恢复、销毁和CPU绑定。",
+      "tags": [
+        "线程管理",
+        "任务调度",
+        "操作系统抽象",
+        "liteos"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadCreate",
+      "type": "function",
+      "name": "OsalThreadCreate",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_thread.c",
+      "lineRange": [
+        59,
+        82
+      ],
+      "summary": "初始化/创建 OsalThreadCreate，分配资源并设置初始状态。",
+      "tags": [
+        "线程",
+        "初始化"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadBind",
+      "type": "function",
+      "name": "OsalThreadBind",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_thread.c",
+      "lineRange": [
+        84,
+        95
+      ],
+      "summary": "执行 OsalThreadBind 读取操作，从指定源读取数据。",
+      "tags": [
+        "线程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadStart",
+      "type": "function",
+      "name": "OsalThreadStart",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_thread.c",
+      "lineRange": [
+        97,
+        147
+      ],
+      "summary": "执行 OsalThreadStart 读取操作，从指定源读取数据。",
+      "tags": [
+        "线程"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalCheckPara",
+      "type": "function",
+      "name": "OsalCheckPara",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_thread.c",
+      "lineRange": [
+        149,
+        169
+      ],
+      "summary": "检查 OsalCheckPara 参数有效性。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadSuspend",
+      "type": "function",
+      "name": "OsalThreadSuspend",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_thread.c",
+      "lineRange": [
+        171,
+        189
+      ],
+      "summary": "执行 OsalThreadSuspend 读取操作，从指定源读取数据。",
+      "tags": [
+        "线程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadDestroy",
+      "type": "function",
+      "name": "OsalThreadDestroy",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_thread.c",
+      "lineRange": [
+        191,
+        205
+      ],
+      "summary": "销毁/注销 OsalThreadDestroy，释放资源并清理状态。",
+      "tags": [
+        "线程",
+        "销毁"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadResume",
+      "type": "function",
+      "name": "OsalThreadResume",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_thread.c",
+      "lineRange": [
+        207,
+        225
+      ],
+      "summary": "执行 OsalThreadResume 读取操作，从指定源读取数据。",
+      "tags": [
+        "线程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:adapter/khdf/liteos/osal/src/osal_thread.c:ThreadWrapper",
+      "type": "class",
+      "name": "ThreadWrapper",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_thread.c",
+      "lineRange": [
+        46,
+        51
+      ],
+      "summary": "线程包装结构体，封装线程入口函数、参数和CPU亲和性。",
+      "tags": [
+        "线程",
+        "数据结构"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/osal/src/osal_time.c",
+      "type": "file",
+      "name": "osal_time.c",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_time.c",
+      "summary": "实现时间获取、时间差计算及各类延时（秒/毫秒/微秒）。",
+      "tags": [
+        "时间管理",
+        "延时",
+        "操作系统抽象",
+        "liteos"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalGetTime",
+      "type": "function",
+      "name": "OsalGetTime",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_time.c",
+      "lineRange": [
+        40,
+        54
+      ],
+      "summary": "获取 OsalGetTime 当前值。",
+      "tags": [
+        "时间管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalDiffTime",
+      "type": "function",
+      "name": "OsalDiffTime",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_time.c",
+      "lineRange": [
+        56,
+        79
+      ],
+      "summary": "计算 OsalDiffTime 时间差值。",
+      "tags": [
+        "时间管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalGetSysTimeMs",
+      "type": "function",
+      "name": "OsalGetSysTimeMs",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_time.c",
+      "lineRange": [
+        81,
+        84
+      ],
+      "summary": "获取 OsalGetSysTimeMs 当前值。",
+      "tags": [
+        "内存管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalSleep",
+      "type": "function",
+      "name": "OsalSleep",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_time.c",
+      "lineRange": [
+        86,
+        89
+      ],
+      "summary": "执行 OsalSleep 延时操作。",
+      "tags": [
+        "时间管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalMSleep",
+      "type": "function",
+      "name": "OsalMSleep",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_time.c",
+      "lineRange": [
+        91,
+        94
+      ],
+      "summary": "执行 OsalMSleep 延时操作。",
+      "tags": [
+        "时间管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalUDelay",
+      "type": "function",
+      "name": "OsalUDelay",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_time.c",
+      "lineRange": [
+        96,
+        99
+      ],
+      "summary": "执行 OsalUDelay 延时操作。",
+      "tags": [
+        "时间管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalMDelay",
+      "type": "function",
+      "name": "OsalMDelay",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_time.c",
+      "lineRange": [
+        101,
+        104
+      ],
+      "summary": "执行 OsalMDelay 延时操作。",
+      "tags": [
+        "时间管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/osal/src/osal_timer.c",
+      "type": "file",
+      "name": "osal_timer.c",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_timer.c",
+      "summary": "实现时间获取、时间差计算及各类延时（秒/毫秒/微秒）。",
+      "tags": [
+        "时间管理",
+        "延时",
+        "操作系统抽象",
+        "liteos"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_timer.c:OsalTimerCreate",
+      "type": "function",
+      "name": "OsalTimerCreate",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_timer.c",
+      "lineRange": [
+        47,
+        70
+      ],
+      "summary": "初始化/创建 OsalTimerCreate，分配资源并设置初始状态。",
+      "tags": [
+        "定时器",
+        "初始化"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_timer.c:OsalStartTimer",
+      "type": "function",
+      "name": "OsalStartTimer",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_timer.c",
+      "lineRange": [
+        72,
+        111
+      ],
+      "summary": "启动 OsalStartTimer 执行。",
+      "tags": [
+        "定时器"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_timer.c:OsalTimerStartLoop",
+      "type": "function",
+      "name": "OsalTimerStartLoop",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_timer.c",
+      "lineRange": [
+        113,
+        116
+      ],
+      "summary": "启动 OsalTimerStartLoop 执行。",
+      "tags": [
+        "定时器"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_timer.c:OsalTimerStartOnce",
+      "type": "function",
+      "name": "OsalTimerStartOnce",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_timer.c",
+      "lineRange": [
+        118,
+        121
+      ],
+      "summary": "启动 OsalTimerStartOnce 执行。",
+      "tags": [
+        "定时器"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_timer.c:OsalTimerSetTimeout",
+      "type": "function",
+      "name": "OsalTimerSetTimeout",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_timer.c",
+      "lineRange": [
+        123,
+        156
+      ],
+      "summary": "设置 OsalTimerSetTimeout 参数值。",
+      "tags": [
+        "定时器"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_timer.c:OsalTimerDelete",
+      "type": "function",
+      "name": "OsalTimerDelete",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_timer.c",
+      "lineRange": [
+        158,
+        188
+      ],
+      "summary": "销毁/注销 OsalTimerDelete，释放资源并清理状态。",
+      "tags": [
+        "定时器",
+        "销毁"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:adapter/khdf/liteos/osal/src/osal_timer.c:OsalLitetimer",
+      "type": "class",
+      "name": "OsalLitetimer",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_timer.c",
+      "lineRange": [
+        40,
+        45
+      ],
+      "summary": "定时器结构体，封装定时器ID、回调函数和间隔信息。",
+      "tags": [
+        "定时器",
+        "数据结构"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "type": "file",
+      "name": "osal_workqueue.c",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "summary": "实现工作队列的初始化、工作项提交、取消和销毁。",
+      "tags": [
+        "工作队列",
+        "任务调度",
+        "操作系统抽象",
+        "liteos"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfWorkQueueInit",
+      "type": "function",
+      "name": "HdfWorkQueueInit",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "lineRange": [
+        44,
+        58
+      ],
+      "summary": "初始化/创建 HdfWorkQueueInit，分配资源并设置初始状态。",
+      "tags": [
+        "工作队列",
+        "初始化"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:WorkEntry",
+      "type": "function",
+      "name": "WorkEntry",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "lineRange": [
+        60,
+        73
+      ],
+      "summary": "执行 WorkEntry 操作。",
+      "tags": [
+        "工作队列"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfWorkInit",
+      "type": "function",
+      "name": "HdfWorkInit",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "lineRange": [
+        75,
+        99
+      ],
+      "summary": "初始化/创建 HdfWorkInit，分配资源并设置初始状态。",
+      "tags": [
+        "工作队列",
+        "初始化"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfDelayedWorkInit",
+      "type": "function",
+      "name": "HdfDelayedWorkInit",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "lineRange": [
+        101,
+        126
+      ],
+      "summary": "初始化/创建 HdfDelayedWorkInit，分配资源并设置初始状态。",
+      "tags": [
+        "工作队列",
+        "初始化"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfWorkDestroy",
+      "type": "function",
+      "name": "HdfWorkDestroy",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "lineRange": [
+        128,
+        139
+      ],
+      "summary": "销毁/注销 HdfWorkDestroy，释放资源并清理状态。",
+      "tags": [
+        "工作队列",
+        "销毁"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfDelayedWorkDestroy",
+      "type": "function",
+      "name": "HdfDelayedWorkDestroy",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "lineRange": [
+        141,
+        149
+      ],
+      "summary": "销毁/注销 HdfDelayedWorkDestroy，释放资源并清理状态。",
+      "tags": [
+        "工作队列",
+        "销毁"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfWorkQueueDestroy",
+      "type": "function",
+      "name": "HdfWorkQueueDestroy",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "lineRange": [
+        151,
+        161
+      ],
+      "summary": "销毁/注销 HdfWorkQueueDestroy，释放资源并清理状态。",
+      "tags": [
+        "工作队列",
+        "销毁"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfAddWork",
+      "type": "function",
+      "name": "HdfAddWork",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "lineRange": [
+        163,
+        171
+      ],
+      "summary": "执行 HdfAddWork 操作。",
+      "tags": [
+        "工作队列"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfAddDelayedWork",
+      "type": "function",
+      "name": "HdfAddDelayedWork",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "lineRange": [
+        173,
+        181
+      ],
+      "summary": "执行 HdfAddDelayedWork 延时操作。",
+      "tags": [
+        "工作队列"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfWorkBusy",
+      "type": "function",
+      "name": "HdfWorkBusy",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "lineRange": [
+        183,
+        191
+      ],
+      "summary": "执行 HdfWorkBusy 操作。",
+      "tags": [
+        "工作队列"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfCancelWorkSync",
+      "type": "function",
+      "name": "HdfCancelWorkSync",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "lineRange": [
+        193,
+        201
+      ],
+      "summary": "取消 HdfCancelWorkSync 操作。",
+      "tags": [
+        "工作队列"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfCancelDelayedWorkSync",
+      "type": "function",
+      "name": "HdfCancelDelayedWorkSync",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "lineRange": [
+        203,
+        211
+      ],
+      "summary": "执行 HdfCancelDelayedWorkSync 延时操作。",
+      "tags": [
+        "工作队列"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:adapter/khdf/liteos/osal/src/osal_workqueue.c:WorkWrapper",
+      "type": "class",
+      "name": "WorkWrapper",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "lineRange": [
+        38,
+        42
+      ],
+      "summary": "工作项包装结构体，封装内核工作项和回调函数。",
+      "tags": [
+        "工作队列",
+        "数据结构"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/platform/BUILD.gn",
+      "type": "file",
+      "name": "BUILD.gn",
+      "filePath": "adapter/khdf/liteos/platform/BUILD.gn",
+      "summary": "GN构建配置文件，定义模块的编译规则、依赖和输出目标。",
+      "tags": [
+        "构建配置",
+        "gn"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/platform/include/gpio_dev.h",
+      "type": "file",
+      "name": "gpio_dev.h",
+      "filePath": "adapter/khdf/liteos/platform/include/gpio_dev.h",
+      "summary": "定义GPIO平台设备的数据结构、IO控制命令和操作接口。",
+      "tags": [
+        "接口定义",
+        "gpio",
+        "平台设备",
+        "liteos"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/platform/include/i2c_dev.h",
+      "type": "file",
+      "name": "i2c_dev.h",
+      "filePath": "adapter/khdf/liteos/platform/include/i2c_dev.h",
+      "summary": "定义I2C平台设备的数据结构、消息格式和IO控制命令接口。",
+      "tags": [
+        "接口定义",
+        "i2c",
+        "平台设备",
+        "liteos"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_sem.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_sem.c:OsalSemInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_sem.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_sem.c:OsalSemInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_sem.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_sem.c:OsalSemWait",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_sem.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_sem.c:OsalSemWait",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_sem.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_sem.c:OsalSemPost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_sem.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_sem.c:OsalSemPost",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_sem.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_sem.c:OsalSemDestroy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_sem.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_sem.c:OsalSemDestroy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinDestroy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinDestroy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinLock",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinLock",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinUnlock",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinUnlock",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinLockIrq",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinLockIrq",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinUnlockIrq",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinUnlockIrq",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinLockIrqSave",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinLockIrqSave",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinUnlockIrqRestore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_spinlock.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinUnlockIrqRestore",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_thread.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadCreate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_thread.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadCreate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_thread.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadBind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_thread.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadBind",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_thread.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_thread.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadStart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_thread.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalCheckPara",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_thread.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadSuspend",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_thread.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadSuspend",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_thread.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadDestroy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_thread.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadDestroy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_thread.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadResume",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_thread.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadResume",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_thread.c",
+      "target": "class:adapter/khdf/liteos/osal/src/osal_thread.c:ThreadWrapper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_thread.c",
+      "target": "class:adapter/khdf/liteos/osal/src/osal_thread.c:ThreadWrapper",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_time.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalGetTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_time.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalGetTime",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_time.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalDiffTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_time.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalDiffTime",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_time.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalGetSysTimeMs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_time.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalGetSysTimeMs",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_time.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalSleep",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_time.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalSleep",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_time.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalMSleep",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_time.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalMSleep",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_time.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalUDelay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_time.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalUDelay",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_time.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalMDelay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_time.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_time.c:OsalMDelay",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_timer.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_timer.c:OsalTimerCreate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_timer.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_timer.c:OsalTimerCreate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_timer.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_timer.c:OsalStartTimer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_timer.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_timer.c:OsalTimerStartLoop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_timer.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_timer.c:OsalTimerStartLoop",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_timer.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_timer.c:OsalTimerStartOnce",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_timer.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_timer.c:OsalTimerStartOnce",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_timer.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_timer.c:OsalTimerSetTimeout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_timer.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_timer.c:OsalTimerSetTimeout",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_timer.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_timer.c:OsalTimerDelete",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_timer.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_timer.c:OsalTimerDelete",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_timer.c",
+      "target": "class:adapter/khdf/liteos/osal/src/osal_timer.c:OsalLitetimer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_timer.c",
+      "target": "class:adapter/khdf/liteos/osal/src/osal_timer.c:OsalLitetimer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfWorkQueueInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfWorkQueueInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:WorkEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfWorkInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfWorkInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfDelayedWorkInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfDelayedWorkInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfWorkDestroy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfWorkDestroy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfDelayedWorkDestroy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfDelayedWorkDestroy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfWorkQueueDestroy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfWorkQueueDestroy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfAddWork",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfAddWork",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfAddDelayedWork",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfAddDelayedWork",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfWorkBusy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfWorkBusy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfCancelWorkSync",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfCancelWorkSync",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfCancelDelayedWorkSync",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfCancelDelayedWorkSync",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "class:adapter/khdf/liteos/osal/src/osal_workqueue.c:WorkWrapper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_workqueue.c",
+      "target": "class:adapter/khdf/liteos/osal/src/osal_workqueue.c:WorkWrapper",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:adapter/khdf/liteos/osal/src/osal_spinlock.c:OsalSpinDestroy",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mem.c:OsalMemFree",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:adapter/khdf/liteos/osal/src/osal_thread.c:OsalThreadDestroy",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mem.c:OsalMemFree",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:adapter/khdf/liteos/osal/src/osal_timer.c:OsalTimerDelete",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mem.c:OsalMemFree",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:adapter/khdf/liteos/osal/src/osal_workqueue.c:HdfWorkDestroy",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mem.c:OsalMemFree",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

@@ -1,0 +1,1337 @@
+{
+  "nodes": [
+    {
+      "id": "file:adapter/uhdf2/uhdf.gni",
+      "type": "file",
+      "name": "uhdf.gni",
+      "filePath": "adapter/uhdf2/uhdf.gni",
+      "summary": "uhdf2模块的GN全局配置文件，定义项目级编译变量、宏定义和工具链参数。",
+      "tags": [
+        "build-system",
+        "gn",
+        "global-config",
+        "toolchain"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/uhdf2/utils/BUILD.gn",
+      "type": "file",
+      "name": "BUILD.gn (utils)",
+      "filePath": "adapter/uhdf2/utils/BUILD.gn",
+      "summary": "utils目录下的GN构建文件，定义HDF模块的编译目标、源码文件和链接依赖。",
+      "tags": [
+        "build-system",
+        "gn",
+        "build-config"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/uhdf2/utils/include/hdf_xcollie.h",
+      "type": "file",
+      "name": "hdf_xcollie.h",
+      "filePath": "adapter/uhdf2/utils/include/hdf_xcollie.h",
+      "summary": "XCollie看门狗接口定义，声明HDF集成看门狗定时器的注册和注销函数。",
+      "tags": [
+        "header",
+        "interface",
+        "api-declaration",
+        "c"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/uhdf2/utils/src/hdf_xcollie.cpp",
+      "type": "file",
+      "name": "hdf_xcollie.cpp",
+      "filePath": "adapter/uhdf2/utils/src/hdf_xcollie.cpp",
+      "summary": "XCollie看门狗集成实现，通过HDF接口注册/注销定时器检测回调，防止驱动死锁导致的系统挂起。",
+      "tags": [
+        "watchdog",
+        "crash-prevention",
+        "c++"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/uhdf2/utils/src/shared_mem.cpp",
+      "type": "file",
+      "name": "shared_mem.cpp",
+      "filePath": "adapter/uhdf2/utils/src/shared_mem.cpp",
+      "summary": "共享内存工具实现，封装跨进程共享内存的创建、映射和访问控制。",
+      "tags": [
+        "source-implementation",
+        "c++"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/uhdf2/utils/src/shared_mem.cpp:SharedMemCreate",
+      "type": "function",
+      "name": "SharedMemCreate",
+      "filePath": "adapter/uhdf2/utils/src/shared_mem.cpp",
+      "lineRange": [
+        19,
+        22
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "construction",
+        "initialization",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/utils/src/shared_mem.cpp:SharedMemSetProt",
+      "type": "function",
+      "name": "SharedMemSetProt",
+      "filePath": "adapter/uhdf2/utils/src/shared_mem.cpp",
+      "lineRange": [
+        24,
+        27
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "utility",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/utils/src/shared_mem.cpp:SharedMemGetSize",
+      "type": "function",
+      "name": "SharedMemGetSize",
+      "filePath": "adapter/uhdf2/utils/src/shared_mem.cpp",
+      "lineRange": [
+        29,
+        32
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "utility",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/core/adapter/syscall/include/hdf_syscall_adapter.h",
+      "type": "file",
+      "name": "hdf_syscall_adapter.h",
+      "filePath": "framework/core/adapter/syscall/include/hdf_syscall_adapter.h",
+      "summary": "HDF系统调用适配器接口定义，声明内核态驱动操作到系统调用的映射关系表。",
+      "tags": [
+        "header",
+        "interface",
+        "api-declaration",
+        "c"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c",
+      "type": "file",
+      "name": "hdf_devmgr_adapter.c",
+      "filePath": "framework/core/adapter/syscall/src/hdf_devmgr_adapter.c",
+      "summary": "设备管理器系统调用适配器，将设备管理操作适配为系统调用接口。",
+      "tags": [
+        "source-implementation",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c:HdfLoadDriverByServiceName",
+      "type": "function",
+      "name": "HdfLoadDriverByServiceName",
+      "filePath": "framework/core/adapter/syscall/src/hdf_devmgr_adapter.c",
+      "lineRange": [
+        16,
+        47
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "device-lifecycle",
+        "ipc",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c:HdfGetServiceNameByDeviceClass",
+      "type": "function",
+      "name": "HdfGetServiceNameByDeviceClass",
+      "filePath": "framework/core/adapter/syscall/src/hdf_devmgr_adapter.c",
+      "lineRange": [
+        49,
+        81
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c:HdfListAllService",
+      "type": "function",
+      "name": "HdfListAllService",
+      "filePath": "framework/core/adapter/syscall/src/hdf_devmgr_adapter.c",
+      "lineRange": [
+        83,
+        102
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c:HdfListAllDevice",
+      "type": "function",
+      "name": "HdfListAllDevice",
+      "filePath": "framework/core/adapter/syscall/src/hdf_devmgr_adapter.c",
+      "lineRange": [
+        104,
+        123
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "type": "file",
+      "name": "hdf_syscall_adapter.c",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "summary": "HDF系统调用适配器实现，将标准驱动操作（open/ioctl/read/write）映射为HDF内核调用。",
+      "tags": [
+        "syscall",
+        "kernel-adapter",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDevEventGrowReadBuffer",
+      "type": "function",
+      "name": "HdfDevEventGrowReadBuffer",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        59,
+        77
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDevEventDispatchLocked",
+      "type": "function",
+      "name": "HdfDevEventDispatchLocked",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        99,
+        147
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "ipc",
+        "request-dispatch",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDevEventReadAndDispatch",
+      "type": "function",
+      "name": "HdfDevEventReadAndDispatch",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        149,
+        200
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "ipc",
+        "request-dispatch",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:AssignPfds",
+      "type": "function",
+      "name": "AssignPfds",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        202,
+        233
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:SetThreadName",
+      "type": "function",
+      "name": "SetThreadName",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        235,
+        249
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDevEventListenTask",
+      "type": "function",
+      "name": "HdfDevEventListenTask",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        252,
+        305
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfAdapterStartListenIoctl",
+      "type": "function",
+      "name": "HdfAdapterStartListenIoctl",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        308,
+        318
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfAdapterStopListenIoctl",
+      "type": "function",
+      "name": "HdfAdapterStopListenIoctl",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        320,
+        330
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfAdapterExitListenIoctl",
+      "type": "function",
+      "name": "HdfAdapterExitListenIoctl",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        332,
+        342
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDevListenerThreadDoInit",
+      "type": "function",
+      "name": "HdfDevListenerThreadDoInit",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        344,
+        365
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDevListenerThreadInit",
+      "type": "function",
+      "name": "HdfDevListenerThreadInit",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        367,
+        386
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:GetValidPfdIndexLocked",
+      "type": "function",
+      "name": "GetValidPfdIndexLocked",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        388,
+        423
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "factory",
+        "object-creation",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfAddAdapterToPfds",
+      "type": "function",
+      "name": "HdfAddAdapterToPfds",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        425,
+        437
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfListenThreadInitPollFds",
+      "type": "function",
+      "name": "HdfListenThreadInitPollFds",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        439,
+        455
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDevListenerThreadStart",
+      "type": "function",
+      "name": "HdfDevListenerThreadStart",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        457,
+        500
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupThreadInit",
+      "type": "function",
+      "name": "HdfIoServiceGroupThreadInit",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        516,
+        528
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupThreadStart",
+      "type": "function",
+      "name": "HdfIoServiceGroupThreadStart",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        531,
+        542
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfListenThreadPollAdd",
+      "type": "function",
+      "name": "HdfListenThreadPollAdd",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        545,
+        599
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfListenThreadPollDel",
+      "type": "function",
+      "name": "HdfListenThreadPollDel",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        602,
+        627
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDevListenerThreadDestroy",
+      "type": "function",
+      "name": "HdfDevListenerThreadDestroy",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        638,
+        689
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "cleanup",
+        "resource-management",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfSyscallAdapterDispatch",
+      "type": "function",
+      "name": "HdfSyscallAdapterDispatch",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        692,
+        728
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "ipc",
+        "request-dispatch",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:TrytoLoadIoService",
+      "type": "function",
+      "name": "TrytoLoadIoService",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        731,
+        749
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "device-lifecycle",
+        "ipc",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceAdapterRecycle",
+      "type": "function",
+      "name": "HdfIoServiceAdapterRecycle",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        814,
+        832
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceThreadBindLocked",
+      "type": "function",
+      "name": "HdfIoServiceThreadBindLocked",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        834,
+        845
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceStartListen",
+      "type": "function",
+      "name": "HdfIoServiceStartListen",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        847,
+        856
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:AddListenerToAdapterLocked",
+      "type": "function",
+      "name": "AddListenerToAdapterLocked",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        858,
+        875
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDeviceRegisterEventListenerWithSchedPolicy",
+      "type": "function",
+      "name": "HdfDeviceRegisterEventListenerWithSchedPolicy",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        877,
+        917
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "registration",
+        "callback",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDeviceRegisterEventListener",
+      "type": "function",
+      "name": "HdfDeviceRegisterEventListener",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        919,
+        922
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "registration",
+        "callback",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDeviceUnregisterEventListener",
+      "type": "function",
+      "name": "HdfDeviceUnregisterEventListener",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        925,
+        948
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "deregistration",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupRecycle",
+      "type": "function",
+      "name": "HdfIoServiceGroupRecycle",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        967,
+        990
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+      "type": "function",
+      "name": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        992,
+        1042
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "registration",
+        "callback",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupRegisterListener",
+      "type": "function",
+      "name": "HdfIoServiceGroupRegisterListener",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        1044,
+        1047
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "registration",
+        "callback",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:GetListenerCount",
+      "type": "function",
+      "name": "GetListenerCount",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        1049,
+        1080
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "factory",
+        "object-creation",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupUnregisterListener",
+      "type": "function",
+      "name": "HdfIoServiceGroupUnregisterListener",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        1083,
+        1108
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "deregistration",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupAddService",
+      "type": "function",
+      "name": "HdfIoServiceGroupAddService",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        1111,
+        1161
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupRemoveService",
+      "type": "function",
+      "name": "HdfIoServiceGroupRemoveService",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        1163,
+        1185
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "cleanup",
+        "resource-management",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoserviceGetListenerCount",
+      "type": "function",
+      "name": "HdfIoserviceGetListenerCount",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        1187,
+        1199
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoserviceGroupGetListenerCount",
+      "type": "function",
+      "name": "HdfIoserviceGroupGetListenerCount",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        1201,
+        1216
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoserviceGroupGetServiceCount",
+      "type": "function",
+      "name": "HdfIoserviceGroupGetServiceCount",
+      "filePath": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "lineRange": [
+        1218,
+        1239
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/core/adapter/vnode/include/hdf_vnode_adapter.h",
+      "type": "file",
+      "name": "hdf_vnode_adapter.h",
+      "filePath": "framework/core/adapter/vnode/include/hdf_vnode_adapter.h",
+      "summary": "HDF虚拟文件节点适配器接口定义，声明VFS映射结构和文件操作回调表。",
+      "tags": [
+        "header",
+        "interface",
+        "api-declaration",
+        "c"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/uhdf2/utils/src/shared_mem.cpp",
+      "target": "function:adapter/uhdf2/utils/src/shared_mem.cpp:SharedMemCreate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/utils/src/shared_mem.cpp",
+      "target": "function:adapter/uhdf2/utils/src/shared_mem.cpp:SharedMemCreate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/utils/src/shared_mem.cpp",
+      "target": "function:adapter/uhdf2/utils/src/shared_mem.cpp:SharedMemSetProt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/utils/src/shared_mem.cpp",
+      "target": "function:adapter/uhdf2/utils/src/shared_mem.cpp:SharedMemSetProt",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/utils/src/shared_mem.cpp",
+      "target": "function:adapter/uhdf2/utils/src/shared_mem.cpp:SharedMemGetSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/utils/src/shared_mem.cpp",
+      "target": "function:adapter/uhdf2/utils/src/shared_mem.cpp:SharedMemGetSize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c:HdfLoadDriverByServiceName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c:HdfLoadDriverByServiceName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c:HdfGetServiceNameByDeviceClass",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c:HdfGetServiceNameByDeviceClass",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c:HdfListAllService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c:HdfListAllService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c:HdfListAllDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_devmgr_adapter.c:HdfListAllDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDevEventGrowReadBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDevEventDispatchLocked",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDevEventReadAndDispatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:AssignPfds",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:SetThreadName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDevEventListenTask",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfAdapterStartListenIoctl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfAdapterStopListenIoctl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfAdapterExitListenIoctl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDevListenerThreadDoInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDevListenerThreadInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:GetValidPfdIndexLocked",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfAddAdapterToPfds",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfListenThreadInitPollFds",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDevListenerThreadStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupThreadInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupThreadStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfListenThreadPollAdd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfListenThreadPollDel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDevListenerThreadDestroy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfSyscallAdapterDispatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:TrytoLoadIoService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceAdapterRecycle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceAdapterRecycle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceThreadBindLocked",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceStartListen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:AddListenerToAdapterLocked",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDeviceRegisterEventListenerWithSchedPolicy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDeviceRegisterEventListenerWithSchedPolicy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDeviceRegisterEventListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDeviceRegisterEventListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDeviceUnregisterEventListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfDeviceUnregisterEventListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupRecycle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupRecycle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupRegisterListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupRegisterListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:GetListenerCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupUnregisterListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupUnregisterListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupAddService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupAddService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupRemoveService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoServiceGroupRemoveService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoserviceGetListenerCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoserviceGetListenerCount",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoserviceGroupGetListenerCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoserviceGroupGetListenerCount",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoserviceGroupGetServiceCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "target": "function:framework/core/adapter/syscall/src/hdf_syscall_adapter.c:HdfIoserviceGroupGetServiceCount",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

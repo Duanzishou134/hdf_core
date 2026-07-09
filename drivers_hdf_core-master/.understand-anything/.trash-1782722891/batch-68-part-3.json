@@ -1,0 +1,213 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/core/common/src/hdf_device_node_ext.c",
+      "type": "file",
+      "name": "hdf_device_node_ext.c",
+      "filePath": "framework/core/common/src/hdf_device_node_ext.c",
+      "summary": "HDF设备节点扩展实现，提供设备节点属性动态扩展和运行态配置修改。",
+      "tags": [
+        "source-implementation",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/common/src/hdf_device_node_ext.c:DeviceNodeExtDispatch",
+      "type": "function",
+      "name": "DeviceNodeExtDispatch",
+      "filePath": "framework/core/common/src/hdf_device_node_ext.c",
+      "lineRange": [
+        20,
+        50
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "ipc",
+        "request-dispatch",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/common/src/hdf_device_node_ext.c:DeviceNodeExtPublishService",
+      "type": "function",
+      "name": "DeviceNodeExtPublishService",
+      "filePath": "framework/core/common/src/hdf_device_node_ext.c",
+      "lineRange": [
+        52,
+        89
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/common/src/hdf_device_node_ext.c:DeviceNodeExtRemoveService",
+      "type": "function",
+      "name": "DeviceNodeExtRemoveService",
+      "filePath": "framework/core/common/src/hdf_device_node_ext.c",
+      "lineRange": [
+        91,
+        105
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "cleanup",
+        "resource-management",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/common/src/hdf_device_node_ext.c:DeviceNodeExtRelease",
+      "type": "function",
+      "name": "DeviceNodeExtRelease",
+      "filePath": "framework/core/common/src/hdf_device_node_ext.c",
+      "lineRange": [
+        135,
+        142
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "cleanup",
+        "resource-management",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/core/host/include/devhost_service.h",
+      "type": "file",
+      "name": "devhost_service.h",
+      "filePath": "framework/core/host/include/devhost_service.h",
+      "summary": "设备宿主服务接口定义，声明DevHost基础服务接口和核心操作函数。",
+      "tags": [
+        "header",
+        "interface",
+        "api-declaration",
+        "c"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/core/host/include/devmgr_service_clnt.h",
+      "type": "file",
+      "name": "devmgr_service_clnt.h",
+      "filePath": "framework/core/host/include/devmgr_service_clnt.h",
+      "summary": "设备管理服务客户端接口定义，声明设备管理服务的客户端调用封装。",
+      "tags": [
+        "header",
+        "interface",
+        "api-declaration",
+        "c"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/core/host/include/devsvc_manager_clnt.h",
+      "type": "file",
+      "name": "devsvc_manager_clnt.h",
+      "filePath": "framework/core/host/include/devsvc_manager_clnt.h",
+      "summary": "设备服务管理器客户端接口定义，声明服务查询和状态通知的客户端API。",
+      "tags": [
+        "header",
+        "interface",
+        "api-declaration",
+        "c"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/core/host/include/hdf_device_token.h",
+      "type": "file",
+      "name": "hdf_device_token.h",
+      "filePath": "framework/core/host/include/hdf_device_token.h",
+      "summary": "HDF设备令牌接口定义，声明设备身份令牌的创建、验证和销毁API。",
+      "tags": [
+        "header",
+        "interface",
+        "api-declaration",
+        "device-model",
+        "c"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/core/host/include/hdf_driver_loader.h",
+      "type": "file",
+      "name": "hdf_driver_loader.h",
+      "filePath": "framework/core/host/include/hdf_driver_loader.h",
+      "summary": "HDF驱动加载器接口定义，声明驱动模块的动态加载、符号查找和卸载API。",
+      "tags": [
+        "header",
+        "interface",
+        "api-declaration",
+        "driver-loading",
+        "c"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/core/host/include/hdf_observer_record.h",
+      "type": "file",
+      "name": "hdf_observer_record.h",
+      "filePath": "framework/core/host/include/hdf_observer_record.h",
+      "summary": "HDF观察者记录接口定义，声明观察者模式的数据结构和事件通知注册API。",
+      "tags": [
+        "header",
+        "interface",
+        "api-declaration",
+        "c"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/core/common/src/hdf_device_node_ext.c",
+      "target": "function:framework/core/common/src/hdf_device_node_ext.c:DeviceNodeExtDispatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/common/src/hdf_device_node_ext.c",
+      "target": "function:framework/core/common/src/hdf_device_node_ext.c:DeviceNodeExtPublishService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/common/src/hdf_device_node_ext.c",
+      "target": "function:framework/core/common/src/hdf_device_node_ext.c:DeviceNodeExtRemoveService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/common/src/hdf_device_node_ext.c",
+      "target": "function:framework/core/common/src/hdf_device_node_ext.c:DeviceNodeExtRemoveService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/common/src/hdf_device_node_ext.c",
+      "target": "function:framework/core/common/src/hdf_device_node_ext.c:DeviceNodeExtRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/common/src/hdf_device_node_ext.c",
+      "target": "function:framework/core/common/src/hdf_device_node_ext.c:DeviceNodeExtRelease",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

@@ -1,0 +1,3982 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/tools/hdi-gen/util/string_builder.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 177,
+      "nonEmptyLines": 154,
+      "functions": [
+        {
+          "name": "~StringBuilder",
+          "startLine": 21,
+          "endLine": 27,
+          "params": []
+        },
+        {
+          "name": "Grow",
+          "startLine": 128,
+          "endLine": 166,
+          "params": [
+            "size"
+          ]
+        },
+        {
+          "name": "ToString",
+          "startLine": 168,
+          "endLine": 175,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "~StringBuilder",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "Grow",
+          "line": 128,
+          "isDefault": false
+        },
+        {
+          "name": "ToString",
+          "line": 168,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "~StringBuilder",
+          "callee": "free",
+          "lineNumber": 24
+        },
+        {
+          "caller": "Grow",
+          "callee": "Logger::E",
+          "lineNumber": 131
+        },
+        {
+          "caller": "Grow",
+          "callee": "reinterpret_cast<char *>",
+          "lineNumber": 146
+        },
+        {
+          "caller": "Grow",
+          "callee": "calloc",
+          "lineNumber": 146
+        },
+        {
+          "caller": "Grow",
+          "callee": "Logger::E",
+          "lineNumber": 148
+        },
+        {
+          "caller": "Grow",
+          "callee": "memcpy_s",
+          "lineNumber": 153
+        },
+        {
+          "caller": "Grow",
+          "callee": "Logger::E",
+          "lineNumber": 155
+        },
+        {
+          "caller": "Grow",
+          "callee": "free",
+          "lineNumber": 156
+        },
+        {
+          "caller": "Grow",
+          "callee": "free",
+          "lineNumber": 160
+        },
+        {
+          "caller": "ToString",
+          "callee": "Logger::E",
+          "lineNumber": 171
+        },
+        {
+          "caller": "ToString",
+          "callee": "std::string",
+          "lineNumber": 174
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/tools/hdi-gen/util/string_builder.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 40,
+      "nonEmptyLines": 29,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/tools/hdi-gen/util/string_helper.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 176,
+      "nonEmptyLines": 150,
+      "functions": [
+        {
+          "name": "Split",
+          "startLine": 17,
+          "endLine": 45,
+          "params": [
+            "sources",
+            "limit"
+          ]
+        },
+        {
+          "name": "StartWith",
+          "startLine": 47,
+          "endLine": 50,
+          "params": [
+            "value",
+            "prefix"
+          ]
+        },
+        {
+          "name": "StartWith",
+          "startLine": 52,
+          "endLine": 55,
+          "params": [
+            "value",
+            "prefix"
+          ]
+        },
+        {
+          "name": "EndWith",
+          "startLine": 57,
+          "endLine": 63,
+          "params": [
+            "value",
+            "suffix"
+          ]
+        },
+        {
+          "name": "EndWith",
+          "startLine": 65,
+          "endLine": 73,
+          "params": [
+            "value",
+            "suffix"
+          ]
+        },
+        {
+          "name": "Replace",
+          "startLine": 75,
+          "endLine": 89,
+          "params": [
+            "value",
+            "oldChar",
+            "newChar"
+          ]
+        },
+        {
+          "name": "Replace",
+          "startLine": 91,
+          "endLine": 100,
+          "params": [
+            "value",
+            "oldstr",
+            "newstr"
+          ]
+        },
+        {
+          "name": "Replace",
+          "startLine": 102,
+          "endLine": 112,
+          "params": [
+            "value",
+            "position",
+            "substr",
+            "newstr"
+          ]
+        },
+        {
+          "name": "Replace",
+          "startLine": 114,
+          "endLine": 123,
+          "params": [
+            "value",
+            "position",
+            "len",
+            "newStr"
+          ]
+        },
+        {
+          "name": "SubStr",
+          "startLine": 125,
+          "endLine": 131,
+          "params": [
+            "value",
+            "start",
+            "end"
+          ]
+        },
+        {
+          "name": "StrToLower",
+          "startLine": 133,
+          "endLine": 142,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "StrToUpper",
+          "startLine": 144,
+          "endLine": 153,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "Format",
+          "startLine": 155,
+          "endLine": 174,
+          "params": [
+            "format"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Split",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "StartWith",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "StartWith",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "EndWith",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "EndWith",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "Replace",
+          "line": 75,
+          "isDefault": false
+        },
+        {
+          "name": "Replace",
+          "line": 91,
+          "isDefault": false
+        },
+        {
+          "name": "Replace",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "Replace",
+          "line": 114,
+          "isDefault": false
+        },
+        {
+          "name": "SubStr",
+          "line": 125,
+          "isDefault": false
+        },
+        {
+          "name": "StrToLower",
+          "line": 133,
+          "isDefault": false
+        },
+        {
+          "name": "StrToUpper",
+          "line": 144,
+          "isDefault": false
+        },
+        {
+          "name": "Format",
+          "line": 155,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Split",
+          "callee": "empty",
+          "lineNumber": 20
+        },
+        {
+          "caller": "Split",
+          "callee": "empty",
+          "lineNumber": 24
+        },
+        {
+          "caller": "Split",
+          "callee": "push_back",
+          "lineNumber": 25
+        },
+        {
+          "caller": "Split",
+          "callee": "find",
+          "lineNumber": 30
+        },
+        {
+          "caller": "Split",
+          "callee": "substr",
+          "lineNumber": 32
+        },
+        {
+          "caller": "Split",
+          "callee": "empty",
+          "lineNumber": 33
+        },
+        {
+          "caller": "Split",
+          "callee": "push_back",
+          "lineNumber": 34
+        },
+        {
+          "caller": "Split",
+          "callee": "size",
+          "lineNumber": 36
+        },
+        {
+          "caller": "Split",
+          "callee": "find",
+          "lineNumber": 37
+        },
+        {
+          "caller": "Split",
+          "callee": "size",
+          "lineNumber": 40
+        },
+        {
+          "caller": "Split",
+          "callee": "substr",
+          "lineNumber": 41
+        },
+        {
+          "caller": "Split",
+          "callee": "push_back",
+          "lineNumber": 42
+        },
+        {
+          "caller": "StartWith",
+          "callee": "find",
+          "lineNumber": 49
+        },
+        {
+          "caller": "StartWith",
+          "callee": "find",
+          "lineNumber": 54
+        },
+        {
+          "caller": "EndWith",
+          "callee": "empty",
+          "lineNumber": 59
+        },
+        {
+          "caller": "EndWith",
+          "callee": "back",
+          "lineNumber": 62
+        },
+        {
+          "caller": "EndWith",
+          "callee": "rfind",
+          "lineNumber": 67
+        },
+        {
+          "caller": "EndWith",
+          "callee": "size",
+          "lineNumber": 72
+        },
+        {
+          "caller": "EndWith",
+          "callee": "size",
+          "lineNumber": 72
+        },
+        {
+          "caller": "Replace",
+          "callee": "empty",
+          "lineNumber": 77
+        },
+        {
+          "caller": "Replace",
+          "callee": "size",
+          "lineNumber": 82
+        },
+        {
+          "caller": "Replace",
+          "callee": "find",
+          "lineNumber": 95
+        },
+        {
+          "caller": "Replace",
+          "callee": "replace",
+          "lineNumber": 96
+        },
+        {
+          "caller": "Replace",
+          "callee": "size",
+          "lineNumber": 96
+        },
+        {
+          "caller": "Replace",
+          "callee": "size",
+          "lineNumber": 97
+        },
+        {
+          "caller": "Replace",
+          "callee": "size",
+          "lineNumber": 105
+        },
+        {
+          "caller": "Replace",
+          "callee": "substr",
+          "lineNumber": 109
+        },
+        {
+          "caller": "Replace",
+          "callee": "substr",
+          "lineNumber": 110
+        },
+        {
+          "caller": "Replace",
+          "callee": "Replace",
+          "lineNumber": 111
+        },
+        {
+          "caller": "Replace",
+          "callee": "size",
+          "lineNumber": 116
+        },
+        {
+          "caller": "Replace",
+          "callee": "substr",
+          "lineNumber": 120
+        },
+        {
+          "caller": "Replace",
+          "callee": "substr",
+          "lineNumber": 121
+        },
+        {
+          "caller": "SubStr",
+          "callee": "empty",
+          "lineNumber": 127
+        },
+        {
+          "caller": "SubStr",
+          "callee": "substr",
+          "lineNumber": 130
+        },
+        {
+          "caller": "SubStr",
+          "callee": "substr",
+          "lineNumber": 130
+        },
+        {
+          "caller": "StrToLower",
+          "callee": "size",
+          "lineNumber": 136
+        },
+        {
+          "caller": "StrToLower",
+          "callee": "std::isupper",
+          "lineNumber": 137
+        },
+        {
+          "caller": "StrToLower",
+          "callee": "std::tolower",
+          "lineNumber": 138
+        },
+        {
+          "caller": "StrToUpper",
+          "callee": "size",
+          "lineNumber": 147
+        },
+        {
+          "caller": "StrToUpper",
+          "callee": "std::islower",
+          "lineNumber": 148
+        },
+        {
+          "caller": "StrToUpper",
+          "callee": "std::toupper",
+          "lineNumber": 149
+        },
+        {
+          "caller": "Format",
+          "callee": "va_start",
+          "lineNumber": 160
+        },
+        {
+          "caller": "Format",
+          "callee": "va_copy",
+          "lineNumber": 161
+        },
+        {
+          "caller": "Format",
+          "callee": "vsnprintf_s",
+          "lineNumber": 164
+        },
+        {
+          "caller": "Format",
+          "callee": "va_end",
+          "lineNumber": 166
+        },
+        {
+          "caller": "Format",
+          "callee": "va_end",
+          "lineNumber": 167
+        },
+        {
+          "caller": "Format",
+          "callee": "va_end",
+          "lineNumber": 171
+        },
+        {
+          "caller": "Format",
+          "callee": "va_end",
+          "lineNumber": 172
+        },
+        {
+          "caller": "Format",
+          "callee": "std::string",
+          "lineNumber": 173
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 13,
+        "functionCount": 13,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/tools/hdi-gen/util/string_helper.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 53,
+      "nonEmptyLines": 36,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/tools/idl-gen/_header_parser.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 275,
+      "nonEmptyLines": 254,
+      "classes": [
+        {
+          "name": "HeaderParser",
+          "startLine": 19,
+          "endLine": 275,
+          "methods": [
+            "__init__",
+            "parse",
+            "_pre_handle",
+            "_has_function_pointer",
+            "_checkout_function_pointer_param",
+            "_extract_path_and_file",
+            "_extract_include",
+            "_extract_enum",
+            "_extract_union",
+            "_extract_struct",
+            "_extract_interface",
+            "_extract_typedef"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HeaderParser",
+          "line": 19,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "parse",
+          "callee": "json.loads",
+          "lineNumber": 41
+        },
+        {
+          "caller": "parse",
+          "callee": "CppHeaderParser.CppHeader(header_file).toJSON",
+          "lineNumber": 41
+        },
+        {
+          "caller": "parse",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 41
+        },
+        {
+          "caller": "parse",
+          "callee": "self._pre_handle",
+          "lineNumber": 43
+        },
+        {
+          "caller": "parse",
+          "callee": "json.loads",
+          "lineNumber": 44
+        },
+        {
+          "caller": "parse",
+          "callee": "CppHeaderParser.CppHeader(header_file).toJSON",
+          "lineNumber": 44
+        },
+        {
+          "caller": "parse",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 44
+        },
+        {
+          "caller": "parse",
+          "callee": "move",
+          "lineNumber": 45
+        },
+        {
+          "caller": "parse",
+          "callee": "self._extract_path_and_file",
+          "lineNumber": 50
+        },
+        {
+          "caller": "parse",
+          "callee": "self._extract_include",
+          "lineNumber": 51
+        },
+        {
+          "caller": "parse",
+          "callee": "self._extract_enum",
+          "lineNumber": 52
+        },
+        {
+          "caller": "parse",
+          "callee": "self._extract_union",
+          "lineNumber": 54
+        },
+        {
+          "caller": "parse",
+          "callee": "self._extract_struct",
+          "lineNumber": 55
+        },
+        {
+          "caller": "parse",
+          "callee": "self._extract_interface",
+          "lineNumber": 56
+        },
+        {
+          "caller": "parse",
+          "callee": "self._extract_typedef",
+          "lineNumber": 57
+        },
+        {
+          "caller": "_pre_handle",
+          "callee": "copyfile",
+          "lineNumber": 67
+        },
+        {
+          "caller": "_pre_handle",
+          "callee": "open",
+          "lineNumber": 68
+        },
+        {
+          "caller": "_pre_handle",
+          "callee": "re.match",
+          "lineNumber": 71
+        },
+        {
+          "caller": "_pre_handle",
+          "callee": "line.replace",
+          "lineNumber": 73
+        },
+        {
+          "caller": "_pre_handle",
+          "callee": "re.match",
+          "lineNumber": 76
+        },
+        {
+          "caller": "_pre_handle",
+          "callee": "line.replace",
+          "lineNumber": 78
+        },
+        {
+          "caller": "_pre_handle",
+          "callee": "os.fdopen",
+          "lineNumber": 85
+        },
+        {
+          "caller": "_pre_handle",
+          "callee": "os.open",
+          "lineNumber": 85
+        },
+        {
+          "caller": "_pre_handle",
+          "callee": "file.write",
+          "lineNumber": 87
+        },
+        {
+          "caller": "_checkout_function_pointer_param",
+          "callee": "re.match",
+          "lineNumber": 100
+        },
+        {
+          "caller": "_checkout_function_pointer_param",
+          "callee": "tt[2].strip",
+          "lineNumber": 102
+        },
+        {
+          "caller": "_checkout_function_pointer_param",
+          "callee": "print",
+          "lineNumber": 104
+        },
+        {
+          "caller": "_checkout_function_pointer_param",
+          "callee": "re.match",
+          "lineNumber": 108
+        },
+        {
+          "caller": "_checkout_function_pointer_param",
+          "callee": "print",
+          "lineNumber": 111
+        },
+        {
+          "caller": "_checkout_function_pointer_param",
+          "callee": "re.match",
+          "lineNumber": 115
+        },
+        {
+          "caller": "_checkout_function_pointer_param",
+          "callee": "ret.append",
+          "lineNumber": 117
+        },
+        {
+          "caller": "_checkout_function_pointer_param",
+          "callee": "params.strip(',').strip",
+          "lineNumber": 117
+        },
+        {
+          "caller": "_checkout_function_pointer_param",
+          "callee": "params.strip",
+          "lineNumber": 117
+        },
+        {
+          "caller": "_checkout_function_pointer_param",
+          "callee": "re.match",
+          "lineNumber": 122
+        },
+        {
+          "caller": "_checkout_function_pointer_param",
+          "callee": "params.index",
+          "lineNumber": 129
+        },
+        {
+          "caller": "_checkout_function_pointer_param",
+          "callee": "ret.append",
+          "lineNumber": 130
+        },
+        {
+          "caller": "_checkout_function_pointer_param",
+          "callee": "param_type.strip",
+          "lineNumber": 130
+        },
+        {
+          "caller": "_extract_path_and_file",
+          "callee": "os.path.split",
+          "lineNumber": 134
+        },
+        {
+          "caller": "_extract_include",
+          "callee": "self._header_dict.get(\"import\").append",
+          "lineNumber": 142
+        },
+        {
+          "caller": "_extract_include",
+          "callee": "self._header_dict.get",
+          "lineNumber": 142
+        },
+        {
+          "caller": "_extract_enum",
+          "callee": "isinstance",
+          "lineNumber": 156
+        },
+        {
+          "caller": "_extract_enum",
+          "callee": "enum_dict[\"members\"].append",
+          "lineNumber": 157
+        },
+        {
+          "caller": "_extract_enum",
+          "callee": "re.match",
+          "lineNumber": 159
+        },
+        {
+          "caller": "_extract_enum",
+          "callee": "print",
+          "lineNumber": 163
+        },
+        {
+          "caller": "_extract_enum",
+          "callee": "enum_dict[\"members\"].append",
+          "lineNumber": 164
+        },
+        {
+          "caller": "_extract_enum",
+          "callee": "self._header_dict.get(\"enum\").append",
+          "lineNumber": 165
+        },
+        {
+          "caller": "_extract_enum",
+          "callee": "self._header_dict.get",
+          "lineNumber": 165
+        },
+        {
+          "caller": "_extract_union",
+          "callee": "stack[\"name\"].split",
+          "lineNumber": 173
+        },
+        {
+          "caller": "_extract_union",
+          "callee": "self._header_dict.get",
+          "lineNumber": 176
+        },
+        {
+          "caller": "_extract_union",
+          "callee": "self._header_dict.get",
+          "lineNumber": 176
+        },
+        {
+          "caller": "_extract_union",
+          "callee": "union_dict.get(\"members\").append",
+          "lineNumber": 178
+        },
+        {
+          "caller": "_extract_union",
+          "callee": "union_dict.get",
+          "lineNumber": 178
+        },
+        {
+          "caller": "_extract_union",
+          "callee": "self._header_dict.get(\"union\").append",
+          "lineNumber": 183
+        },
+        {
+          "caller": "_extract_union",
+          "callee": "self._header_dict.get",
+          "lineNumber": 183
+        },
+        {
+          "caller": "_extract_struct",
+          "callee": "len",
+          "lineNumber": 192
+        },
+        {
+          "caller": "_extract_struct",
+          "callee": "self._has_function_pointer",
+          "lineNumber": 194
+        },
+        {
+          "caller": "_extract_struct",
+          "callee": "self._header_dict.get",
+          "lineNumber": 199
+        },
+        {
+          "caller": "_extract_struct",
+          "callee": "self._header_dict.get",
+          "lineNumber": 199
+        },
+        {
+          "caller": "_extract_struct",
+          "callee": "struct_dict.get(\"members\").append",
+          "lineNumber": 202
+        },
+        {
+          "caller": "_extract_struct",
+          "callee": "struct_dict.get",
+          "lineNumber": 202
+        },
+        {
+          "caller": "_extract_struct",
+          "callee": "struct_dict.get(\"members\").append",
+          "lineNumber": 209
+        },
+        {
+          "caller": "_extract_struct",
+          "callee": "struct_dict.get",
+          "lineNumber": 209
+        },
+        {
+          "caller": "_extract_struct",
+          "callee": "struct_dict.get(\"members\").append",
+          "lineNumber": 216
+        },
+        {
+          "caller": "_extract_struct",
+          "callee": "struct_dict.get",
+          "lineNumber": 216
+        },
+        {
+          "caller": "_extract_struct",
+          "callee": "self._header_dict.get(\"struct\").append",
+          "lineNumber": 222
+        },
+        {
+          "caller": "_extract_struct",
+          "callee": "self._header_dict.get",
+          "lineNumber": 222
+        },
+        {
+          "caller": "_extract_interface",
+          "callee": "len",
+          "lineNumber": 232
+        },
+        {
+          "caller": "_extract_interface",
+          "callee": "self._has_function_pointer",
+          "lineNumber": 232
+        },
+        {
+          "caller": "_extract_interface",
+          "callee": "params.append",
+          "lineNumber": 245
+        },
+        {
+          "caller": "_extract_interface",
+          "callee": "interface_dict.get(\"members\").append",
+          "lineNumber": 246
+        },
+        {
+          "caller": "_extract_interface",
+          "callee": "interface_dict.get",
+          "lineNumber": 246
+        },
+        {
+          "caller": "_extract_interface",
+          "callee": "self._header_dict.get",
+          "lineNumber": 249
+        },
+        {
+          "caller": "_extract_interface",
+          "callee": "self._header_dict.get",
+          "lineNumber": 249
+        },
+        {
+          "caller": "_extract_interface",
+          "callee": "interface_dict.get(\"members\").append",
+          "lineNumber": 254
+        },
+        {
+          "caller": "_extract_interface",
+          "callee": "interface_dict.get",
+          "lineNumber": 254
+        },
+        {
+          "caller": "_extract_interface",
+          "callee": "self._checkout_function_pointer_param",
+          "lineNumber": 256
+        },
+        {
+          "caller": "_extract_interface",
+          "callee": "self._header_dict.get",
+          "lineNumber": 257
+        },
+        {
+          "caller": "_extract_interface",
+          "callee": "self._header_dict.get",
+          "lineNumber": 257
+        },
+        {
+          "caller": "_extract_interface",
+          "callee": "self._header_dict.get(\"interface\").append",
+          "lineNumber": 259
+        },
+        {
+          "caller": "_extract_interface",
+          "callee": "self._header_dict.get",
+          "lineNumber": 259
+        },
+        {
+          "caller": "_extract_typedef",
+          "callee": "self._header_dict.get(\"typedef\").append",
+          "lineNumber": 273
+        },
+        {
+          "caller": "_extract_typedef",
+          "callee": "self._header_dict.get",
+          "lineNumber": 273
+        },
+        {
+          "caller": "_extract_typedef",
+          "callee": "self._header_dict.get(\"typedef\").append",
+          "lineNumber": 275
+        },
+        {
+          "caller": "_extract_typedef",
+          "callee": "self._header_dict.get",
+          "lineNumber": 275
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/tools/idl-gen/docs/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 45,
+      "nonEmptyLines": 34,
+      "sections": [
+        {
+          "heading": "h2idl工具使用手册",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "工具简介",
+          "level": 2,
+          "line": 13
+        },
+        {
+          "heading": "用途",
+          "level": 3,
+          "line": 14
+        },
+        {
+          "heading": "需求背景",
+          "level": 3,
+          "line": 18
+        },
+        {
+          "heading": "工具使用",
+          "level": 2,
+          "line": 22
+        },
+        {
+          "heading": "安装python",
+          "level": 3,
+          "line": 23
+        },
+        {
+          "heading": "使用方法",
+          "level": 3,
+          "line": 26
+        },
+        {
+          "heading": "参数说明",
+          "level": 3,
+          "line": 32
+        },
+        {
+          "heading": "命令举例",
+          "level": 3,
+          "line": 42
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 9
+      }
+    },
+    {
+      "path": "framework/tools/idl-gen/docs/release-notes/IDLGenerator-1-0.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 40,
+      "nonEmptyLines": 37,
+      "sections": [
+        {
+          "heading": "IDLGenerator 1.0",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "版本概述",
+          "level": 2,
+          "line": 6
+        },
+        {
+          "heading": "遗留问题",
+          "level": 2,
+          "line": 14
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "framework/tools/idl-gen/idl_generator.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 353,
+      "nonEmptyLines": 309,
+      "functions": [
+        {
+          "name": "lost_module",
+          "startLine": 18,
+          "endLine": 23,
+          "params": [
+            "module_name"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "IDLGenerator",
+          "startLine": 26,
+          "endLine": 333,
+          "methods": [
+            "__init__",
+            "generate",
+            "_parse_option",
+            "_search_file",
+            "_parse_include_file",
+            "_parse_header",
+            "_generate_type",
+            "_generate_interface",
+            "_install_package",
+            "_install_import",
+            "_install_enum",
+            "_install_stack",
+            "_install_interface",
+            "_install_function",
+            "_convert_basic_type",
+            "_convert_structure",
+            "_convert_typedef",
+            "_convert_container_type",
+            "_swap_type_c2idl",
+            "_write_file",
+            "_split_path",
+            "_make_output_dir",
+            "_has_user_define_type",
+            "_get_package"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "lost_module",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "IDLGenerator",
+          "line": 26,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "lost_module",
+          "callee": "print",
+          "lineNumber": 19
+        },
+        {
+          "caller": "lost_module",
+          "callee": "exit",
+          "lineNumber": 23
+        },
+        {
+          "caller": "generate",
+          "callee": "self._parse_option",
+          "lineNumber": 37
+        },
+        {
+          "caller": "generate",
+          "callee": "self._parse_header",
+          "lineNumber": 38
+        },
+        {
+          "caller": "generate",
+          "callee": "self._generate_type",
+          "lineNumber": 40
+        },
+        {
+          "caller": "generate",
+          "callee": "self._generate_interface",
+          "lineNumber": 41
+        },
+        {
+          "caller": "_parse_option",
+          "callee": "argparse.ArgumentParser",
+          "lineNumber": 48
+        },
+        {
+          "caller": "_parse_option",
+          "callee": "parser.add_argument",
+          "lineNumber": 49
+        },
+        {
+          "caller": "_parse_option",
+          "callee": "parser.add_argument",
+          "lineNumber": 50
+        },
+        {
+          "caller": "_parse_option",
+          "callee": "parser.add_argument",
+          "lineNumber": 52
+        },
+        {
+          "caller": "_parse_option",
+          "callee": "parser.parse_args",
+          "lineNumber": 54
+        },
+        {
+          "caller": "_search_file",
+          "callee": "os.listdir",
+          "lineNumber": 60
+        },
+        {
+          "caller": "_search_file",
+          "callee": "os.path.join",
+          "lineNumber": 62
+        },
+        {
+          "caller": "_search_file",
+          "callee": "os.path.isdir",
+          "lineNumber": 63
+        },
+        {
+          "caller": "_search_file",
+          "callee": "self._search_file",
+          "lineNumber": 64
+        },
+        {
+          "caller": "_search_file",
+          "callee": "os.path.isfile",
+          "lineNumber": 67
+        },
+        {
+          "caller": "_search_file",
+          "callee": "os.path.split",
+          "lineNumber": 68
+        },
+        {
+          "caller": "_parse_include_file",
+          "callee": "HeaderParser().parse",
+          "lineNumber": 74
+        },
+        {
+          "caller": "_parse_include_file",
+          "callee": "HeaderParser",
+          "lineNumber": 74
+        },
+        {
+          "caller": "_parse_include_file",
+          "callee": "result.get",
+          "lineNumber": 77
+        },
+        {
+          "caller": "_parse_include_file",
+          "callee": "result.get",
+          "lineNumber": 78
+        },
+        {
+          "caller": "_parse_include_file",
+          "callee": "self._search_file",
+          "lineNumber": 81
+        },
+        {
+          "caller": "_parse_include_file",
+          "callee": "include_file.append",
+          "lineNumber": 83
+        },
+        {
+          "caller": "_parse_header",
+          "callee": "os.path.split",
+          "lineNumber": 89
+        },
+        {
+          "caller": "_parse_header",
+          "callee": "len",
+          "lineNumber": 91
+        },
+        {
+          "caller": "_parse_header",
+          "callee": "self._parse_include_file",
+          "lineNumber": 92
+        },
+        {
+          "caller": "_generate_type",
+          "callee": "self._has_user_define_type",
+          "lineNumber": 113
+        },
+        {
+          "caller": "_generate_type",
+          "callee": "self._install_package",
+          "lineNumber": 114
+        },
+        {
+          "caller": "_generate_type",
+          "callee": "self._install_import",
+          "lineNumber": 115
+        },
+        {
+          "caller": "_generate_type",
+          "callee": "self._install_enum",
+          "lineNumber": 116
+        },
+        {
+          "caller": "_generate_type",
+          "callee": "self._install_stack",
+          "lineNumber": 117
+        },
+        {
+          "caller": "_generate_type",
+          "callee": "self._install_stack",
+          "lineNumber": 118
+        },
+        {
+          "caller": "_generate_type",
+          "callee": "self._write_file",
+          "lineNumber": 120
+        },
+        {
+          "caller": "_generate_interface",
+          "callee": "self._install_package",
+          "lineNumber": 124
+        },
+        {
+          "caller": "_generate_interface",
+          "callee": "self._install_import",
+          "lineNumber": 125
+        },
+        {
+          "caller": "_generate_interface",
+          "callee": "self._install_interface",
+          "lineNumber": 126
+        },
+        {
+          "caller": "_generate_interface",
+          "callee": "self._write_file",
+          "lineNumber": 128
+        },
+        {
+          "caller": "_install_package",
+          "callee": "self._get_package",
+          "lineNumber": 131
+        },
+        {
+          "caller": "_install_import",
+          "callee": "self._idl.append",
+          "lineNumber": 138
+        },
+        {
+          "caller": "_install_import",
+          "callee": "print",
+          "lineNumber": 139
+        },
+        {
+          "caller": "_install_import",
+          "callee": "os.path.normpath",
+          "lineNumber": 140
+        },
+        {
+          "caller": "_install_import",
+          "callee": "self._has_user_define_type",
+          "lineNumber": 143
+        },
+        {
+          "caller": "_install_import",
+          "callee": "re.search",
+          "lineNumber": 144
+        },
+        {
+          "caller": "_install_import",
+          "callee": "\"\".join",
+          "lineNumber": 144
+        },
+        {
+          "caller": "_install_import",
+          "callee": "self._idl.append",
+          "lineNumber": 146
+        },
+        {
+          "caller": "_install_import",
+          "callee": "self._get_package",
+          "lineNumber": 146
+        },
+        {
+          "caller": "_install_import",
+          "callee": "self._idl.append",
+          "lineNumber": 148
+        },
+        {
+          "caller": "_install_import",
+          "callee": "self._get_package",
+          "lineNumber": 148
+        },
+        {
+          "caller": "_install_import",
+          "callee": "self._idl.append",
+          "lineNumber": 151
+        },
+        {
+          "caller": "_install_import",
+          "callee": "self._get_package",
+          "lineNumber": 151
+        },
+        {
+          "caller": "_install_import",
+          "callee": "self._idl.append",
+          "lineNumber": 153
+        },
+        {
+          "caller": "_install_import",
+          "callee": "self._get_package",
+          "lineNumber": 153
+        },
+        {
+          "caller": "_install_import",
+          "callee": "\"\".join",
+          "lineNumber": 155
+        },
+        {
+          "caller": "_install_import",
+          "callee": "self._idl.append",
+          "lineNumber": 156
+        },
+        {
+          "caller": "_install_enum",
+          "callee": "self._idl.append",
+          "lineNumber": 164
+        },
+        {
+          "caller": "_install_enum",
+          "callee": "self._idl.append",
+          "lineNumber": 166
+        },
+        {
+          "caller": "_install_enum",
+          "callee": "self._idl.append",
+          "lineNumber": 167
+        },
+        {
+          "caller": "_install_stack",
+          "callee": "self._idl.append",
+          "lineNumber": 171
+        },
+        {
+          "caller": "_install_stack",
+          "callee": "self._swap_type_c2idl",
+          "lineNumber": 173
+        },
+        {
+          "caller": "_install_stack",
+          "callee": "print",
+          "lineNumber": 175
+        },
+        {
+          "caller": "_install_stack",
+          "callee": "os.path.normpath",
+          "lineNumber": 176
+        },
+        {
+          "caller": "_install_stack",
+          "callee": "self._idl.append",
+          "lineNumber": 177
+        },
+        {
+          "caller": "_install_stack",
+          "callee": "self._idl.append",
+          "lineNumber": 178
+        },
+        {
+          "caller": "_install_interface",
+          "callee": "re.search",
+          "lineNumber": 181
+        },
+        {
+          "caller": "_install_interface",
+          "callee": "self._idl.append",
+          "lineNumber": 182
+        },
+        {
+          "caller": "_install_interface",
+          "callee": "self._idl.append",
+          "lineNumber": 183
+        },
+        {
+          "caller": "_install_interface",
+          "callee": "self._install_function",
+          "lineNumber": 185
+        },
+        {
+          "caller": "_install_interface",
+          "callee": "self._idl.append",
+          "lineNumber": 186
+        },
+        {
+          "caller": "_install_function",
+          "callee": "self._idl.append",
+          "lineNumber": 189
+        },
+        {
+          "caller": "_install_function",
+          "callee": "enumerate",
+          "lineNumber": 190
+        },
+        {
+          "caller": "_install_function",
+          "callee": "re.fullmatch",
+          "lineNumber": 191
+        },
+        {
+          "caller": "_install_function",
+          "callee": "self._swap_type_c2idl",
+          "lineNumber": 194
+        },
+        {
+          "caller": "_install_function",
+          "callee": "print",
+          "lineNumber": 196
+        },
+        {
+          "caller": "_install_function",
+          "callee": "os.path.normpath",
+          "lineNumber": 197
+        },
+        {
+          "caller": "_install_function",
+          "callee": "self._idl.append",
+          "lineNumber": 198
+        },
+        {
+          "caller": "_install_function",
+          "callee": "\"\".join(self._idl).endswith",
+          "lineNumber": 202
+        },
+        {
+          "caller": "_install_function",
+          "callee": "\"\".join",
+          "lineNumber": 202
+        },
+        {
+          "caller": "_install_function",
+          "callee": "\"\".join",
+          "lineNumber": 203
+        },
+        {
+          "caller": "_install_function",
+          "callee": "self._idl.append",
+          "lineNumber": 205
+        },
+        {
+          "caller": "_convert_basic_type",
+          "callee": "re.match",
+          "lineNumber": 226
+        },
+        {
+          "caller": "_convert_basic_type",
+          "callee": "c_type.count",
+          "lineNumber": 230
+        },
+        {
+          "caller": "_convert_structure",
+          "callee": "c_type.replace",
+          "lineNumber": 238
+        },
+        {
+          "caller": "_convert_structure",
+          "callee": "re.fullmatch",
+          "lineNumber": 239
+        },
+        {
+          "caller": "_convert_structure",
+          "callee": "len",
+          "lineNumber": 241
+        },
+        {
+          "caller": "_convert_structure",
+          "callee": "self._key_list.get",
+          "lineNumber": 241
+        },
+        {
+          "caller": "_convert_structure",
+          "callee": "self._key_list.get",
+          "lineNumber": 242
+        },
+        {
+          "caller": "_convert_structure",
+          "callee": "c_type.count",
+          "lineNumber": 245
+        },
+        {
+          "caller": "_convert_typedef",
+          "callee": "re.match",
+          "lineNumber": 252
+        },
+        {
+          "caller": "_convert_typedef",
+          "callee": "self._typedef_list.get(type_name).count",
+          "lineNumber": 254
+        },
+        {
+          "caller": "_convert_typedef",
+          "callee": "self._typedef_list.get",
+          "lineNumber": 254
+        },
+        {
+          "caller": "_convert_typedef",
+          "callee": "self._typedef_list.get(type_name).split",
+          "lineNumber": 255
+        },
+        {
+          "caller": "_convert_typedef",
+          "callee": "self._typedef_list.get",
+          "lineNumber": 255
+        },
+        {
+          "caller": "_convert_typedef",
+          "callee": "self._typedef_list.get",
+          "lineNumber": 257
+        },
+        {
+          "caller": "_convert_container_type",
+          "callee": "re.match",
+          "lineNumber": 263
+        },
+        {
+          "caller": "_convert_container_type",
+          "callee": "self._convert_basic_type",
+          "lineNumber": 265
+        },
+        {
+          "caller": "_convert_container_type",
+          "callee": "self._convert_basic_type",
+          "lineNumber": 266
+        },
+        {
+          "caller": "_convert_container_type",
+          "callee": "re.match",
+          "lineNumber": 269
+        },
+        {
+          "caller": "_convert_container_type",
+          "callee": "self._convert_basic_type",
+          "lineNumber": 271
+        },
+        {
+          "caller": "_swap_type_c2idl",
+          "callee": "self._convert_basic_type",
+          "lineNumber": 276
+        },
+        {
+          "caller": "_swap_type_c2idl",
+          "callee": "self._convert_structure",
+          "lineNumber": 280
+        },
+        {
+          "caller": "_swap_type_c2idl",
+          "callee": "self._convert_typedef",
+          "lineNumber": 284
+        },
+        {
+          "caller": "_swap_type_c2idl",
+          "callee": "self._convert_container_type",
+          "lineNumber": 288
+        },
+        {
+          "caller": "_write_file",
+          "callee": "os.path.join(self._make_output_dir(file_path), file_name).replace",
+          "lineNumber": 296
+        },
+        {
+          "caller": "_write_file",
+          "callee": "os.path.join",
+          "lineNumber": 296
+        },
+        {
+          "caller": "_write_file",
+          "callee": "self._make_output_dir",
+          "lineNumber": 296
+        },
+        {
+          "caller": "_write_file",
+          "callee": "os.fdopen",
+          "lineNumber": 299
+        },
+        {
+          "caller": "_write_file",
+          "callee": "os.open",
+          "lineNumber": 299
+        },
+        {
+          "caller": "_write_file",
+          "callee": "fp.write",
+          "lineNumber": 300
+        },
+        {
+          "caller": "_write_file",
+          "callee": "\"\".join",
+          "lineNumber": 300
+        },
+        {
+          "caller": "_write_file",
+          "callee": "print",
+          "lineNumber": 301
+        },
+        {
+          "caller": "_write_file",
+          "callee": "os.path.normpath",
+          "lineNumber": 301
+        },
+        {
+          "caller": "_split_path",
+          "callee": "os.path.normpath",
+          "lineNumber": 306
+        },
+        {
+          "caller": "_split_path",
+          "callee": "os.path.splitdrive",
+          "lineNumber": 307
+        },
+        {
+          "caller": "_split_path",
+          "callee": "out_path.replace",
+          "lineNumber": 308
+        },
+        {
+          "caller": "_split_path",
+          "callee": "out_path.strip('.').strip",
+          "lineNumber": 309
+        },
+        {
+          "caller": "_split_path",
+          "callee": "out_path.strip",
+          "lineNumber": 309
+        },
+        {
+          "caller": "_split_path",
+          "callee": "out_path.strip('.').strip",
+          "lineNumber": 312
+        },
+        {
+          "caller": "_split_path",
+          "callee": "out_path.strip",
+          "lineNumber": 312
+        },
+        {
+          "caller": "_make_output_dir",
+          "callee": "self._split_path",
+          "lineNumber": 317
+        },
+        {
+          "caller": "_make_output_dir",
+          "callee": "os.path.exists",
+          "lineNumber": 318
+        },
+        {
+          "caller": "_make_output_dir",
+          "callee": "os.makedirs",
+          "lineNumber": 319
+        },
+        {
+          "caller": "_has_user_define_type",
+          "callee": "len",
+          "lineNumber": 324
+        },
+        {
+          "caller": "_has_user_define_type",
+          "callee": "len",
+          "lineNumber": 324
+        },
+        {
+          "caller": "_has_user_define_type",
+          "callee": "len",
+          "lineNumber": 324
+        },
+        {
+          "caller": "_get_package",
+          "callee": "re.split",
+          "lineNumber": 329
+        },
+        {
+          "caller": "_get_package",
+          "callee": "self._split_path",
+          "lineNumber": 329
+        },
+        {
+          "caller": "_get_package",
+          "callee": "out_path_temp.append",
+          "lineNumber": 332
+        },
+        {
+          "caller": "_get_package",
+          "callee": "\".\".join",
+          "lineNumber": 333
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/tools/idl-gen/OWNER",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 9,
+      "nonEmptyLines": 8,
+      "metrics": {}
+    },
+    {
+      "path": "framework/tools/idl-gen/testcase/__init__.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 1,
+      "nonEmptyLines": 0,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/tools/idl-gen/testcase/README.txt",
+      "language": "txt",
+      "fileCategory": "docs",
+      "totalLines": 1,
+      "nonEmptyLines": 1,
+      "metrics": {}
+    },
+    {
+      "path": "framework/tools/idl-gen/testcase/test_header_parser.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 535,
+      "nonEmptyLines": 493,
+      "classes": [
+        {
+          "name": "HeaderParserTestCase",
+          "startLine": 26,
+          "endLine": 531,
+          "methods": [
+            "test_extract_path_and_file",
+            "test_extract_include",
+            "test_extract_include_system_file",
+            "test_extract_enum",
+            "test_extract_enum_with_type",
+            "test_extract_enum_unexpected_value",
+            "test_extract_enum_without_name",
+            "test_extract_union",
+            "test_extract_union_without_name",
+            "test_extract_struct_include_union",
+            "test_extract_struct",
+            "test_extract_struct_with_enum_pointer",
+            "test_extract_struct_with_macro",
+            "test_extract_struct_include_union_without_name",
+            "test_extract_interface_with_method",
+            "test_extract_interface_with_function_point",
+            "test_extract_interface_for_class",
+            "test_extract_typedef",
+            "test_checkout_function_pointer_param",
+            "test_checkout_function_pointer_param_with_struct"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HeaderParserTestCase",
+          "line": 26,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "HeaderParser",
+          "lineNumber": 29
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "parser._extract_path_and_file",
+          "lineNumber": 31
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "self.assertEqual",
+          "lineNumber": 32
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 32
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "self.assertEqual",
+          "lineNumber": 33
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 33
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "parser._extract_path_and_file",
+          "lineNumber": 35
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "self.assertEqual",
+          "lineNumber": 36
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 36
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "self.assertEqual",
+          "lineNumber": 37
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 37
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "parser._extract_path_and_file",
+          "lineNumber": 39
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "self.assertEqual",
+          "lineNumber": 40
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 40
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "self.assertEqual",
+          "lineNumber": 41
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 41
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "parser._extract_path_and_file",
+          "lineNumber": 43
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "self.assertEqual",
+          "lineNumber": 44
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 44
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "self.assertEqual",
+          "lineNumber": 45
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 45
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "parser._extract_path_and_file",
+          "lineNumber": 47
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "self.assertEqual",
+          "lineNumber": 48
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 48
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "self.assertEqual",
+          "lineNumber": 49
+        },
+        {
+          "caller": "test_extract_path_and_file",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 49
+        },
+        {
+          "caller": "test_extract_include",
+          "callee": "HeaderParser",
+          "lineNumber": 52
+        },
+        {
+          "caller": "test_extract_include",
+          "callee": "parser._extract_include",
+          "lineNumber": 53
+        },
+        {
+          "caller": "test_extract_include",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 54
+        },
+        {
+          "caller": "test_extract_include",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 54
+        },
+        {
+          "caller": "test_extract_include_system_file",
+          "callee": "HeaderParser",
+          "lineNumber": 57
+        },
+        {
+          "caller": "test_extract_include_system_file",
+          "callee": "parser._extract_include",
+          "lineNumber": 58
+        },
+        {
+          "caller": "test_extract_include_system_file",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 59
+        },
+        {
+          "caller": "test_extract_include_system_file",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 59
+        },
+        {
+          "caller": "test_extract_enum",
+          "callee": "json.loads",
+          "lineNumber": 68
+        },
+        {
+          "caller": "test_extract_enum",
+          "callee": "CppHeaderParser.CppHeader(header_file, \"string\").toJSON",
+          "lineNumber": 68
+        },
+        {
+          "caller": "test_extract_enum",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 68
+        },
+        {
+          "caller": "test_extract_enum",
+          "callee": "HeaderParser",
+          "lineNumber": 69
+        },
+        {
+          "caller": "test_extract_enum",
+          "callee": "parser._extract_enum",
+          "lineNumber": 70
+        },
+        {
+          "caller": "test_extract_enum",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 71
+        },
+        {
+          "caller": "test_extract_enum",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 71
+        },
+        {
+          "caller": "test_extract_enum_with_type",
+          "callee": "json.loads",
+          "lineNumber": 83
+        },
+        {
+          "caller": "test_extract_enum_with_type",
+          "callee": "CppHeaderParser.CppHeader(header_file, \"string\").toJSON",
+          "lineNumber": 83
+        },
+        {
+          "caller": "test_extract_enum_with_type",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 83
+        },
+        {
+          "caller": "test_extract_enum_with_type",
+          "callee": "HeaderParser",
+          "lineNumber": 84
+        },
+        {
+          "caller": "test_extract_enum_with_type",
+          "callee": "parser._extract_enum",
+          "lineNumber": 85
+        },
+        {
+          "caller": "test_extract_enum_with_type",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 86
+        },
+        {
+          "caller": "test_extract_enum_with_type",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 86
+        },
+        {
+          "caller": "test_extract_enum_unexpected_value",
+          "callee": "json.loads",
+          "lineNumber": 98
+        },
+        {
+          "caller": "test_extract_enum_unexpected_value",
+          "callee": "CppHeaderParser.CppHeader(header_file, \"string\").toJSON",
+          "lineNumber": 98
+        },
+        {
+          "caller": "test_extract_enum_unexpected_value",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 98
+        },
+        {
+          "caller": "test_extract_enum_unexpected_value",
+          "callee": "HeaderParser",
+          "lineNumber": 101
+        },
+        {
+          "caller": "test_extract_enum_unexpected_value",
+          "callee": "parser._extract_enum",
+          "lineNumber": 102
+        },
+        {
+          "caller": "test_extract_enum_unexpected_value",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 103
+        },
+        {
+          "caller": "test_extract_enum_unexpected_value",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 104
+        },
+        {
+          "caller": "test_extract_enum_without_name",
+          "callee": "json.loads",
+          "lineNumber": 124
+        },
+        {
+          "caller": "test_extract_enum_without_name",
+          "callee": "CppHeaderParser.CppHeader(header_file, \"string\").toJSON",
+          "lineNumber": 124
+        },
+        {
+          "caller": "test_extract_enum_without_name",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 124
+        },
+        {
+          "caller": "test_extract_enum_without_name",
+          "callee": "HeaderParser",
+          "lineNumber": 125
+        },
+        {
+          "caller": "test_extract_enum_without_name",
+          "callee": "parser._extract_enum",
+          "lineNumber": 126
+        },
+        {
+          "caller": "test_extract_enum_without_name",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 127
+        },
+        {
+          "caller": "test_extract_enum_without_name",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 127
+        },
+        {
+          "caller": "test_extract_union",
+          "callee": "HeaderParser",
+          "lineNumber": 145
+        },
+        {
+          "caller": "test_extract_union",
+          "callee": "json.loads",
+          "lineNumber": 146
+        },
+        {
+          "caller": "test_extract_union",
+          "callee": "CppHeaderParser.CppHeader(header_file, \"string\").toJSON",
+          "lineNumber": 146
+        },
+        {
+          "caller": "test_extract_union",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 146
+        },
+        {
+          "caller": "test_extract_union",
+          "callee": "parser._extract_union",
+          "lineNumber": 147
+        },
+        {
+          "caller": "test_extract_union",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 148
+        },
+        {
+          "caller": "test_extract_union",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 148
+        },
+        {
+          "caller": "test_extract_union_without_name",
+          "callee": "HeaderParser",
+          "lineNumber": 168
+        },
+        {
+          "caller": "test_extract_union_without_name",
+          "callee": "json.loads",
+          "lineNumber": 169
+        },
+        {
+          "caller": "test_extract_union_without_name",
+          "callee": "CppHeaderParser.CppHeader(header_file, \"string\").toJSON",
+          "lineNumber": 169
+        },
+        {
+          "caller": "test_extract_union_without_name",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 169
+        },
+        {
+          "caller": "test_extract_union_without_name",
+          "callee": "parser._extract_union",
+          "lineNumber": 170
+        },
+        {
+          "caller": "test_extract_union_without_name",
+          "callee": "parser._extract_union",
+          "lineNumber": 171
+        },
+        {
+          "caller": "test_extract_union_without_name",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 172
+        },
+        {
+          "caller": "test_extract_union_without_name",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 172
+        },
+        {
+          "caller": "test_extract_struct_include_union",
+          "callee": "HeaderParser",
+          "lineNumber": 199
+        },
+        {
+          "caller": "test_extract_struct_include_union",
+          "callee": "json.loads",
+          "lineNumber": 200
+        },
+        {
+          "caller": "test_extract_struct_include_union",
+          "callee": "CppHeaderParser.CppHeader(header_file, \"string\").toJSON",
+          "lineNumber": 200
+        },
+        {
+          "caller": "test_extract_struct_include_union",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 200
+        },
+        {
+          "caller": "test_extract_struct_include_union",
+          "callee": "parser._extract_union",
+          "lineNumber": 201
+        },
+        {
+          "caller": "test_extract_struct_include_union",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 202
+        },
+        {
+          "caller": "test_extract_struct_include_union",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 202
+        },
+        {
+          "caller": "test_extract_struct_include_union",
+          "callee": "parser._extract_struct",
+          "lineNumber": 210
+        },
+        {
+          "caller": "test_extract_struct_include_union",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 211
+        },
+        {
+          "caller": "test_extract_struct_include_union",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 211
+        },
+        {
+          "caller": "test_extract_struct",
+          "callee": "HeaderParser",
+          "lineNumber": 239
+        },
+        {
+          "caller": "test_extract_struct",
+          "callee": "json.loads",
+          "lineNumber": 240
+        },
+        {
+          "caller": "test_extract_struct",
+          "callee": "CppHeaderParser.CppHeader(header_file, \"string\").toJSON",
+          "lineNumber": 240
+        },
+        {
+          "caller": "test_extract_struct",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 240
+        },
+        {
+          "caller": "test_extract_struct",
+          "callee": "parser._extract_struct",
+          "lineNumber": 241
+        },
+        {
+          "caller": "test_extract_struct",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 242
+        },
+        {
+          "caller": "test_extract_struct",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 242
+        },
+        {
+          "caller": "test_extract_struct_with_enum_pointer",
+          "callee": "os.fdopen",
+          "lineNumber": 275
+        },
+        {
+          "caller": "test_extract_struct_with_enum_pointer",
+          "callee": "os.open",
+          "lineNumber": 275
+        },
+        {
+          "caller": "test_extract_struct_with_enum_pointer",
+          "callee": "file.write",
+          "lineNumber": 277
+        },
+        {
+          "caller": "test_extract_struct_with_enum_pointer",
+          "callee": "HeaderParser",
+          "lineNumber": 279
+        },
+        {
+          "caller": "test_extract_struct_with_enum_pointer",
+          "callee": "parser._pre_handle",
+          "lineNumber": 280
+        },
+        {
+          "caller": "test_extract_struct_with_enum_pointer",
+          "callee": "json.loads",
+          "lineNumber": 281
+        },
+        {
+          "caller": "test_extract_struct_with_enum_pointer",
+          "callee": "CppHeaderParser.CppHeader(file_name).toJSON",
+          "lineNumber": 281
+        },
+        {
+          "caller": "test_extract_struct_with_enum_pointer",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 281
+        },
+        {
+          "caller": "test_extract_struct_with_enum_pointer",
+          "callee": "remove",
+          "lineNumber": 282
+        },
+        {
+          "caller": "test_extract_struct_with_enum_pointer",
+          "callee": "remove",
+          "lineNumber": 283
+        },
+        {
+          "caller": "test_extract_struct_with_enum_pointer",
+          "callee": "parser._extract_struct",
+          "lineNumber": 284
+        },
+        {
+          "caller": "test_extract_struct_with_enum_pointer",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 285
+        },
+        {
+          "caller": "test_extract_struct_with_enum_pointer",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 285
+        },
+        {
+          "caller": "test_extract_struct_with_macro",
+          "callee": "open",
+          "lineNumber": 308
+        },
+        {
+          "caller": "test_extract_struct_with_macro",
+          "callee": "f.write",
+          "lineNumber": 309
+        },
+        {
+          "caller": "test_extract_struct_with_macro",
+          "callee": "HeaderParser",
+          "lineNumber": 311
+        },
+        {
+          "caller": "test_extract_struct_with_macro",
+          "callee": "parser._pre_handle",
+          "lineNumber": 312
+        },
+        {
+          "caller": "test_extract_struct_with_macro",
+          "callee": "json.loads",
+          "lineNumber": 313
+        },
+        {
+          "caller": "test_extract_struct_with_macro",
+          "callee": "CppHeaderParser.CppHeader(file_name).toJSON",
+          "lineNumber": 313
+        },
+        {
+          "caller": "test_extract_struct_with_macro",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 313
+        },
+        {
+          "caller": "test_extract_struct_with_macro",
+          "callee": "remove",
+          "lineNumber": 314
+        },
+        {
+          "caller": "test_extract_struct_with_macro",
+          "callee": "remove",
+          "lineNumber": 315
+        },
+        {
+          "caller": "test_extract_struct_with_macro",
+          "callee": "parser._extract_struct",
+          "lineNumber": 317
+        },
+        {
+          "caller": "test_extract_struct_with_macro",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 318
+        },
+        {
+          "caller": "test_extract_struct_with_macro",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 318
+        },
+        {
+          "caller": "test_extract_struct_include_union_without_name",
+          "callee": "HeaderParser",
+          "lineNumber": 334
+        },
+        {
+          "caller": "test_extract_struct_include_union_without_name",
+          "callee": "json.loads",
+          "lineNumber": 335
+        },
+        {
+          "caller": "test_extract_struct_include_union_without_name",
+          "callee": "CppHeaderParser.CppHeader(header_file, \"string\").toJSON",
+          "lineNumber": 335
+        },
+        {
+          "caller": "test_extract_struct_include_union_without_name",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 335
+        },
+        {
+          "caller": "test_extract_struct_include_union_without_name",
+          "callee": "parser._extract_union",
+          "lineNumber": 336
+        },
+        {
+          "caller": "test_extract_struct_include_union_without_name",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 337
+        },
+        {
+          "caller": "test_extract_struct_include_union_without_name",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 337
+        },
+        {
+          "caller": "test_extract_struct_include_union_without_name",
+          "callee": "parser._extract_struct",
+          "lineNumber": 345
+        },
+        {
+          "caller": "test_extract_struct_include_union_without_name",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 346
+        },
+        {
+          "caller": "test_extract_struct_include_union_without_name",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 346
+        },
+        {
+          "caller": "test_extract_interface_with_method",
+          "callee": "HeaderParser",
+          "lineNumber": 360
+        },
+        {
+          "caller": "test_extract_interface_with_method",
+          "callee": "json.loads",
+          "lineNumber": 361
+        },
+        {
+          "caller": "test_extract_interface_with_method",
+          "callee": "CppHeaderParser.CppHeader(header_file, \"string\").toJSON",
+          "lineNumber": 361
+        },
+        {
+          "caller": "test_extract_interface_with_method",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 361
+        },
+        {
+          "caller": "test_extract_interface_with_method",
+          "callee": "parser._extract_interface",
+          "lineNumber": 362
+        },
+        {
+          "caller": "test_extract_interface_with_method",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 363
+        },
+        {
+          "caller": "test_extract_interface_with_method",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 363
+        },
+        {
+          "caller": "test_extract_interface_with_function_point",
+          "callee": "HeaderParser",
+          "lineNumber": 389
+        },
+        {
+          "caller": "test_extract_interface_with_function_point",
+          "callee": "json.loads",
+          "lineNumber": 390
+        },
+        {
+          "caller": "test_extract_interface_with_function_point",
+          "callee": "CppHeaderParser.CppHeader(header_file, \"string\").toJSON",
+          "lineNumber": 390
+        },
+        {
+          "caller": "test_extract_interface_with_function_point",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 390
+        },
+        {
+          "caller": "test_extract_interface_with_function_point",
+          "callee": "parser._extract_interface",
+          "lineNumber": 391
+        },
+        {
+          "caller": "test_extract_interface_with_function_point",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 392
+        },
+        {
+          "caller": "test_extract_interface_with_function_point",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 392
+        },
+        {
+          "caller": "test_extract_interface_for_class",
+          "callee": "HeaderParser",
+          "lineNumber": 431
+        },
+        {
+          "caller": "test_extract_interface_for_class",
+          "callee": "json.loads",
+          "lineNumber": 432
+        },
+        {
+          "caller": "test_extract_interface_for_class",
+          "callee": "CppHeaderParser.CppHeader(header_file, \"string\").toJSON",
+          "lineNumber": 432
+        },
+        {
+          "caller": "test_extract_interface_for_class",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 432
+        },
+        {
+          "caller": "test_extract_interface_for_class",
+          "callee": "parser._extract_interface",
+          "lineNumber": 433
+        },
+        {
+          "caller": "test_extract_interface_for_class",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 434
+        },
+        {
+          "caller": "test_extract_interface_for_class",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 434
+        },
+        {
+          "caller": "test_extract_typedef",
+          "callee": "HeaderParser",
+          "lineNumber": 464
+        },
+        {
+          "caller": "test_extract_typedef",
+          "callee": "json.loads",
+          "lineNumber": 465
+        },
+        {
+          "caller": "test_extract_typedef",
+          "callee": "CppHeaderParser.CppHeader(header_file, \"string\").toJSON",
+          "lineNumber": 465
+        },
+        {
+          "caller": "test_extract_typedef",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 465
+        },
+        {
+          "caller": "test_extract_typedef",
+          "callee": "parser._extract_typedef",
+          "lineNumber": 466
+        },
+        {
+          "caller": "test_extract_typedef",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 467
+        },
+        {
+          "caller": "test_extract_typedef",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 467
+        },
+        {
+          "caller": "test_checkout_function_pointer_param",
+          "callee": "HeaderParser",
+          "lineNumber": 484
+        },
+        {
+          "caller": "test_checkout_function_pointer_param",
+          "callee": "json.loads",
+          "lineNumber": 485
+        },
+        {
+          "caller": "test_checkout_function_pointer_param",
+          "callee": "CppHeaderParser.CppHeader(header_file, \"string\").toJSON",
+          "lineNumber": 485
+        },
+        {
+          "caller": "test_checkout_function_pointer_param",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 485
+        },
+        {
+          "caller": "test_checkout_function_pointer_param",
+          "callee": "parser._checkout_function_pointer_param",
+          "lineNumber": 488
+        },
+        {
+          "caller": "test_checkout_function_pointer_param",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 489
+        },
+        {
+          "caller": "test_checkout_function_pointer_param",
+          "callee": "parser._checkout_function_pointer_param",
+          "lineNumber": 494
+        },
+        {
+          "caller": "test_checkout_function_pointer_param",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 495
+        },
+        {
+          "caller": "test_checkout_function_pointer_param",
+          "callee": "parser._checkout_function_pointer_param",
+          "lineNumber": 498
+        },
+        {
+          "caller": "test_checkout_function_pointer_param",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 499
+        },
+        {
+          "caller": "test_checkout_function_pointer_param",
+          "callee": "parser._checkout_function_pointer_param",
+          "lineNumber": 502
+        },
+        {
+          "caller": "test_checkout_function_pointer_param",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 503
+        },
+        {
+          "caller": "test_checkout_function_pointer_param",
+          "callee": "parser._checkout_function_pointer_param",
+          "lineNumber": 506
+        },
+        {
+          "caller": "test_checkout_function_pointer_param",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 507
+        },
+        {
+          "caller": "test_checkout_function_pointer_param",
+          "callee": "parser._checkout_function_pointer_param",
+          "lineNumber": 513
+        },
+        {
+          "caller": "test_checkout_function_pointer_param",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 514
+        },
+        {
+          "caller": "test_checkout_function_pointer_param_with_struct",
+          "callee": "HeaderParser",
+          "lineNumber": 524
+        },
+        {
+          "caller": "test_checkout_function_pointer_param_with_struct",
+          "callee": "json.loads",
+          "lineNumber": 525
+        },
+        {
+          "caller": "test_checkout_function_pointer_param_with_struct",
+          "callee": "CppHeaderParser.CppHeader(header_file, \"string\").toJSON",
+          "lineNumber": 525
+        },
+        {
+          "caller": "test_checkout_function_pointer_param_with_struct",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 525
+        },
+        {
+          "caller": "test_checkout_function_pointer_param_with_struct",
+          "callee": "parser._checkout_function_pointer_param",
+          "lineNumber": 528
+        },
+        {
+          "caller": "test_checkout_function_pointer_param_with_struct",
+          "callee": "self.assertSequenceEqual",
+          "lineNumber": 529
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/tools/idl-gen/testcase/test_idl_generator.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 338,
+      "nonEmptyLines": 313,
+      "classes": [
+        {
+          "name": "IDLGeneratorTestCase",
+          "startLine": 24,
+          "endLine": 334,
+          "methods": [
+            "test_install_package",
+            "test_install_import_interface",
+            "test_install_import_interfaces",
+            "test_install_import_multiple_interfaces",
+            "test_install_import_types",
+            "test_install_import_merge_types",
+            "test_install_import_types_and_interfaces",
+            "test_install_import_callback",
+            "test_install_enum",
+            "test_install_stack_union",
+            "test_install_stack_struct",
+            "test_install_interface",
+            "test_install_interface_with_unknown_type",
+            "test_install_interface_callback",
+            "test_convert_from_container_type"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "IDLGeneratorTestCase",
+          "line": 24,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "test_install_package",
+          "callee": "IDLGenerator",
+          "lineNumber": 26
+        },
+        {
+          "caller": "test_install_package",
+          "callee": "generator._install_package",
+          "lineNumber": 27
+        },
+        {
+          "caller": "test_install_package",
+          "callee": "self.assertEqual",
+          "lineNumber": 28
+        },
+        {
+          "caller": "test_install_package",
+          "callee": "\"\".join",
+          "lineNumber": 28
+        },
+        {
+          "caller": "test_install_package",
+          "callee": "generator._install_package",
+          "lineNumber": 31
+        },
+        {
+          "caller": "test_install_package",
+          "callee": "self.assertEqual",
+          "lineNumber": 32
+        },
+        {
+          "caller": "test_install_package",
+          "callee": "\"\".join",
+          "lineNumber": 32
+        },
+        {
+          "caller": "test_install_package",
+          "callee": "generator._install_package",
+          "lineNumber": 35
+        },
+        {
+          "caller": "test_install_package",
+          "callee": "self.assertEqual",
+          "lineNumber": 36
+        },
+        {
+          "caller": "test_install_package",
+          "callee": "\"\".join",
+          "lineNumber": 36
+        },
+        {
+          "caller": "test_install_package",
+          "callee": "generator._install_package",
+          "lineNumber": 39
+        },
+        {
+          "caller": "test_install_package",
+          "callee": "self.assertEqual",
+          "lineNumber": 40
+        },
+        {
+          "caller": "test_install_package",
+          "callee": "\"\".join",
+          "lineNumber": 40
+        },
+        {
+          "caller": "test_install_import_interface",
+          "callee": "IDLGenerator",
+          "lineNumber": 43
+        },
+        {
+          "caller": "test_install_import_interface",
+          "callee": "generator._install_import",
+          "lineNumber": 61
+        },
+        {
+          "caller": "test_install_import_interface",
+          "callee": "self.assertEqual",
+          "lineNumber": 62
+        },
+        {
+          "caller": "test_install_import_interface",
+          "callee": "\"\".join",
+          "lineNumber": 62
+        },
+        {
+          "caller": "test_install_import_interfaces",
+          "callee": "IDLGenerator",
+          "lineNumber": 65
+        },
+        {
+          "caller": "test_install_import_interfaces",
+          "callee": "generator._install_import",
+          "lineNumber": 90
+        },
+        {
+          "caller": "test_install_import_interfaces",
+          "callee": "self.assertEqual",
+          "lineNumber": 91
+        },
+        {
+          "caller": "test_install_import_interfaces",
+          "callee": "\"\".join",
+          "lineNumber": 91
+        },
+        {
+          "caller": "test_install_import_multiple_interfaces",
+          "callee": "IDLGenerator",
+          "lineNumber": 95
+        },
+        {
+          "caller": "test_install_import_multiple_interfaces",
+          "callee": "generator._install_import",
+          "lineNumber": 116
+        },
+        {
+          "caller": "test_install_import_multiple_interfaces",
+          "callee": "self.assertEqual",
+          "lineNumber": 117
+        },
+        {
+          "caller": "test_install_import_multiple_interfaces",
+          "callee": "\"\".join",
+          "lineNumber": 118
+        },
+        {
+          "caller": "test_install_import_types",
+          "callee": "IDLGenerator",
+          "lineNumber": 123
+        },
+        {
+          "caller": "test_install_import_types",
+          "callee": "generator._install_import",
+          "lineNumber": 141
+        },
+        {
+          "caller": "test_install_import_types",
+          "callee": "self.assertEqual",
+          "lineNumber": 142
+        },
+        {
+          "caller": "test_install_import_types",
+          "callee": "\"\".join",
+          "lineNumber": 142
+        },
+        {
+          "caller": "test_install_import_merge_types",
+          "callee": "IDLGenerator",
+          "lineNumber": 145
+        },
+        {
+          "caller": "test_install_import_merge_types",
+          "callee": "generator._install_import",
+          "lineNumber": 170
+        },
+        {
+          "caller": "test_install_import_merge_types",
+          "callee": "self.assertEqual",
+          "lineNumber": 171
+        },
+        {
+          "caller": "test_install_import_merge_types",
+          "callee": "\"\".join",
+          "lineNumber": 171
+        },
+        {
+          "caller": "test_install_import_types_and_interfaces",
+          "callee": "IDLGenerator",
+          "lineNumber": 174
+        },
+        {
+          "caller": "test_install_import_types_and_interfaces",
+          "callee": "generator._install_import",
+          "lineNumber": 199
+        },
+        {
+          "caller": "test_install_import_types_and_interfaces",
+          "callee": "self.assertEqual",
+          "lineNumber": 200
+        },
+        {
+          "caller": "test_install_import_types_and_interfaces",
+          "callee": "\"\".join",
+          "lineNumber": 201
+        },
+        {
+          "caller": "test_install_import_callback",
+          "callee": "IDLGenerator",
+          "lineNumber": 206
+        },
+        {
+          "caller": "test_install_import_callback",
+          "callee": "generator._install_import",
+          "lineNumber": 220
+        },
+        {
+          "caller": "test_install_import_callback",
+          "callee": "self.assertEqual",
+          "lineNumber": 221
+        },
+        {
+          "caller": "test_install_import_callback",
+          "callee": "\"\".join",
+          "lineNumber": 221
+        },
+        {
+          "caller": "test_install_enum",
+          "callee": "IDLGenerator",
+          "lineNumber": 225
+        },
+        {
+          "caller": "test_install_enum",
+          "callee": "generator._install_enum",
+          "lineNumber": 233
+        },
+        {
+          "caller": "test_install_enum",
+          "callee": "self.assertEqual",
+          "lineNumber": 234
+        },
+        {
+          "caller": "test_install_enum",
+          "callee": "\"\".join",
+          "lineNumber": 234
+        },
+        {
+          "caller": "test_install_stack_union",
+          "callee": "IDLGenerator",
+          "lineNumber": 240
+        },
+        {
+          "caller": "test_install_stack_union",
+          "callee": "generator._install_stack",
+          "lineNumber": 247
+        },
+        {
+          "caller": "test_install_stack_union",
+          "callee": "print",
+          "lineNumber": 248
+        },
+        {
+          "caller": "test_install_stack_union",
+          "callee": "\"\".join",
+          "lineNumber": 248
+        },
+        {
+          "caller": "test_install_stack_union",
+          "callee": "self.assertEqual",
+          "lineNumber": 249
+        },
+        {
+          "caller": "test_install_stack_union",
+          "callee": "\"\".join",
+          "lineNumber": 249
+        },
+        {
+          "caller": "test_install_stack_struct",
+          "callee": "IDLGenerator",
+          "lineNumber": 255
+        },
+        {
+          "caller": "test_install_stack_struct",
+          "callee": "generator._install_stack",
+          "lineNumber": 262
+        },
+        {
+          "caller": "test_install_stack_struct",
+          "callee": "self.assertEqual",
+          "lineNumber": 263
+        },
+        {
+          "caller": "test_install_stack_struct",
+          "callee": "\"\".join",
+          "lineNumber": 263
+        },
+        {
+          "caller": "test_install_interface",
+          "callee": "HeaderParser",
+          "lineNumber": 275
+        },
+        {
+          "caller": "test_install_interface",
+          "callee": "json.loads",
+          "lineNumber": 276
+        },
+        {
+          "caller": "test_install_interface",
+          "callee": "CppHeaderParser.CppHeader(header_file, \"string\").toJSON",
+          "lineNumber": 276
+        },
+        {
+          "caller": "test_install_interface",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 276
+        },
+        {
+          "caller": "test_install_interface",
+          "callee": "parser._extract_interface",
+          "lineNumber": 277
+        },
+        {
+          "caller": "test_install_interface",
+          "callee": "IDLGenerator",
+          "lineNumber": 278
+        },
+        {
+          "caller": "test_install_interface",
+          "callee": "generator._install_interface",
+          "lineNumber": 281
+        },
+        {
+          "caller": "test_install_interface",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 281
+        },
+        {
+          "caller": "test_install_interface",
+          "callee": "self.assertEqual",
+          "lineNumber": 282
+        },
+        {
+          "caller": "test_install_interface",
+          "callee": "\"\".join",
+          "lineNumber": 282
+        },
+        {
+          "caller": "test_install_interface_with_unknown_type",
+          "callee": "HeaderParser",
+          "lineNumber": 293
+        },
+        {
+          "caller": "test_install_interface_with_unknown_type",
+          "callee": "json.loads",
+          "lineNumber": 294
+        },
+        {
+          "caller": "test_install_interface_with_unknown_type",
+          "callee": "CppHeaderParser.CppHeader(header_file, \"string\").toJSON",
+          "lineNumber": 294
+        },
+        {
+          "caller": "test_install_interface_with_unknown_type",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 294
+        },
+        {
+          "caller": "test_install_interface_with_unknown_type",
+          "callee": "parser._extract_interface",
+          "lineNumber": 295
+        },
+        {
+          "caller": "test_install_interface_with_unknown_type",
+          "callee": "IDLGenerator",
+          "lineNumber": 296
+        },
+        {
+          "caller": "test_install_interface_with_unknown_type",
+          "callee": "generator._install_interface",
+          "lineNumber": 297
+        },
+        {
+          "caller": "test_install_interface_with_unknown_type",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 297
+        },
+        {
+          "caller": "test_install_interface_with_unknown_type",
+          "callee": "self.assertEqual",
+          "lineNumber": 298
+        },
+        {
+          "caller": "test_install_interface_with_unknown_type",
+          "callee": "\"\".join",
+          "lineNumber": 298
+        },
+        {
+          "caller": "test_install_interface_callback",
+          "callee": "HeaderParser",
+          "lineNumber": 308
+        },
+        {
+          "caller": "test_install_interface_callback",
+          "callee": "json.loads",
+          "lineNumber": 309
+        },
+        {
+          "caller": "test_install_interface_callback",
+          "callee": "CppHeaderParser.CppHeader(header_file, \"string\").toJSON",
+          "lineNumber": 309
+        },
+        {
+          "caller": "test_install_interface_callback",
+          "callee": "CppHeaderParser.CppHeader",
+          "lineNumber": 309
+        },
+        {
+          "caller": "test_install_interface_callback",
+          "callee": "parser._extract_interface",
+          "lineNumber": 310
+        },
+        {
+          "caller": "test_install_interface_callback",
+          "callee": "IDLGenerator",
+          "lineNumber": 311
+        },
+        {
+          "caller": "test_install_interface_callback",
+          "callee": "generator._install_interface",
+          "lineNumber": 312
+        },
+        {
+          "caller": "test_install_interface_callback",
+          "callee": "parser._header_dict.get",
+          "lineNumber": 312
+        },
+        {
+          "caller": "test_install_interface_callback",
+          "callee": "self.assertEqual",
+          "lineNumber": 313
+        },
+        {
+          "caller": "test_install_interface_callback",
+          "callee": "\"\".join",
+          "lineNumber": 313
+        },
+        {
+          "caller": "test_convert_from_container_type",
+          "callee": "IDLGenerator",
+          "lineNumber": 318
+        },
+        {
+          "caller": "test_convert_from_container_type",
+          "callee": "self.assertEqual",
+          "lineNumber": 319
+        },
+        {
+          "caller": "test_convert_from_container_type",
+          "callee": "generator._convert_container_type",
+          "lineNumber": 319
+        },
+        {
+          "caller": "test_convert_from_container_type",
+          "callee": "self.assertEqual",
+          "lineNumber": 321
+        },
+        {
+          "caller": "test_convert_from_container_type",
+          "callee": "generator._convert_container_type",
+          "lineNumber": 321
+        },
+        {
+          "caller": "test_convert_from_container_type",
+          "callee": "self.assertEqual",
+          "lineNumber": 323
+        },
+        {
+          "caller": "test_convert_from_container_type",
+          "callee": "generator._convert_container_type",
+          "lineNumber": 323
+        },
+        {
+          "caller": "test_convert_from_container_type",
+          "callee": "self.assertEqual",
+          "lineNumber": 325
+        },
+        {
+          "caller": "test_convert_from_container_type",
+          "callee": "generator._convert_container_type",
+          "lineNumber": 325
+        },
+        {
+          "caller": "test_convert_from_container_type",
+          "callee": "self.assertEqual",
+          "lineNumber": 327
+        },
+        {
+          "caller": "test_convert_from_container_type",
+          "callee": "generator._convert_container_type",
+          "lineNumber": 327
+        },
+        {
+          "caller": "test_convert_from_container_type",
+          "callee": "self.assertEqual",
+          "lineNumber": 329
+        },
+        {
+          "caller": "test_convert_from_container_type",
+          "callee": "generator._convert_container_type",
+          "lineNumber": 329
+        },
+        {
+          "caller": "test_convert_from_container_type",
+          "callee": "self.assertEqual",
+          "lineNumber": 331
+        },
+        {
+          "caller": "test_convert_from_container_type",
+          "callee": "generator._convert_container_type",
+          "lineNumber": 331
+        },
+        {
+          "caller": "test_convert_from_container_type",
+          "callee": "self.assertEqual",
+          "lineNumber": 333
+        },
+        {
+          "caller": "test_convert_from_container_type",
+          "callee": "generator._convert_container_type",
+          "lineNumber": 333
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/utils/include/hcs_blob_if.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 89,
+      "nonEmptyLines": 76,
+      "callGraph": [
+        {
+          "caller": "HcsGetPrefix",
+          "callee": "HcsIsByteAlign",
+          "lineNumber": 70
+        },
+        {
+          "caller": "HcsGetPrefix",
+          "callee": "HcsByteCodeToUint32",
+          "lineNumber": 70
+        },
+        {
+          "caller": "HcsGetPrefix",
+          "callee": "HcsByteCodeToUint8",
+          "lineNumber": 70
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/utils/include/hcs_parser.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 16,
+      "nonEmptyLines": 12,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/utils/include/hdf_message_looper.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 33,
+      "nonEmptyLines": 25,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/utils/include/hdf_message_task.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 41,
+      "nonEmptyLines": 32,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/utils/include/hdf_sbuf_impl.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 74,
+      "nonEmptyLines": 66,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/utils/include/hdf_task_queue.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 39,
+      "nonEmptyLines": 32,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/utils/include/hdf_thread_ex.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 37,
+      "nonEmptyLines": 29,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/utils/include/osal_message.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 27,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/utils/include/osal_msg_queue.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 38,
+      "nonEmptyLines": 30,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/utils/src/hcs_parser/device_resource_if.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 59,
+      "nonEmptyLines": 55,
+      "functions": [
+        {
+          "name": "HcsIfaceConstruct",
+          "startLine": 13,
+          "endLine": 35,
+          "params": [
+            "instance"
+          ]
+        },
+        {
+          "name": "DeviceResourceIfaceConstruct",
+          "startLine": 37,
+          "endLine": 46,
+          "params": [
+            "instance",
+            "type"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DeviceResourceIfaceConstruct",
+          "callee": "HcsIfaceConstruct",
+          "lineNumber": 40
+        },
+        {
+          "caller": "DeviceResourceIfaceConstruct",
+          "callee": "HDF_LOGE",
+          "lineNumber": 42
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/utils/src/hcs_parser/hcs_blob_if.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 213,
+      "nonEmptyLines": 198,
+      "functions": [
+        {
+          "name": "HcsIsByteAlign",
+          "startLine": 16,
+          "endLine": 19,
+          "params": []
+        },
+        {
+          "name": "HcsGetDataTypeOffset",
+          "startLine": 21,
+          "endLine": 46,
+          "params": [
+            "start"
+          ]
+        },
+        {
+          "name": "HcsGetArrayLength",
+          "startLine": 48,
+          "endLine": 65,
+          "params": [
+            "start"
+          ]
+        },
+        {
+          "name": "HcsGetAttrLength",
+          "startLine": 67,
+          "endLine": 88,
+          "params": [
+            "start"
+          ]
+        },
+        {
+          "name": "HcsGetNodeOrAttrLength",
+          "startLine": 90,
+          "endLine": 105,
+          "params": [
+            "start"
+          ]
+        },
+        {
+          "name": "HcsGetNodeLength",
+          "startLine": 107,
+          "endLine": 116,
+          "params": [
+            "blob"
+          ]
+        },
+        {
+          "name": "HcsSwapToUint8",
+          "startLine": 118,
+          "endLine": 126,
+          "params": [
+            "value",
+            "realValue",
+            "type"
+          ]
+        },
+        {
+          "name": "HcsSwapToUint16",
+          "startLine": 128,
+          "endLine": 141,
+          "params": [
+            "value",
+            "realValue",
+            "type"
+          ]
+        },
+        {
+          "name": "HcsSwapToUint32",
+          "startLine": 143,
+          "endLine": 156,
+          "params": [
+            "value",
+            "realValue",
+            "type"
+          ]
+        },
+        {
+          "name": "HcsSwapToUint64",
+          "startLine": 159,
+          "endLine": 172,
+          "params": [
+            "value",
+            "realValue",
+            "type"
+          ]
+        },
+        {
+          "name": "CheckHcsBlobLength",
+          "startLine": 175,
+          "endLine": 195,
+          "params": [
+            "length",
+            "header"
+          ]
+        },
+        {
+          "name": "HcsCheckBlobFormat",
+          "startLine": 197,
+          "endLine": 213,
+          "params": [
+            "start",
+            "length"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HcsIsByteAlign",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "HcsGetDataTypeOffset",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "HcsGetAttrLength",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "HcsGetNodeOrAttrLength",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "HcsGetNodeLength",
+          "line": 107,
+          "isDefault": false
+        },
+        {
+          "name": "HcsSwapToUint8",
+          "line": 118,
+          "isDefault": false
+        },
+        {
+          "name": "HcsSwapToUint16",
+          "line": 128,
+          "isDefault": false
+        },
+        {
+          "name": "HcsSwapToUint32",
+          "line": 143,
+          "isDefault": false
+        },
+        {
+          "name": "HcsSwapToUint64",
+          "line": 159,
+          "isDefault": false
+        },
+        {
+          "name": "HcsCheckBlobFormat",
+          "line": 197,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HcsGetDataTypeOffset",
+          "callee": "HcsGetPrefix",
+          "lineNumber": 24
+        },
+        {
+          "caller": "HcsGetDataTypeOffset",
+          "callee": "HCS_STRING_LENGTH",
+          "lineNumber": 39
+        },
+        {
+          "caller": "HcsGetArrayLength",
+          "callee": "HcsSwapToUint16",
+          "lineNumber": 53
+        },
+        {
+          "caller": "HcsGetArrayLength",
+          "callee": "HDF_LOGE",
+          "lineNumber": 54
+        },
+        {
+          "caller": "HcsGetArrayLength",
+          "callee": "HcsGetDataTypeOffset",
+          "lineNumber": 58
+        },
+        {
+          "caller": "HcsGetAttrLength",
+          "callee": "HCS_STRING_LENGTH",
+          "lineNumber": 69
+        },
+        {
+          "caller": "HcsGetAttrLength",
+          "callee": "HcsGetPrefix",
+          "lineNumber": 71
+        },
+        {
+          "caller": "HcsGetAttrLength",
+          "callee": "HcsGetDataTypeOffset",
+          "lineNumber": 78
+        },
+        {
+          "caller": "HcsGetAttrLength",
+          "callee": "HcsGetArrayLength",
+          "lineNumber": 81
+        },
+        {
+          "caller": "HcsGetNodeOrAttrLength",
+          "callee": "HcsGetPrefix",
+          "lineNumber": 93
+        },
+        {
+          "caller": "HcsGetNodeOrAttrLength",
+          "callee": "HCS_STRING_LENGTH",
+          "lineNumber": 95
+        },
+        {
+          "caller": "HcsGetNodeOrAttrLength",
+          "callee": "HcsGetAttrLength",
+          "lineNumber": 98
+        },
+        {
+          "caller": "HcsGetNodeLength",
+          "callee": "HcsGetNodeOrAttrLength",
+          "lineNumber": 109
+        },
+        {
+          "caller": "HcsGetNodeLength",
+          "callee": "HDF_LOGE",
+          "lineNumber": 111
+        },
+        {
+          "caller": "HcsGetNodeLength",
+          "callee": "HcsByteCodeToUint32",
+          "lineNumber": 114
+        },
+        {
+          "caller": "HcsGetNodeLength",
+          "callee": "HCS_STRING_LENGTH",
+          "lineNumber": 114
+        },
+        {
+          "caller": "HcsSwapToUint8",
+          "callee": "HcsByteCodeToUint32",
+          "lineNumber": 121
+        },
+        {
+          "caller": "HcsSwapToUint8",
+          "callee": "HcsByteCodeToUint8",
+          "lineNumber": 121
+        },
+        {
+          "caller": "HcsSwapToUint8",
+          "callee": "HDF_LOGE",
+          "lineNumber": 124
+        },
+        {
+          "caller": "HcsSwapToUint16",
+          "callee": "HcsByteCodeToUint32",
+          "lineNumber": 132
+        },
+        {
+          "caller": "HcsSwapToUint16",
+          "callee": "HcsByteCodeToUint16",
+          "lineNumber": 132
+        },
+        {
+          "caller": "HcsSwapToUint16",
+          "callee": "HcsSwapToUint8",
+          "lineNumber": 135
+        },
+        {
+          "caller": "HcsSwapToUint16",
+          "callee": "HDF_LOGE",
+          "lineNumber": 139
+        },
+        {
+          "caller": "HcsSwapToUint32",
+          "callee": "HcsByteCodeToUint32",
+          "lineNumber": 147
+        },
+        {
+          "caller": "HcsSwapToUint32",
+          "callee": "HcsSwapToUint16",
+          "lineNumber": 150
+        },
+        {
+          "caller": "HcsSwapToUint32",
+          "callee": "HDF_LOGE",
+          "lineNumber": 154
+        },
+        {
+          "caller": "HcsSwapToUint64",
+          "callee": "HcsByteCodeToUint64",
+          "lineNumber": 163
+        },
+        {
+          "caller": "HcsSwapToUint64",
+          "callee": "HcsSwapToUint32",
+          "lineNumber": 166
+        },
+        {
+          "caller": "HcsSwapToUint64",
+          "callee": "HDF_LOGE",
+          "lineNumber": 170
+        },
+        {
+          "caller": "CheckHcsBlobLength",
+          "callee": "HCS_STRING_LENGTH",
+          "lineNumber": 177
+        },
+        {
+          "caller": "CheckHcsBlobLength",
+          "callee": "HDF_LOGI",
+          "lineNumber": 183
+        },
+        {
+          "caller": "CheckHcsBlobLength",
+          "callee": "HDF_LOGI",
+          "lineNumber": 187
+        },
+        {
+          "caller": "CheckHcsBlobLength",
+          "callee": "HDF_LOGE",
+          "lineNumber": 190
+        },
+        {
+          "caller": "HcsCheckBlobFormat",
+          "callee": "HDF_LOGE",
+          "lineNumber": 201
+        },
+        {
+          "caller": "HcsCheckBlobFormat",
+          "callee": "HDF_LOGE",
+          "lineNumber": 206
+        },
+        {
+          "caller": "HcsCheckBlobFormat",
+          "callee": "CheckHcsBlobLength",
+          "lineNumber": 209
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 10,
+        "functionCount": 12,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/utils/src/hcs_parser/hcs_buildin_parser.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 50,
+      "nonEmptyLines": 43,
+      "functions": [
+        {
+          "name": "BuildHcsTree",
+          "startLine": 21,
+          "endLine": 37,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "DeviceResourceNode",
+          "startLine": 17,
+          "endLine": 17,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "DeviceResourceNode",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BuildHcsTree",
+          "callee": "HDF_LOGE",
+          "lineNumber": 26
+        },
+        {
+          "caller": "BuildHcsTree",
+          "callee": "HdfGetBuildInConfigData",
+          "lineNumber": 29
+        },
+        {
+          "caller": "BuildHcsTree",
+          "callee": "HcsCheckBlobFormat",
+          "lineNumber": 30
+        },
+        {
+          "caller": "BuildHcsTree",
+          "callee": "HcsDecompile",
+          "lineNumber": 33
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    }
+  ]
+}

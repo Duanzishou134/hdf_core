@@ -1,0 +1,101 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/sample/config/device_info/device_info.hcs",
+      "type": "file",
+      "name": "device_info.hcs",
+      "filePath": "framework/sample/config/device_info/device_info.hcs",
+      "summary": "设备信息HCS配置文件，声明系统中各设备的节点信息和属性配置。",
+      "tags": [
+        "配置文件",
+        "hcs",
+        "设备信息"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/sample/config/uart/uart_config.hcs",
+      "type": "file",
+      "name": "uart_config.hcs",
+      "filePath": "framework/sample/config/uart/uart_config.hcs",
+      "summary": "UART配置HCS文件，定义UART串口的波特率、数据位、停止位等硬件参数配置。",
+      "tags": [
+        "配置文件",
+        "hcs",
+        "设备信息"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/sample/platform/uart/BUILD.gn",
+      "type": "file",
+      "name": "BUILD.gn",
+      "filePath": "framework/sample/platform/uart/BUILD.gn",
+      "summary": "HDF框架源文件，提供驱动功能实现。",
+      "tags": [
+        "构建系统",
+        "编译配置",
+        "hdf"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/sample/platform/uart/dev/BUILD.gn",
+      "type": "file",
+      "name": "BUILD.gn",
+      "filePath": "framework/sample/platform/uart/dev/BUILD.gn",
+      "summary": "HDF框架源文件，提供驱动功能实现。",
+      "tags": [
+        "构建系统",
+        "编译配置",
+        "hdf"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/sample/platform/uart/dev/hello_uart_dev.c",
+      "type": "file",
+      "name": "hello_uart_dev.c",
+      "filePath": "framework/sample/platform/uart/dev/hello_uart_dev.c",
+      "summary": "UART设备简单示例实现，演示基本的UART设备初始化和操作流程。",
+      "tags": [
+        "驱动实现",
+        "c-source",
+        "串口",
+        "示例代码"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/sample/platform/uart/dev/hello_uart_dev.c:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "framework/sample/platform/uart/dev/hello_uart_dev.c",
+      "lineRange": [
+        17,
+        38
+      ],
+      "summary": "实现该文件中的main功能。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/sample/platform/uart/dev/hello_uart_dev.c",
+      "target": "function:framework/sample/platform/uart/dev/hello_uart_dev.c:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/sample/platform/uart/dev/hello_uart_dev.c",
+      "target": "function:framework/sample/platform/uart/dev/hello_uart_dev.c:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

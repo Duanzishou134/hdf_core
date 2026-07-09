@@ -1,0 +1,69 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/support/platform/src/hdmi/hdmi_ddc.c",
+      "type": "file",
+      "name": "hdmi_ddc.c",
+      "filePath": "framework/support/platform/src/hdmi/hdmi_ddc.c",
+      "summary": "HDF HDMI DDC显示数据通道模块，封装I2C通信以读取EDID和HDCP信息。",
+      "tags": [
+        "HDMI",
+        "C语言"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/hdmi/hdmi_ddc.c:HdmiCntlrDdcTransfer",
+      "type": "function",
+      "name": "HdmiCntlrDdcTransfer",
+      "filePath": "framework/support/platform/src/hdmi/hdmi_ddc.c",
+      "lineRange": [
+        13,
+        27
+      ],
+      "summary": "高清多媒体接口（HDMI）内部辅助函数。",
+      "tags": [
+        "DDC通道"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/support/platform/src/hdmi/hdmi_ddc.c:HdmiDdcTransfer",
+      "type": "function",
+      "name": "HdmiDdcTransfer",
+      "filePath": "framework/support/platform/src/hdmi/hdmi_ddc.c",
+      "lineRange": [
+        29,
+        45
+      ],
+      "summary": "已导出的高清多媒体接口（HDMI）接口操作函数，由外部调用者通过方法表访问。",
+      "tags": [
+        "DDC通道"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/support/platform/src/hdmi/hdmi_ddc.c",
+      "target": "function:framework/support/platform/src/hdmi/hdmi_ddc.c:HdmiCntlrDdcTransfer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/hdmi/hdmi_ddc.c",
+      "target": "function:framework/support/platform/src/hdmi/hdmi_ddc.c:HdmiDdcTransfer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/support/platform/src/hdmi/hdmi_ddc.c",
+      "target": "function:framework/support/platform/src/hdmi/hdmi_ddc.c:HdmiDdcTransfer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

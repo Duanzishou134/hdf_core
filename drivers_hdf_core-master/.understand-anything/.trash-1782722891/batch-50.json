@@ -1,0 +1,417 @@
+{
+  "nodes": [
+    {
+      "id": "service:adapter/khdf/linux/osal/src/Makefile",
+      "type": "service",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/linux/osal/src/Makefile",
+      "summary": "Linux内核OSAL源文件构建文件，定义OSAL各模块（线程、时间、内存、锁等）源码的编译规则。",
+      "tags": ["infrastructure", "build-system", "linux内核", "osal"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/src/osal_cdev.c",
+      "type": "file",
+      "name": "osal_cdev.c",
+      "filePath": "adapter/khdf/linux/osal/src/osal_cdev.c",
+      "summary": "Linux内核字符设备OSAL实现文件（274行），提供字符设备的注册、注销、文件操作分发和Linux class/device框架集成。",
+      "tags": ["字符设备", "linux内核", "osal", "设备管理"],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:adapter/khdf/linux/osal/src/osal_cdev.c:OsalCdev",
+      "type": "class",
+      "name": "OsalCdev",
+      "filePath": "adapter/khdf/linux/osal/src/osal_cdev.c",
+      "lineRange": [36, 42],
+      "summary": "Linux字符设备控制结构体，包含Linux device、cdev、文件操作和操作实现等设备控制字段。",
+      "tags": ["数据结构", "字符设备", "linux内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/osal/src/osal_cdev.c:OsalRegisterCdev",
+      "type": "function",
+      "name": "OsalRegisterCdev",
+      "filePath": "adapter/khdf/linux/osal/src/osal_cdev.c",
+      "lineRange": [225, 241],
+      "summary": "在Linux内核中注册字符设备，通过RegisterDev创建设备节点并关联操作函数。",
+      "tags": ["字符设备", "设备注册", "linux内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/src/osal_deal_log_format.c",
+      "type": "file",
+      "name": "osal_deal_log_format.c",
+      "filePath": "adapter/khdf/linux/osal/src/osal_deal_log_format.c",
+      "summary": "Linux内核日志格式处理实现文件，提供deal_format函数将标准格式字符串转换为Linux内核日志格式。",
+      "tags": ["日志", "格式处理", "linux内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/src/osal_file.c",
+      "type": "file",
+      "name": "osal_file.c",
+      "filePath": "adapter/khdf/linux/osal/src/osal_file.c",
+      "summary": "Linux内核文件操作OSAL实现文件，提供OsalFileOpen/Close/Read/Write/Lseek等文件操作接口，使用Linux内核filp_open/kernel_read等底层API。",
+      "tags": ["文件操作", "linux内核", "osal", "io操作"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/src/osal_firmware.c",
+      "type": "file",
+      "name": "osal_firmware.c",
+      "filePath": "adapter/khdf/linux/osal/src/osal_firmware.c",
+      "summary": "Linux内核固件加载OSAL实现文件，使用Linux固件加载接口request_firmware进行固件请求和释放。",
+      "tags": ["固件加载", "linux内核", "osal"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/src/osal_irq.c",
+      "type": "file",
+      "name": "osal_irq.c",
+      "filePath": "adapter/khdf/linux/osal/src/osal_irq.c",
+      "summary": "Linux内核中断管理OSAL实现文件，使用Linux中断接口request_threaded_irq实现中断注册和开关操作。",
+      "tags": ["中断管理", "linux内核", "osal", "irq"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/src/osal_mem.c",
+      "type": "file",
+      "name": "osal_mem.c",
+      "filePath": "adapter/khdf/linux/osal/src/osal_mem.c",
+      "summary": "Linux内核内存管理OSAL实现文件，使用kfree/vfree进行内核内存的申请和释放管理。",
+      "tags": ["内存管理", "linux内核", "osal"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/src/osal_mutex.c",
+      "type": "file",
+      "name": "osal_mutex.c",
+      "filePath": "adapter/khdf/linux/osal/src/osal_mutex.c",
+      "summary": "Linux内核互斥锁OSAL实现文件，使用Linux mutex API实现互斥锁的初始化、加锁、解锁和销毁操作。",
+      "tags": ["互斥锁", "linux内核", "osal", "同步"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/src/osal_sem.c",
+      "type": "file",
+      "name": "osal_sem.c",
+      "filePath": "adapter/khdf/linux/osal/src/osal_sem.c",
+      "summary": "Linux内核信号量OSAL实现文件，使用Linux semaphore API实现信号量的初始化、等待、投递和销毁操作。",
+      "tags": ["信号量", "linux内核", "osal", "同步"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/src/osal_spinlock.c",
+      "type": "file",
+      "name": "osal_spinlock.c",
+      "filePath": "adapter/khdf/linux/osal/src/osal_spinlock.c",
+      "summary": "Linux内核自旋锁OSAL实现文件，使用Linux spinlock API实现自旋锁的初始化、加锁、解锁等操作，支持中断安全版本。",
+      "tags": ["自旋锁", "linux内核", "osal", "并发控制"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/src/osal_thread.c",
+      "type": "file",
+      "name": "osal_thread.c",
+      "filePath": "adapter/khdf/linux/osal/src/osal_thread.c",
+      "summary": "Linux内核线程管理OSAL实现文件，使用kthread_create等Linux内核线程API实现线程的创建、绑定、启动和销毁。",
+      "tags": ["线程管理", "linux内核", "osal", "并发"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/src/osal_time.c",
+      "type": "file",
+      "name": "osal_time.c",
+      "filePath": "adapter/khdf/linux/osal/src/osal_time.c",
+      "summary": "Linux内核时间管理OSAL实现文件，使用ktime_get_ts64等Linux时间API实现获取时间、时间差计算和延迟操作。",
+      "tags": ["时间管理", "linux内核", "osal", "延迟"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/src/osal_timer.c",
+      "type": "file",
+      "name": "osal_timer.c",
+      "filePath": "adapter/khdf/linux/osal/src/osal_timer.c",
+      "summary": "Linux内核定时器OSAL实现文件，使用Linux timer_list和mod_timer实现定时器的创建、启动、超时设置和删除。",
+      "tags": ["定时器", "linux内核", "osal", "时间管理"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:adapter/khdf/linux/osal/src/osal_timer.c:osal_ktimer",
+      "type": "class",
+      "name": "osal_ktimer",
+      "filePath": "adapter/khdf/linux/osal/src/osal_timer.c",
+      "lineRange": [35, 43],
+      "summary": "Linux内核定时器封装结构体，包含timer_list、回调函数、超时时间、互斥锁和运行模式等定时器控制信息。",
+      "tags": ["数据结构", "定时器", "linux内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/osal/src/osal_workqueue.c",
+      "type": "file",
+      "name": "osal_workqueue.c",
+      "filePath": "adapter/khdf/linux/osal/src/osal_workqueue.c",
+      "summary": "Linux内核工作队列OSAL实现文件，使用Linux workqueue API实现工作队列和延迟工作的初始化、提交、取消和销毁。",
+      "tags": ["工作队列", "linux内核", "osal", "异步任务"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:adapter/khdf/linux/osal/src/osal_workqueue.c:WorkWrapper",
+      "type": "class",
+      "name": "WorkWrapper",
+      "filePath": "adapter/khdf/linux/osal/src/osal_workqueue.c",
+      "lineRange": [26, 30],
+      "summary": "Linux内核工作项包装结构体，封装内核work结构、工作函数和参数。",
+      "tags": ["数据结构", "工作队列", "linux内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/linux/osal/src/osal_workqueue.c:HdfWorkInit",
+      "type": "function",
+      "name": "HdfWorkInit",
+      "filePath": "adapter/khdf/linux/osal/src/osal_workqueue.c",
+      "lineRange": [65, 89],
+      "summary": "初始化Linux内核HDF工作项，分配WorkWrapper结构并通过INIT_WORK初始化内核工作。",
+      "tags": ["工作队列", "初始化", "linux内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/platform/adc/adc_iio_adapter.c",
+      "type": "file",
+      "name": "adc_iio_adapter.c",
+      "filePath": "adapter/khdf/linux/platform/adc/adc_iio_adapter.c",
+      "summary": "Linux内核ADC IIO适配实现文件（299行），通过Linux IIO子系统实现ADC设备的读取、解析、注册和移除，支持多通道ADC配置。",
+      "tags": ["adc", "iio", "linux内核", "平台驱动", "模拟转换"],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:adapter/khdf/linux/platform/adc/adc_iio_adapter.c:AdcIioDevice",
+      "type": "class",
+      "name": "AdcIioDevice",
+      "filePath": "adapter/khdf/linux/platform/adc/adc_iio_adapter.c",
+      "lineRange": [34, 51],
+      "summary": "ADC IIO设备结构体，包含设备信息、通道数、寄存器基址、数据宽度、扫描模式和采样率等ADC配置参数。",
+      "tags": ["数据结构", "adc", "iio", "linux内核"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "service:adapter/khdf/linux/platform/adc/Makefile",
+      "type": "service",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/linux/platform/adc/Makefile",
+      "summary": "Linux内核ADC平台构建文件，定义ADC IIO适配源码的编译规则。",
+      "tags": ["infrastructure", "build-system", "linux内核", "adc"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/platform/clock/clock_adapter.c",
+      "type": "file",
+      "name": "clock_adapter.c",
+      "filePath": "adapter/khdf/linux/platform/clock/clock_adapter.c",
+      "summary": "Linux内核时钟适配实现文件（374行），通过Linux CCF框架实现时钟设备的使能/禁用、频率设置/获取、父时钟设置等操作。",
+      "tags": ["时钟管理", "linux内核", "ccf", "平台驱动"],
+      "complexity": "complex"
+    },
+    {
+      "id": "service:adapter/khdf/linux/platform/clock/Makefile",
+      "type": "service",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/linux/platform/clock/Makefile",
+      "summary": "Linux内核时钟平台构建文件，定义时钟适配源码的编译规则。",
+      "tags": ["infrastructure", "build-system", "linux内核", "clock"],
+      "complexity": "simple"
+    },
+    {
+      "id": "service:adapter/khdf/linux/platform/emmc/Makefile",
+      "type": "service",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/linux/platform/emmc/Makefile",
+      "summary": "Linux内核eMMC平台构建文件，定义eMMC平台适配源码的编译规则。",
+      "tags": ["infrastructure", "build-system", "linux内核", "emmc"],
+      "complexity": "simple"
+    },
+    {
+      "id": "service:adapter/khdf/linux/platform/fwk/Makefile",
+      "type": "service",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/linux/platform/fwk/Makefile",
+      "summary": "Linux内核平台框架构建文件，定义平台公共模块和追踪模块的编译规则。",
+      "tags": ["infrastructure", "build-system", "linux内核", "platform"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/platform/fwk/plat_common.c",
+      "type": "file",
+      "name": "plat_common.c",
+      "filePath": "adapter/khdf/linux/platform/fwk/plat_common.c",
+      "summary": "Linux内核平台公共模块实现文件，定义平台公共数据结构和初始化逻辑。",
+      "tags": ["platform", "linux内核", "公共模块"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/platform/fwk/platform_trace.c",
+      "type": "file",
+      "name": "platform_trace.c",
+      "filePath": "adapter/khdf/linux/platform/fwk/platform_trace.c",
+      "summary": "Linux内核平台追踪调试实现文件（258行），提供平台驱动的追踪和调试接口。",
+      "tags": ["platform", "linux内核", "追踪", "调试"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/linux/platform/gpio/gpio_adapter.c",
+      "type": "file",
+      "name": "gpio_adapter.c",
+      "filePath": "adapter/khdf/linux/platform/gpio/gpio_adapter.c",
+      "summary": "Linux内核GPIO适配实现文件（336行），通过Linux GPIOLIB框架实现GPIO引脚的方向设置、读写操作和中断配置。",
+      "tags": ["gpio", "linux内核", "平台驱动", "引脚控制"],
+      "complexity": "complex"
+    },
+    {
+      "id": "service:adapter/khdf/linux/platform/gpio/Makefile",
+      "type": "service",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/linux/platform/gpio/Makefile",
+      "summary": "Linux内核GPIO平台构建文件，定义GPIO适配源码的编译规则。",
+      "tags": ["infrastructure", "build-system", "linux内核", "gpio"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/platform/i2c/i2c_adapter.c",
+      "type": "file",
+      "name": "i2c_adapter.c",
+      "filePath": "adapter/khdf/linux/platform/i2c/i2c_adapter.c",
+      "summary": "Linux内核I2C适配实现文件（195行），通过Linux I2C框架实现I2C总线的数据传输和控制器管理。",
+      "tags": ["i2c", "linux内核", "平台驱动", "总线"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "service:adapter/khdf/linux/osal/src/Makefile",
+      "target": "file:adapter/khdf/linux/osal/src/osal_cdev.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "service:adapter/khdf/linux/osal/src/Makefile",
+      "target": "file:adapter/khdf/linux/osal/src/osal_thread.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "service:adapter/khdf/linux/osal/src/Makefile",
+      "target": "file:adapter/khdf/linux/osal/src/osal_mutex.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "service:adapter/khdf/linux/osal/src/Makefile",
+      "target": "file:adapter/khdf/linux/osal/src/osal_workqueue.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/linux/osal/src/osal_cdev.c",
+      "target": "class:adapter/khdf/linux/osal/src/osal_cdev.c:OsalCdev",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/linux/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/linux/osal/src/osal_cdev.c:OsalRegisterCdev",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/linux/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/linux/osal/src/osal_cdev.c:OsalRegisterCdev",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/linux/osal/src/osal_timer.c",
+      "target": "class:adapter/khdf/linux/osal/src/osal_timer.c:osal_ktimer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/linux/osal/src/osal_workqueue.c",
+      "target": "class:adapter/khdf/linux/osal/src/osal_workqueue.c:WorkWrapper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/linux/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/linux/osal/src/osal_workqueue.c:HdfWorkInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/linux/osal/src/osal_workqueue.c",
+      "target": "function:adapter/khdf/linux/osal/src/osal_workqueue.c:HdfWorkInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/adc/adc_iio_adapter.c",
+      "target": "class:adapter/khdf/linux/platform/adc/adc_iio_adapter.c:AdcIioDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/adc/Makefile",
+      "target": "file:adapter/khdf/linux/platform/adc/adc_iio_adapter.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/clock/Makefile",
+      "target": "file:adapter/khdf/linux/platform/clock/clock_adapter.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "service:adapter/khdf/linux/platform/gpio/Makefile",
+      "target": "file:adapter/khdf/linux/platform/gpio/gpio_adapter.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/fwk/Makefile",
+      "target": "file:adapter/khdf/linux/platform/fwk/plat_common.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/fwk/Makefile",
+      "target": "file:adapter/khdf/linux/platform/fwk/platform_trace.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/linux/osal/src/osal_cdev.c",
+      "target": "file:adapter/khdf/linux/osal/include/osal_cdev_adapter.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

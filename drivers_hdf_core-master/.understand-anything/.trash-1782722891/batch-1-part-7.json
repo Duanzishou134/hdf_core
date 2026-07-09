@@ -1,0 +1,40 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hc-gen/src/text_gen.h",
+      "type": "file",
+      "name": "text_gen.h",
+      "filePath": "framework/tools/hc-gen/src/text_gen.h",
+      "summary": "HCS文本配置生成器头文件，声明TextGen类及其文本/C头文件输出接口。",
+      "tags": [
+        "code-generation",
+        "interface",
+        "template"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/src/types.h",
+      "type": "file",
+      "name": "types.h",
+      "filePath": "framework/tools/hc-gen/src/types.h",
+      "summary": "hc-gen通用类型定义头文件，定义对齐大小、制表符、字节宽度常量、HCS错误码枚举及跨平台路径分隔符宏，是整个工具的基础常量层。",
+      "tags": [
+        "constants",
+        "enum",
+        "type-definition"
+      ],
+      "complexity": "simple",
+      "languageNotes": "定义字节对齐常量、HCS错误码枚举（NOERR~EASTWALKBREAK）及跨平台路径分隔符宏"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hc-gen/src/text_gen.h",
+      "target": "file:framework/tools/hc-gen/src/ast.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

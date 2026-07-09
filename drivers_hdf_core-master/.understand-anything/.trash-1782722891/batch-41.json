@@ -1,0 +1,106 @@
+{
+  "nodes": [
+    {
+      "id": "file:adapter/khdf/linux/Makefile",
+      "type": "file",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/linux/Makefile",
+      "summary": "Linux内核态HDF适配器构建文件，定义内核模块的编译规则、源文件列表和编译标志。",
+      "tags": [
+        "build-system",
+        "makefile",
+        "linux-kernel",
+        "infrastructure"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:adapter/khdf/linux/OAT.xml",
+      "type": "config",
+      "name": "OAT.xml",
+      "filePath": "adapter/khdf/linux/OAT.xml",
+      "summary": "Linux内核态适配器开源合规声明文件，定义Linux内核适配器的许可证信息。",
+      "tags": [
+        "configuration",
+        "compliance",
+        "license",
+        "linux-kernel"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:adapter/khdf/linux/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "adapter/khdf/linux/README.md",
+      "summary": "Linux内核态HDF适配器英文说明文档，介绍Linux适配器的目录结构、编译方法和驱动适配流程。",
+      "tags": [
+        "documentation",
+        "linux-kernel",
+        "adapter",
+        "readme"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:adapter/khdf/linux/README_zh.md",
+      "type": "document",
+      "name": "README_zh.md",
+      "filePath": "adapter/khdf/linux/README_zh.md",
+      "summary": "Linux内核态HDF适配器中文说明文档，介绍Linux适配器的目录结构和驱动适配流程。",
+      "tags": [
+        "documentation",
+        "linux-kernel",
+        "adapter",
+        "readme",
+        "chinese"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/patch_hdf.sh",
+      "type": "file",
+      "name": "patch_hdf.sh",
+      "filePath": "adapter/khdf/linux/patch_hdf.sh",
+      "summary": "HDF Linux内核补丁脚本，用于将HDF驱动框架代码注入Linux内核源码树，支持指定项目名称和芯片架构。",
+      "tags": [
+        "script",
+        "patch",
+        "linux-kernel",
+        "deployment",
+        "shell"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/khdf/linux/Makefile",
+      "target": "file:adapter/khdf/linux",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:adapter/khdf/linux/README.md",
+      "target": "file:adapter/khdf/linux",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:adapter/khdf/linux/README_zh.md",
+      "target": "file:adapter/khdf/linux",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:adapter/khdf/linux/patch_hdf.sh",
+      "target": "file:adapter/khdf/linux",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

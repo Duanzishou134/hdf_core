@@ -1,0 +1,1389 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_pointer_type.cpp",
+      "type": "file",
+      "name": "ast_pointer_type.cpp",
+      "filePath": "framework/tools/hdi-gen/ast/ast_pointer_type.cpp",
+      "summary": "HDI代码生成器中指针类型AST节点的实现文件，提供C/C++语言的指针类型发射功能。",
+      "tags": ["ast节点", "类型定义", "代码生成", "指针", "hdi"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_pointer_type.h",
+      "type": "file",
+      "name": "ast_pointer_type.h",
+      "filePath": "framework/tools/hdi-gen/ast/ast_pointer_type.h",
+      "summary": "HDI代码生成器中指针类型AST节点的头文件声明，定义指针类型的接口。",
+      "tags": ["ast节点", "类型定义", "头文件", "hdi"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "type": "file",
+      "name": "ast_sequenceable_type.cpp",
+      "filePath": "framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "summary": "HDI代码生成器中可序列化类型AST节点的实现文件，提供命名空间管理、类型查询及跨语言代码发射功能。",
+      "tags": ["ast节点", "类型定义", "代码生成", "序列化", "hdi"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.h",
+      "type": "file",
+      "name": "ast_sequenceable_type.h",
+      "filePath": "framework/tools/hdi-gen/ast/ast_sequenceable_type.h",
+      "summary": "HDI代码生成器中可序列化类型AST节点的头文件声明，定义可序列化类型的接口。",
+      "tags": ["ast节点", "类型定义", "头文件", "hdi"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "type": "file",
+      "name": "ast_short_type.cpp",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "summary": "HDI代码生成器中short类型AST节点的实现文件，提供跨语言（C/C++/Java）的类型发射、序列化/反序列化代码生成功能。",
+      "tags": ["ast节点", "类型定义", "代码生成", "序列化", "hdi"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_short_type.h",
+      "type": "file",
+      "name": "ast_short_type.h",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.h",
+      "summary": "HDI代码生成器中short类型AST节点的头文件声明，定义短整型类型的接口。",
+      "tags": ["ast节点", "类型定义", "头文件", "hdi"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "type": "file",
+      "name": "ast_smq_type.cpp",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "summary": "HDI代码生成器中SMQ类型AST节点的实现文件，包含SmqType和AshmemType两种共享内存类型，提供C++代码发射和序列化功能。",
+      "tags": ["ast节点", "类型定义", "代码生成", "共享内存", "hdi"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_pointer_type.cpp:IsPointerType",
+      "type": "function",
+      "name": "IsPointerType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_pointer_type.cpp",
+      "lineRange": [13, 16],
+      "summary": "判断当前AST节点是否为指针类型。",
+      "tags": ["类型判断", "查询"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_pointer_type.cpp:ToString",
+      "type": "function",
+      "name": "ToString",
+      "filePath": "framework/tools/hdi-gen/ast/ast_pointer_type.cpp",
+      "lineRange": [18, 21],
+      "summary": "返回指针类型AST节点的字符串表示形式。",
+      "tags": ["序列化", "字符串转换"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_pointer_type.cpp:GetTypeKind",
+      "type": "function",
+      "name": "GetTypeKind",
+      "filePath": "framework/tools/hdi-gen/ast/ast_pointer_type.cpp",
+      "lineRange": [23, 26],
+      "summary": "获取指针类型的类型种类枚举值。",
+      "tags": ["类型查询", "枚举"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_pointer_type.cpp:EmitCType",
+      "type": "function",
+      "name": "EmitCType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_pointer_type.cpp",
+      "lineRange": [28, 42],
+      "summary": "根据模式参数发射指针类型的C语言类型声明代码。",
+      "tags": ["代码生成", "c语言", "类型发射"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_pointer_type.cpp:EmitCppType",
+      "type": "function",
+      "name": "EmitCppType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_pointer_type.cpp",
+      "lineRange": [44, 58],
+      "summary": "根据模式参数发射指针类型的C++语言类型声明代码。",
+      "tags": ["代码生成", "c++语言", "类型发射"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:SetNamespace",
+      "type": "function",
+      "name": "SetNamespace",
+      "filePath": "framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "lineRange": [14, 20],
+      "summary": "设置可序列化类型的命名空间，并在命名空间中注册此类型。",
+      "tags": ["命名空间", "类型注册"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:IsSequenceableType",
+      "type": "function",
+      "name": "IsSequenceableType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "lineRange": [22, 25],
+      "summary": "判断当前AST节点是否为可序列化类型。",
+      "tags": ["类型判断", "查询"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:GetTypeKind",
+      "type": "function",
+      "name": "GetTypeKind",
+      "filePath": "framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "lineRange": [27, 30],
+      "summary": "获取可序列化类型的类型种类枚举值。",
+      "tags": ["类型查询", "枚举"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:Dump",
+      "type": "function",
+      "name": "Dump",
+      "filePath": "framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "lineRange": [32, 44],
+      "summary": "调试输出可序列化类型AST节点的详细信息，包括命名空间和类型名。",
+      "tags": ["调试", "输出"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:GetFullName",
+      "type": "function",
+      "name": "GetFullName",
+      "filePath": "framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "lineRange": [46, 49],
+      "summary": "返回可序列化类型的完整名称，包含命名空间前缀。",
+      "tags": ["查询", "命名空间"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitCType",
+      "type": "function",
+      "name": "EmitCType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "lineRange": [51, 55],
+      "summary": "根据模式参数发射可序列化类型的C语言类型声明代码。",
+      "tags": ["代码生成", "c语言", "类型发射"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitCppType",
+      "type": "function",
+      "name": "EmitCppType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "lineRange": [57, 71],
+      "summary": "根据模式参数发射可序列化类型的C++语言类型声明代码，使用完整命名空间名。",
+      "tags": ["代码生成", "c++语言", "类型发射"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitJavaType",
+      "type": "function",
+      "name": "EmitJavaType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "lineRange": [73, 76],
+      "summary": "根据模式和内部类型标志发射可序列化类型的Java语言类型声明代码。",
+      "tags": ["代码生成", "java语言", "类型发射"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitCppWriteVar",
+      "type": "function",
+      "name": "EmitCppWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "lineRange": [78, 85],
+      "summary": "发射可序列化类型的C++语言向Parcel写入变量的代码，支持嵌套层级。",
+      "tags": ["代码生成", "c++语言", "序列化", "parcel写入"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitCppReadVar",
+      "type": "function",
+      "name": "EmitCppReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "lineRange": [87, 97],
+      "summary": "发射可序列化类型的C++语言从Parcel读取变量的代码，支持变量初始化和嵌套层级。",
+      "tags": ["代码生成", "c++语言", "反序列化", "parcel读取"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitCppMarshalling",
+      "type": "function",
+      "name": "EmitCppMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "lineRange": [99, 106],
+      "summary": "发射可序列化类型的C++语言编组（序列化）代码，支持嵌套层级。",
+      "tags": ["代码生成", "c++语言", "编组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitCppUnMarshalling",
+      "type": "function",
+      "name": "EmitCppUnMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "lineRange": [108, 118],
+      "summary": "发射可序列化类型的C++语言解组（反序列化）代码，支持自定义发射类型和嵌套层级。",
+      "tags": ["代码生成", "c++语言", "解组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitJavaWriteVar",
+      "type": "function",
+      "name": "EmitJavaWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "lineRange": [120, 128],
+      "summary": "发射可序列化类型的Java语言向Parcel写入变量的代码。",
+      "tags": ["代码生成", "java语言", "序列化", "parcel写入"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitJavaReadVar",
+      "type": "function",
+      "name": "EmitJavaReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "lineRange": [130, 138],
+      "summary": "发射可序列化类型的Java语言从Parcel读取变量的代码。",
+      "tags": ["代码生成", "java语言", "反序列化", "parcel读取"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitJavaReadInnerVar",
+      "type": "function",
+      "name": "EmitJavaReadInnerVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "lineRange": [140, 152],
+      "summary": "发射可序列化类型的Java语言从Parcel读取内部类型变量的代码。",
+      "tags": ["代码生成", "java语言", "反序列化", "parcel读取"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:IsShortType",
+      "type": "function",
+      "name": "IsShortType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "lineRange": [13, 16],
+      "summary": "判断当前AST节点是否为short类型。",
+      "tags": ["类型判断", "查询"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:ToString",
+      "type": "function",
+      "name": "ToString",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "lineRange": [18, 21],
+      "summary": "返回short类型AST节点的字符串表示形式。",
+      "tags": ["序列化", "字符串转换"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:GetTypeKind",
+      "type": "function",
+      "name": "GetTypeKind",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "lineRange": [23, 26],
+      "summary": "获取short类型的类型种类枚举值。",
+      "tags": ["类型查询", "枚举"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCType",
+      "type": "function",
+      "name": "EmitCType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "lineRange": [28, 42],
+      "summary": "根据模式参数发射short类型的C语言类型声明代码。",
+      "tags": ["代码生成", "c语言", "类型发射"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCppType",
+      "type": "function",
+      "name": "EmitCppType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "lineRange": [44, 58],
+      "summary": "根据模式参数发射short类型的C++语言类型声明代码。",
+      "tags": ["代码生成", "c++语言", "类型发射"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitJavaType",
+      "type": "function",
+      "name": "EmitJavaType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "lineRange": [60, 63],
+      "summary": "根据模式和内部类型标志发射short类型的Java语言类型声明代码。",
+      "tags": ["代码生成", "java语言", "类型发射"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCWriteVar",
+      "type": "function",
+      "name": "EmitCWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "lineRange": [65, 73],
+      "summary": "发射short类型的C语言向Parcel写入变量的代码。",
+      "tags": ["代码生成", "c语言", "序列化", "parcel写入"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCProxyReadVar",
+      "type": "function",
+      "name": "EmitCProxyReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "lineRange": [75, 83],
+      "summary": "发射short类型的C语言代理端从Parcel读取变量的代码，支持内部类型处理。",
+      "tags": ["代码生成", "c语言", "反序列化", "parcel读取"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCStubReadVar",
+      "type": "function",
+      "name": "EmitCStubReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "lineRange": [85, 93],
+      "summary": "发射short类型的C语言存根端从Parcel读取变量的代码。",
+      "tags": ["代码生成", "c语言", "反序列化", "parcel读取"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCppWriteVar",
+      "type": "function",
+      "name": "EmitCppWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "lineRange": [95, 102],
+      "summary": "发射short类型的C++语言向Parcel写入变量的代码，支持嵌套层级。",
+      "tags": ["代码生成", "c++语言", "序列化", "parcel写入"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCppReadVar",
+      "type": "function",
+      "name": "EmitCppReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "lineRange": [104, 114],
+      "summary": "发射short类型的C++语言从Parcel读取变量的代码，支持变量初始化和嵌套层级。",
+      "tags": ["代码生成", "c++语言", "反序列化", "parcel读取"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCMarshalling",
+      "type": "function",
+      "name": "EmitCMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "lineRange": [116, 122],
+      "summary": "发射short类型的C语言编组（序列化）代码。",
+      "tags": ["代码生成", "c语言", "编组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCUnMarshalling",
+      "type": "function",
+      "name": "EmitCUnMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "lineRange": [124, 132],
+      "summary": "发射short类型的C语言解组（反序列化）代码，包含内存释放语句。",
+      "tags": ["代码生成", "c语言", "解组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCppMarshalling",
+      "type": "function",
+      "name": "EmitCppMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "lineRange": [134, 141],
+      "summary": "发射short类型的C++语言编组（序列化）代码，支持嵌套层级。",
+      "tags": ["代码生成", "c++语言", "编组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCppUnMarshalling",
+      "type": "function",
+      "name": "EmitCppUnMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "lineRange": [143, 153],
+      "summary": "发射short类型的C++语言解组（反序列化）代码，支持自定义发射类型和嵌套层级。",
+      "tags": ["代码生成", "c++语言", "解组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitJavaWriteVar",
+      "type": "function",
+      "name": "EmitJavaWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "lineRange": [155, 159],
+      "summary": "发射short类型的Java语言向Parcel写入变量的代码。",
+      "tags": ["代码生成", "java语言", "序列化", "parcel写入"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitJavaReadVar",
+      "type": "function",
+      "name": "EmitJavaReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "lineRange": [161, 165],
+      "summary": "发射short类型的Java语言从Parcel读取变量的代码。",
+      "tags": ["代码生成", "java语言", "反序列化", "parcel读取"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitJavaReadInnerVar",
+      "type": "function",
+      "name": "EmitJavaReadInnerVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "lineRange": [167, 172],
+      "summary": "发射short类型的Java语言从Parcel读取内部类型变量的代码。",
+      "tags": ["代码生成", "java语言", "反序列化", "parcel读取"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:IsSmqType",
+      "type": "function",
+      "name": "IsSmqType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "lineRange": [13, 16],
+      "summary": "判断当前AST节点是否为Smq共享内存队列类型。",
+      "tags": ["类型判断", "查询"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:HasInnerType",
+      "type": "function",
+      "name": "HasInnerType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "lineRange": [18, 29],
+      "summary": "检查Smq类型是否包含指定种类的内部类型，递归检查元素类型。",
+      "tags": ["类型查询", "内部类型"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_ToString",
+      "type": "function",
+      "name": "ToString",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "lineRange": [31, 34],
+      "summary": "返回Smq类型AST节点的字符串表示形式，包含内部元素类型信息。",
+      "tags": ["序列化", "字符串转换"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_GetTypeKind",
+      "type": "function",
+      "name": "GetTypeKind",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "lineRange": [36, 39],
+      "summary": "获取Smq类型的类型种类枚举值。",
+      "tags": ["类型查询", "枚举"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_EmitCppType",
+      "type": "function",
+      "name": "EmitCppType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "lineRange": [41, 56],
+      "summary": "根据模式参数发射Smq类型的C++语言类型声明代码，使用内部元素类型。",
+      "tags": ["代码生成", "c++语言", "类型发射"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_EmitCppWriteVar",
+      "type": "function",
+      "name": "EmitCppWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "lineRange": [58, 67],
+      "summary": "发射Smq类型的C++语言向Parcel写入变量的代码，支持嵌套层级。",
+      "tags": ["代码生成", "c++语言", "序列化", "parcel写入"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_EmitCppReadVar",
+      "type": "function",
+      "name": "EmitCppReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "lineRange": [69, 90],
+      "summary": "发射Smq类型的C++语言从Parcel读取变量的代码，支持变量初始化和嵌套层级。",
+      "tags": ["代码生成", "c++语言", "反序列化", "parcel读取"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_EmitCppMarshalling",
+      "type": "function",
+      "name": "EmitCppMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "lineRange": [92, 101],
+      "summary": "发射Smq类型的C++语言编组（序列化）代码，支持嵌套层级。",
+      "tags": ["代码生成", "c++语言", "编组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_EmitCppUnMarshalling",
+      "type": "function",
+      "name": "EmitCppUnMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "lineRange": [103, 127],
+      "summary": "发射Smq类型的C++语言解组（反序列化）代码，支持自定义发射类型和嵌套层级。",
+      "tags": ["代码生成", "c++语言", "解组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:IsAshmemType",
+      "type": "function",
+      "name": "IsAshmemType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "lineRange": [129, 132],
+      "summary": "判断当前AST节点是否为Ashmem匿名共享内存类型。",
+      "tags": ["类型判断", "查询"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_ToString",
+      "type": "function",
+      "name": "ToString",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "lineRange": [134, 137],
+      "summary": "返回Ashmem类型AST节点的字符串表示形式。",
+      "tags": ["序列化", "字符串转换"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_GetTypeKind",
+      "type": "function",
+      "name": "GetTypeKind",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "lineRange": [139, 142],
+      "summary": "获取Ashmem类型的类型种类枚举值。",
+      "tags": ["类型查询", "枚举"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_EmitCppType",
+      "type": "function",
+      "name": "EmitCppType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "lineRange": [144, 158],
+      "summary": "根据模式参数发射Ashmem类型的C++语言类型声明代码。",
+      "tags": ["代码生成", "c++语言", "类型发射"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_EmitCppWriteVar",
+      "type": "function",
+      "name": "EmitCppWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "lineRange": [160, 168],
+      "summary": "发射Ashmem类型的C++语言向Parcel写入变量的代码，支持嵌套层级。",
+      "tags": ["代码生成", "c++语言", "序列化", "parcel写入"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_EmitCppReadVar",
+      "type": "function",
+      "name": "EmitCppReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "lineRange": [170, 184],
+      "summary": "发射Ashmem类型的C++语言从Parcel读取变量的代码，包含地址转换逻辑。",
+      "tags": ["代码生成", "c++语言", "反序列化", "parcel读取"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_EmitCppMarshalling",
+      "type": "function",
+      "name": "EmitCppMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "lineRange": [186, 194],
+      "summary": "发射Ashmem类型的C++语言编组（序列化）代码，支持嵌套层级。",
+      "tags": ["代码生成", "c++语言", "编组"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_EmitCppUnMarshalling",
+      "type": "function",
+      "name": "EmitCppUnMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "lineRange": [196, 210],
+      "summary": "发射Ashmem类型的C++语言解组（反序列化）代码，支持自定义发射类型。",
+      "tags": ["代码生成", "c++语言", "解组"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_pointer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_pointer_type.cpp:IsPointerType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_pointer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_pointer_type.cpp:ToString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_pointer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_pointer_type.cpp:GetTypeKind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_pointer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_pointer_type.cpp:EmitCType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_pointer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_pointer_type.cpp:EmitCppType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_pointer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_pointer_type.cpp:IsPointerType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_pointer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_pointer_type.cpp:ToString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_pointer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_pointer_type.cpp:GetTypeKind",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_pointer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_pointer_type.cpp:EmitCType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_pointer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_pointer_type.cpp:EmitCppType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:SetNamespace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:IsSequenceableType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:GetTypeKind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:Dump",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:GetFullName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitCType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitCppType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitJavaType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitCppWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitCppReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitCppMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitCppUnMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitJavaWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitJavaReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitJavaReadInnerVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:SetNamespace",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:IsSequenceableType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:GetTypeKind",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:Dump",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:GetFullName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitCType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitCppType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitJavaType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitCppWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitCppReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitCppMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitCppUnMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitJavaWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitJavaReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_sequenceable_type.cpp:EmitJavaReadInnerVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:IsShortType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:ToString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:GetTypeKind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCppType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitJavaType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCProxyReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCStubReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCppWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCppReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCUnMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCppMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCppUnMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitJavaWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitJavaReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitJavaReadInnerVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:IsShortType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:ToString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:GetTypeKind",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCppType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitJavaType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCProxyReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCStubReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCppWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCppReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCUnMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCppMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitCppUnMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitJavaWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitJavaReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_short_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_short_type.cpp:EmitJavaReadInnerVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:IsSmqType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:HasInnerType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_ToString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_GetTypeKind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_EmitCppType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_EmitCppWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_EmitCppReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_EmitCppMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_EmitCppUnMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:IsAshmemType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_ToString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_GetTypeKind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_EmitCppType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_EmitCppWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_EmitCppReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_EmitCppMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_EmitCppUnMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:IsSmqType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:HasInnerType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_ToString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_GetTypeKind",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_EmitCppType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_EmitCppWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_EmitCppReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_EmitCppMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Smq_EmitCppUnMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:IsAshmemType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_ToString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_GetTypeKind",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_EmitCppType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_EmitCppWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_EmitCppReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_EmitCppMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_smq_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_smq_type.cpp:Ashmem_EmitCppUnMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

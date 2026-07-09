@@ -1,0 +1,112 @@
+{
+  "nodes": [
+    {
+      "id": "file:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c",
+      "type": "file",
+      "name": "sample_driver.c",
+      "filePath": "adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c",
+      "summary": "LiteOS-M示例驱动，演示HDF驱动框架的基本用法，包含Bind/Init/Release生命周期。",
+      "tags": [
+        "示例",
+        "liteos-m",
+        "驱动框架",
+        "教程"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c:SampleServiceSetData",
+      "type": "function",
+      "name": "SampleServiceSetData",
+      "filePath": "adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c",
+      "lineRange": [
+        42,
+        49
+      ],
+      "summary": "属性设置函数，配置设备参数和选项。",
+      "tags": [
+        "配置",
+        "属性设置"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c:HdfSampleDriverRelease",
+      "type": "function",
+      "name": "HdfSampleDriverRelease",
+      "filePath": "adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c",
+      "lineRange": [
+        51,
+        55
+      ],
+      "summary": "HDF驱动释放函数，负责清理驱动资源和销毁控制器实例。",
+      "tags": [
+        "释放",
+        "生命周期"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c:HdfSampleDriverBind",
+      "type": "function",
+      "name": "HdfSampleDriverBind",
+      "filePath": "adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c",
+      "lineRange": [
+        57,
+        69
+      ],
+      "summary": "HDF驱动绑定函数，负责创建和初始化驱动控制器实例。",
+      "tags": [
+        "驱动绑定",
+        "生命周期"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c:HdfSampleDriverInit",
+      "type": "function",
+      "name": "HdfSampleDriverInit",
+      "filePath": "adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c",
+      "lineRange": [
+        71,
+        80
+      ],
+      "summary": "HDF驱动初始化函数，完成驱动资源的配置和启动。",
+      "tags": [
+        "初始化",
+        "生命周期"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c",
+      "target": "function:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c:SampleServiceSetData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c",
+      "target": "function:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c:HdfSampleDriverRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c",
+      "target": "function:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c:HdfSampleDriverBind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c",
+      "target": "function:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c:HdfSampleDriverInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

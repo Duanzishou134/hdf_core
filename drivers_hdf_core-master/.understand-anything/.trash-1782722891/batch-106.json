@@ -1,0 +1,363 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hc-gen/test/12_include_insert/golden.c.gen",
+      "type": "file",
+      "name": "golden.c.gen",
+      "filePath": "framework/tools/hc-gen/test/12_include_insert/golden.c.gen",
+      "summary": "include插入测试用例的预期C代码生成输出文件，包含 module、foo（带 term1-term4 字段）和 bar（含 term 数组）的静态配置结构体初始化代码",
+      "tags": ["test", "golden-file", "c-codegen"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/12_include_insert/golden.d.hcs",
+      "type": "file",
+      "name": "golden.d.hcs",
+      "filePath": "framework/tools/hc-gen/test/12_include_insert/golden.d.hcs",
+      "summary": "include插入测试用例的预期HCS反编译输出文件，展示经过 include 继承与节点插入合并后的最终 HCS 配置树结构",
+      "tags": ["test", "golden-file", "hcs-decompile"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/12_include_insert/golden.h.gen",
+      "type": "file",
+      "name": "golden.h.gen",
+      "filePath": "framework/tools/hc-gen/test/12_include_insert/golden.h.gen",
+      "summary": "include插入测试用例的预期头文件生成输出，定义了 HdfConfigTestFoo（含 term1-term4 字段）、HdfConfigTestBar（含 term 数组）和 HdfConfigTestRoot 三个结构体类型",
+      "tags": ["test", "golden-file", "h-codegen"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/12_include_insert/golden.hcb",
+      "type": "file",
+      "name": "golden.hcb",
+      "filePath": "framework/tools/hc-gen/test/12_include_insert/golden.hcb",
+      "summary": "include插入测试用例的预期二进制编译输出文件，以 base64 编码的 HCB 二进制格式存储编译后的 HDF 配置数据",
+      "tags": ["test", "golden-file", "binary-hcb"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/13_include_modify/base.hcs",
+      "type": "file",
+      "name": "base.hcs",
+      "filePath": "framework/tools/hc-gen/test/13_include_modify/base.hcs",
+      "summary": "include修改测试用例的基础配置文件，定义了 root 节点下 foo（含 term1 数组）和 bar（含 term1、term4 字段）的初始配置结构",
+      "tags": ["test", "hcs-config", "include-base", "test-fixture"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/13_include_modify/case.hcs",
+      "type": "file",
+      "name": "case.hcs",
+      "filePath": "framework/tools/hc-gen/test/13_include_modify/case.hcs",
+      "summary": "include修改测试用例的输入配置文件，通过 include 引入 base.hcs 后对 foo 节点新增 term 数组并对 bar 节点覆写 term1 和 term4 的值",
+      "tags": ["test", "hcs-config", "include-modify", "test-fixture"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:framework/tools/hc-gen/test/13_include_modify/golden_binary_compile_result.txt",
+      "type": "document",
+      "name": "golden_binary_compile_result.txt",
+      "filePath": "framework/tools/hc-gen/test/13_include_modify/golden_binary_compile_result.txt",
+      "summary": "include修改测试用例的预期二进制编译结果文件，记录编译退出状态码为 0 表示编译成功",
+      "tags": ["test", "golden-file", "compile-result"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:framework/tools/hc-gen/test/13_include_modify/golden_text_compile_result.txt",
+      "type": "document",
+      "name": "golden_text_compile_result.txt",
+      "filePath": "framework/tools/hc-gen/test/13_include_modify/golden_text_compile_result.txt",
+      "summary": "include修改测试用例的预期文本编译结果文件，记录文本模式编译退出状态码为 0 表示编译成功",
+      "tags": ["test", "golden-file", "compile-result"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/13_include_modify/golden.c.gen",
+      "type": "file",
+      "name": "golden.c.gen",
+      "filePath": "framework/tools/hc-gen/test/13_include_modify/golden.c.gen",
+      "summary": "include修改测试用例的预期C代码生成输出文件，展示了 base 中 foo 的 term1 数组与 case 中 foo 新增的 term 数组合并，以及 bar 的 term1 被覆写为 case 中的值",
+      "tags": ["test", "golden-file", "c-codegen"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/13_include_modify/golden.d.hcs",
+      "type": "file",
+      "name": "golden.d.hcs",
+      "filePath": "framework/tools/hc-gen/test/13_include_modify/golden.d.hcs",
+      "summary": "include修改测试用例的预期HCS反编译输出文件，展示了 include 继承与节点修改合并后的完整配置树，foo 同时包含 term1 数组和 case 新增的 term 数组",
+      "tags": ["test", "golden-file", "hcs-decompile"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/13_include_modify/golden.h.gen",
+      "type": "file",
+      "name": "golden.h.gen",
+      "filePath": "framework/tools/hc-gen/test/13_include_modify/golden.h.gen",
+      "summary": "include修改测试用例的预期头文件生成输出，定义了 foo 含两个数组字段（term1[2] 和 term[2]）以及 bar 含 term1 和 term4 字段的结构体类型",
+      "tags": ["test", "golden-file", "h-codegen"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/13_include_modify/golden.hcb",
+      "type": "file",
+      "name": "golden.hcb",
+      "filePath": "framework/tools/hc-gen/test/13_include_modify/golden.hcb",
+      "summary": "include修改测试用例的预期二进制编译输出文件，以 base64 编码的 HCB 格式存储 include 合并修改后的最终配置数据",
+      "tags": ["test", "golden-file", "binary-hcb"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/14_include_delete/base.hcs",
+      "type": "file",
+      "name": "base.hcs",
+      "filePath": "framework/tools/hc-gen/test/14_include_delete/base.hcs",
+      "summary": "include删除测试用例的基础配置文件，定义了 foo（含 term1/term2/term3 字段）和 bar（含 term1/term2 字段）的完整初始配置",
+      "tags": ["test", "hcs-config", "include-base", "test-fixture"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/14_include_delete/case.hcs",
+      "type": "file",
+      "name": "case.hcs",
+      "filePath": "framework/tools/hc-gen/test/14_include_delete/case.hcs",
+      "summary": "include删除测试用例的输入配置文件，通过 include 引入 base.hcs 后使用 delete 关键字删除整个 foo 节点和 bar 中的 term1 字段，并覆写 bar.term2 的值",
+      "tags": ["test", "hcs-config", "include-delete", "test-fixture"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:framework/tools/hc-gen/test/14_include_delete/golden_binary_compile_result.txt",
+      "type": "document",
+      "name": "golden_binary_compile_result.txt",
+      "filePath": "framework/tools/hc-gen/test/14_include_delete/golden_binary_compile_result.txt",
+      "summary": "include删除测试用例的预期二进制编译结果文件，记录编译退出状态码为 0 表示节点删除操作编译通过",
+      "tags": ["test", "golden-file", "compile-result"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:framework/tools/hc-gen/test/14_include_delete/golden_text_compile_result.txt",
+      "type": "document",
+      "name": "golden_text_compile_result.txt",
+      "filePath": "framework/tools/hc-gen/test/14_include_delete/golden_text_compile_result.txt",
+      "summary": "include删除测试用例的预期文本编译结果文件，记录文本模式编译退出状态码为 0 表示编译成功",
+      "tags": ["test", "golden-file", "compile-result"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/14_include_delete/golden.c.gen",
+      "type": "file",
+      "name": "golden.c.gen",
+      "filePath": "framework/tools/hc-gen/test/14_include_delete/golden.c.gen",
+      "summary": "include删除测试用例的预期C代码生成输出文件，foo 节点已被完全删除，bar 中只保留了覆写后的 term2 字段，同时保留了 module 属性",
+      "tags": ["test", "golden-file", "c-codegen"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/14_include_delete/golden.d.hcs",
+      "type": "file",
+      "name": "golden.d.hcs",
+      "filePath": "framework/tools/hc-gen/test/14_include_delete/golden.d.hcs",
+      "summary": "include删除测试用例的预期HCS反编译输出文件，展示了 foo 节点被 delete 后的最终配置树，仅剩 bar.term2 和 module 属性",
+      "tags": ["test", "golden-file", "hcs-decompile"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/14_include_delete/golden.h.gen",
+      "type": "file",
+      "name": "golden.h.gen",
+      "filePath": "framework/tools/hc-gen/test/14_include_delete/golden.h.gen",
+      "summary": "include删除测试用例的预期头文件生成输出，删除了 foo 相关结构体后仅定义了 HdfConfigTestBar（含 term2）和 HdfConfigTestRoot（含 bar 和 module）",
+      "tags": ["test", "golden-file", "h-codegen"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/14_include_delete/golden.hcb",
+      "type": "file",
+      "name": "golden.hcb",
+      "filePath": "framework/tools/hc-gen/test/14_include_delete/golden.hcb",
+      "summary": "include删除测试用例的预期二进制编译输出文件，以 base64 编码的 HCB 格式存储删除节点后的精简配置数据",
+      "tags": ["test", "golden-file", "binary-hcb"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/15_line_comment/case.hcs",
+      "type": "file",
+      "name": "case.hcs",
+      "filePath": "framework/tools/hc-gen/test/15_line_comment/case.hcs",
+      "summary": "行注释测试用例的输入配置文件，在 foo 节点中使用 // 行注释语法注释掉 term1 的赋值并添加说明性注释，测试编译器对行注释的处理",
+      "tags": ["test", "hcs-config", "line-comment", "test-fixture"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:framework/tools/hc-gen/test/15_line_comment/golden_binary_compile_result.txt",
+      "type": "document",
+      "name": "golden_binary_compile_result.txt",
+      "filePath": "framework/tools/hc-gen/test/15_line_comment/golden_binary_compile_result.txt",
+      "summary": "行注释测试用例的预期二进制编译结果文件，验证编译器正确处理行注释后二进制编译退出状态码为 0",
+      "tags": ["test", "golden-file", "compile-result"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:framework/tools/hc-gen/test/15_line_comment/golden_text_compile_result.txt",
+      "type": "document",
+      "name": "golden_text_compile_result.txt",
+      "filePath": "framework/tools/hc-gen/test/15_line_comment/golden_text_compile_result.txt",
+      "summary": "行注释测试用例的预期文本编译结果文件，验证编译器正确处理行注释后文本编译退出状态码为 0",
+      "tags": ["test", "golden-file", "compile-result"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/15_line_comment/golden.c.gen",
+      "type": "file",
+      "name": "golden.c.gen",
+      "filePath": "framework/tools/hc-gen/test/15_line_comment/golden.c.gen",
+      "summary": "行注释测试用例的预期C代码生成输出文件，被注释掉的 term1 未出现在输出中，只有未被注释的 term2=0x1 被正常生成到代码中",
+      "tags": ["test", "golden-file", "c-codegen"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/15_line_comment/golden.d.hcs",
+      "type": "file",
+      "name": "golden.d.hcs",
+      "filePath": "framework/tools/hc-gen/test/15_line_comment/golden.d.hcs",
+      "summary": "行注释测试用例的预期HCS反编译输出文件，反编译结果中仅包含未被注释的 term2 字段，行注释内容被正确忽略",
+      "tags": ["test", "golden-file", "hcs-decompile"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hc-gen/test/12_include_insert/golden.c.gen",
+      "target": "file:framework/tools/hc-gen/test/12_include_insert/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/12_include_insert/golden.d.hcs",
+      "target": "file:framework/tools/hc-gen/test/12_include_insert/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/12_include_insert/golden.h.gen",
+      "target": "file:framework/tools/hc-gen/test/12_include_insert/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/12_include_insert/golden.hcb",
+      "target": "file:framework/tools/hc-gen/test/12_include_insert/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "document:framework/tools/hc-gen/test/13_include_modify/golden_binary_compile_result.txt",
+      "target": "file:framework/tools/hc-gen/test/13_include_modify/case.hcs",
+      "type": "documents",
+      "weight": 0.5
+    },
+    {
+      "source": "document:framework/tools/hc-gen/test/13_include_modify/golden_text_compile_result.txt",
+      "target": "file:framework/tools/hc-gen/test/13_include_modify/case.hcs",
+      "type": "documents",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/13_include_modify/golden.c.gen",
+      "target": "file:framework/tools/hc-gen/test/13_include_modify/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/13_include_modify/golden.d.hcs",
+      "target": "file:framework/tools/hc-gen/test/13_include_modify/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/13_include_modify/golden.h.gen",
+      "target": "file:framework/tools/hc-gen/test/13_include_modify/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/13_include_modify/golden.hcb",
+      "target": "file:framework/tools/hc-gen/test/13_include_modify/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/13_include_modify/case.hcs",
+      "target": "file:framework/tools/hc-gen/test/13_include_modify/base.hcs",
+      "type": "depends_on",
+      "weight": 0.6
+    },
+    {
+      "source": "document:framework/tools/hc-gen/test/14_include_delete/golden_binary_compile_result.txt",
+      "target": "file:framework/tools/hc-gen/test/14_include_delete/case.hcs",
+      "type": "documents",
+      "weight": 0.5
+    },
+    {
+      "source": "document:framework/tools/hc-gen/test/14_include_delete/golden_text_compile_result.txt",
+      "target": "file:framework/tools/hc-gen/test/14_include_delete/case.hcs",
+      "type": "documents",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/14_include_delete/golden.c.gen",
+      "target": "file:framework/tools/hc-gen/test/14_include_delete/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/14_include_delete/golden.d.hcs",
+      "target": "file:framework/tools/hc-gen/test/14_include_delete/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/14_include_delete/golden.h.gen",
+      "target": "file:framework/tools/hc-gen/test/14_include_delete/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/14_include_delete/golden.hcb",
+      "target": "file:framework/tools/hc-gen/test/14_include_delete/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/14_include_delete/case.hcs",
+      "target": "file:framework/tools/hc-gen/test/14_include_delete/base.hcs",
+      "type": "depends_on",
+      "weight": 0.6
+    },
+    {
+      "source": "document:framework/tools/hc-gen/test/15_line_comment/golden_binary_compile_result.txt",
+      "target": "file:framework/tools/hc-gen/test/15_line_comment/case.hcs",
+      "type": "documents",
+      "weight": 0.5
+    },
+    {
+      "source": "document:framework/tools/hc-gen/test/15_line_comment/golden_text_compile_result.txt",
+      "target": "file:framework/tools/hc-gen/test/15_line_comment/case.hcs",
+      "type": "documents",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/15_line_comment/golden.c.gen",
+      "target": "file:framework/tools/hc-gen/test/15_line_comment/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/15_line_comment/golden.d.hcs",
+      "target": "file:framework/tools/hc-gen/test/15_line_comment/case.hcs",
+      "type": "related",
+      "weight": 0.5
+    }
+  ]
+}

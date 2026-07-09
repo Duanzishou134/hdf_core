@@ -1,0 +1,1915 @@
+{
+  "nodes": [
+    {
+      "id": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "type": "file",
+      "name": "idevmgr_client.cpp",
+      "filePath": "adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "summary": "设备管理器客户端代理实现，通过IPC调用设备管理服务，支持设备加载（LoadDevice）、卸载（UnloadDevice）、设备列表查询和宿主进程列表查询。",
+      "tags": [
+        "client",
+        "ipc",
+        "proxy-pattern",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:DeviceManagerProxy",
+      "type": "function",
+      "name": "DeviceManagerProxy",
+      "filePath": "adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "lineRange": [
+        50,
+        50
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "utility",
+        "c++"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:~DeviceManagerProxy",
+      "type": "function",
+      "name": "~DeviceManagerProxy",
+      "filePath": "adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "lineRange": [
+        51,
+        51
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "utility",
+        "c++"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:LoadDevice",
+      "type": "function",
+      "name": "LoadDevice",
+      "filePath": "adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "lineRange": [
+        61,
+        85
+      ],
+      "summary": "向设备管理服务发送IPC请求加载指定服务名的设备驱动。",
+      "tags": [
+        "device-lifecycle",
+        "ipc",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:UnloadDevice",
+      "type": "function",
+      "name": "UnloadDevice",
+      "filePath": "adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "lineRange": [
+        87,
+        111
+      ],
+      "summary": "向设备管理服务发送IPC请求卸载指定服务名的设备驱动。",
+      "tags": [
+        "device-lifecycle",
+        "ipc",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:HdfDevMgrDbgFillDeviceInfo",
+      "type": "function",
+      "name": "HdfDevMgrDbgFillDeviceInfo",
+      "filePath": "adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "lineRange": [
+        113,
+        159
+      ],
+      "summary": "解析IPC应答填充HdfDeviceInfo结构体。",
+      "tags": [
+        "debug",
+        "diagnostics",
+        "c++"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:ListAllDevice",
+      "type": "function",
+      "name": "ListAllDevice",
+      "filePath": "adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "lineRange": [
+        161,
+        188
+      ],
+      "summary": "查询并返回系统所有已注册设备的详细信息列表。",
+      "tags": [
+        "query",
+        "list",
+        "c++"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:HdfDevMgrFillPidList",
+      "type": "function",
+      "name": "HdfDevMgrFillPidList",
+      "filePath": "adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "lineRange": [
+        190,
+        213
+      ],
+      "summary": "HDF框架函数。",
+      "tags": [
+        "data-parsing",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:ListAllHost",
+      "type": "function",
+      "name": "ListAllHost",
+      "filePath": "adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "lineRange": [
+        215,
+        243
+      ],
+      "summary": "查询并返回所有设备宿主进程的PID列表。",
+      "tags": [
+        "query",
+        "list",
+        "c++"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:Get",
+      "type": "function",
+      "name": "Get",
+      "filePath": "adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "lineRange": [
+        245,
+        261
+      ],
+      "summary": "获取管理器的单例实例，建立与系统服务管理器的连接。",
+      "tags": [
+        "factory",
+        "object-creation",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:adapter/uhdf2/hdi/src/idevmgr_client.cpp:DeviceManagerProxy",
+      "type": "class",
+      "name": "DeviceManagerProxy",
+      "filePath": "adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "lineRange": [
+        48,
+        59
+      ],
+      "summary": "设备管理器客户端代理类（C++），封装IDeviceManager IPC接口，为上层提供透明的设备管理远程调用。",
+      "tags": [
+        "proxy-pattern",
+        "client",
+        "ipc",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "type": "file",
+      "name": "iservmgr_client.cpp",
+      "filePath": "adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "summary": "服务管理器客户端代理实现，封装HDI服务管理IPC接口，支持服务获取、服务列表查询和服务状态监听注册/注销。",
+      "tags": [
+        "client",
+        "ipc",
+        "proxy-pattern",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ServiceManagerProxy",
+      "type": "function",
+      "name": "ServiceManagerProxy",
+      "filePath": "adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "lineRange": [
+        42,
+        42
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "utility",
+        "c++"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:~ServiceManagerProxy",
+      "type": "function",
+      "name": "~ServiceManagerProxy",
+      "filePath": "adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "lineRange": [
+        43,
+        43
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "utility",
+        "c++"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:Get",
+      "type": "function",
+      "name": "Get",
+      "filePath": "adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "lineRange": [
+        55,
+        71
+      ],
+      "summary": "获取管理器的单例实例，建立与系统服务管理器的连接。",
+      "tags": [
+        "factory",
+        "object-creation",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:RegisterServiceStatusListener",
+      "type": "function",
+      "name": "RegisterServiceStatusListener",
+      "filePath": "adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "lineRange": [
+        73,
+        97
+      ],
+      "summary": "向服务管理器注册服务状态变更监听器，接收指定设备类别的服务上线/下线通知。",
+      "tags": [
+        "registration",
+        "callback",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:UnregisterServiceStatusListener",
+      "type": "function",
+      "name": "UnregisterServiceStatusListener",
+      "filePath": "adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "lineRange": [
+        99,
+        122
+      ],
+      "summary": "向服务管理器注销已注册的服务状态变更监听器。",
+      "tags": [
+        "deregistration",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:GetService",
+      "type": "function",
+      "name": "GetService",
+      "filePath": "adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "lineRange": [
+        124,
+        152
+      ],
+      "summary": "根据服务名称获取远程HDI服务代理对象，建立IPC连接。",
+      "tags": [
+        "factory",
+        "object-creation",
+        "c++"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:HdfDevMgrDbgFillServiceInfo",
+      "type": "function",
+      "name": "HdfDevMgrDbgFillServiceInfo",
+      "filePath": "adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "lineRange": [
+        154,
+        168
+      ],
+      "summary": "解析IPC应答填充服务信息结构体。",
+      "tags": [
+        "debug",
+        "diagnostics",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ListAllService",
+      "type": "function",
+      "name": "ListAllService",
+      "filePath": "adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "lineRange": [
+        170,
+        195
+      ],
+      "summary": "查询系统所有已注册HDI服务的信息列表。",
+      "tags": [
+        "query",
+        "list",
+        "c++"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ListServiceByInterfaceDesc",
+      "type": "function",
+      "name": "ListServiceByInterfaceDesc",
+      "filePath": "adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "lineRange": [
+        197,
+        251
+      ],
+      "summary": "根据接口描述符查询匹配的HDI服务名称列表。",
+      "tags": [
+        "query",
+        "list",
+        "c++"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ServiceManagerProxy",
+      "type": "class",
+      "name": "ServiceManagerProxy",
+      "filePath": "adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "lineRange": [
+        40,
+        53
+      ],
+      "summary": "服务管理器客户端代理类（C++），封装IServiceManager IPC接口，支持服务获取、列表查询和状态监听。",
+      "tags": [
+        "proxy-pattern",
+        "client",
+        "ipc",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "type": "file",
+      "name": "native_buffer.cpp",
+      "filePath": "adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "summary": "NativeBuffer跨进程共享内存缓冲区实现，支持BufferHandle的Parcel序列化和反序列化，实现跨进程原生窗口数据传输。",
+      "tags": [
+        "shared-memory",
+        "serialization",
+        "buffer",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:NativeBuffer",
+      "type": "function",
+      "name": "NativeBuffer",
+      "filePath": "adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "lineRange": [
+        26,
+        26
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "utility",
+        "c++"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:~NativeBuffer",
+      "type": "function",
+      "name": "~NativeBuffer",
+      "filePath": "adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "lineRange": [
+        28,
+        31
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "utility",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:NativeBuffer",
+      "type": "function",
+      "name": "NativeBuffer",
+      "filePath": "adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "lineRange": [
+        33,
+        36
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "utility",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:NativeBuffer",
+      "type": "function",
+      "name": "NativeBuffer",
+      "filePath": "adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "lineRange": [
+        38,
+        44
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "utility",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:NativeBuffer",
+      "type": "function",
+      "name": "NativeBuffer",
+      "filePath": "adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "lineRange": [
+        46,
+        52
+      ],
+      "summary": "功能函数。",
+      "tags": [
+        "utility",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:Marshalling",
+      "type": "function",
+      "name": "Marshalling",
+      "filePath": "adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "lineRange": [
+        76,
+        113
+      ],
+      "summary": "将NativeBuffer的BufferHandle数据序列化写入Parcel。",
+      "tags": [
+        "serialization",
+        "c++"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:Unmarshalling",
+      "type": "function",
+      "name": "Unmarshalling",
+      "filePath": "adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "lineRange": [
+        115,
+        122
+      ],
+      "summary": "从Parcel中反序列化重建NativeBuffer数据。",
+      "tags": [
+        "deserialization",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:SetBufferHandle",
+      "type": "function",
+      "name": "SetBufferHandle",
+      "filePath": "adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "lineRange": [
+        140,
+        146
+      ],
+      "summary": "设置BufferHandle，可选成为所有者并指定自定义析构函数。",
+      "tags": [
+        "utility",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:DestroyBuffer",
+      "type": "function",
+      "name": "DestroyBuffer",
+      "filePath": "adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "lineRange": [
+        148,
+        158
+      ],
+      "summary": "销毁缓冲区，调用析构回调并释放BufferHandle内存。",
+      "tags": [
+        "cleanup",
+        "resource-management",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:Dump",
+      "type": "function",
+      "name": "Dump",
+      "filePath": "adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "lineRange": [
+        165,
+        196
+      ],
+      "summary": "格式化输出调试信息。",
+      "tags": [
+        "debug",
+        "diagnostics",
+        "c++"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:ExtractFromParcel",
+      "type": "function",
+      "name": "ExtractFromParcel",
+      "filePath": "adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "lineRange": [
+        198,
+        237
+      ],
+      "summary": "从Parcel提取并重建完整BufferHandle结构。",
+      "tags": [
+        "utility",
+        "c++"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:WriteReserveData",
+      "type": "function",
+      "name": "WriteReserveData",
+      "filePath": "adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "lineRange": [
+        239,
+        254
+      ],
+      "summary": "将BufferHandle的保留数据段（fd和int字段）写入Parcel。",
+      "tags": [
+        "utility",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:ReadReserveData",
+      "type": "function",
+      "name": "ReadReserveData",
+      "filePath": "adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "lineRange": [
+        256,
+        272
+      ],
+      "summary": "从Parcel读取BufferHandle的保留数据段。",
+      "tags": [
+        "utility",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/uhdf2/hdi/src/object_collector.cpp",
+      "type": "file",
+      "name": "object_collector.cpp",
+      "filePath": "adapter/uhdf2/hdi/src/object_collector.cpp",
+      "summary": "对象收集器实现，通过接口名管理对象构造函数的注册与对象池，支持线程安全的对象延迟创建和复用。",
+      "tags": [
+        "object-pool",
+        "registry",
+        "singleton",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/object_collector.cpp:ConstructorRegister",
+      "type": "function",
+      "name": "ConstructorRegister",
+      "filePath": "adapter/uhdf2/hdi/src/object_collector.cpp",
+      "lineRange": [
+        32,
+        40
+      ],
+      "summary": "注册接口对象的构造函数，将接口名与工厂方法关联，支持延迟创建。",
+      "tags": [
+        "registration",
+        "callback",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/object_collector.cpp:ConstructorUnRegister",
+      "type": "function",
+      "name": "ConstructorUnRegister",
+      "filePath": "adapter/uhdf2/hdi/src/object_collector.cpp",
+      "lineRange": [
+        42,
+        46
+      ],
+      "summary": "注销接口对象的构造函数，从注册表中移除指定接口的工厂方法。",
+      "tags": [
+        "registration",
+        "callback",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/object_collector.cpp:NewObjectLocked",
+      "type": "function",
+      "name": "NewObjectLocked",
+      "filePath": "adapter/uhdf2/hdi/src/object_collector.cpp",
+      "lineRange": [
+        48,
+        60
+      ],
+      "summary": "在锁保护下创建新接口对象实例，确保线程安全的单对象创建。",
+      "tags": [
+        "factory",
+        "object-creation",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/object_collector.cpp:NewObject",
+      "type": "function",
+      "name": "NewObject",
+      "filePath": "adapter/uhdf2/hdi/src/object_collector.cpp",
+      "lineRange": [
+        62,
+        67
+      ],
+      "summary": "加锁后委托NewObjectLocked创建接口对象。",
+      "tags": [
+        "factory",
+        "object-creation",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/object_collector.cpp:GetOrNewObject",
+      "type": "function",
+      "name": "GetOrNewObject",
+      "filePath": "adapter/uhdf2/hdi/src/object_collector.cpp",
+      "lineRange": [
+        69,
+        91
+      ],
+      "summary": "获取已有对象或创建新对象，采用自旋等待策略实现对象复用。",
+      "tags": [
+        "factory",
+        "object-creation",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/object_collector.cpp:RemoveObject",
+      "type": "function",
+      "name": "RemoveObject",
+      "filePath": "adapter/uhdf2/hdi/src/object_collector.cpp",
+      "lineRange": [
+        93,
+        102
+      ],
+      "summary": "从对象池中查找并销毁指定的接口对象。",
+      "tags": [
+        "cleanup",
+        "resource-management",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/uhdf2/hdi/src/servmgr_client.c",
+      "type": "file",
+      "name": "servmgr_client.c",
+      "filePath": "adapter/uhdf2/hdi/src/servmgr_client.c",
+      "summary": "服务管理器C语言客户端实现，提供C接口的HDI服务管理功能，包括服务状态监听器的注册/注销和资源生命周期管理。",
+      "tags": [
+        "client",
+        "ipc",
+        "proxy-pattern",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/servmgr_client.c:ServiceManagerHdiCall",
+      "type": "function",
+      "name": "ServiceManagerHdiCall",
+      "filePath": "adapter/uhdf2/hdi/src/servmgr_client.c",
+      "lineRange": [
+        33,
+        42
+      ],
+      "summary": "封装HDI服务管理器IPC调用，通过Dispatch发送请求并获取应答。",
+      "tags": [
+        "utility",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/servmgr_client.c:HdiServiceSetUnMarshalling",
+      "type": "function",
+      "name": "HdiServiceSetUnMarshalling",
+      "filePath": "adapter/uhdf2/hdi/src/servmgr_client.c",
+      "lineRange": [
+        61,
+        72
+      ],
+      "summary": "反序列化HDI服务集合数据，提取服务名和设备类别。",
+      "tags": [
+        "serialization",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/servmgr_client.c:HDIServMgrRegisterServiceStatusListener",
+      "type": "function",
+      "name": "HDIServMgrRegisterServiceStatusListener",
+      "filePath": "adapter/uhdf2/hdi/src/servmgr_client.c",
+      "lineRange": [
+        157,
+        183
+      ],
+      "summary": "C接口：注册HDI服务状态监听器，封装数据打包和IPC调用。",
+      "tags": [
+        "registration",
+        "callback",
+        "c"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/servmgr_client.c:HDIServMgrUnregisterServiceStatusListener",
+      "type": "function",
+      "name": "HDIServMgrUnregisterServiceStatusListener",
+      "filePath": "adapter/uhdf2/hdi/src/servmgr_client.c",
+      "lineRange": [
+        185,
+        209
+      ],
+      "summary": "C接口：注销HDI服务状态监听器。",
+      "tags": [
+        "deregistration",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/servmgr_client.c:HDIServiceManagerConstruct",
+      "type": "function",
+      "name": "HDIServiceManagerConstruct",
+      "filePath": "adapter/uhdf2/hdi/src/servmgr_client.c",
+      "lineRange": [
+        211,
+        217
+      ],
+      "summary": "构造HDI服务管理器客户端实例，初始化远程服务引用。",
+      "tags": [
+        "construction",
+        "initialization",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/servmgr_client.c:HDIServiceManagerRelease",
+      "type": "function",
+      "name": "HDIServiceManagerRelease",
+      "filePath": "adapter/uhdf2/hdi/src/servmgr_client.c",
+      "lineRange": [
+        245,
+        253
+      ],
+      "summary": "释放HDI服务管理器客户端实例，回收IPC资源和内存。",
+      "tags": [
+        "cleanup",
+        "resource-management",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/servmgr_client.c:HdiServiceSetRelease",
+      "type": "function",
+      "name": "HdiServiceSetRelease",
+      "filePath": "adapter/uhdf2/hdi/src/servmgr_client.c",
+      "lineRange": [
+        255,
+        276
+      ],
+      "summary": "释放HDI服务集合的内存资源。",
+      "tags": [
+        "cleanup",
+        "resource-management",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:adapter/uhdf2/hdi/src/servmgr_client.c:HDIServiceManagerClient",
+      "type": "class",
+      "name": "HDIServiceManagerClient",
+      "filePath": "adapter/uhdf2/hdi/src/servmgr_client.c",
+      "lineRange": [
+        27,
+        30
+      ],
+      "summary": "HDI服务管理器客户端结构体（C语言），持有远程服务引用和内部状态。",
+      "tags": [
+        "manager",
+        "c"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/uhdf2/hdi/src/servstat_listener_stub.cpp",
+      "type": "file",
+      "name": "servstat_listener_stub.cpp",
+      "filePath": "adapter/uhdf2/hdi/src/servstat_listener_stub.cpp",
+      "summary": "服务状态监听器桩实现（C++），处理IPC请求的接收和分发，将远程调用转换为本地服务状态回调。",
+      "tags": [
+        "server-stub",
+        "ipc",
+        "request-dispatch",
+        "c++"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/servstat_listener_stub.cpp:OnRemoteRequest",
+      "type": "function",
+      "name": "OnRemoteRequest",
+      "filePath": "adapter/uhdf2/hdi/src/servstat_listener_stub.cpp",
+      "lineRange": [
+        26,
+        34
+      ],
+      "summary": "IPC远程请求分发函数，根据请求码路由到对应处理函数。",
+      "tags": [
+        "utility",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/servstat_listener_stub.cpp:ServStatListenerStubOnReceive",
+      "type": "function",
+      "name": "ServStatListenerStubOnReceive",
+      "filePath": "adapter/uhdf2/hdi/src/servstat_listener_stub.cpp",
+      "lineRange": [
+        36,
+        63
+      ],
+      "summary": "处理服务状态监听器的IPC请求，解析数据并调用OnReceive业务回调。",
+      "tags": [
+        "ipc",
+        "request-dispatch",
+        "c++"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:adapter/uhdf2/hdi/src/servstat_listener.c",
+      "type": "file",
+      "name": "servstat_listener.c",
+      "filePath": "adapter/uhdf2/hdi/src/servstat_listener.c",
+      "summary": "服务状态监听器桩实现（C语言），提供远程请求分发和服务状态序列化/反序列化功能。",
+      "tags": [
+        "event-listener",
+        "callback",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/servstat_listener.c:ServstatListenerStubRemoteDispatch",
+      "type": "function",
+      "name": "ServstatListenerStubRemoteDispatch",
+      "filePath": "adapter/uhdf2/hdi/src/servstat_listener.c",
+      "lineRange": [
+        30,
+        54
+      ],
+      "summary": "C语言服务状态桩的远程请求分发，校验token并回调业务函数。",
+      "tags": [
+        "ipc",
+        "request-dispatch",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/servstat_listener.c:ServiceStatusListenerMarshalling",
+      "type": "function",
+      "name": "ServiceStatusListenerMarshalling",
+      "filePath": "adapter/uhdf2/hdi/src/servstat_listener.c",
+      "lineRange": [
+        56,
+        67
+      ],
+      "summary": "将服务状态监听器序列化为IPC传输格式。",
+      "tags": [
+        "serialization",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/servstat_listener.c:HdiServiceStatusListenerFree",
+      "type": "function",
+      "name": "HdiServiceStatusListenerFree",
+      "filePath": "adapter/uhdf2/hdi/src/servstat_listener.c",
+      "lineRange": [
+        93,
+        102
+      ],
+      "summary": "释放服务状态监听器的内存和远程引用。",
+      "tags": [
+        "cleanup",
+        "resource-management",
+        "c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:adapter/uhdf2/hdi/src/servstat_listener.c:ServstatListenerStub",
+      "type": "class",
+      "name": "ServstatListenerStub",
+      "filePath": "adapter/uhdf2/hdi/src/servstat_listener.c",
+      "lineRange": [
+        25,
+        28
+      ],
+      "summary": "服务状态监听器桩结构体（C语言），关联业务回调函数指针和IPC远程服务对象。",
+      "tags": [
+        "server-stub",
+        "ipc",
+        "c"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/uhdf2/hdi/src/stub_collector.cpp",
+      "type": "file",
+      "name": "stub_collector.cpp",
+      "filePath": "adapter/uhdf2/hdi/src/stub_collector.cpp",
+      "summary": "桩收集器实现，管理IPC桩对象的构造器注册、桩实例创建和销毁，支持按接口描述符查找和移除。",
+      "tags": [
+        "object-pool",
+        "registry",
+        "singleton",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/stub_collector.cpp:StubConstructorRegister",
+      "type": "function",
+      "name": "StubConstructorRegister",
+      "filePath": "adapter/uhdf2/hdi/src/stub_collector.cpp",
+      "lineRange": [
+        26,
+        39
+      ],
+      "summary": "注册桩对象的构造函数，关联接口描述符与桩工厂方法。",
+      "tags": [
+        "registration",
+        "callback",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/stub_collector.cpp:StubConstructorUnregister",
+      "type": "function",
+      "name": "StubConstructorUnregister",
+      "filePath": "adapter/uhdf2/hdi/src/stub_collector.cpp",
+      "lineRange": [
+        41,
+        50
+      ],
+      "summary": "注销桩对象的构造函数。",
+      "tags": [
+        "deregistration",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/hdi/src/stub_collector.cpp:StubCollectorRemoveObject",
+      "type": "function",
+      "name": "StubCollectorRemoveObject",
+      "filePath": "adapter/uhdf2/hdi/src/stub_collector.cpp",
+      "lineRange": [
+        89,
+        112
+      ],
+      "summary": "从桩收集器查找并移除指定接口的桩实例，调用析构回收资源。",
+      "tags": [
+        "cleanup",
+        "resource-management",
+        "c++"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/uhdf2/hdi/test/BUILD.gn",
+      "type": "file",
+      "name": "BUILD.gn (test)",
+      "filePath": "adapter/uhdf2/hdi/test/BUILD.gn",
+      "summary": "test目录下的GN构建文件，定义HDF测试模块的编译目标、测试依赖和链接库。",
+      "tags": [
+        "build-system",
+        "gn",
+        "build-config",
+        "test-build"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:DeviceManagerProxy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:DeviceManagerProxy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:~DeviceManagerProxy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:~DeviceManagerProxy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:LoadDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:LoadDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:UnloadDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:UnloadDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:HdfDevMgrDbgFillDeviceInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:ListAllDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:ListAllDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:HdfDevMgrFillPidList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:ListAllHost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:ListAllHost",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:Get",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:Get",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "target": "class:adapter/uhdf2/hdi/src/idevmgr_client.cpp:DeviceManagerProxy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/idevmgr_client.cpp",
+      "target": "class:adapter/uhdf2/hdi/src/idevmgr_client.cpp:DeviceManagerProxy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:adapter/uhdf2/hdi/src/idevmgr_client.cpp:DeviceManagerProxy",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:DeviceManagerProxy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:adapter/uhdf2/hdi/src/idevmgr_client.cpp:DeviceManagerProxy",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:~DeviceManagerProxy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:adapter/uhdf2/hdi/src/idevmgr_client.cpp:DeviceManagerProxy",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:LoadDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:adapter/uhdf2/hdi/src/idevmgr_client.cpp:DeviceManagerProxy",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:UnloadDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:adapter/uhdf2/hdi/src/idevmgr_client.cpp:DeviceManagerProxy",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:ListAllDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:adapter/uhdf2/hdi/src/idevmgr_client.cpp:DeviceManagerProxy",
+      "target": "function:adapter/uhdf2/hdi/src/idevmgr_client.cpp:ListAllHost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ServiceManagerProxy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ServiceManagerProxy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:~ServiceManagerProxy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:~ServiceManagerProxy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:Get",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:Get",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:RegisterServiceStatusListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:RegisterServiceStatusListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:UnregisterServiceStatusListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:UnregisterServiceStatusListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:GetService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:GetService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:HdfDevMgrDbgFillServiceInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ListAllService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ListAllService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ListServiceByInterfaceDesc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ListServiceByInterfaceDesc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "class:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ServiceManagerProxy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "class:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ServiceManagerProxy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ServiceManagerProxy",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ServiceManagerProxy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ServiceManagerProxy",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:~ServiceManagerProxy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ServiceManagerProxy",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:GetService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ServiceManagerProxy",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ListAllService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ServiceManagerProxy",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:RegisterServiceStatusListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ServiceManagerProxy",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:UnregisterServiceStatusListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ServiceManagerProxy",
+      "target": "function:adapter/uhdf2/hdi/src/iservmgr_client.cpp:ListServiceByInterfaceDesc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:NativeBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:NativeBuffer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:~NativeBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:~NativeBuffer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:Marshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:Marshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:Unmarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:Unmarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:SetBufferHandle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:SetBufferHandle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:DestroyBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:DestroyBuffer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:Dump",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:Dump",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:ExtractFromParcel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:ExtractFromParcel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:WriteReserveData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:WriteReserveData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:ReadReserveData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/native_buffer.cpp:ReadReserveData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/object_collector.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/object_collector.cpp:ConstructorRegister",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/object_collector.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/object_collector.cpp:ConstructorRegister",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/object_collector.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/object_collector.cpp:ConstructorUnRegister",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/object_collector.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/object_collector.cpp:ConstructorUnRegister",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/object_collector.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/object_collector.cpp:NewObjectLocked",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/object_collector.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/object_collector.cpp:NewObjectLocked",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/object_collector.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/object_collector.cpp:NewObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/object_collector.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/object_collector.cpp:NewObject",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/object_collector.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/object_collector.cpp:GetOrNewObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/object_collector.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/object_collector.cpp:GetOrNewObject",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/object_collector.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/object_collector.cpp:RemoveObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/object_collector.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/object_collector.cpp:RemoveObject",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servmgr_client.c",
+      "target": "function:adapter/uhdf2/hdi/src/servmgr_client.c:ServiceManagerHdiCall",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servmgr_client.c",
+      "target": "function:adapter/uhdf2/hdi/src/servmgr_client.c:HdiServiceSetUnMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servmgr_client.c",
+      "target": "function:adapter/uhdf2/hdi/src/servmgr_client.c:HDIServMgrRegisterServiceStatusListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servmgr_client.c",
+      "target": "function:adapter/uhdf2/hdi/src/servmgr_client.c:HDIServMgrRegisterServiceStatusListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servmgr_client.c",
+      "target": "function:adapter/uhdf2/hdi/src/servmgr_client.c:HDIServMgrUnregisterServiceStatusListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servmgr_client.c",
+      "target": "function:adapter/uhdf2/hdi/src/servmgr_client.c:HDIServMgrUnregisterServiceStatusListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servmgr_client.c",
+      "target": "function:adapter/uhdf2/hdi/src/servmgr_client.c:HDIServiceManagerConstruct",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servmgr_client.c",
+      "target": "function:adapter/uhdf2/hdi/src/servmgr_client.c:HDIServiceManagerConstruct",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servmgr_client.c",
+      "target": "function:adapter/uhdf2/hdi/src/servmgr_client.c:HDIServiceManagerRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servmgr_client.c",
+      "target": "function:adapter/uhdf2/hdi/src/servmgr_client.c:HDIServiceManagerRelease",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servmgr_client.c",
+      "target": "function:adapter/uhdf2/hdi/src/servmgr_client.c:HdiServiceSetRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servmgr_client.c",
+      "target": "function:adapter/uhdf2/hdi/src/servmgr_client.c:HdiServiceSetRelease",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servmgr_client.c",
+      "target": "class:adapter/uhdf2/hdi/src/servmgr_client.c:HDIServiceManagerClient",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servmgr_client.c",
+      "target": "class:adapter/uhdf2/hdi/src/servmgr_client.c:HDIServiceManagerClient",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servstat_listener_stub.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/servstat_listener_stub.cpp:OnRemoteRequest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servstat_listener_stub.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/servstat_listener_stub.cpp:OnRemoteRequest",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servstat_listener_stub.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/servstat_listener_stub.cpp:ServStatListenerStubOnReceive",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servstat_listener_stub.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/servstat_listener_stub.cpp:ServStatListenerStubOnReceive",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servstat_listener.c",
+      "target": "function:adapter/uhdf2/hdi/src/servstat_listener.c:ServstatListenerStubRemoteDispatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servstat_listener.c",
+      "target": "function:adapter/uhdf2/hdi/src/servstat_listener.c:ServstatListenerStubRemoteDispatch",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servstat_listener.c",
+      "target": "function:adapter/uhdf2/hdi/src/servstat_listener.c:ServiceStatusListenerMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servstat_listener.c",
+      "target": "function:adapter/uhdf2/hdi/src/servstat_listener.c:ServiceStatusListenerMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servstat_listener.c",
+      "target": "function:adapter/uhdf2/hdi/src/servstat_listener.c:HdiServiceStatusListenerFree",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servstat_listener.c",
+      "target": "function:adapter/uhdf2/hdi/src/servstat_listener.c:HdiServiceStatusListenerFree",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servstat_listener.c",
+      "target": "class:adapter/uhdf2/hdi/src/servstat_listener.c:ServstatListenerStub",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servstat_listener.c",
+      "target": "class:adapter/uhdf2/hdi/src/servstat_listener.c:ServstatListenerStub",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/stub_collector.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/stub_collector.cpp:StubConstructorRegister",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/stub_collector.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/stub_collector.cpp:StubConstructorRegister",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/stub_collector.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/stub_collector.cpp:StubConstructorUnregister",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/stub_collector.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/stub_collector.cpp:StubConstructorUnregister",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/stub_collector.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/stub_collector.cpp:StubCollectorRemoveObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/stub_collector.cpp",
+      "target": "function:adapter/uhdf2/hdi/src/stub_collector.cpp:StubCollectorRemoveObject",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "file:adapter/uhdf2/hdi/test/buffer_handle/buffer_handle_test.cpp",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/native_buffer.cpp",
+      "target": "file:adapter/uhdf2/hdi/test/buffer_handle/native_buffer_test.cpp",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/object_collector.cpp",
+      "target": "file:adapter/uhdf2/hdi/test/object_collector/object_collector_test.cpp",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servmgr_client.c",
+      "target": "file:adapter/uhdf2/hdi/test/servmgr/service_manager_hdi_c_test.cpp",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servstat_listener.c",
+      "target": "file:adapter/uhdf2/hdi/test/servmgr/service_manager_hdi_c_test.cpp",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/iservmgr_client.cpp",
+      "target": "file:adapter/uhdf2/hdi/test/servmgr/service_manager_hdi_test.cpp",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/servstat_listener_stub.cpp",
+      "target": "file:adapter/uhdf2/hdi/test/servmgr/service_manager_hdi_test.cpp",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:adapter/uhdf2/hdi/src/stub_collector.cpp",
+      "target": "file:adapter/uhdf2/hdi/test/stub_collector/stub_collector_test.cpp",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

@@ -1,0 +1,7547 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/model/sensor/driver/common/include/sensor_config_parser.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 114,
+      "nonEmptyLines": 100,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/common/include/sensor_device_manager.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 57,
+      "nonEmptyLines": 48,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 363,
+      "nonEmptyLines": 298,
+      "functions": [
+        {
+          "name": "SensorOpsNop",
+          "startLine": 17,
+          "endLine": 22,
+          "params": [
+            "busCfg",
+            "cfgItem"
+          ]
+        },
+        {
+          "name": "SensorOpsRead",
+          "startLine": 24,
+          "endLine": 33,
+          "params": [
+            "busCfg",
+            "cfgItem"
+          ]
+        },
+        {
+          "name": "GetSensorRegRealValueMask",
+          "startLine": 35,
+          "endLine": 51,
+          "params": [
+            "cfgItem",
+            "value",
+            "busMask"
+          ]
+        },
+        {
+          "name": "SensorOpsWrite",
+          "startLine": 53,
+          "endLine": 90,
+          "params": [
+            "busCfg",
+            "cfgItem"
+          ]
+        },
+        {
+          "name": "SensorOpsReadCheck",
+          "startLine": 92,
+          "endLine": 114,
+          "params": [
+            "busCfg",
+            "cfgItem"
+          ]
+        },
+        {
+          "name": "SensorBitwiseCalculate",
+          "startLine": 116,
+          "endLine": 148,
+          "params": [
+            "cfgItem",
+            "value",
+            "valueMask"
+          ]
+        },
+        {
+          "name": "SensorOpsUpdateBitwise",
+          "startLine": 150,
+          "endLine": 175,
+          "params": [
+            "busCfg",
+            "cfgItem"
+          ]
+        },
+        {
+          "name": "SensorOpsExtBuffRead",
+          "startLine": 177,
+          "endLine": 191,
+          "params": [
+            "busCfg",
+            "cfgItem"
+          ]
+        },
+        {
+          "name": "SensorOpsExtBuffWrite",
+          "startLine": 193,
+          "endLine": 224,
+          "params": [
+            "busCfg",
+            "cfgItem"
+          ]
+        },
+        {
+          "name": "SetSensorRegCfgArray",
+          "startLine": 236,
+          "endLine": 272,
+          "params": [
+            "busCfg",
+            "group"
+          ]
+        },
+        {
+          "name": "SetSensorRegCfgArrayByBuff",
+          "startLine": 274,
+          "endLine": 317,
+          "params": [
+            "busCfg",
+            "group",
+            "buff",
+            "len"
+          ]
+        },
+        {
+          "name": "ReadSensorRegCfgArray",
+          "startLine": 319,
+          "endLine": 341,
+          "params": [
+            "busCfg",
+            "group",
+            "index",
+            "buf",
+            "len"
+          ]
+        },
+        {
+          "name": "WriteSensorRegCfgArray",
+          "startLine": 343,
+          "endLine": 363,
+          "params": [
+            "busCfg",
+            "group",
+            "index",
+            "len"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SensorOpsCall",
+          "startLine": 226,
+          "endLine": 226,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SensorOpsCall",
+          "line": 226,
+          "isDefault": false
+        },
+        {
+          "name": "SetSensorRegCfgArray",
+          "line": 236,
+          "isDefault": false
+        },
+        {
+          "name": "SetSensorRegCfgArrayByBuff",
+          "line": 274,
+          "isDefault": false
+        },
+        {
+          "name": "ReadSensorRegCfgArray",
+          "line": 319,
+          "isDefault": false
+        },
+        {
+          "name": "WriteSensorRegCfgArray",
+          "line": 343,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SensorOpsRead",
+          "callee": "ReadSensor",
+          "lineNumber": 29
+        },
+        {
+          "caller": "SensorOpsRead",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 30
+        },
+        {
+          "caller": "SensorOpsWrite",
+          "callee": "GetSensorRegRealValueMask",
+          "lineNumber": 64
+        },
+        {
+          "caller": "SensorOpsWrite",
+          "callee": "WriteSensor",
+          "lineNumber": 86
+        },
+        {
+          "caller": "SensorOpsWrite",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 87
+        },
+        {
+          "caller": "SensorOpsReadCheck",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 100
+        },
+        {
+          "caller": "SensorOpsReadCheck",
+          "callee": "ReadSensor",
+          "lineNumber": 103
+        },
+        {
+          "caller": "SensorOpsReadCheck",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "SensorOpsReadCheck",
+          "callee": "GetSensorRegRealValueMask",
+          "lineNumber": 108
+        },
+        {
+          "caller": "SensorBitwiseCalculate",
+          "callee": "GetSensorRegRealValueMask",
+          "lineNumber": 122
+        },
+        {
+          "caller": "SensorBitwiseCalculate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 143
+        },
+        {
+          "caller": "SensorOpsUpdateBitwise",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 157
+        },
+        {
+          "caller": "SensorOpsUpdateBitwise",
+          "callee": "ReadSensor",
+          "lineNumber": 160
+        },
+        {
+          "caller": "SensorOpsUpdateBitwise",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 161
+        },
+        {
+          "caller": "SensorOpsUpdateBitwise",
+          "callee": "SensorBitwiseCalculate",
+          "lineNumber": 165
+        },
+        {
+          "caller": "SensorOpsUpdateBitwise",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 166
+        },
+        {
+          "caller": "SensorOpsUpdateBitwise",
+          "callee": "WriteSensor",
+          "lineNumber": 171
+        },
+        {
+          "caller": "SensorOpsUpdateBitwise",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 172
+        },
+        {
+          "caller": "SensorOpsExtBuffRead",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 181
+        },
+        {
+          "caller": "SensorOpsExtBuffRead",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 182
+        },
+        {
+          "caller": "SensorOpsExtBuffRead",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 183
+        },
+        {
+          "caller": "SensorOpsExtBuffRead",
+          "callee": "ReadSensor",
+          "lineNumber": 186
+        },
+        {
+          "caller": "SensorOpsExtBuffRead",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 187
+        },
+        {
+          "caller": "SensorOpsExtBuffWrite",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 198
+        },
+        {
+          "caller": "SensorOpsExtBuffWrite",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 199
+        },
+        {
+          "caller": "SensorOpsExtBuffWrite",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 204
+        },
+        {
+          "caller": "SensorOpsExtBuffWrite",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 205
+        },
+        {
+          "caller": "SensorOpsExtBuffWrite",
+          "callee": "memcpy_s",
+          "lineNumber": 208
+        },
+        {
+          "caller": "SensorOpsExtBuffWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 209
+        },
+        {
+          "caller": "SensorOpsExtBuffWrite",
+          "callee": "OsalMemFree",
+          "lineNumber": 210
+        },
+        {
+          "caller": "SensorOpsExtBuffWrite",
+          "callee": "WriteSensor",
+          "lineNumber": 215
+        },
+        {
+          "caller": "SensorOpsExtBuffWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 217
+        },
+        {
+          "caller": "SensorOpsExtBuffWrite",
+          "callee": "OsalMemFree",
+          "lineNumber": 218
+        },
+        {
+          "caller": "SensorOpsExtBuffWrite",
+          "callee": "OsalMemFree",
+          "lineNumber": 222
+        },
+        {
+          "caller": "SetSensorRegCfgArray",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 242
+        },
+        {
+          "caller": "SetSensorRegCfgArray",
+          "callee": "HDF_LOGI",
+          "lineNumber": 245
+        },
+        {
+          "caller": "SetSensorRegCfgArray",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 249
+        },
+        {
+          "caller": "SetSensorRegCfgArray",
+          "callee": "HDF_LOGE",
+          "lineNumber": 256
+        },
+        {
+          "caller": "SetSensorRegCfgArray",
+          "callee": "ops",
+          "lineNumber": 260
+        },
+        {
+          "caller": "SetSensorRegCfgArray",
+          "callee": "HDF_LOGE",
+          "lineNumber": 261
+        },
+        {
+          "caller": "SetSensorRegCfgArray",
+          "callee": "OsalMDelay",
+          "lineNumber": 266
+        },
+        {
+          "caller": "SetSensorRegCfgArrayByBuff",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 282
+        },
+        {
+          "caller": "SetSensorRegCfgArrayByBuff",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 283
+        },
+        {
+          "caller": "SetSensorRegCfgArrayByBuff",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 284
+        },
+        {
+          "caller": "SetSensorRegCfgArrayByBuff",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 285
+        },
+        {
+          "caller": "SetSensorRegCfgArrayByBuff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 292
+        },
+        {
+          "caller": "SetSensorRegCfgArrayByBuff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 300
+        },
+        {
+          "caller": "SetSensorRegCfgArrayByBuff",
+          "callee": "ops",
+          "lineNumber": 303
+        },
+        {
+          "caller": "SetSensorRegCfgArrayByBuff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 304
+        },
+        {
+          "caller": "SetSensorRegCfgArrayByBuff",
+          "callee": "OsalMDelay",
+          "lineNumber": 309
+        },
+        {
+          "caller": "ReadSensorRegCfgArray",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 325
+        },
+        {
+          "caller": "ReadSensorRegCfgArray",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 326
+        },
+        {
+          "caller": "ReadSensorRegCfgArray",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 327
+        },
+        {
+          "caller": "ReadSensorRegCfgArray",
+          "callee": "HDF_LOGE",
+          "lineNumber": 330
+        },
+        {
+          "caller": "ReadSensorRegCfgArray",
+          "callee": "ReadSensor",
+          "lineNumber": 337
+        },
+        {
+          "caller": "ReadSensorRegCfgArray",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 338
+        },
+        {
+          "caller": "WriteSensorRegCfgArray",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 348
+        },
+        {
+          "caller": "WriteSensorRegCfgArray",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 349
+        },
+        {
+          "caller": "WriteSensorRegCfgArray",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 350
+        },
+        {
+          "caller": "WriteSensorRegCfgArray",
+          "callee": "HDF_LOGE",
+          "lineNumber": 353
+        },
+        {
+          "caller": "WriteSensorRegCfgArray",
+          "callee": "SensorOpsUpdateBitwise",
+          "lineNumber": 359
+        },
+        {
+          "caller": "WriteSensorRegCfgArray",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 360
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 13,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 581,
+      "nonEmptyLines": 483,
+      "functions": [
+        {
+          "name": "GetSensorRegGroupNameIndex",
+          "startLine": 23,
+          "endLine": 38,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "ReleaseSensorAllRegConfig",
+          "startLine": 40,
+          "endLine": 58,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "ParseSensorRegItem",
+          "startLine": 60,
+          "endLine": 108,
+          "params": [
+            "parser",
+            "regNode",
+            "groupName",
+            "group"
+          ]
+        },
+        {
+          "name": "ParseSensorRegGroup",
+          "startLine": 110,
+          "endLine": 156,
+          "params": [
+            "parser",
+            "regCfgNode",
+            "groupName",
+            "groupNode"
+          ]
+        },
+        {
+          "name": "ParseSensorRegConfig",
+          "startLine": 158,
+          "endLine": 195,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "GetSensorI2cHandle",
+          "startLine": 197,
+          "endLine": 208,
+          "params": [
+            "busCfg"
+          ]
+        },
+        {
+          "name": "GetSensorBusHandle",
+          "startLine": 232,
+          "endLine": 245,
+          "params": [
+            "busCfg"
+          ]
+        },
+        {
+          "name": "ReleaseSensorBusHandle",
+          "startLine": 247,
+          "endLine": 265,
+          "params": [
+            "busCfg"
+          ]
+        },
+        {
+          "name": "DetectSensorDevice",
+          "startLine": 267,
+          "endLine": 301,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "ParseSensorString",
+          "startLine": 303,
+          "endLine": 337,
+          "params": [
+            "parser",
+            "infoNode",
+            "config"
+          ]
+        },
+        {
+          "name": "ParseSensorValue",
+          "startLine": 339,
+          "endLine": 368,
+          "params": [
+            "parser",
+            "infoNode",
+            "config"
+          ]
+        },
+        {
+          "name": "ParseSensorInfo",
+          "startLine": 370,
+          "endLine": 379,
+          "params": [
+            "parser",
+            "infoNode",
+            "config"
+          ]
+        },
+        {
+          "name": "ParseSensorSpiBus",
+          "startLine": 381,
+          "endLine": 396,
+          "params": [
+            "parser",
+            "spiBusNode",
+            "busConfig"
+          ]
+        },
+        {
+          "name": "ParseSensorBus",
+          "startLine": 398,
+          "endLine": 434,
+          "params": [
+            "parser",
+            "busNode",
+            "config"
+          ]
+        },
+        {
+          "name": "ParseSensorAttr",
+          "startLine": 436,
+          "endLine": 448,
+          "params": [
+            "parser",
+            "attrNode",
+            "config"
+          ]
+        },
+        {
+          "name": "ReleaseSensorDirectionConfig",
+          "startLine": 450,
+          "endLine": 458,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "ParseSensorDirection",
+          "startLine": 460,
+          "endLine": 511,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "SensorRawDataToRemapData",
+          "startLine": 513,
+          "endLine": 543,
+          "params": [
+            "direction",
+            "remapData",
+            "num"
+          ]
+        },
+        {
+          "name": "GetSensorBaseConfigData",
+          "startLine": 545,
+          "endLine": 581,
+          "params": [
+            "node",
+            "config"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ReleaseSensorAllRegConfig",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "ParseSensorRegGroup",
+          "line": 110,
+          "isDefault": false
+        },
+        {
+          "name": "ParseSensorRegConfig",
+          "line": 158,
+          "isDefault": false
+        },
+        {
+          "name": "GetSensorBusHandle",
+          "line": 232,
+          "isDefault": false
+        },
+        {
+          "name": "ReleaseSensorBusHandle",
+          "line": 247,
+          "isDefault": false
+        },
+        {
+          "name": "DetectSensorDevice",
+          "line": 267,
+          "isDefault": false
+        },
+        {
+          "name": "ReleaseSensorDirectionConfig",
+          "line": 450,
+          "isDefault": false
+        },
+        {
+          "name": "ParseSensorDirection",
+          "line": 460,
+          "isDefault": false
+        },
+        {
+          "name": "SensorRawDataToRemapData",
+          "line": 513,
+          "isDefault": false
+        },
+        {
+          "name": "GetSensorBaseConfigData",
+          "line": 545,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GetSensorRegGroupNameIndex",
+          "callee": "strcmp",
+          "lineNumber": 32
+        },
+        {
+          "caller": "ReleaseSensorAllRegConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 51
+        },
+        {
+          "caller": "ReleaseSensorAllRegConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 54
+        },
+        {
+          "caller": "ParseSensorRegItem",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 70
+        },
+        {
+          "caller": "ParseSensorRegItem",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 71
+        },
+        {
+          "caller": "ParseSensorRegItem",
+          "callee": "GetElemNum",
+          "lineNumber": 73
+        },
+        {
+          "caller": "ParseSensorRegItem",
+          "callee": "HDF_LOGE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "ParseSensorRegItem",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 79
+        },
+        {
+          "caller": "ParseSensorRegItem",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 80
+        },
+        {
+          "caller": "ParseSensorRegItem",
+          "callee": "GetUint16Array",
+          "lineNumber": 82
+        },
+        {
+          "caller": "ParseSensorRegItem",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "ParseSensorRegItem",
+          "callee": "OsalMemFree",
+          "lineNumber": 85
+        },
+        {
+          "caller": "ParseSensorRegItem",
+          "callee": "OsalMemFree",
+          "lineNumber": 105
+        },
+        {
+          "caller": "ParseSensorRegGroup",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 116
+        },
+        {
+          "caller": "ParseSensorRegGroup",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 117
+        },
+        {
+          "caller": "ParseSensorRegGroup",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 118
+        },
+        {
+          "caller": "ParseSensorRegGroup",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "ParseSensorRegGroup",
+          "callee": "GetElemNum",
+          "lineNumber": 121
+        },
+        {
+          "caller": "ParseSensorRegGroup",
+          "callee": "OsalMemFree",
+          "lineNumber": 127
+        },
+        {
+          "caller": "ParseSensorRegGroup",
+          "callee": "OsalMemFree",
+          "lineNumber": 129
+        },
+        {
+          "caller": "ParseSensorRegGroup",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 132
+        },
+        {
+          "caller": "ParseSensorRegGroup",
+          "callee": "HDF_LOGE",
+          "lineNumber": 134
+        },
+        {
+          "caller": "ParseSensorRegGroup",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 143
+        },
+        {
+          "caller": "ParseSensorRegGroup",
+          "callee": "HDF_LOGE",
+          "lineNumber": 145
+        },
+        {
+          "caller": "ParseSensorRegGroup",
+          "callee": "ParseSensorRegItem",
+          "lineNumber": 149
+        },
+        {
+          "caller": "ParseSensorRegGroup",
+          "callee": "HDF_LOGE",
+          "lineNumber": 150
+        },
+        {
+          "caller": "ParseSensorRegConfig",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 165
+        },
+        {
+          "caller": "ParseSensorRegConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 166
+        },
+        {
+          "caller": "ParseSensorRegConfig",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 167
+        },
+        {
+          "caller": "ParseSensorRegConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 169
+        },
+        {
+          "caller": "ParseSensorRegConfig",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 170
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_ATTR",
+          "callee": "HDF_LOGE",
+          "lineNumber": 174
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_ATTR",
+          "callee": "GetSensorRegGroupNameIndex",
+          "lineNumber": 178
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_ATTR",
+          "callee": "HDF_LOGE",
+          "lineNumber": 180
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_ATTR",
+          "callee": "ParseSensorRegGroup",
+          "lineNumber": 184
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_ATTR",
+          "callee": "HDF_LOGE",
+          "lineNumber": 185
+        },
+        {
+          "caller": "ParseSensorRegConfig",
+          "callee": "ReleaseSensorAllRegConfig",
+          "lineNumber": 192
+        },
+        {
+          "caller": "ParseSensorRegConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 193
+        },
+        {
+          "caller": "GetSensorI2cHandle",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 199
+        },
+        {
+          "caller": "GetSensorI2cHandle",
+          "callee": "I2cOpen",
+          "lineNumber": 201
+        },
+        {
+          "caller": "GetSensorI2cHandle",
+          "callee": "HDF_LOGE",
+          "lineNumber": 203
+        },
+        {
+          "caller": "GetSensorSpiHandle",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 215
+        },
+        {
+          "caller": "GetSensorSpiHandle",
+          "callee": "SpiOpen",
+          "lineNumber": 219
+        },
+        {
+          "caller": "GetSensorSpiHandle",
+          "callee": "SpiSetCfg",
+          "lineNumber": 221
+        },
+        {
+          "caller": "GetSensorSpiHandle",
+          "callee": "HDF_LOGE",
+          "lineNumber": 223
+        },
+        {
+          "caller": "GetSensorSpiHandle",
+          "callee": "SpiClose",
+          "lineNumber": 224
+        },
+        {
+          "caller": "GetSensorBusHandle",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 234
+        },
+        {
+          "caller": "GetSensorBusHandle",
+          "callee": "GetSensorI2cHandle",
+          "lineNumber": 237
+        },
+        {
+          "caller": "GetSensorBusHandle",
+          "callee": "GetSensorSpiHandle",
+          "lineNumber": 240
+        },
+        {
+          "caller": "ReleaseSensorBusHandle",
+          "callee": "I2cClose",
+          "lineNumber": 254
+        },
+        {
+          "caller": "ReleaseSensorBusHandle",
+          "callee": "SpiClose",
+          "lineNumber": 259
+        },
+        {
+          "caller": "DetectSensorDevice",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 274
+        },
+        {
+          "caller": "DetectSensorDevice",
+          "callee": "GetSensorBusHandle",
+          "lineNumber": 279
+        },
+        {
+          "caller": "DetectSensorDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 281
+        },
+        {
+          "caller": "DetectSensorDevice",
+          "callee": "ReleaseSensorBusHandle",
+          "lineNumber": 282
+        },
+        {
+          "caller": "DetectSensorDevice",
+          "callee": "ReadSensor",
+          "lineNumber": 286
+        },
+        {
+          "caller": "DetectSensorDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 288
+        },
+        {
+          "caller": "DetectSensorDevice",
+          "callee": "ReleaseSensorBusHandle",
+          "lineNumber": 289
+        },
+        {
+          "caller": "DetectSensorDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 294
+        },
+        {
+          "caller": "DetectSensorDevice",
+          "callee": "ReleaseSensorBusHandle",
+          "lineNumber": 295
+        },
+        {
+          "caller": "DetectSensorDevice",
+          "callee": "HDF_LOGD",
+          "lineNumber": 299
+        },
+        {
+          "caller": "ParseSensorString",
+          "callee": "GetString",
+          "lineNumber": 308
+        },
+        {
+          "caller": "ParseSensorString",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 309
+        },
+        {
+          "caller": "ParseSensorString",
+          "callee": "strcpy_s",
+          "lineNumber": 310
+        },
+        {
+          "caller": "ParseSensorString",
+          "callee": "HDF_LOGE",
+          "lineNumber": 311
+        },
+        {
+          "caller": "ParseSensorString",
+          "callee": "GetString",
+          "lineNumber": 315
+        },
+        {
+          "caller": "ParseSensorString",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 316
+        },
+        {
+          "caller": "ParseSensorString",
+          "callee": "strcpy_s",
+          "lineNumber": 317
+        },
+        {
+          "caller": "ParseSensorString",
+          "callee": "HDF_LOGE",
+          "lineNumber": 318
+        },
+        {
+          "caller": "ParseSensorString",
+          "callee": "GetString",
+          "lineNumber": 322
+        },
+        {
+          "caller": "ParseSensorString",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 323
+        },
+        {
+          "caller": "ParseSensorString",
+          "callee": "strcpy_s",
+          "lineNumber": 324
+        },
+        {
+          "caller": "ParseSensorString",
+          "callee": "HDF_LOGE",
+          "lineNumber": 325
+        },
+        {
+          "caller": "ParseSensorString",
+          "callee": "GetString",
+          "lineNumber": 329
+        },
+        {
+          "caller": "ParseSensorString",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 330
+        },
+        {
+          "caller": "ParseSensorString",
+          "callee": "strcpy_s",
+          "lineNumber": 331
+        },
+        {
+          "caller": "ParseSensorString",
+          "callee": "HDF_LOGE",
+          "lineNumber": 332
+        },
+        {
+          "caller": "ParseSensorValue",
+          "callee": "GetUint16",
+          "lineNumber": 344
+        },
+        {
+          "caller": "ParseSensorValue",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 345
+        },
+        {
+          "caller": "ParseSensorValue",
+          "callee": "GetUint16",
+          "lineNumber": 347
+        },
+        {
+          "caller": "ParseSensorValue",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 348
+        },
+        {
+          "caller": "ParseSensorValue",
+          "callee": "GetUint32",
+          "lineNumber": 351
+        },
+        {
+          "caller": "ParseSensorValue",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 352
+        },
+        {
+          "caller": "ParseSensorValue",
+          "callee": "GetUint32",
+          "lineNumber": 354
+        },
+        {
+          "caller": "ParseSensorValue",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 355
+        },
+        {
+          "caller": "ParseSensorValue",
+          "callee": "GetUint32",
+          "lineNumber": 357
+        },
+        {
+          "caller": "ParseSensorValue",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 358
+        },
+        {
+          "caller": "ParseSensorValue",
+          "callee": "GetUint64",
+          "lineNumber": 360
+        },
+        {
+          "caller": "ParseSensorValue",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 361
+        },
+        {
+          "caller": "ParseSensorValue",
+          "callee": "GetUint64",
+          "lineNumber": 363
+        },
+        {
+          "caller": "ParseSensorValue",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 364
+        },
+        {
+          "caller": "ParseSensorInfo",
+          "callee": "ParseSensorString",
+          "lineNumber": 373
+        },
+        {
+          "caller": "ParseSensorInfo",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 374
+        },
+        {
+          "caller": "ParseSensorInfo",
+          "callee": "ParseSensorValue",
+          "lineNumber": 376
+        },
+        {
+          "caller": "ParseSensorInfo",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 377
+        },
+        {
+          "caller": "ParseSensorSpiBus",
+          "callee": "GetUint32",
+          "lineNumber": 386
+        },
+        {
+          "caller": "ParseSensorSpiBus",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 387
+        },
+        {
+          "caller": "ParseSensorSpiBus",
+          "callee": "GetUint16",
+          "lineNumber": 388
+        },
+        {
+          "caller": "ParseSensorSpiBus",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 389
+        },
+        {
+          "caller": "ParseSensorSpiBus",
+          "callee": "GetUint8",
+          "lineNumber": 390
+        },
+        {
+          "caller": "ParseSensorSpiBus",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 391
+        },
+        {
+          "caller": "ParseSensorSpiBus",
+          "callee": "GetUint8",
+          "lineNumber": 392
+        },
+        {
+          "caller": "ParseSensorSpiBus",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 393
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "GetUint8",
+          "lineNumber": 404
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 405
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "GetUint8",
+          "lineNumber": 406
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 407
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "GetUint16",
+          "lineNumber": 410
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 411
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "GetUint16",
+          "lineNumber": 412
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 413
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "GetUint16",
+          "lineNumber": 414
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 415
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "GetUint32",
+          "lineNumber": 417
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 418
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "GetUint32",
+          "lineNumber": 419
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 420
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "GetChildNode",
+          "lineNumber": 421
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "ParseSensorSpiBus",
+          "lineNumber": 423
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 424
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "GetUint32",
+          "lineNumber": 427
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 428
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "GetUint32",
+          "lineNumber": 429
+        },
+        {
+          "caller": "ParseSensorBus",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 430
+        },
+        {
+          "caller": "ParseSensorAttr",
+          "callee": "GetString",
+          "lineNumber": 440
+        },
+        {
+          "caller": "ParseSensorAttr",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 441
+        },
+        {
+          "caller": "ParseSensorAttr",
+          "callee": "GetUint16",
+          "lineNumber": 442
+        },
+        {
+          "caller": "ParseSensorAttr",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 443
+        },
+        {
+          "caller": "ParseSensorAttr",
+          "callee": "GetUint16",
+          "lineNumber": 444
+        },
+        {
+          "caller": "ParseSensorAttr",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 445
+        },
+        {
+          "caller": "ReleaseSensorDirectionConfig",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 452
+        },
+        {
+          "caller": "ReleaseSensorDirectionConfig",
+          "callee": "OsalMemFree",
+          "lineNumber": 455
+        },
+        {
+          "caller": "ParseSensorDirection",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 469
+        },
+        {
+          "caller": "ParseSensorDirection",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 470
+        },
+        {
+          "caller": "ParseSensorDirection",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 471
+        },
+        {
+          "caller": "ParseSensorDirection",
+          "callee": "GetChildNode",
+          "lineNumber": 473
+        },
+        {
+          "caller": "ParseSensorDirection",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 474
+        },
+        {
+          "caller": "ParseSensorDirection",
+          "callee": "GetElemNum",
+          "lineNumber": 476
+        },
+        {
+          "caller": "ParseSensorDirection",
+          "callee": "GetUint32",
+          "lineNumber": 477
+        },
+        {
+          "caller": "ParseSensorDirection",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 478
+        },
+        {
+          "caller": "ParseSensorDirection",
+          "callee": "HDF_LOGE",
+          "lineNumber": 480
+        },
+        {
+          "caller": "ParseSensorDirection",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 484
+        },
+        {
+          "caller": "ParseSensorDirection",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 485
+        },
+        {
+          "caller": "ParseSensorDirection",
+          "callee": "GetUint32Array",
+          "lineNumber": 487
+        },
+        {
+          "caller": "ParseSensorDirection",
+          "callee": "HDF_LOGE",
+          "lineNumber": 489
+        },
+        {
+          "caller": "ParseSensorDirection",
+          "callee": "OsalMemFree",
+          "lineNumber": 490
+        },
+        {
+          "caller": "ParseSensorDirection",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 494
+        },
+        {
+          "caller": "ParseSensorDirection",
+          "callee": "HDF_LOGE",
+          "lineNumber": 496
+        },
+        {
+          "caller": "ParseSensorDirection",
+          "callee": "OsalMemFree",
+          "lineNumber": 497
+        },
+        {
+          "caller": "ParseSensorDirection",
+          "callee": "OsalMemFree",
+          "lineNumber": 509
+        },
+        {
+          "caller": "SensorRawDataToRemapData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 519
+        },
+        {
+          "caller": "SensorRawDataToRemapData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 520
+        },
+        {
+          "caller": "SensorRawDataToRemapData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 522
+        },
+        {
+          "caller": "GetSensorBaseConfigData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 553
+        },
+        {
+          "caller": "GetSensorBaseConfigData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 554
+        },
+        {
+          "caller": "GetSensorBaseConfigData",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 556
+        },
+        {
+          "caller": "GetSensorBaseConfigData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 557
+        },
+        {
+          "caller": "GetSensorBaseConfigData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 560
+        },
+        {
+          "caller": "GetSensorBaseConfigData",
+          "callee": "GetChildNode",
+          "lineNumber": 562
+        },
+        {
+          "caller": "GetSensorBaseConfigData",
+          "callee": "ParseSensorInfo",
+          "lineNumber": 564
+        },
+        {
+          "caller": "GetSensorBaseConfigData",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 565
+        },
+        {
+          "caller": "GetSensorBaseConfigData",
+          "callee": "GetChildNode",
+          "lineNumber": 568
+        },
+        {
+          "caller": "GetSensorBaseConfigData",
+          "callee": "ParseSensorBus",
+          "lineNumber": 570
+        },
+        {
+          "caller": "GetSensorBaseConfigData",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 571
+        },
+        {
+          "caller": "GetSensorBaseConfigData",
+          "callee": "GetChildNode",
+          "lineNumber": 574
+        },
+        {
+          "caller": "GetSensorBaseConfigData",
+          "callee": "ParseSensorAttr",
+          "lineNumber": 576
+        },
+        {
+          "caller": "GetSensorBaseConfigData",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 577
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 10,
+        "functionCount": 19,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 415,
+      "nonEmptyLines": 335,
+      "functions": [
+        {
+          "name": "AddSensorDevice",
+          "startLine": 27,
+          "endLine": 62,
+          "params": [
+            "deviceInfo"
+          ]
+        },
+        {
+          "name": "DeleteSensorDevice",
+          "startLine": 64,
+          "endLine": 86,
+          "params": [
+            "sensorBaseInfo"
+          ]
+        },
+        {
+          "name": "ReportSensorEvent",
+          "startLine": 88,
+          "endLine": 129,
+          "params": [
+            "events"
+          ]
+        },
+        {
+          "name": "GetAllSensorInfo",
+          "startLine": 131,
+          "endLine": 160,
+          "params": [
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "Enable",
+          "startLine": 162,
+          "endLine": 169,
+          "params": [
+            "deviceInfo",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "Disable",
+          "startLine": 171,
+          "endLine": 179,
+          "params": [
+            "deviceInfo",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "SetBatch",
+          "startLine": 181,
+          "endLine": 197,
+          "params": [
+            "deviceInfo",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "SetMode",
+          "startLine": 199,
+          "endLine": 214,
+          "params": [
+            "deviceInfo",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "SetOption",
+          "startLine": 216,
+          "endLine": 231,
+          "params": [
+            "deviceInfo",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "ReadData",
+          "startLine": 233,
+          "endLine": 258,
+          "params": [
+            "deviceInfo",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "DispatchCmdHandle",
+          "startLine": 269,
+          "endLine": 295,
+          "params": [
+            "deviceInfo",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "DispatchSensor",
+          "startLine": 297,
+          "endLine": 335,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "BindSensorDevManager",
+          "startLine": 337,
+          "endLine": 355,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "InitSensorDevManager",
+          "startLine": 357,
+          "endLine": 383,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "ReleaseSensorDevManager",
+          "startLine": 385,
+          "endLine": 405,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SensorDevMgrData",
+          "startLine": 20,
+          "endLine": 20,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "SensorCmdHandleList",
+          "startLine": 260,
+          "endLine": 260,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 407,
+          "endLine": 407,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SensorDevMgrData",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "AddSensorDevice",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "DeleteSensorDevice",
+          "line": 64,
+          "isDefault": false
+        },
+        {
+          "name": "ReportSensorEvent",
+          "line": 88,
+          "isDefault": false
+        },
+        {
+          "name": "SensorCmdHandleList",
+          "line": 260,
+          "isDefault": false
+        },
+        {
+          "name": "BindSensorDevManager",
+          "line": 337,
+          "isDefault": false
+        },
+        {
+          "name": "InitSensorDevManager",
+          "line": 357,
+          "isDefault": false
+        },
+        {
+          "name": "ReleaseSensorDevManager",
+          "line": 385,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 407,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AddSensorDevice",
+          "callee": "GetSensorDeviceManager",
+          "lineNumber": 31
+        },
+        {
+          "caller": "AddSensorDevice",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 33
+        },
+        {
+          "caller": "AddSensorDevice",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 34
+        },
+        {
+          "caller": "AddSensorDevice",
+          "callee": "DLIST_FOR_EACH_ENTRY",
+          "lineNumber": 36
+        },
+        {
+          "caller": "AddSensorDevice",
+          "callee": "strcmp",
+          "lineNumber": 38
+        },
+        {
+          "caller": "AddSensorDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 39
+        },
+        {
+          "caller": "AddSensorDevice",
+          "callee": "OsalMutexLock",
+          "lineNumber": 44
+        },
+        {
+          "caller": "AddSensorDevice",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 45
+        },
+        {
+          "caller": "AddSensorDevice",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 47
+        },
+        {
+          "caller": "AddSensorDevice",
+          "callee": "memcpy_s",
+          "lineNumber": 50
+        },
+        {
+          "caller": "AddSensorDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 52
+        },
+        {
+          "caller": "AddSensorDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 53
+        },
+        {
+          "caller": "AddSensorDevice",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 54
+        },
+        {
+          "caller": "AddSensorDevice",
+          "callee": "DListInsertTail",
+          "lineNumber": 57
+        },
+        {
+          "caller": "AddSensorDevice",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 58
+        },
+        {
+          "caller": "AddSensorDevice",
+          "callee": "HDF_LOGI",
+          "lineNumber": 59
+        },
+        {
+          "caller": "DeleteSensorDevice",
+          "callee": "GetSensorDeviceManager",
+          "lineNumber": 68
+        },
+        {
+          "caller": "DeleteSensorDevice",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 70
+        },
+        {
+          "caller": "DeleteSensorDevice",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 71
+        },
+        {
+          "caller": "DeleteSensorDevice",
+          "callee": "OsalMutexLock",
+          "lineNumber": 73
+        },
+        {
+          "caller": "DeleteSensorDevice",
+          "callee": "DLIST_FOR_EACH_ENTRY_SAFE",
+          "lineNumber": 74
+        },
+        {
+          "caller": "DeleteSensorDevice",
+          "callee": "strcmp",
+          "lineNumber": 76
+        },
+        {
+          "caller": "DeleteSensorDevice",
+          "callee": "DListRemove",
+          "lineNumber": 77
+        },
+        {
+          "caller": "DeleteSensorDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 78
+        },
+        {
+          "caller": "DeleteSensorDevice",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 79
+        },
+        {
+          "caller": "DeleteSensorDevice",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 83
+        },
+        {
+          "caller": "DeleteSensorDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "ReportSensorEvent",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 94
+        },
+        {
+          "caller": "ReportSensorEvent",
+          "callee": "GetSensorDeviceManager",
+          "lineNumber": 96
+        },
+        {
+          "caller": "ReportSensorEvent",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 97
+        },
+        {
+          "caller": "ReportSensorEvent",
+          "callee": "OsalMutexLock",
+          "lineNumber": 99
+        },
+        {
+          "caller": "ReportSensorEvent",
+          "callee": "HdfSbufObtain",
+          "lineNumber": 100
+        },
+        {
+          "caller": "ReportSensorEvent",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 102
+        },
+        {
+          "caller": "ReportSensorEvent",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 106
+        },
+        {
+          "caller": "ReportSensorEvent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 107
+        },
+        {
+          "caller": "ReportSensorEvent",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 112
+        },
+        {
+          "caller": "ReportSensorEvent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 113
+        },
+        {
+          "caller": "ReportSensorEvent",
+          "callee": "HdfDeviceSendEvent",
+          "lineNumber": 118
+        },
+        {
+          "caller": "ReportSensorEvent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "ReportSensorEvent",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 126
+        },
+        {
+          "caller": "ReportSensorEvent",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 127
+        },
+        {
+          "caller": "GetAllSensorInfo",
+          "callee": "GetSensorDeviceManager",
+          "lineNumber": 140
+        },
+        {
+          "caller": "GetAllSensorInfo",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 142
+        },
+        {
+          "caller": "GetAllSensorInfo",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 143
+        },
+        {
+          "caller": "GetAllSensorInfo",
+          "callee": "DLIST_FOR_EACH_ENTRY",
+          "lineNumber": 145
+        },
+        {
+          "caller": "GetAllSensorInfo",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 147
+        },
+        {
+          "caller": "GetAllSensorInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 148
+        },
+        {
+          "caller": "GetAllSensorInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 154
+        },
+        {
+          "caller": "Enable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 166
+        },
+        {
+          "caller": "Enable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 167
+        },
+        {
+          "caller": "Enable",
+          "callee": "Enable",
+          "lineNumber": 168
+        },
+        {
+          "caller": "Disable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 175
+        },
+        {
+          "caller": "Disable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 176
+        },
+        {
+          "caller": "Disable",
+          "callee": "Disable",
+          "lineNumber": 178
+        },
+        {
+          "caller": "SetBatch",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 187
+        },
+        {
+          "caller": "SetBatch",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 188
+        },
+        {
+          "caller": "SetBatch",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 189
+        },
+        {
+          "caller": "SetBatch",
+          "callee": "HdfSbufReadInt64",
+          "lineNumber": 191
+        },
+        {
+          "caller": "SetBatch",
+          "callee": "HdfSbufReadInt64",
+          "lineNumber": 191
+        },
+        {
+          "caller": "SetBatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 192
+        },
+        {
+          "caller": "SetBatch",
+          "callee": "SetBatch",
+          "lineNumber": 196
+        },
+        {
+          "caller": "SetMode",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 204
+        },
+        {
+          "caller": "SetMode",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 205
+        },
+        {
+          "caller": "SetMode",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 206
+        },
+        {
+          "caller": "SetMode",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 208
+        },
+        {
+          "caller": "SetMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 209
+        },
+        {
+          "caller": "SetMode",
+          "callee": "SetMode",
+          "lineNumber": 213
+        },
+        {
+          "caller": "SetOption",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 221
+        },
+        {
+          "caller": "SetOption",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 222
+        },
+        {
+          "caller": "SetOption",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 223
+        },
+        {
+          "caller": "SetOption",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 225
+        },
+        {
+          "caller": "SetOption",
+          "callee": "HDF_LOGE",
+          "lineNumber": 226
+        },
+        {
+          "caller": "SetOption",
+          "callee": "SetOption",
+          "lineNumber": 230
+        },
+        {
+          "caller": "ReadData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 237
+        },
+        {
+          "caller": "ReadData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 238
+        },
+        {
+          "caller": "ReadData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 239
+        },
+        {
+          "caller": "ReadData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 240
+        },
+        {
+          "caller": "ReadData",
+          "callee": "ReadSensorData",
+          "lineNumber": 241
+        },
+        {
+          "caller": "ReadData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 243
+        },
+        {
+          "caller": "ReadData",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 247
+        },
+        {
+          "caller": "ReadData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 248
+        },
+        {
+          "caller": "ReadData",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 252
+        },
+        {
+          "caller": "ReadData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 253
+        },
+        {
+          "caller": "DispatchCmdHandle",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 275
+        },
+        {
+          "caller": "DispatchCmdHandle",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 277
+        },
+        {
+          "caller": "DispatchCmdHandle",
+          "callee": "HDF_LOGE",
+          "lineNumber": 278
+        },
+        {
+          "caller": "DispatchCmdHandle",
+          "callee": "HDF_LOGE",
+          "lineNumber": 283
+        },
+        {
+          "caller": "DispatchCmdHandle",
+          "callee": "func",
+          "lineNumber": 290
+        },
+        {
+          "caller": "DispatchSensor",
+          "callee": "GetSensorDeviceManager",
+          "lineNumber": 300
+        },
+        {
+          "caller": "DispatchSensor",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 305
+        },
+        {
+          "caller": "DispatchSensor",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 306
+        },
+        {
+          "caller": "DispatchSensor",
+          "callee": "HDF_LOGE",
+          "lineNumber": 309
+        },
+        {
+          "caller": "DispatchSensor",
+          "callee": "GetAllSensorInfo",
+          "lineNumber": 314
+        },
+        {
+          "caller": "DispatchSensor",
+          "callee": "OsalMutexLock",
+          "lineNumber": 317
+        },
+        {
+          "caller": "DispatchSensor",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 318
+        },
+        {
+          "caller": "DispatchSensor",
+          "callee": "HDF_LOGE",
+          "lineNumber": 319
+        },
+        {
+          "caller": "DispatchSensor",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 320
+        },
+        {
+          "caller": "DispatchSensor",
+          "callee": "DLIST_FOR_EACH_ENTRY",
+          "lineNumber": 324
+        },
+        {
+          "caller": "DispatchSensor",
+          "callee": "DispatchCmdHandle",
+          "lineNumber": 326
+        },
+        {
+          "caller": "DispatchSensor",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 327
+        },
+        {
+          "caller": "DispatchSensor",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 331
+        },
+        {
+          "caller": "DispatchSensor",
+          "callee": "HDF_LOGE",
+          "lineNumber": 333
+        },
+        {
+          "caller": "BindSensorDevManager",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 341
+        },
+        {
+          "caller": "BindSensorDevManager",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 343
+        },
+        {
+          "caller": "BindSensorDevManager",
+          "callee": "HDF_LOGE",
+          "lineNumber": 345
+        },
+        {
+          "caller": "InitSensorDevManager",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 361
+        },
+        {
+          "caller": "InitSensorDevManager",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 363
+        },
+        {
+          "caller": "InitSensorDevManager",
+          "callee": "DListHeadInit",
+          "lineNumber": 365
+        },
+        {
+          "caller": "InitSensorDevManager",
+          "callee": "OsalMutexInit",
+          "lineNumber": 366
+        },
+        {
+          "caller": "InitSensorDevManager",
+          "callee": "HDF_LOGE",
+          "lineNumber": 367
+        },
+        {
+          "caller": "InitSensorDevManager",
+          "callee": "OsalMutexInit",
+          "lineNumber": 371
+        },
+        {
+          "caller": "InitSensorDevManager",
+          "callee": "HDF_LOGE",
+          "lineNumber": 372
+        },
+        {
+          "caller": "InitSensorDevManager",
+          "callee": "HdfDeviceSetClass",
+          "lineNumber": 376
+        },
+        {
+          "caller": "InitSensorDevManager",
+          "callee": "HDF_LOGE",
+          "lineNumber": 377
+        },
+        {
+          "caller": "InitSensorDevManager",
+          "callee": "HDF_LOGI",
+          "lineNumber": 381
+        },
+        {
+          "caller": "ReleaseSensorDevManager",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 391
+        },
+        {
+          "caller": "ReleaseSensorDevManager",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 394
+        },
+        {
+          "caller": "ReleaseSensorDevManager",
+          "callee": "DLIST_FOR_EACH_ENTRY_SAFE",
+          "lineNumber": 396
+        },
+        {
+          "caller": "ReleaseSensorDevManager",
+          "callee": "DListRemove",
+          "lineNumber": 397
+        },
+        {
+          "caller": "ReleaseSensorDevManager",
+          "callee": "OsalMemFree",
+          "lineNumber": 398
+        },
+        {
+          "caller": "ReleaseSensorDevManager",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 401
+        },
+        {
+          "caller": "ReleaseSensorDevManager",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 402
+        },
+        {
+          "caller": "ReleaseSensorDevManager",
+          "callee": "OsalMemFree",
+          "lineNumber": 403
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 15,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/common/src/sensor_platform_if.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 129,
+      "nonEmptyLines": 104,
+      "functions": [
+        {
+          "name": "ReadSensor",
+          "startLine": 27,
+          "endLine": 74,
+          "params": [
+            "busCfg",
+            "regAddr",
+            "data",
+            "dataLen"
+          ]
+        },
+        {
+          "name": "WriteSensor",
+          "startLine": 76,
+          "endLine": 106,
+          "params": [
+            "busCfg",
+            "writeData",
+            "dataLen"
+          ]
+        },
+        {
+          "name": "SetSensorPinMux",
+          "startLine": 108,
+          "endLine": 129,
+          "params": [
+            "regAddr",
+            "regSize",
+            "regValue"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ReadSensor",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "WriteSensor",
+          "line": 76,
+          "isDefault": false
+        },
+        {
+          "name": "SetSensorPinMux",
+          "line": 108,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ReadSensor",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 33
+        },
+        {
+          "caller": "ReadSensor",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 34
+        },
+        {
+          "caller": "ReadSensor",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "ReadSensor",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "ReadSensor",
+          "callee": "I2cTransfer",
+          "lineNumber": 59
+        },
+        {
+          "caller": "ReadSensor",
+          "callee": "HDF_LOGE",
+          "lineNumber": 60
+        },
+        {
+          "caller": "ReadSensor",
+          "callee": "SpiRead",
+          "lineNumber": 66
+        },
+        {
+          "caller": "ReadSensor",
+          "callee": "HDF_LOGE",
+          "lineNumber": 67
+        },
+        {
+          "caller": "WriteSensor",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 80
+        },
+        {
+          "caller": "WriteSensor",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 81
+        },
+        {
+          "caller": "WriteSensor",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "WriteSensor",
+          "callee": "I2cTransfer",
+          "lineNumber": 91
+        },
+        {
+          "caller": "WriteSensor",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "WriteSensor",
+          "callee": "SpiWrite",
+          "lineNumber": 98
+        },
+        {
+          "caller": "WriteSensor",
+          "callee": "HDF_LOGE",
+          "lineNumber": 99
+        },
+        {
+          "caller": "SetSensorPinMux",
+          "callee": "HDF_LOGE",
+          "lineNumber": 112
+        },
+        {
+          "caller": "SetSensorPinMux",
+          "callee": "HDF_LOGE",
+          "lineNumber": 113
+        },
+        {
+          "caller": "SetSensorPinMux",
+          "callee": "OsalIoRemap",
+          "lineNumber": 118
+        },
+        {
+          "caller": "SetSensorPinMux",
+          "callee": "HDF_LOGE",
+          "lineNumber": 120
+        },
+        {
+          "caller": "SetSensorPinMux",
+          "callee": "OSAL_WRITEL",
+          "lineNumber": 124
+        },
+        {
+          "caller": "SetSensorPinMux",
+          "callee": "OsalIoUnmap",
+          "lineNumber": 125
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 398,
+      "nonEmptyLines": 312,
+      "functions": [
+        {
+          "name": "GasRegisterChipOps",
+          "startLine": 32,
+          "endLine": 43,
+          "params": [
+            "ops"
+          ]
+        },
+        {
+          "name": "GasDataWorkEntry",
+          "startLine": 45,
+          "endLine": 67,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "GasTimerEntry",
+          "startLine": 69,
+          "endLine": 86,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "InitGasData",
+          "startLine": 88,
+          "endLine": 105,
+          "params": [
+            "drvData"
+          ]
+        },
+        {
+          "name": "SetGasEnable",
+          "startLine": 107,
+          "endLine": 140,
+          "params": []
+        },
+        {
+          "name": "SetGasDisable",
+          "startLine": 142,
+          "endLine": 169,
+          "params": []
+        },
+        {
+          "name": "SetGasBatch",
+          "startLine": 171,
+          "endLine": 183,
+          "params": [
+            "samplingInterval",
+            "interval"
+          ]
+        },
+        {
+          "name": "SetGasMode",
+          "startLine": 185,
+          "endLine": 193,
+          "params": [
+            "mode"
+          ]
+        },
+        {
+          "name": "SetGasOption",
+          "startLine": 195,
+          "endLine": 199,
+          "params": [
+            "option"
+          ]
+        },
+        {
+          "name": "DispatchGas",
+          "startLine": 201,
+          "endLine": 210,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "GasBindDriver",
+          "startLine": 212,
+          "endLine": 228,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "InitGasOps",
+          "startLine": 230,
+          "endLine": 249,
+          "params": [
+            "config",
+            "deviceInfo"
+          ]
+        },
+        {
+          "name": "InitGasAfterDetected",
+          "startLine": 251,
+          "endLine": 281,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "GasReleaseCfgData",
+          "startLine": 332,
+          "endLine": 345,
+          "params": [
+            "gasCfg"
+          ]
+        },
+        {
+          "name": "GasInitDriver",
+          "startLine": 347,
+          "endLine": 369,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "GasReleaseDriver",
+          "startLine": 371,
+          "endLine": 388,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "GasDrvData",
+          "startLine": 23,
+          "endLine": 23,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "SensorRegCfgGroupNode",
+          "startLine": 30,
+          "endLine": 30,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 390,
+          "endLine": 390,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "GasDrvData",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "SensorRegCfgGroupNode",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "GasRegisterChipOps",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "GasBindDriver",
+          "line": 212,
+          "isDefault": false
+        },
+        {
+          "name": "GasReleaseCfgData",
+          "line": 332,
+          "isDefault": false
+        },
+        {
+          "name": "GasInitDriver",
+          "line": 347,
+          "isDefault": false
+        },
+        {
+          "name": "GasReleaseDriver",
+          "line": 371,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 390,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GasRegisterChipOps",
+          "callee": "GasGetDrvData",
+          "lineNumber": 34
+        },
+        {
+          "caller": "GasRegisterChipOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 36
+        },
+        {
+          "caller": "GasRegisterChipOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "GasDataWorkEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 51
+        },
+        {
+          "caller": "GasDataWorkEntry",
+          "callee": "HDF_LOGI",
+          "lineNumber": 54
+        },
+        {
+          "caller": "GasDataWorkEntry",
+          "callee": "ReadData",
+          "lineNumber": 58
+        },
+        {
+          "caller": "GasDataWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 59
+        },
+        {
+          "caller": "GasDataWorkEntry",
+          "callee": "ReportSensorEvent",
+          "lineNumber": 63
+        },
+        {
+          "caller": "GasDataWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 64
+        },
+        {
+          "caller": "GasTimerEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 74
+        },
+        {
+          "caller": "GasTimerEntry",
+          "callee": "HdfAddWork",
+          "lineNumber": 76
+        },
+        {
+          "caller": "GasTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 77
+        },
+        {
+          "caller": "GasTimerEntry",
+          "callee": "OsalDivS64",
+          "lineNumber": 80
+        },
+        {
+          "caller": "GasTimerEntry",
+          "callee": "OsalTimerSetTimeout",
+          "lineNumber": 82
+        },
+        {
+          "caller": "GasTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "InitGasData",
+          "callee": "HdfWorkQueueInit",
+          "lineNumber": 90
+        },
+        {
+          "caller": "InitGasData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 91
+        },
+        {
+          "caller": "InitGasData",
+          "callee": "HdfWorkInit",
+          "lineNumber": 95
+        },
+        {
+          "caller": "InitGasData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 96
+        },
+        {
+          "caller": "SetGasEnable",
+          "callee": "GasGetDrvData",
+          "lineNumber": 110
+        },
+        {
+          "caller": "SetGasEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 112
+        },
+        {
+          "caller": "SetGasEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 113
+        },
+        {
+          "caller": "SetGasEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 116
+        },
+        {
+          "caller": "SetGasEnable",
+          "callee": "SetSensorRegCfgArray",
+          "lineNumber": 120
+        },
+        {
+          "caller": "SetGasEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 122
+        },
+        {
+          "caller": "SetGasEnable",
+          "callee": "OsalTimerCreate",
+          "lineNumber": 126
+        },
+        {
+          "caller": "SetGasEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 128
+        },
+        {
+          "caller": "SetGasEnable",
+          "callee": "OsalTimerStartLoop",
+          "lineNumber": 132
+        },
+        {
+          "caller": "SetGasEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 134
+        },
+        {
+          "caller": "SetGasDisable",
+          "callee": "GasGetDrvData",
+          "lineNumber": 145
+        },
+        {
+          "caller": "SetGasDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 147
+        },
+        {
+          "caller": "SetGasDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 148
+        },
+        {
+          "caller": "SetGasDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 151
+        },
+        {
+          "caller": "SetGasDisable",
+          "callee": "SetSensorRegCfgArray",
+          "lineNumber": 155
+        },
+        {
+          "caller": "SetGasDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 157
+        },
+        {
+          "caller": "SetGasDisable",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 161
+        },
+        {
+          "caller": "SetGasDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 163
+        },
+        {
+          "caller": "SetGasBatch",
+          "callee": "GasGetDrvData",
+          "lineNumber": 177
+        },
+        {
+          "caller": "SetGasBatch",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 178
+        },
+        {
+          "caller": "SetGasMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 188
+        },
+        {
+          "caller": "GasBindDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 214
+        },
+        {
+          "caller": "GasBindDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 216
+        },
+        {
+          "caller": "GasBindDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 218
+        },
+        {
+          "caller": "InitGasOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 232
+        },
+        {
+          "caller": "InitGasOps",
+          "callee": "HDF_LOGI",
+          "lineNumber": 234
+        },
+        {
+          "caller": "InitGasOps",
+          "callee": "memcpy_s",
+          "lineNumber": 242
+        },
+        {
+          "caller": "InitGasOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 244
+        },
+        {
+          "caller": "InitGasAfterDetected",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 254
+        },
+        {
+          "caller": "InitGasAfterDetected",
+          "callee": "InitGasOps",
+          "lineNumber": 256
+        },
+        {
+          "caller": "InitGasAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 257
+        },
+        {
+          "caller": "InitGasAfterDetected",
+          "callee": "AddSensorDevice",
+          "lineNumber": 261
+        },
+        {
+          "caller": "InitGasAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 262
+        },
+        {
+          "caller": "InitGasAfterDetected",
+          "callee": "ParseSensorDirection",
+          "lineNumber": 266
+        },
+        {
+          "caller": "InitGasAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 267
+        },
+        {
+          "caller": "InitGasAfterDetected",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 268
+        },
+        {
+          "caller": "InitGasAfterDetected",
+          "callee": "ParseSensorRegConfig",
+          "lineNumber": 272
+        },
+        {
+          "caller": "InitGasAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 273
+        },
+        {
+          "caller": "InitGasAfterDetected",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 274
+        },
+        {
+          "caller": "InitGasAfterDetected",
+          "callee": "ReleaseSensorAllRegConfig",
+          "lineNumber": 275
+        },
+        {
+          "caller": "InitGasAfterDetected",
+          "callee": "ReleaseSensorDirectionConfig",
+          "lineNumber": 276
+        },
+        {
+          "caller": "GasReleaseCfgData",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 334
+        },
+        {
+          "caller": "GasReleaseCfgData",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 336
+        },
+        {
+          "caller": "GasReleaseCfgData",
+          "callee": "ReleaseSensorAllRegConfig",
+          "lineNumber": 337
+        },
+        {
+          "caller": "GasReleaseCfgData",
+          "callee": "ReleaseSensorBusHandle",
+          "lineNumber": 338
+        },
+        {
+          "caller": "GasReleaseCfgData",
+          "callee": "ReleaseSensorDirectionConfig",
+          "lineNumber": 339
+        },
+        {
+          "caller": "GasReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 342
+        },
+        {
+          "caller": "GasReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 343
+        },
+        {
+          "caller": "GasReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 344
+        },
+        {
+          "caller": "GasInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 349
+        },
+        {
+          "caller": "GasInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 351
+        },
+        {
+          "caller": "GasInitDriver",
+          "callee": "InitGasData",
+          "lineNumber": 353
+        },
+        {
+          "caller": "GasInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 354
+        },
+        {
+          "caller": "GasInitDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 358
+        },
+        {
+          "caller": "GasInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 360
+        },
+        {
+          "caller": "GasInitDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 366
+        },
+        {
+          "caller": "GasReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 373
+        },
+        {
+          "caller": "GasReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 376
+        },
+        {
+          "caller": "GasReleaseDriver",
+          "callee": "GasReleaseCfgData",
+          "lineNumber": 379
+        },
+        {
+          "caller": "GasReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 382
+        },
+        {
+          "caller": "GasReleaseDriver",
+          "callee": "HdfWorkDestroy",
+          "lineNumber": 385
+        },
+        {
+          "caller": "GasReleaseDriver",
+          "callee": "HdfWorkQueueDestroy",
+          "lineNumber": 386
+        },
+        {
+          "caller": "GasReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 387
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 8,
+        "functionCount": 16,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/gas/sensor_gas_driver.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 88,
+      "nonEmptyLines": 77,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 382,
+      "nonEmptyLines": 305,
+      "functions": [
+        {
+          "name": "GyroRegisterChipOps",
+          "startLine": 32,
+          "endLine": 42,
+          "params": [
+            "ops"
+          ]
+        },
+        {
+          "name": "GyroDataWorkEntry",
+          "startLine": 44,
+          "endLine": 58,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "GyroTimerEntry",
+          "startLine": 60,
+          "endLine": 77,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "InitGyroData",
+          "startLine": 79,
+          "endLine": 96,
+          "params": [
+            "drvData"
+          ]
+        },
+        {
+          "name": "SetGyroEnable",
+          "startLine": 98,
+          "endLine": 131,
+          "params": []
+        },
+        {
+          "name": "SetGyroDisable",
+          "startLine": 133,
+          "endLine": 160,
+          "params": []
+        },
+        {
+          "name": "SetGyroBatch",
+          "startLine": 162,
+          "endLine": 174,
+          "params": [
+            "samplingInterval",
+            "interval"
+          ]
+        },
+        {
+          "name": "SetGyroMode",
+          "startLine": 176,
+          "endLine": 184,
+          "params": [
+            "mode"
+          ]
+        },
+        {
+          "name": "SetGyroOption",
+          "startLine": 186,
+          "endLine": 190,
+          "params": [
+            "option"
+          ]
+        },
+        {
+          "name": "DispatchGyro",
+          "startLine": 192,
+          "endLine": 201,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "GyroBindDriver",
+          "startLine": 203,
+          "endLine": 218,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "InitGyroOps",
+          "startLine": 220,
+          "endLine": 237,
+          "params": [
+            "config",
+            "deviceInfo"
+          ]
+        },
+        {
+          "name": "InitGyroAfterDetected",
+          "startLine": 239,
+          "endLine": 268,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "GyroReleaseCfgData",
+          "startLine": 317,
+          "endLine": 330,
+          "params": [
+            "gyroCfg"
+          ]
+        },
+        {
+          "name": "GyroInitDriver",
+          "startLine": 332,
+          "endLine": 353,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "GyroReleaseDriver",
+          "startLine": 355,
+          "endLine": 372,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "GyroDrvData",
+          "startLine": 23,
+          "endLine": 23,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "SensorRegCfgGroupNode",
+          "startLine": 30,
+          "endLine": 30,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 374,
+          "endLine": 374,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "GyroDrvData",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "SensorRegCfgGroupNode",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "GyroRegisterChipOps",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "GyroBindDriver",
+          "line": 203,
+          "isDefault": false
+        },
+        {
+          "name": "GyroReleaseCfgData",
+          "line": 317,
+          "isDefault": false
+        },
+        {
+          "name": "GyroInitDriver",
+          "line": 332,
+          "isDefault": false
+        },
+        {
+          "name": "GyroReleaseDriver",
+          "line": 355,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 374,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GyroRegisterChipOps",
+          "callee": "GyroGetDrvData",
+          "lineNumber": 34
+        },
+        {
+          "caller": "GyroRegisterChipOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 36
+        },
+        {
+          "caller": "GyroRegisterChipOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "GyroDataWorkEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 49
+        },
+        {
+          "caller": "GyroDataWorkEntry",
+          "callee": "HDF_LOGI",
+          "lineNumber": 52
+        },
+        {
+          "caller": "GyroDataWorkEntry",
+          "callee": "ReadData",
+          "lineNumber": 55
+        },
+        {
+          "caller": "GyroDataWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "GyroTimerEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 65
+        },
+        {
+          "caller": "GyroTimerEntry",
+          "callee": "HdfAddWork",
+          "lineNumber": 67
+        },
+        {
+          "caller": "GyroTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 68
+        },
+        {
+          "caller": "GyroTimerEntry",
+          "callee": "OsalDivS64",
+          "lineNumber": 71
+        },
+        {
+          "caller": "GyroTimerEntry",
+          "callee": "OsalTimerSetTimeout",
+          "lineNumber": 73
+        },
+        {
+          "caller": "GyroTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "InitGyroData",
+          "callee": "HdfWorkQueueInit",
+          "lineNumber": 81
+        },
+        {
+          "caller": "InitGyroData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 82
+        },
+        {
+          "caller": "InitGyroData",
+          "callee": "HdfWorkInit",
+          "lineNumber": 86
+        },
+        {
+          "caller": "InitGyroData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 87
+        },
+        {
+          "caller": "SetGyroEnable",
+          "callee": "GyroGetDrvData",
+          "lineNumber": 101
+        },
+        {
+          "caller": "SetGyroEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "SetGyroEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "SetGyroEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 107
+        },
+        {
+          "caller": "SetGyroEnable",
+          "callee": "SetSensorRegCfgArray",
+          "lineNumber": 111
+        },
+        {
+          "caller": "SetGyroEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 113
+        },
+        {
+          "caller": "SetGyroEnable",
+          "callee": "OsalTimerCreate",
+          "lineNumber": 117
+        },
+        {
+          "caller": "SetGyroEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "SetGyroEnable",
+          "callee": "OsalTimerStartLoop",
+          "lineNumber": 123
+        },
+        {
+          "caller": "SetGyroEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 125
+        },
+        {
+          "caller": "SetGyroDisable",
+          "callee": "GyroGetDrvData",
+          "lineNumber": 136
+        },
+        {
+          "caller": "SetGyroDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 138
+        },
+        {
+          "caller": "SetGyroDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 139
+        },
+        {
+          "caller": "SetGyroDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 142
+        },
+        {
+          "caller": "SetGyroDisable",
+          "callee": "SetSensorRegCfgArray",
+          "lineNumber": 146
+        },
+        {
+          "caller": "SetGyroDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 148
+        },
+        {
+          "caller": "SetGyroDisable",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 152
+        },
+        {
+          "caller": "SetGyroDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 154
+        },
+        {
+          "caller": "SetGyroBatch",
+          "callee": "GyroGetDrvData",
+          "lineNumber": 168
+        },
+        {
+          "caller": "SetGyroBatch",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 169
+        },
+        {
+          "caller": "SetGyroMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 179
+        },
+        {
+          "caller": "GyroBindDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 205
+        },
+        {
+          "caller": "GyroBindDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 207
+        },
+        {
+          "caller": "GyroBindDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 209
+        },
+        {
+          "caller": "InitGyroOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 222
+        },
+        {
+          "caller": "InitGyroOps",
+          "callee": "memcpy_s",
+          "lineNumber": 230
+        },
+        {
+          "caller": "InitGyroOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 232
+        },
+        {
+          "caller": "InitGyroAfterDetected",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 242
+        },
+        {
+          "caller": "InitGyroAfterDetected",
+          "callee": "InitGyroOps",
+          "lineNumber": 244
+        },
+        {
+          "caller": "InitGyroAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 245
+        },
+        {
+          "caller": "InitGyroAfterDetected",
+          "callee": "AddSensorDevice",
+          "lineNumber": 249
+        },
+        {
+          "caller": "InitGyroAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 250
+        },
+        {
+          "caller": "InitGyroAfterDetected",
+          "callee": "ParseSensorDirection",
+          "lineNumber": 254
+        },
+        {
+          "caller": "InitGyroAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 255
+        },
+        {
+          "caller": "InitGyroAfterDetected",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 256
+        },
+        {
+          "caller": "InitGyroAfterDetected",
+          "callee": "ParseSensorRegConfig",
+          "lineNumber": 260
+        },
+        {
+          "caller": "InitGyroAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 261
+        },
+        {
+          "caller": "InitGyroAfterDetected",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 262
+        },
+        {
+          "caller": "InitGyroAfterDetected",
+          "callee": "ReleaseSensorAllRegConfig",
+          "lineNumber": 263
+        },
+        {
+          "caller": "InitGyroAfterDetected",
+          "callee": "ReleaseSensorDirectionConfig",
+          "lineNumber": 264
+        },
+        {
+          "caller": "GyroReleaseCfgData",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 319
+        },
+        {
+          "caller": "GyroReleaseCfgData",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 321
+        },
+        {
+          "caller": "GyroReleaseCfgData",
+          "callee": "ReleaseSensorAllRegConfig",
+          "lineNumber": 322
+        },
+        {
+          "caller": "GyroReleaseCfgData",
+          "callee": "ReleaseSensorBusHandle",
+          "lineNumber": 323
+        },
+        {
+          "caller": "GyroReleaseCfgData",
+          "callee": "ReleaseSensorDirectionConfig",
+          "lineNumber": 324
+        },
+        {
+          "caller": "GyroReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 327
+        },
+        {
+          "caller": "GyroReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 328
+        },
+        {
+          "caller": "GyroReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 329
+        },
+        {
+          "caller": "GyroInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 334
+        },
+        {
+          "caller": "GyroInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 336
+        },
+        {
+          "caller": "GyroInitDriver",
+          "callee": "InitGyroData",
+          "lineNumber": 338
+        },
+        {
+          "caller": "GyroInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 339
+        },
+        {
+          "caller": "GyroInitDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 343
+        },
+        {
+          "caller": "GyroInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 345
+        },
+        {
+          "caller": "GyroInitDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 351
+        },
+        {
+          "caller": "GyroReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 357
+        },
+        {
+          "caller": "GyroReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 360
+        },
+        {
+          "caller": "GyroReleaseDriver",
+          "callee": "GyroReleaseCfgData",
+          "lineNumber": 363
+        },
+        {
+          "caller": "GyroReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 366
+        },
+        {
+          "caller": "GyroReleaseDriver",
+          "callee": "HdfWorkDestroy",
+          "lineNumber": 369
+        },
+        {
+          "caller": "GyroReleaseDriver",
+          "callee": "HdfWorkQueueDestroy",
+          "lineNumber": 370
+        },
+        {
+          "caller": "GyroReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 371
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 8,
+        "functionCount": 16,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/gyro/sensor_gyro_driver.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 63,
+      "nonEmptyLines": 54,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 491,
+      "nonEmptyLines": 397,
+      "functions": [
+        {
+          "name": "HallRegisterChipOps",
+          "startLine": 31,
+          "endLine": 41,
+          "params": [
+            "ops"
+          ]
+        },
+        {
+          "name": "ReadGpioData",
+          "startLine": 43,
+          "endLine": 73,
+          "params": []
+        },
+        {
+          "name": "HallDataWorkEntry",
+          "startLine": 75,
+          "endLine": 88,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "ParserHallDelayedConfigData",
+          "startLine": 90,
+          "endLine": 110,
+          "params": [
+            "node",
+            "drvData"
+          ]
+        },
+        {
+          "name": "HallNorthPolarityIrqFunc",
+          "startLine": 112,
+          "endLine": 136,
+          "params": [
+            "gpio",
+            "data"
+          ]
+        },
+        {
+          "name": "HallSouthPolarityIrqFunc",
+          "startLine": 138,
+          "endLine": 162,
+          "params": [
+            "gpio",
+            "data"
+          ]
+        },
+        {
+          "name": "InitHallData",
+          "startLine": 164,
+          "endLine": 181,
+          "params": [
+            "drvData"
+          ]
+        },
+        {
+          "name": "SetHallEnable",
+          "startLine": 183,
+          "endLine": 222,
+          "params": []
+        },
+        {
+          "name": "SetHallDisable",
+          "startLine": 224,
+          "endLine": 261,
+          "params": []
+        },
+        {
+          "name": "SetHallBatch",
+          "startLine": 263,
+          "endLine": 269,
+          "params": [
+            "samplingInterval",
+            "interval"
+          ]
+        },
+        {
+          "name": "SetHallMode",
+          "startLine": 271,
+          "endLine": 279,
+          "params": [
+            "mode"
+          ]
+        },
+        {
+          "name": "SetHallOption",
+          "startLine": 281,
+          "endLine": 285,
+          "params": [
+            "option"
+          ]
+        },
+        {
+          "name": "DispatchHall",
+          "startLine": 287,
+          "endLine": 296,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "HallBindDriver",
+          "startLine": 298,
+          "endLine": 313,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "InitHallOps",
+          "startLine": 315,
+          "endLine": 332,
+          "params": [
+            "config",
+            "deviceInfo"
+          ]
+        },
+        {
+          "name": "InitHallAfterDetected",
+          "startLine": 334,
+          "endLine": 357,
+          "params": [
+            "node",
+            "drvData"
+          ]
+        },
+        {
+          "name": "SetHallGpioPin",
+          "startLine": 359,
+          "endLine": 378,
+          "params": [
+            "drvData"
+          ]
+        },
+        {
+          "name": "HallReleaseCfgData",
+          "startLine": 430,
+          "endLine": 439,
+          "params": [
+            "hallCfg"
+          ]
+        },
+        {
+          "name": "HallInitDriver",
+          "startLine": 441,
+          "endLine": 461,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HallReleaseDriver",
+          "startLine": 463,
+          "endLine": 481,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HallDrvData",
+          "startLine": 24,
+          "endLine": 24,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 483,
+          "endLine": 483,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HallDrvData",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "HallRegisterChipOps",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "ReadGpioData",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "HallBindDriver",
+          "line": 298,
+          "isDefault": false
+        },
+        {
+          "name": "HallReleaseCfgData",
+          "line": 430,
+          "isDefault": false
+        },
+        {
+          "name": "HallInitDriver",
+          "line": 441,
+          "isDefault": false
+        },
+        {
+          "name": "HallReleaseDriver",
+          "line": 463,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 483,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HallRegisterChipOps",
+          "callee": "HallGetDrvData",
+          "lineNumber": 33
+        },
+        {
+          "caller": "HallRegisterChipOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 35
+        },
+        {
+          "caller": "HallRegisterChipOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 36
+        },
+        {
+          "caller": "ReadGpioData",
+          "callee": "HallGetDrvData",
+          "lineNumber": 50
+        },
+        {
+          "caller": "ReadGpioData",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 51
+        },
+        {
+          "caller": "ReadGpioData",
+          "callee": "memset_s",
+          "lineNumber": 53
+        },
+        {
+          "caller": "ReadGpioData",
+          "callee": "memset_s",
+          "lineNumber": 54
+        },
+        {
+          "caller": "ReadGpioData",
+          "callee": "OsalGetTime",
+          "lineNumber": 55
+        },
+        {
+          "caller": "ReadGpioData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "ReadGpioData",
+          "callee": "ReportSensorEvent",
+          "lineNumber": 69
+        },
+        {
+          "caller": "ReadGpioData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 71
+        },
+        {
+          "caller": "HallDataWorkEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 80
+        },
+        {
+          "caller": "HallDataWorkEntry",
+          "callee": "ReadGpioData",
+          "lineNumber": 83
+        },
+        {
+          "caller": "HallDataWorkEntry",
+          "callee": "HDF_LOGI",
+          "lineNumber": 84
+        },
+        {
+          "caller": "HallDataWorkEntry",
+          "callee": "ReadData",
+          "lineNumber": 85
+        },
+        {
+          "caller": "HallDataWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 86
+        },
+        {
+          "caller": "ParserHallDelayedConfigData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 95
+        },
+        {
+          "caller": "ParserHallDelayedConfigData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 96
+        },
+        {
+          "caller": "ParserHallDelayedConfigData",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 98
+        },
+        {
+          "caller": "ParserHallDelayedConfigData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 99
+        },
+        {
+          "caller": "ParserHallDelayedConfigData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 101
+        },
+        {
+          "caller": "ParserHallDelayedConfigData",
+          "callee": "GetChildNode",
+          "lineNumber": 103
+        },
+        {
+          "caller": "ParserHallDelayedConfigData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "ParserHallDelayedConfigData",
+          "callee": "GetUint32",
+          "lineNumber": 106
+        },
+        {
+          "caller": "ParserHallDelayedConfigData",
+          "callee": "CHECK_PARSER_RESULT_RETURN_VALUE",
+          "lineNumber": 107
+        },
+        {
+          "caller": "HallNorthPolarityIrqFunc",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "HallNorthPolarityIrqFunc",
+          "callee": "GpioRead",
+          "lineNumber": 121
+        },
+        {
+          "caller": "HallNorthPolarityIrqFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 123
+        },
+        {
+          "caller": "HallNorthPolarityIrqFunc",
+          "callee": "HdfAddDelayedWork",
+          "lineNumber": 131
+        },
+        {
+          "caller": "HallNorthPolarityIrqFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 132
+        },
+        {
+          "caller": "HallSouthPolarityIrqFunc",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 145
+        },
+        {
+          "caller": "HallSouthPolarityIrqFunc",
+          "callee": "GpioRead",
+          "lineNumber": 147
+        },
+        {
+          "caller": "HallSouthPolarityIrqFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 149
+        },
+        {
+          "caller": "HallSouthPolarityIrqFunc",
+          "callee": "HdfAddDelayedWork",
+          "lineNumber": 157
+        },
+        {
+          "caller": "HallSouthPolarityIrqFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 158
+        },
+        {
+          "caller": "InitHallData",
+          "callee": "HdfWorkQueueInit",
+          "lineNumber": 166
+        },
+        {
+          "caller": "InitHallData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 167
+        },
+        {
+          "caller": "InitHallData",
+          "callee": "HdfDelayedWorkInit",
+          "lineNumber": 171
+        },
+        {
+          "caller": "InitHallData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 172
+        },
+        {
+          "caller": "SetHallEnable",
+          "callee": "HallGetDrvData",
+          "lineNumber": 187
+        },
+        {
+          "caller": "SetHallEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 188
+        },
+        {
+          "caller": "SetHallEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 191
+        },
+        {
+          "caller": "SetHallEnable",
+          "callee": "GpioSetIrq",
+          "lineNumber": 197
+        },
+        {
+          "caller": "SetHallEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 200
+        },
+        {
+          "caller": "SetHallEnable",
+          "callee": "GpioEnableIrq",
+          "lineNumber": 202
+        },
+        {
+          "caller": "SetHallEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 204
+        },
+        {
+          "caller": "SetHallEnable",
+          "callee": "GpioSetIrq",
+          "lineNumber": 209
+        },
+        {
+          "caller": "SetHallEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 212
+        },
+        {
+          "caller": "SetHallEnable",
+          "callee": "GpioEnableIrq",
+          "lineNumber": 214
+        },
+        {
+          "caller": "SetHallEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 216
+        },
+        {
+          "caller": "SetHallDisable",
+          "callee": "HallGetDrvData",
+          "lineNumber": 227
+        },
+        {
+          "caller": "SetHallDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 228
+        },
+        {
+          "caller": "SetHallDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 231
+        },
+        {
+          "caller": "SetHallDisable",
+          "callee": "GpioUnsetIrq",
+          "lineNumber": 236
+        },
+        {
+          "caller": "SetHallDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 238
+        },
+        {
+          "caller": "SetHallDisable",
+          "callee": "GpioDisableIrq",
+          "lineNumber": 241
+        },
+        {
+          "caller": "SetHallDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 243
+        },
+        {
+          "caller": "SetHallDisable",
+          "callee": "GpioUnsetIrq",
+          "lineNumber": 248
+        },
+        {
+          "caller": "SetHallDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 250
+        },
+        {
+          "caller": "SetHallDisable",
+          "callee": "GpioDisableIrq",
+          "lineNumber": 253
+        },
+        {
+          "caller": "SetHallDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 255
+        },
+        {
+          "caller": "SetHallMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 274
+        },
+        {
+          "caller": "HallBindDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 300
+        },
+        {
+          "caller": "HallBindDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 302
+        },
+        {
+          "caller": "HallBindDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 304
+        },
+        {
+          "caller": "InitHallOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 317
+        },
+        {
+          "caller": "InitHallOps",
+          "callee": "memcpy_s",
+          "lineNumber": 325
+        },
+        {
+          "caller": "InitHallOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 327
+        },
+        {
+          "caller": "InitHallAfterDetected",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 337
+        },
+        {
+          "caller": "InitHallAfterDetected",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 338
+        },
+        {
+          "caller": "InitHallAfterDetected",
+          "callee": "InitHallOps",
+          "lineNumber": 340
+        },
+        {
+          "caller": "InitHallAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 341
+        },
+        {
+          "caller": "InitHallAfterDetected",
+          "callee": "AddSensorDevice",
+          "lineNumber": 345
+        },
+        {
+          "caller": "InitHallAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 346
+        },
+        {
+          "caller": "InitHallAfterDetected",
+          "callee": "ParserHallDelayedConfigData",
+          "lineNumber": 350
+        },
+        {
+          "caller": "InitHallAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 351
+        },
+        {
+          "caller": "InitHallAfterDetected",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 352
+        },
+        {
+          "caller": "SetHallGpioPin",
+          "callee": "GpioSetDir",
+          "lineNumber": 362
+        },
+        {
+          "caller": "SetHallGpioPin",
+          "callee": "HDF_LOGE",
+          "lineNumber": 364
+        },
+        {
+          "caller": "SetHallGpioPin",
+          "callee": "GpioSetDir",
+          "lineNumber": 370
+        },
+        {
+          "caller": "SetHallGpioPin",
+          "callee": "HDF_LOGE",
+          "lineNumber": 372
+        },
+        {
+          "caller": "HallReleaseCfgData",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 432
+        },
+        {
+          "caller": "HallReleaseCfgData",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 434
+        },
+        {
+          "caller": "HallReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 437
+        },
+        {
+          "caller": "HallReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 438
+        },
+        {
+          "caller": "HallInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 443
+        },
+        {
+          "caller": "HallInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 446
+        },
+        {
+          "caller": "HallInitDriver",
+          "callee": "InitHallData",
+          "lineNumber": 448
+        },
+        {
+          "caller": "HallInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 449
+        },
+        {
+          "caller": "HallInitDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 453
+        },
+        {
+          "caller": "HallInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 455
+        },
+        {
+          "caller": "HallInitDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 459
+        },
+        {
+          "caller": "HallReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 466
+        },
+        {
+          "caller": "HallReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 469
+        },
+        {
+          "caller": "HallReleaseDriver",
+          "callee": "HallReleaseCfgData",
+          "lineNumber": 472
+        },
+        {
+          "caller": "HallReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 475
+        },
+        {
+          "caller": "HallReleaseDriver",
+          "callee": "HdfWorkDestroy",
+          "lineNumber": 478
+        },
+        {
+          "caller": "HallReleaseDriver",
+          "callee": "HdfWorkQueueDestroy",
+          "lineNumber": 479
+        },
+        {
+          "caller": "HallReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 480
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 8,
+        "functionCount": 20,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/hall/sensor_hall_driver.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 41,
+      "nonEmptyLines": 34,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 389,
+      "nonEmptyLines": 309,
+      "functions": [
+        {
+          "name": "HumidityRegisterChipOps",
+          "startLine": 32,
+          "endLine": 42,
+          "params": [
+            "ops"
+          ]
+        },
+        {
+          "name": "HumidityDataWorkEntry",
+          "startLine": 44,
+          "endLine": 58,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "HumidityTimerEntry",
+          "startLine": 60,
+          "endLine": 77,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "InitHumidityData",
+          "startLine": 79,
+          "endLine": 96,
+          "params": [
+            "drvData"
+          ]
+        },
+        {
+          "name": "SetHumidityEnable",
+          "startLine": 98,
+          "endLine": 131,
+          "params": []
+        },
+        {
+          "name": "SetHumidityDisable",
+          "startLine": 133,
+          "endLine": 160,
+          "params": []
+        },
+        {
+          "name": "SetHumidityBatch",
+          "startLine": 162,
+          "endLine": 174,
+          "params": [
+            "samplingInterval",
+            "interval"
+          ]
+        },
+        {
+          "name": "SetHumidityMode",
+          "startLine": 176,
+          "endLine": 184,
+          "params": [
+            "mode"
+          ]
+        },
+        {
+          "name": "SetHumidityOption",
+          "startLine": 186,
+          "endLine": 191,
+          "params": [
+            "option"
+          ]
+        },
+        {
+          "name": "DispatchHumidity",
+          "startLine": 193,
+          "endLine": 202,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "HumidityBindDriver",
+          "startLine": 204,
+          "endLine": 220,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "InitHumidityOps",
+          "startLine": 222,
+          "endLine": 239,
+          "params": [
+            "config",
+            "deviceInfo"
+          ]
+        },
+        {
+          "name": "InitHumidityAfterDetected",
+          "startLine": 241,
+          "endLine": 265,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "HumidityReleaseCfgData",
+          "startLine": 324,
+          "endLine": 337,
+          "params": [
+            "humidityCfg"
+          ]
+        },
+        {
+          "name": "HumidityInitDriver",
+          "startLine": 339,
+          "endLine": 360,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HumidityReleaseDriver",
+          "startLine": 362,
+          "endLine": 379,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HumidityDrvData",
+          "startLine": 23,
+          "endLine": 23,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "SensorRegCfgGroupNode",
+          "startLine": 30,
+          "endLine": 30,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 381,
+          "endLine": 381,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HumidityDrvData",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "SensorRegCfgGroupNode",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "HumidityRegisterChipOps",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "HumidityBindDriver",
+          "line": 204,
+          "isDefault": false
+        },
+        {
+          "name": "HumidityReleaseCfgData",
+          "line": 324,
+          "isDefault": false
+        },
+        {
+          "name": "HumidityInitDriver",
+          "line": 339,
+          "isDefault": false
+        },
+        {
+          "name": "HumidityReleaseDriver",
+          "line": 362,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 381,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HumidityRegisterChipOps",
+          "callee": "HumidityGetDrvData",
+          "lineNumber": 34
+        },
+        {
+          "caller": "HumidityRegisterChipOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 36
+        },
+        {
+          "caller": "HumidityRegisterChipOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "HumidityDataWorkEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 49
+        },
+        {
+          "caller": "HumidityDataWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 52
+        },
+        {
+          "caller": "HumidityDataWorkEntry",
+          "callee": "ReadData",
+          "lineNumber": 55
+        },
+        {
+          "caller": "HumidityDataWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "HumidityTimerEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 65
+        },
+        {
+          "caller": "HumidityTimerEntry",
+          "callee": "HdfAddWork",
+          "lineNumber": 67
+        },
+        {
+          "caller": "HumidityTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 68
+        },
+        {
+          "caller": "HumidityTimerEntry",
+          "callee": "OsalDivS64",
+          "lineNumber": 71
+        },
+        {
+          "caller": "HumidityTimerEntry",
+          "callee": "OsalTimerSetTimeout",
+          "lineNumber": 73
+        },
+        {
+          "caller": "HumidityTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "InitHumidityData",
+          "callee": "HdfWorkQueueInit",
+          "lineNumber": 81
+        },
+        {
+          "caller": "InitHumidityData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 82
+        },
+        {
+          "caller": "InitHumidityData",
+          "callee": "HdfWorkInit",
+          "lineNumber": 86
+        },
+        {
+          "caller": "InitHumidityData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 87
+        },
+        {
+          "caller": "SetHumidityEnable",
+          "callee": "HumidityGetDrvData",
+          "lineNumber": 101
+        },
+        {
+          "caller": "SetHumidityEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "SetHumidityEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "SetHumidityEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 107
+        },
+        {
+          "caller": "SetHumidityEnable",
+          "callee": "SetSensorRegCfgArray",
+          "lineNumber": 111
+        },
+        {
+          "caller": "SetHumidityEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 113
+        },
+        {
+          "caller": "SetHumidityEnable",
+          "callee": "OsalTimerCreate",
+          "lineNumber": 117
+        },
+        {
+          "caller": "SetHumidityEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "SetHumidityEnable",
+          "callee": "OsalTimerStartLoop",
+          "lineNumber": 123
+        },
+        {
+          "caller": "SetHumidityEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 125
+        },
+        {
+          "caller": "SetHumidityDisable",
+          "callee": "HumidityGetDrvData",
+          "lineNumber": 136
+        },
+        {
+          "caller": "SetHumidityDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 138
+        },
+        {
+          "caller": "SetHumidityDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 139
+        },
+        {
+          "caller": "SetHumidityDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 142
+        },
+        {
+          "caller": "SetHumidityDisable",
+          "callee": "SetSensorRegCfgArray",
+          "lineNumber": 146
+        },
+        {
+          "caller": "SetHumidityDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 148
+        },
+        {
+          "caller": "SetHumidityDisable",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 152
+        },
+        {
+          "caller": "SetHumidityDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 154
+        },
+        {
+          "caller": "SetHumidityBatch",
+          "callee": "HumidityGetDrvData",
+          "lineNumber": 168
+        },
+        {
+          "caller": "SetHumidityBatch",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 169
+        },
+        {
+          "caller": "SetHumidityMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 179
+        },
+        {
+          "caller": "HumidityBindDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 206
+        },
+        {
+          "caller": "HumidityBindDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 208
+        },
+        {
+          "caller": "HumidityBindDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 210
+        },
+        {
+          "caller": "InitHumidityOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 224
+        },
+        {
+          "caller": "InitHumidityOps",
+          "callee": "memcpy_s",
+          "lineNumber": 232
+        },
+        {
+          "caller": "InitHumidityOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 234
+        },
+        {
+          "caller": "InitHumidityAfterDetected",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 244
+        },
+        {
+          "caller": "InitHumidityAfterDetected",
+          "callee": "InitHumidityOps",
+          "lineNumber": 246
+        },
+        {
+          "caller": "InitHumidityAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 247
+        },
+        {
+          "caller": "InitHumidityAfterDetected",
+          "callee": "AddSensorDevice",
+          "lineNumber": 251
+        },
+        {
+          "caller": "InitHumidityAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 252
+        },
+        {
+          "caller": "InitHumidityAfterDetected",
+          "callee": "ParseSensorRegConfig",
+          "lineNumber": 256
+        },
+        {
+          "caller": "InitHumidityAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 257
+        },
+        {
+          "caller": "InitHumidityAfterDetected",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 258
+        },
+        {
+          "caller": "InitHumidityAfterDetected",
+          "callee": "ReleaseSensorAllRegConfig",
+          "lineNumber": 259
+        },
+        {
+          "caller": "InitHumidityAfterDetected",
+          "callee": "ReleaseSensorDirectionConfig",
+          "lineNumber": 260
+        },
+        {
+          "caller": "HumidityReleaseCfgData",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 326
+        },
+        {
+          "caller": "HumidityReleaseCfgData",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 328
+        },
+        {
+          "caller": "HumidityReleaseCfgData",
+          "callee": "ReleaseSensorAllRegConfig",
+          "lineNumber": 329
+        },
+        {
+          "caller": "HumidityReleaseCfgData",
+          "callee": "ReleaseSensorBusHandle",
+          "lineNumber": 330
+        },
+        {
+          "caller": "HumidityReleaseCfgData",
+          "callee": "ReleaseSensorDirectionConfig",
+          "lineNumber": 331
+        },
+        {
+          "caller": "HumidityReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 334
+        },
+        {
+          "caller": "HumidityReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 335
+        },
+        {
+          "caller": "HumidityReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 336
+        },
+        {
+          "caller": "HumidityInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 341
+        },
+        {
+          "caller": "HumidityInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 343
+        },
+        {
+          "caller": "HumidityInitDriver",
+          "callee": "InitHumidityData",
+          "lineNumber": 345
+        },
+        {
+          "caller": "HumidityInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 346
+        },
+        {
+          "caller": "HumidityInitDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 350
+        },
+        {
+          "caller": "HumidityInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 352
+        },
+        {
+          "caller": "HumidityInitDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 358
+        },
+        {
+          "caller": "HumidityReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 364
+        },
+        {
+          "caller": "HumidityReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 367
+        },
+        {
+          "caller": "HumidityReleaseDriver",
+          "callee": "HumidityReleaseCfgData",
+          "lineNumber": 370
+        },
+        {
+          "caller": "HumidityReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 373
+        },
+        {
+          "caller": "HumidityReleaseDriver",
+          "callee": "HdfWorkDestroy",
+          "lineNumber": 376
+        },
+        {
+          "caller": "HumidityReleaseDriver",
+          "callee": "HdfWorkQueueDestroy",
+          "lineNumber": 377
+        },
+        {
+          "caller": "HumidityReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 378
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 8,
+        "functionCount": 16,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/humidity/sensor_humidity_driver.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 37,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/include/sensor_device_if.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 32,
+      "nonEmptyLines": 26,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/include/sensor_device_type.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 107,
+      "nonEmptyLines": 97,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/include/sensor_platform_if.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 105,
+      "nonEmptyLines": 88,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/magnetic/sensor_magnetic_driver.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 387,
+      "nonEmptyLines": 306,
+      "functions": [
+        {
+          "name": "MagneticRegisterChipOps",
+          "startLine": 32,
+          "endLine": 42,
+          "params": [
+            "ops"
+          ]
+        },
+        {
+          "name": "MagneticDataWorkEntry",
+          "startLine": 44,
+          "endLine": 58,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "MagneticTimerEntry",
+          "startLine": 60,
+          "endLine": 77,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "InitMagneticData",
+          "startLine": 79,
+          "endLine": 96,
+          "params": [
+            "drvData"
+          ]
+        },
+        {
+          "name": "SetMagneticEnable",
+          "startLine": 98,
+          "endLine": 131,
+          "params": []
+        },
+        {
+          "name": "SetMagneticDisable",
+          "startLine": 133,
+          "endLine": 160,
+          "params": []
+        },
+        {
+          "name": "SetMagneticBatch",
+          "startLine": 162,
+          "endLine": 174,
+          "params": [
+            "samplingInterval",
+            "interval"
+          ]
+        },
+        {
+          "name": "SetMagneticMode",
+          "startLine": 176,
+          "endLine": 184,
+          "params": [
+            "mode"
+          ]
+        },
+        {
+          "name": "SetMagneticOption",
+          "startLine": 186,
+          "endLine": 191,
+          "params": [
+            "option"
+          ]
+        },
+        {
+          "name": "DispatchMagnetic",
+          "startLine": 193,
+          "endLine": 202,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "MagneticBindDriver",
+          "startLine": 204,
+          "endLine": 220,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "InitMagneticOps",
+          "startLine": 222,
+          "endLine": 239,
+          "params": [
+            "config",
+            "deviceInfo"
+          ]
+        },
+        {
+          "name": "InitMagneticAfterDetected",
+          "startLine": 241,
+          "endLine": 271,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "MagneticReleaseCfgData",
+          "startLine": 322,
+          "endLine": 335,
+          "params": [
+            "magneticCfg"
+          ]
+        },
+        {
+          "name": "MagneticInitDriver",
+          "startLine": 337,
+          "endLine": 358,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "MagneticReleaseDriver",
+          "startLine": 360,
+          "endLine": 377,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "MagneticDrvData",
+          "startLine": 23,
+          "endLine": 23,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "SensorRegCfgGroupNode",
+          "startLine": 30,
+          "endLine": 30,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 379,
+          "endLine": 379,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "MagneticDrvData",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "SensorRegCfgGroupNode",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "MagneticRegisterChipOps",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "MagneticBindDriver",
+          "line": 204,
+          "isDefault": false
+        },
+        {
+          "name": "MagneticReleaseCfgData",
+          "line": 322,
+          "isDefault": false
+        },
+        {
+          "name": "MagneticInitDriver",
+          "line": 337,
+          "isDefault": false
+        },
+        {
+          "name": "MagneticReleaseDriver",
+          "line": 360,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 379,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MagneticRegisterChipOps",
+          "callee": "MagneticGetDrvData",
+          "lineNumber": 34
+        },
+        {
+          "caller": "MagneticRegisterChipOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 36
+        },
+        {
+          "caller": "MagneticRegisterChipOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "MagneticDataWorkEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 49
+        },
+        {
+          "caller": "MagneticDataWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 52
+        },
+        {
+          "caller": "MagneticDataWorkEntry",
+          "callee": "ReadData",
+          "lineNumber": 55
+        },
+        {
+          "caller": "MagneticDataWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "MagneticTimerEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 65
+        },
+        {
+          "caller": "MagneticTimerEntry",
+          "callee": "HdfAddWork",
+          "lineNumber": 67
+        },
+        {
+          "caller": "MagneticTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 68
+        },
+        {
+          "caller": "MagneticTimerEntry",
+          "callee": "OsalDivS64",
+          "lineNumber": 71
+        },
+        {
+          "caller": "MagneticTimerEntry",
+          "callee": "OsalTimerSetTimeout",
+          "lineNumber": 73
+        },
+        {
+          "caller": "MagneticTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "InitMagneticData",
+          "callee": "HdfWorkQueueInit",
+          "lineNumber": 81
+        },
+        {
+          "caller": "InitMagneticData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 82
+        },
+        {
+          "caller": "InitMagneticData",
+          "callee": "HdfWorkInit",
+          "lineNumber": 86
+        },
+        {
+          "caller": "InitMagneticData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 87
+        },
+        {
+          "caller": "SetMagneticEnable",
+          "callee": "MagneticGetDrvData",
+          "lineNumber": 101
+        },
+        {
+          "caller": "SetMagneticEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "SetMagneticEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "SetMagneticEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 107
+        },
+        {
+          "caller": "SetMagneticEnable",
+          "callee": "SetSensorRegCfgArray",
+          "lineNumber": 111
+        },
+        {
+          "caller": "SetMagneticEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 113
+        },
+        {
+          "caller": "SetMagneticEnable",
+          "callee": "OsalTimerCreate",
+          "lineNumber": 117
+        },
+        {
+          "caller": "SetMagneticEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "SetMagneticEnable",
+          "callee": "OsalTimerStartLoop",
+          "lineNumber": 123
+        },
+        {
+          "caller": "SetMagneticEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 125
+        },
+        {
+          "caller": "SetMagneticDisable",
+          "callee": "MagneticGetDrvData",
+          "lineNumber": 136
+        },
+        {
+          "caller": "SetMagneticDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 138
+        },
+        {
+          "caller": "SetMagneticDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 139
+        },
+        {
+          "caller": "SetMagneticDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 142
+        },
+        {
+          "caller": "SetMagneticDisable",
+          "callee": "SetSensorRegCfgArray",
+          "lineNumber": 146
+        },
+        {
+          "caller": "SetMagneticDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 148
+        },
+        {
+          "caller": "SetMagneticDisable",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 152
+        },
+        {
+          "caller": "SetMagneticDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 154
+        },
+        {
+          "caller": "SetMagneticBatch",
+          "callee": "MagneticGetDrvData",
+          "lineNumber": 168
+        },
+        {
+          "caller": "SetMagneticBatch",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 169
+        },
+        {
+          "caller": "SetMagneticMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 179
+        },
+        {
+          "caller": "MagneticBindDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 206
+        },
+        {
+          "caller": "MagneticBindDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 208
+        },
+        {
+          "caller": "MagneticBindDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 210
+        },
+        {
+          "caller": "InitMagneticOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 224
+        },
+        {
+          "caller": "InitMagneticOps",
+          "callee": "memcpy_s",
+          "lineNumber": 232
+        },
+        {
+          "caller": "InitMagneticOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 234
+        },
+        {
+          "caller": "InitMagneticAfterDetected",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 244
+        },
+        {
+          "caller": "InitMagneticAfterDetected",
+          "callee": "InitMagneticOps",
+          "lineNumber": 246
+        },
+        {
+          "caller": "InitMagneticAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 247
+        },
+        {
+          "caller": "InitMagneticAfterDetected",
+          "callee": "AddSensorDevice",
+          "lineNumber": 251
+        },
+        {
+          "caller": "InitMagneticAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 252
+        },
+        {
+          "caller": "InitMagneticAfterDetected",
+          "callee": "ParseSensorDirection",
+          "lineNumber": 256
+        },
+        {
+          "caller": "InitMagneticAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 257
+        },
+        {
+          "caller": "InitMagneticAfterDetected",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 258
+        },
+        {
+          "caller": "InitMagneticAfterDetected",
+          "callee": "ParseSensorRegConfig",
+          "lineNumber": 262
+        },
+        {
+          "caller": "InitMagneticAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 263
+        },
+        {
+          "caller": "InitMagneticAfterDetected",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 264
+        },
+        {
+          "caller": "InitMagneticAfterDetected",
+          "callee": "ReleaseSensorAllRegConfig",
+          "lineNumber": 265
+        },
+        {
+          "caller": "InitMagneticAfterDetected",
+          "callee": "ReleaseSensorDirectionConfig",
+          "lineNumber": 266
+        },
+        {
+          "caller": "MagneticReleaseCfgData",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 324
+        },
+        {
+          "caller": "MagneticReleaseCfgData",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 326
+        },
+        {
+          "caller": "MagneticReleaseCfgData",
+          "callee": "ReleaseSensorAllRegConfig",
+          "lineNumber": 327
+        },
+        {
+          "caller": "MagneticReleaseCfgData",
+          "callee": "ReleaseSensorBusHandle",
+          "lineNumber": 328
+        },
+        {
+          "caller": "MagneticReleaseCfgData",
+          "callee": "ReleaseSensorDirectionConfig",
+          "lineNumber": 329
+        },
+        {
+          "caller": "MagneticReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 332
+        },
+        {
+          "caller": "MagneticReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 333
+        },
+        {
+          "caller": "MagneticReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 334
+        },
+        {
+          "caller": "MagneticInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 339
+        },
+        {
+          "caller": "MagneticInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 341
+        },
+        {
+          "caller": "MagneticInitDriver",
+          "callee": "InitMagneticData",
+          "lineNumber": 343
+        },
+        {
+          "caller": "MagneticInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 344
+        },
+        {
+          "caller": "MagneticInitDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 348
+        },
+        {
+          "caller": "MagneticInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 350
+        },
+        {
+          "caller": "MagneticInitDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 356
+        },
+        {
+          "caller": "MagneticReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 362
+        },
+        {
+          "caller": "MagneticReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 365
+        },
+        {
+          "caller": "MagneticReleaseDriver",
+          "callee": "MagneticReleaseCfgData",
+          "lineNumber": 368
+        },
+        {
+          "caller": "MagneticReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 371
+        },
+        {
+          "caller": "MagneticReleaseDriver",
+          "callee": "HdfWorkDestroy",
+          "lineNumber": 374
+        },
+        {
+          "caller": "MagneticReleaseDriver",
+          "callee": "HdfWorkQueueDestroy",
+          "lineNumber": 375
+        },
+        {
+          "caller": "MagneticReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 376
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 8,
+        "functionCount": 16,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/magnetic/sensor_magnetic_driver.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 65,
+      "nonEmptyLines": 55,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/pedometer/sensor_pedometer_driver.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 380,
+      "nonEmptyLines": 303,
+      "functions": [
+        {
+          "name": "PedometerRegisterChipOps",
+          "startLine": 32,
+          "endLine": 42,
+          "params": [
+            "ops"
+          ]
+        },
+        {
+          "name": "PedometerDataWorkEntry",
+          "startLine": 44,
+          "endLine": 60,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "PedometerTimerEntry",
+          "startLine": 62,
+          "endLine": 79,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "InitPedometerData",
+          "startLine": 81,
+          "endLine": 98,
+          "params": [
+            "drvData"
+          ]
+        },
+        {
+          "name": "SetPedometerEnable",
+          "startLine": 100,
+          "endLine": 133,
+          "params": []
+        },
+        {
+          "name": "SetPedometerDisable",
+          "startLine": 135,
+          "endLine": 163,
+          "params": []
+        },
+        {
+          "name": "SetPedometerBatch",
+          "startLine": 165,
+          "endLine": 177,
+          "params": [
+            "samplingInterval",
+            "interval"
+          ]
+        },
+        {
+          "name": "SetPedometerMode",
+          "startLine": 179,
+          "endLine": 187,
+          "params": [
+            "mode"
+          ]
+        },
+        {
+          "name": "SetPedometerOption",
+          "startLine": 189,
+          "endLine": 193,
+          "params": [
+            "option"
+          ]
+        },
+        {
+          "name": "DispatchPedometer",
+          "startLine": 195,
+          "endLine": 204,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "PedometerBindDriver",
+          "startLine": 206,
+          "endLine": 221,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "InitPedometerOps",
+          "startLine": 223,
+          "endLine": 240,
+          "params": [
+            "config",
+            "deviceInfo"
+          ]
+        },
+        {
+          "name": "InitPedometerAfterDetected",
+          "startLine": 242,
+          "endLine": 265,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "PedometerReleaseCfgData",
+          "startLine": 315,
+          "endLine": 328,
+          "params": [
+            "pedometerCfg"
+          ]
+        },
+        {
+          "name": "PedometerInitDriver",
+          "startLine": 330,
+          "endLine": 351,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PedometerReleaseDriver",
+          "startLine": 353,
+          "endLine": 370,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PedometerDrvData",
+          "startLine": 23,
+          "endLine": 23,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "SensorRegCfgGroupNode",
+          "startLine": 30,
+          "endLine": 30,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 372,
+          "endLine": 372,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "PedometerDrvData",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "SensorRegCfgGroupNode",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "PedometerRegisterChipOps",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "PedometerBindDriver",
+          "line": 206,
+          "isDefault": false
+        },
+        {
+          "name": "PedometerReleaseCfgData",
+          "line": 315,
+          "isDefault": false
+        },
+        {
+          "name": "PedometerInitDriver",
+          "line": 330,
+          "isDefault": false
+        },
+        {
+          "name": "PedometerReleaseDriver",
+          "line": 353,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 372,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PedometerRegisterChipOps",
+          "callee": "PedometerGetDrvData",
+          "lineNumber": 34
+        },
+        {
+          "caller": "PedometerRegisterChipOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 36
+        },
+        {
+          "caller": "PedometerRegisterChipOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "PedometerDataWorkEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 49
+        },
+        {
+          "caller": "PedometerDataWorkEntry",
+          "callee": "HDF_LOGI",
+          "lineNumber": 52
+        },
+        {
+          "caller": "PedometerDataWorkEntry",
+          "callee": "ReadData",
+          "lineNumber": 56
+        },
+        {
+          "caller": "PedometerDataWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "PedometerTimerEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 67
+        },
+        {
+          "caller": "PedometerTimerEntry",
+          "callee": "HdfAddWork",
+          "lineNumber": 69
+        },
+        {
+          "caller": "PedometerTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 70
+        },
+        {
+          "caller": "PedometerTimerEntry",
+          "callee": "OsalDivS64",
+          "lineNumber": 73
+        },
+        {
+          "caller": "PedometerTimerEntry",
+          "callee": "OsalTimerSetTimeout",
+          "lineNumber": 75
+        },
+        {
+          "caller": "PedometerTimerEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 77
+        },
+        {
+          "caller": "InitPedometerData",
+          "callee": "HdfWorkQueueInit",
+          "lineNumber": 83
+        },
+        {
+          "caller": "InitPedometerData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "InitPedometerData",
+          "callee": "HdfWorkInit",
+          "lineNumber": 88
+        },
+        {
+          "caller": "InitPedometerData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 89
+        },
+        {
+          "caller": "SetPedometerEnable",
+          "callee": "PedometerGetDrvData",
+          "lineNumber": 103
+        },
+        {
+          "caller": "SetPedometerEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 105
+        },
+        {
+          "caller": "SetPedometerEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "SetPedometerEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 109
+        },
+        {
+          "caller": "SetPedometerEnable",
+          "callee": "SetSensorRegCfgArray",
+          "lineNumber": 113
+        },
+        {
+          "caller": "SetPedometerEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 115
+        },
+        {
+          "caller": "SetPedometerEnable",
+          "callee": "OsalTimerCreate",
+          "lineNumber": 119
+        },
+        {
+          "caller": "SetPedometerEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 121
+        },
+        {
+          "caller": "SetPedometerEnable",
+          "callee": "OsalTimerStartLoop",
+          "lineNumber": 125
+        },
+        {
+          "caller": "SetPedometerEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 127
+        },
+        {
+          "caller": "SetPedometerDisable",
+          "callee": "PedometerGetDrvData",
+          "lineNumber": 138
+        },
+        {
+          "caller": "SetPedometerDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 140
+        },
+        {
+          "caller": "SetPedometerDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 141
+        },
+        {
+          "caller": "SetPedometerDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 144
+        },
+        {
+          "caller": "SetPedometerDisable",
+          "callee": "SetSensorRegCfgArray",
+          "lineNumber": 148
+        },
+        {
+          "caller": "SetPedometerDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 151
+        },
+        {
+          "caller": "SetPedometerDisable",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 155
+        },
+        {
+          "caller": "SetPedometerDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 157
+        },
+        {
+          "caller": "SetPedometerBatch",
+          "callee": "PedometerGetDrvData",
+          "lineNumber": 171
+        },
+        {
+          "caller": "SetPedometerBatch",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 172
+        },
+        {
+          "caller": "SetPedometerMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 182
+        },
+        {
+          "caller": "PedometerBindDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 208
+        },
+        {
+          "caller": "PedometerBindDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 210
+        },
+        {
+          "caller": "PedometerBindDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 212
+        },
+        {
+          "caller": "InitPedometerOps",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 225
+        },
+        {
+          "caller": "InitPedometerOps",
+          "callee": "memcpy_s",
+          "lineNumber": 233
+        },
+        {
+          "caller": "InitPedometerOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 235
+        },
+        {
+          "caller": "InitPedometerAfterDetected",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 245
+        },
+        {
+          "caller": "InitPedometerAfterDetected",
+          "callee": "InitPedometerOps",
+          "lineNumber": 247
+        },
+        {
+          "caller": "InitPedometerAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 248
+        },
+        {
+          "caller": "InitPedometerAfterDetected",
+          "callee": "AddSensorDevice",
+          "lineNumber": 252
+        },
+        {
+          "caller": "InitPedometerAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 253
+        },
+        {
+          "caller": "InitPedometerAfterDetected",
+          "callee": "ParseSensorRegConfig",
+          "lineNumber": 257
+        },
+        {
+          "caller": "InitPedometerAfterDetected",
+          "callee": "HDF_LOGE",
+          "lineNumber": 258
+        },
+        {
+          "caller": "InitPedometerAfterDetected",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 259
+        },
+        {
+          "caller": "InitPedometerAfterDetected",
+          "callee": "ReleaseSensorAllRegConfig",
+          "lineNumber": 260
+        },
+        {
+          "caller": "InitPedometerAfterDetected",
+          "callee": "ReleaseSensorDirectionConfig",
+          "lineNumber": 261
+        },
+        {
+          "caller": "PedometerReleaseCfgData",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 317
+        },
+        {
+          "caller": "PedometerReleaseCfgData",
+          "callee": "DeleteSensorDevice",
+          "lineNumber": 319
+        },
+        {
+          "caller": "PedometerReleaseCfgData",
+          "callee": "ReleaseSensorAllRegConfig",
+          "lineNumber": 320
+        },
+        {
+          "caller": "PedometerReleaseCfgData",
+          "callee": "ReleaseSensorBusHandle",
+          "lineNumber": 321
+        },
+        {
+          "caller": "PedometerReleaseCfgData",
+          "callee": "ReleaseSensorDirectionConfig",
+          "lineNumber": 322
+        },
+        {
+          "caller": "PedometerReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 325
+        },
+        {
+          "caller": "PedometerReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 326
+        },
+        {
+          "caller": "PedometerReleaseCfgData",
+          "callee": "memset_s",
+          "lineNumber": 327
+        },
+        {
+          "caller": "PedometerInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 332
+        },
+        {
+          "caller": "PedometerInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 334
+        },
+        {
+          "caller": "PedometerInitDriver",
+          "callee": "InitPedometerData",
+          "lineNumber": 336
+        },
+        {
+          "caller": "PedometerInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 337
+        },
+        {
+          "caller": "PedometerInitDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 341
+        },
+        {
+          "caller": "PedometerInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 343
+        },
+        {
+          "caller": "PedometerInitDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 349
+        },
+        {
+          "caller": "PedometerReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 355
+        },
+        {
+          "caller": "PedometerReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 358
+        },
+        {
+          "caller": "PedometerReleaseDriver",
+          "callee": "PedometerReleaseCfgData",
+          "lineNumber": 361
+        },
+        {
+          "caller": "PedometerReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 364
+        },
+        {
+          "caller": "PedometerReleaseDriver",
+          "callee": "HdfWorkDestroy",
+          "lineNumber": 367
+        },
+        {
+          "caller": "PedometerReleaseDriver",
+          "callee": "HdfWorkQueueDestroy",
+          "lineNumber": 368
+        },
+        {
+          "caller": "PedometerReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 369
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 8,
+        "functionCount": 16,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/pedometer/sensor_pedometer_driver.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 49,
+      "nonEmptyLines": 41,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/ppg/sensor_ppg_config.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 272,
+      "nonEmptyLines": 229,
+      "functions": [
+        {
+          "name": "InitPpgCfgData",
+          "startLine": 18,
+          "endLine": 27,
+          "params": []
+        },
+        {
+          "name": "ParsePpgPinMuxConfig",
+          "startLine": 34,
+          "endLine": 72,
+          "params": [
+            "parser",
+            "node",
+            "pinCfg"
+          ]
+        },
+        {
+          "name": "ParsePpgGpiosConfig",
+          "startLine": 74,
+          "endLine": 122,
+          "params": [
+            "parser",
+            "node",
+            "pinCfg"
+          ]
+        },
+        {
+          "name": "ParsePpgPinConfig",
+          "startLine": 124,
+          "endLine": 143,
+          "params": [
+            "parser",
+            "pinCfgNode",
+            "config"
+          ]
+        },
+        {
+          "name": "EnablePpgIrq",
+          "startLine": 145,
+          "endLine": 164,
+          "params": [
+            "pinIndex"
+          ]
+        },
+        {
+          "name": "DisablePpgIrq",
+          "startLine": 166,
+          "endLine": 185,
+          "params": [
+            "pinIndex"
+          ]
+        },
+        {
+          "name": "SetPpgIrq",
+          "startLine": 187,
+          "endLine": 208,
+          "params": [
+            "pinIndex",
+            "irqFunc"
+          ]
+        },
+        {
+          "name": "GetPinConfigData",
+          "startLine": 210,
+          "endLine": 223,
+          "params": [
+            "node",
+            "pinCfg"
+          ]
+        },
+        {
+          "name": "ReleasePpgCfgData",
+          "startLine": 225,
+          "endLine": 239,
+          "params": []
+        },
+        {
+          "name": "ParsePpgCfgData",
+          "startLine": 241,
+          "endLine": 272,
+          "params": [
+            "node",
+            "cfgData"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PpgCfgData",
+          "startLine": 14,
+          "endLine": 14,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "PpgCfgData",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "ParsePpgPinConfig",
+          "line": 124,
+          "isDefault": false
+        },
+        {
+          "name": "EnablePpgIrq",
+          "line": 145,
+          "isDefault": false
+        },
+        {
+          "name": "DisablePpgIrq",
+          "line": 166,
+          "isDefault": false
+        },
+        {
+          "name": "SetPpgIrq",
+          "line": 187,
+          "isDefault": false
+        },
+        {
+          "name": "ReleasePpgCfgData",
+          "line": 225,
+          "isDefault": false
+        },
+        {
+          "name": "ParsePpgCfgData",
+          "line": 241,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "InitPpgCfgData",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 20
+        },
+        {
+          "caller": "InitPpgCfgData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 22
+        },
+        {
+          "caller": "InitPpgCfgData",
+          "callee": "memset_s",
+          "lineNumber": 25
+        },
+        {
+          "caller": "ParsePpgPinMuxConfig",
+          "callee": "GetElemNum",
+          "lineNumber": 41
+        },
+        {
+          "caller": "ParsePpgPinMuxConfig",
+          "callee": "HDF_LOGW",
+          "lineNumber": 43
+        },
+        {
+          "caller": "ParsePpgPinMuxConfig",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 48
+        },
+        {
+          "caller": "ParsePpgPinMuxConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "ParsePpgPinMuxConfig",
+          "callee": "GetUint32Array",
+          "lineNumber": 55
+        },
+        {
+          "caller": "ParsePpgPinMuxConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "ParsePpgPinMuxConfig",
+          "callee": "SetSensorPinMux",
+          "lineNumber": 63
+        },
+        {
+          "caller": "ParsePpgPinMuxConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 65
+        },
+        {
+          "caller": "ParsePpgGpiosConfig",
+          "callee": "GetElemNum",
+          "lineNumber": 81
+        },
+        {
+          "caller": "ParsePpgGpiosConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 83
+        },
+        {
+          "caller": "ParsePpgGpiosConfig",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 88
+        },
+        {
+          "caller": "ParsePpgGpiosConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 90
+        },
+        {
+          "caller": "ParsePpgGpiosConfig",
+          "callee": "GetUint16Array",
+          "lineNumber": 95
+        },
+        {
+          "caller": "ParsePpgGpiosConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 97
+        },
+        {
+          "caller": "ParsePpgGpiosConfig",
+          "callee": "GpioSetDir",
+          "lineNumber": 105
+        },
+        {
+          "caller": "ParsePpgGpiosConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 107
+        },
+        {
+          "caller": "ParsePpgGpiosConfig",
+          "callee": "GpioWrite",
+          "lineNumber": 112
+        },
+        {
+          "caller": "ParsePpgGpiosConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 114
+        },
+        {
+          "caller": "ParsePpgPinConfig",
+          "callee": "ParsePpgPinMuxConfig",
+          "lineNumber": 129
+        },
+        {
+          "caller": "ParsePpgPinConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 131
+        },
+        {
+          "caller": "ParsePpgPinConfig",
+          "callee": "ParsePpgGpiosConfig",
+          "lineNumber": 135
+        },
+        {
+          "caller": "ParsePpgPinConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 137
+        },
+        {
+          "caller": "ParsePpgPinConfig",
+          "callee": "HDF_LOGI",
+          "lineNumber": 141
+        },
+        {
+          "caller": "EnablePpgIrq",
+          "callee": "GetPpgConfig",
+          "lineNumber": 147
+        },
+        {
+          "caller": "EnablePpgIrq",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 149
+        },
+        {
+          "caller": "EnablePpgIrq",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 150
+        },
+        {
+          "caller": "EnablePpgIrq",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 154
+        },
+        {
+          "caller": "EnablePpgIrq",
+          "callee": "GpioEnableIrq",
+          "lineNumber": 156
+        },
+        {
+          "caller": "EnablePpgIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 162
+        },
+        {
+          "caller": "DisablePpgIrq",
+          "callee": "GetPpgConfig",
+          "lineNumber": 168
+        },
+        {
+          "caller": "DisablePpgIrq",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 170
+        },
+        {
+          "caller": "DisablePpgIrq",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 171
+        },
+        {
+          "caller": "DisablePpgIrq",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 175
+        },
+        {
+          "caller": "DisablePpgIrq",
+          "callee": "GpioDisableIrq",
+          "lineNumber": 177
+        },
+        {
+          "caller": "DisablePpgIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 183
+        },
+        {
+          "caller": "SetPpgIrq",
+          "callee": "GetPpgConfig",
+          "lineNumber": 189
+        },
+        {
+          "caller": "SetPpgIrq",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 191
+        },
+        {
+          "caller": "SetPpgIrq",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 192
+        },
+        {
+          "caller": "SetPpgIrq",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 193
+        },
+        {
+          "caller": "SetPpgIrq",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 197
+        },
+        {
+          "caller": "SetPpgIrq",
+          "callee": "GpioSetIrq",
+          "lineNumber": 199
+        },
+        {
+          "caller": "SetPpgIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 206
+        },
+        {
+          "caller": "GetPinConfigData",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 213
+        },
+        {
+          "caller": "GetPinConfigData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 214
+        },
+        {
+          "caller": "GetPinConfigData",
+          "callee": "GetChildNode",
+          "lineNumber": 216
+        },
+        {
+          "caller": "GetPinConfigData",
+          "callee": "ParsePpgPinConfig",
+          "lineNumber": 218
+        },
+        {
+          "caller": "GetPinConfigData",
+          "callee": "HDF_LOGI",
+          "lineNumber": 221
+        },
+        {
+          "caller": "ReleasePpgCfgData",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 227
+        },
+        {
+          "caller": "ReleasePpgCfgData",
+          "callee": "OsalMemFree",
+          "lineNumber": 230
+        },
+        {
+          "caller": "ReleasePpgCfgData",
+          "callee": "OsalMemFree",
+          "lineNumber": 234
+        },
+        {
+          "caller": "ReleasePpgCfgData",
+          "callee": "OsalMemFree",
+          "lineNumber": 237
+        },
+        {
+          "caller": "ParsePpgCfgData",
+          "callee": "HDF_LOGI",
+          "lineNumber": 246
+        },
+        {
+          "caller": "ParsePpgCfgData",
+          "callee": "InitPpgCfgData",
+          "lineNumber": 250
+        },
+        {
+          "caller": "ParsePpgCfgData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 252
+        },
+        {
+          "caller": "ParsePpgCfgData",
+          "callee": "GetSensorBaseConfigData",
+          "lineNumber": 256
+        },
+        {
+          "caller": "ParsePpgCfgData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 258
+        },
+        {
+          "caller": "ParsePpgCfgData",
+          "callee": "ReleasePpgCfgData",
+          "lineNumber": 259
+        },
+        {
+          "caller": "ParsePpgCfgData",
+          "callee": "GetPinConfigData",
+          "lineNumber": 263
+        },
+        {
+          "caller": "ParsePpgCfgData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 265
+        },
+        {
+          "caller": "ParsePpgCfgData",
+          "callee": "ReleasePpgCfgData",
+          "lineNumber": 266
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 7,
+        "functionCount": 10,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/ppg/sensor_ppg_config.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 88,
+      "nonEmptyLines": 75,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/ppg/sensor_ppg_driver.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 342,
+      "nonEmptyLines": 276,
+      "functions": [
+        {
+          "name": "ReportPpgData",
+          "startLine": 36,
+          "endLine": 65,
+          "params": [
+            "dataBuf",
+            "dataLen"
+          ]
+        },
+        {
+          "name": "PpgDataWorkEntry",
+          "startLine": 67,
+          "endLine": 85,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "SetPpgEnable",
+          "startLine": 87,
+          "endLine": 115,
+          "params": []
+        },
+        {
+          "name": "SetPpgDisable",
+          "startLine": 117,
+          "endLine": 145,
+          "params": []
+        },
+        {
+          "name": "SetPpgBatch",
+          "startLine": 147,
+          "endLine": 155,
+          "params": [
+            "samplingInterval",
+            "interval"
+          ]
+        },
+        {
+          "name": "SetPpgMode",
+          "startLine": 157,
+          "endLine": 176,
+          "params": [
+            "mode"
+          ]
+        },
+        {
+          "name": "SetPpgOption",
+          "startLine": 178,
+          "endLine": 193,
+          "params": [
+            "option"
+          ]
+        },
+        {
+          "name": "PpgIrqHandler",
+          "startLine": 195,
+          "endLine": 212,
+          "params": [
+            "gpio",
+            "data"
+          ]
+        },
+        {
+          "name": "RegisterSensorDev",
+          "startLine": 214,
+          "endLine": 236,
+          "params": [
+            "cfg"
+          ]
+        },
+        {
+          "name": "RegisterPpgChip",
+          "startLine": 243,
+          "endLine": 270,
+          "params": [
+            "chipData"
+          ]
+        },
+        {
+          "name": "DispatchPpg",
+          "startLine": 272,
+          "endLine": 281,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "PpgBindDriver",
+          "startLine": 283,
+          "endLine": 294,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PpgInitDriver",
+          "startLine": 296,
+          "endLine": 318,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PpgReleaseDriver",
+          "startLine": 320,
+          "endLine": 332,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PpgDrvData",
+          "startLine": 29,
+          "endLine": 29,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 334,
+          "endLine": 334,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "PpgDrvData",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "RegisterPpgChip",
+          "line": 243,
+          "isDefault": false
+        },
+        {
+          "name": "PpgBindDriver",
+          "line": 283,
+          "isDefault": false
+        },
+        {
+          "name": "PpgInitDriver",
+          "line": 296,
+          "isDefault": false
+        },
+        {
+          "name": "PpgReleaseDriver",
+          "line": 320,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 334,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ReportPpgData",
+          "callee": "PpgGetDrvData",
+          "lineNumber": 38
+        },
+        {
+          "caller": "ReportPpgData",
+          "callee": "CHECK_PPG_INIT_RETURN_VALUE",
+          "lineNumber": 39
+        },
+        {
+          "caller": "ReportPpgData",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 40
+        },
+        {
+          "caller": "ReportPpgData",
+          "callee": "OsalGetTime",
+          "lineNumber": 51
+        },
+        {
+          "caller": "ReportPpgData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 52
+        },
+        {
+          "caller": "ReportPpgData",
+          "callee": "HDF_LOGD",
+          "lineNumber": 57
+        },
+        {
+          "caller": "ReportPpgData",
+          "callee": "ReportSensorEvent",
+          "lineNumber": 59
+        },
+        {
+          "caller": "ReportPpgData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 60
+        },
+        {
+          "caller": "PpgDataWorkEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 73
+        },
+        {
+          "caller": "PpgDataWorkEntry",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 74
+        },
+        {
+          "caller": "PpgDataWorkEntry",
+          "callee": "ReadData",
+          "lineNumber": 76
+        },
+        {
+          "caller": "PpgDataWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 78
+        },
+        {
+          "caller": "PpgDataWorkEntry",
+          "callee": "ReportPpgData",
+          "lineNumber": 82
+        },
+        {
+          "caller": "PpgDataWorkEntry",
+          "callee": "HDF_LOGE",
+          "lineNumber": 83
+        },
+        {
+          "caller": "SetPpgEnable",
+          "callee": "PpgGetDrvData",
+          "lineNumber": 90
+        },
+        {
+          "caller": "SetPpgEnable",
+          "callee": "CHECK_PPG_INIT_RETURN_VALUE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "SetPpgEnable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 93
+        },
+        {
+          "caller": "SetPpgEnable",
+          "callee": "HDF_LOGI",
+          "lineNumber": 96
+        },
+        {
+          "caller": "SetPpgEnable",
+          "callee": "EnablePpgIrq",
+          "lineNumber": 100
+        },
+        {
+          "caller": "SetPpgEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 102
+        },
+        {
+          "caller": "SetPpgEnable",
+          "callee": "Enable",
+          "lineNumber": 106
+        },
+        {
+          "caller": "SetPpgEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 108
+        },
+        {
+          "caller": "SetPpgEnable",
+          "callee": "HDF_LOGI",
+          "lineNumber": 113
+        },
+        {
+          "caller": "SetPpgDisable",
+          "callee": "PpgGetDrvData",
+          "lineNumber": 120
+        },
+        {
+          "caller": "SetPpgDisable",
+          "callee": "CHECK_PPG_INIT_RETURN_VALUE",
+          "lineNumber": 122
+        },
+        {
+          "caller": "SetPpgDisable",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 123
+        },
+        {
+          "caller": "SetPpgDisable",
+          "callee": "HDF_LOGI",
+          "lineNumber": 126
+        },
+        {
+          "caller": "SetPpgDisable",
+          "callee": "Disable",
+          "lineNumber": 130
+        },
+        {
+          "caller": "SetPpgDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 132
+        },
+        {
+          "caller": "SetPpgDisable",
+          "callee": "DisablePpgIrq",
+          "lineNumber": 136
+        },
+        {
+          "caller": "SetPpgDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 138
+        },
+        {
+          "caller": "SetPpgDisable",
+          "callee": "HDF_LOGI",
+          "lineNumber": 143
+        },
+        {
+          "caller": "SetPpgBatch",
+          "callee": "PpgGetDrvData",
+          "lineNumber": 150
+        },
+        {
+          "caller": "SetPpgBatch",
+          "callee": "CHECK_PPG_INIT_RETURN_VALUE",
+          "lineNumber": 151
+        },
+        {
+          "caller": "SetPpgMode",
+          "callee": "PpgGetDrvData",
+          "lineNumber": 160
+        },
+        {
+          "caller": "SetPpgMode",
+          "callee": "CHECK_PPG_INIT_RETURN_VALUE",
+          "lineNumber": 161
+        },
+        {
+          "caller": "SetPpgMode",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 162
+        },
+        {
+          "caller": "SetPpgMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 165
+        },
+        {
+          "caller": "SetPpgMode",
+          "callee": "SetMode",
+          "lineNumber": 169
+        },
+        {
+          "caller": "SetPpgMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 171
+        },
+        {
+          "caller": "SetPpgOption",
+          "callee": "PpgGetDrvData",
+          "lineNumber": 181
+        },
+        {
+          "caller": "SetPpgOption",
+          "callee": "CHECK_PPG_INIT_RETURN_VALUE",
+          "lineNumber": 183
+        },
+        {
+          "caller": "SetPpgOption",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 184
+        },
+        {
+          "caller": "SetPpgOption",
+          "callee": "SetOption",
+          "lineNumber": 186
+        },
+        {
+          "caller": "SetPpgOption",
+          "callee": "HDF_LOGE",
+          "lineNumber": 188
+        },
+        {
+          "caller": "PpgIrqHandler",
+          "callee": "PpgGetDrvData",
+          "lineNumber": 198
+        },
+        {
+          "caller": "PpgIrqHandler",
+          "callee": "CHECK_PPG_INIT_RETURN_VALUE",
+          "lineNumber": 199
+        },
+        {
+          "caller": "PpgIrqHandler",
+          "callee": "HDF_LOGI",
+          "lineNumber": 202
+        },
+        {
+          "caller": "PpgIrqHandler",
+          "callee": "HdfAddWork",
+          "lineNumber": 206
+        },
+        {
+          "caller": "PpgIrqHandler",
+          "callee": "HDF_LOGE",
+          "lineNumber": 207
+        },
+        {
+          "caller": "RegisterSensorDev",
+          "callee": "memcpy_s",
+          "lineNumber": 224
+        },
+        {
+          "caller": "RegisterSensorDev",
+          "callee": "HDF_LOGE",
+          "lineNumber": 226
+        },
+        {
+          "caller": "RegisterSensorDev",
+          "callee": "AddSensorDevice",
+          "lineNumber": 230
+        },
+        {
+          "caller": "RegisterSensorDev",
+          "callee": "HDF_LOGE",
+          "lineNumber": 231
+        },
+        {
+          "caller": "RegisterPpgChip",
+          "callee": "PpgGetDrvData",
+          "lineNumber": 245
+        },
+        {
+          "caller": "RegisterPpgChip",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 246
+        },
+        {
+          "caller": "RegisterPpgChip",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 247
+        },
+        {
+          "caller": "RegisterPpgChip",
+          "callee": "HDF_LOGI",
+          "lineNumber": 250
+        },
+        {
+          "caller": "RegisterPpgChip",
+          "callee": "memcpy_s",
+          "lineNumber": 254
+        },
+        {
+          "caller": "RegisterPpgChip",
+          "callee": "SetPpgIrq",
+          "lineNumber": 256
+        },
+        {
+          "caller": "RegisterPpgChip",
+          "callee": "HDF_LOGE",
+          "lineNumber": 257
+        },
+        {
+          "caller": "RegisterPpgChip",
+          "callee": "RegisterSensorDev",
+          "lineNumber": 261
+        },
+        {
+          "caller": "RegisterPpgChip",
+          "callee": "HDF_LOGE",
+          "lineNumber": 262
+        },
+        {
+          "caller": "RegisterPpgChip",
+          "callee": "HDF_LOGI",
+          "lineNumber": 266
+        },
+        {
+          "caller": "PpgBindDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 285
+        },
+        {
+          "caller": "PpgBindDriver",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 286
+        },
+        {
+          "caller": "PpgBindDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 287
+        },
+        {
+          "caller": "PpgInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 298
+        },
+        {
+          "caller": "PpgInitDriver",
+          "callee": "CHECK_NULL_PTR_RETURN_VALUE",
+          "lineNumber": 300
+        },
+        {
+          "caller": "PpgInitDriver",
+          "callee": "HdfWorkQueueInit",
+          "lineNumber": 302
+        },
+        {
+          "caller": "PpgInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 303
+        },
+        {
+          "caller": "PpgInitDriver",
+          "callee": "HdfWorkInit",
+          "lineNumber": 307
+        },
+        {
+          "caller": "PpgInitDriver",
+          "callee": "HDF_LOGE",
+          "lineNumber": 308
+        },
+        {
+          "caller": "PpgInitDriver",
+          "callee": "HDF_LOGI",
+          "lineNumber": 316
+        },
+        {
+          "caller": "PpgReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 322
+        },
+        {
+          "caller": "PpgReleaseDriver",
+          "callee": "CHECK_NULL_PTR_RETURN",
+          "lineNumber": 324
+        },
+        {
+          "caller": "PpgReleaseDriver",
+          "callee": "HdfWorkDestroy",
+          "lineNumber": 326
+        },
+        {
+          "caller": "PpgReleaseDriver",
+          "callee": "HdfWorkQueueDestroy",
+          "lineNumber": 327
+        },
+        {
+          "caller": "PpgReleaseDriver",
+          "callee": "ReleasePpgCfgData",
+          "lineNumber": 329
+        },
+        {
+          "caller": "PpgReleaseDriver",
+          "callee": "memset_s",
+          "lineNumber": 330
+        },
+        {
+          "caller": "PpgReleaseDriver",
+          "callee": "OsalMemFree",
+          "lineNumber": 331
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 6,
+        "functionCount": 14,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/model/sensor/driver/ppg/sensor_ppg_driver.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 44,
+      "nonEmptyLines": 37,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

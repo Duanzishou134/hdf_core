@@ -1,0 +1,612 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/test/unittest/platform/common/pcie_driver_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 103,
+      "nonEmptyLines": 87,
+      "functions": [
+        {
+          "name": "PcieTestDispatch",
+          "startLine": 19,
+          "endLine": 39,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "PcieTestReadConfig",
+          "startLine": 41,
+          "endLine": 59,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "PcieTestBind",
+          "startLine": 61,
+          "endLine": 74,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PcieTestInit",
+          "startLine": 76,
+          "endLine": 85,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PcieTestRelease",
+          "startLine": 87,
+          "endLine": 94,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PcieTestConfig",
+          "startLine": 17,
+          "endLine": 17,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 96,
+          "endLine": 96,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "PcieTestConfig",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 96,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PcieTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 26
+        },
+        {
+          "caller": "PcieTestDispatch",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 29
+        },
+        {
+          "caller": "PcieTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 30
+        },
+        {
+          "caller": "PcieTestDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 34
+        },
+        {
+          "caller": "PcieTestReadConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 46
+        },
+        {
+          "caller": "PcieTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 48
+        },
+        {
+          "caller": "PcieTestReadConfig",
+          "callee": "GetUint32",
+          "lineNumber": 52
+        },
+        {
+          "caller": "PcieTestReadConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 54
+        },
+        {
+          "caller": "PcieTestBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 66
+        },
+        {
+          "caller": "PcieTestBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 72
+        },
+        {
+          "caller": "PcieTestInit",
+          "callee": "PcieTestReadConfig",
+          "lineNumber": 78
+        },
+        {
+          "caller": "PcieTestInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 80
+        },
+        {
+          "caller": "PcieTestInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 83
+        },
+        {
+          "caller": "PcieTestRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 92
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 5,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/pcie_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 238,
+      "nonEmptyLines": 207,
+      "functions": [
+        {
+          "name": "PcieTestGetConfig",
+          "startLine": 31,
+          "endLine": 67,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "PcieTesterGet",
+          "startLine": 69,
+          "endLine": 86,
+          "params": []
+        },
+        {
+          "name": "PcieTesterPut",
+          "startLine": 88,
+          "endLine": 96,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "TestPcieReadAndWrite",
+          "startLine": 98,
+          "endLine": 140,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "TestPcieDmaCb",
+          "startLine": 142,
+          "endLine": 147,
+          "params": [
+            "handle"
+          ]
+        },
+        {
+          "name": "TestPcieDmaMapAndUnmap",
+          "startLine": 149,
+          "endLine": 183,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "TestPcieIrqCb",
+          "startLine": 185,
+          "endLine": 190,
+          "params": [
+            "handle"
+          ]
+        },
+        {
+          "name": "TestPcieRegAndUnregIrq",
+          "startLine": 192,
+          "endLine": 203,
+          "params": [
+            "tester"
+          ]
+        },
+        {
+          "name": "PcieTestExecute",
+          "startLine": 211,
+          "endLine": 238,
+          "params": [
+            "cmd"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PcieTestFunc",
+          "startLine": 26,
+          "endLine": 29,
+          "methods": [
+            "(*func)"
+          ],
+          "properties": [
+            "cmd"
+          ]
+        },
+        {
+          "name": "PcieTestFunc",
+          "startLine": 205,
+          "endLine": 205,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "(*func)",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "PcieTestFunc",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "TestPcieDmaCb",
+          "line": 142,
+          "isDefault": false
+        },
+        {
+          "name": "TestPcieIrqCb",
+          "line": 185,
+          "isDefault": false
+        },
+        {
+          "name": "PcieTestFunc",
+          "line": 205,
+          "isDefault": false
+        },
+        {
+          "name": "PcieTestExecute",
+          "line": 211,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PcieTestGetConfig",
+          "callee": "HdfIoServiceBind",
+          "lineNumber": 37
+        },
+        {
+          "caller": "PcieTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 39
+        },
+        {
+          "caller": "PcieTestGetConfig",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 43
+        },
+        {
+          "caller": "PcieTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 45
+        },
+        {
+          "caller": "PcieTestGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 46
+        },
+        {
+          "caller": "PcieTestGetConfig",
+          "callee": "Dispatch",
+          "lineNumber": 50
+        },
+        {
+          "caller": "PcieTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 52
+        },
+        {
+          "caller": "PcieTestGetConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 53
+        },
+        {
+          "caller": "PcieTestGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 54
+        },
+        {
+          "caller": "PcieTestGetConfig",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 58
+        },
+        {
+          "caller": "PcieTestGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 59
+        },
+        {
+          "caller": "PcieTestGetConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 60
+        },
+        {
+          "caller": "PcieTestGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 61
+        },
+        {
+          "caller": "PcieTestGetConfig",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 64
+        },
+        {
+          "caller": "PcieTestGetConfig",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 65
+        },
+        {
+          "caller": "PcieTesterGet",
+          "callee": "PcieTestGetConfig",
+          "lineNumber": 74
+        },
+        {
+          "caller": "PcieTesterGet",
+          "callee": "HDF_LOGE",
+          "lineNumber": 76
+        },
+        {
+          "caller": "PcieTesterGet",
+          "callee": "PcieOpen",
+          "lineNumber": 79
+        },
+        {
+          "caller": "PcieTesterGet",
+          "callee": "HDF_LOGE",
+          "lineNumber": 81
+        },
+        {
+          "caller": "PcieTesterPut",
+          "callee": "HDF_LOGE",
+          "lineNumber": 91
+        },
+        {
+          "caller": "PcieTesterPut",
+          "callee": "PcieClose",
+          "lineNumber": 94
+        },
+        {
+          "caller": "TestPcieReadAndWrite",
+          "callee": "PcieRead",
+          "lineNumber": 105
+        },
+        {
+          "caller": "TestPcieReadAndWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 107
+        },
+        {
+          "caller": "TestPcieReadAndWrite",
+          "callee": "HDF_LOGD",
+          "lineNumber": 110
+        },
+        {
+          "caller": "TestPcieReadAndWrite",
+          "callee": "PcieWrite",
+          "lineNumber": 111
+        },
+        {
+          "caller": "TestPcieReadAndWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 113
+        },
+        {
+          "caller": "TestPcieReadAndWrite",
+          "callee": "PcieRead",
+          "lineNumber": 117
+        },
+        {
+          "caller": "TestPcieReadAndWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "TestPcieReadAndWrite",
+          "callee": "HDF_LOGD",
+          "lineNumber": 122
+        },
+        {
+          "caller": "TestPcieReadAndWrite",
+          "callee": "PcieWrite",
+          "lineNumber": 123
+        },
+        {
+          "caller": "TestPcieReadAndWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 125
+        },
+        {
+          "caller": "TestPcieReadAndWrite",
+          "callee": "PcieRead",
+          "lineNumber": 129
+        },
+        {
+          "caller": "TestPcieReadAndWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 131
+        },
+        {
+          "caller": "TestPcieReadAndWrite",
+          "callee": "HDF_LOGD",
+          "lineNumber": 134
+        },
+        {
+          "caller": "TestPcieReadAndWrite",
+          "callee": "PcieWrite",
+          "lineNumber": 135
+        },
+        {
+          "caller": "TestPcieReadAndWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 137
+        },
+        {
+          "caller": "TestPcieDmaCb",
+          "callee": "HDF_LOGI",
+          "lineNumber": 145
+        },
+        {
+          "caller": "TestPcieDmaMapAndUnmap",
+          "callee": "HDF_LOGE",
+          "lineNumber": 155
+        },
+        {
+          "caller": "TestPcieDmaMapAndUnmap",
+          "callee": "OsalMemAllocAlign",
+          "lineNumber": 158
+        },
+        {
+          "caller": "TestPcieDmaMapAndUnmap",
+          "callee": "HDF_LOGE",
+          "lineNumber": 160
+        },
+        {
+          "caller": "TestPcieDmaMapAndUnmap",
+          "callee": "PcieDmaMap",
+          "lineNumber": 164
+        },
+        {
+          "caller": "TestPcieDmaMapAndUnmap",
+          "callee": "HDF_LOGE",
+          "lineNumber": 166
+        },
+        {
+          "caller": "TestPcieDmaMapAndUnmap",
+          "callee": "OsalMemFree",
+          "lineNumber": 167
+        },
+        {
+          "caller": "TestPcieDmaMapAndUnmap",
+          "callee": "PcieDmaUnmap",
+          "lineNumber": 170
+        },
+        {
+          "caller": "TestPcieDmaMapAndUnmap",
+          "callee": "PcieDmaMap",
+          "lineNumber": 173
+        },
+        {
+          "caller": "TestPcieDmaMapAndUnmap",
+          "callee": "HDF_LOGE",
+          "lineNumber": 175
+        },
+        {
+          "caller": "TestPcieDmaMapAndUnmap",
+          "callee": "OsalMemFree",
+          "lineNumber": 176
+        },
+        {
+          "caller": "TestPcieDmaMapAndUnmap",
+          "callee": "PcieDmaUnmap",
+          "lineNumber": 179
+        },
+        {
+          "caller": "TestPcieDmaMapAndUnmap",
+          "callee": "OsalMemFree",
+          "lineNumber": 180
+        },
+        {
+          "caller": "TestPcieIrqCb",
+          "callee": "HDF_LOGI",
+          "lineNumber": 188
+        },
+        {
+          "caller": "TestPcieRegAndUnregIrq",
+          "callee": "PcieRegisterIrq",
+          "lineNumber": 195
+        },
+        {
+          "caller": "TestPcieRegAndUnregIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 197
+        },
+        {
+          "caller": "TestPcieRegAndUnregIrq",
+          "callee": "PcieUnregisterIrq",
+          "lineNumber": 201
+        },
+        {
+          "caller": "PcieTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 218
+        },
+        {
+          "caller": "PcieTestExecute",
+          "callee": "PcieTesterGet",
+          "lineNumber": 222
+        },
+        {
+          "caller": "PcieTestExecute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 224
+        },
+        {
+          "caller": "PcieTestExecute",
+          "callee": "func",
+          "lineNumber": 230
+        },
+        {
+          "caller": "PcieTestExecute",
+          "callee": "HDF_LOGI",
+          "lineNumber": 235
+        },
+        {
+          "caller": "PcieTestExecute",
+          "callee": "PcieTesterPut",
+          "lineNumber": 236
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 6,
+        "functionCount": 9,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/test/unittest/platform/common/pcie_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 40,
+      "nonEmptyLines": 31,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

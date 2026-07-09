@@ -1,0 +1,198 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hdi-gen/codegen/code_generator.h",
+      "type": "file",
+      "name": "code_generator.h",
+      "filePath": "framework/tools/hdi-gen/codegen/code_generator.h",
+      "summary": "HDI代码生成器接口定义，声明代码生成的抽象基类，支持根据AST生成C/C++服务端、客户端及Passthrough代码。",
+      "tags": [
+        "hdi-gen",
+        "code-generation",
+        "header",
+        "tool"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/hash/hash.h",
+      "type": "file",
+      "name": "hash.h",
+      "filePath": "framework/tools/hdi-gen/hash/hash.h",
+      "summary": "HDI哈希工具接口定义，用于生成接口版本哈希值以验证IDL与实现的一致性。",
+      "tags": [
+        "hdi-gen",
+        "hash",
+        "header",
+        "tool"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/main.cpp",
+      "type": "file",
+      "name": "main.cpp",
+      "filePath": "framework/tools/hdi-gen/main.cpp",
+      "summary": "HDI-gen命令行工具主入口，解析命令行参数并调度预处理、解析、代码生成等各阶段执行。",
+      "tags": [
+        "hdi-gen",
+        "entry-point",
+        "cli-tool",
+        "compiler"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/main.cpp:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "framework/tools/hdi-gen/main.cpp",
+      "lineRange": [
+        19,
+        70
+      ],
+      "summary": "程序主入口函数，解析命令行参数并调度各功能阶段（预处理、解析、代码生成）的执行流程。",
+      "tags": [
+        "entry-point",
+        "main"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/parser/parser.h",
+      "type": "file",
+      "name": "parser.h",
+      "filePath": "framework/tools/hdi-gen/parser/parser.h",
+      "summary": "HDI IDL解析器接口定义，提供IDL文件的词法和语法分析能力，生成可供代码生成器使用的AST。",
+      "tags": [
+        "hdi-gen",
+        "parser",
+        "idl",
+        "header",
+        "tool"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/preprocessor/preprocessor.h",
+      "type": "file",
+      "name": "preprocessor.h",
+      "filePath": "framework/tools/hdi-gen/preprocessor/preprocessor.h",
+      "summary": "HDI预处理器接口定义，负责IDL文件的预处理阶段，包括宏展开和文件包含解析。",
+      "tags": [
+        "hdi-gen",
+        "preprocessor",
+        "header",
+        "tool"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/util/file.h",
+      "type": "file",
+      "name": "file.h",
+      "filePath": "framework/tools/hdi-gen/util/file.h",
+      "summary": "文件操作工具类接口，封装文件读写、路径处理等通用文件系统操作，供HDI-gen各模块使用。",
+      "tags": [
+        "hdi-gen",
+        "file-util",
+        "utility",
+        "header"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/util/logger.h",
+      "type": "file",
+      "name": "logger.h",
+      "filePath": "framework/tools/hdi-gen/util/logger.h",
+      "summary": "日志工具接口定义，提供统一的错误、警告、调试信息输出接口，支持格式化日志打印。",
+      "tags": [
+        "hdi-gen",
+        "logger",
+        "utility",
+        "header"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/util/options.h",
+      "type": "file",
+      "name": "options.h",
+      "filePath": "framework/tools/hdi-gen/util/options.h",
+      "summary": "命令行选项解析器，管理HDI-gen工具的所有命令行参数定义、解析和查询，支持帮助与版本信息输出。",
+      "tags": [
+        "hdi-gen",
+        "cli-options",
+        "tool",
+        "header"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hdi-gen/main.cpp",
+      "target": "function:framework/tools/hdi-gen/main.cpp:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/main.cpp",
+      "target": "function:framework/tools/hdi-gen/main.cpp:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/main.cpp",
+      "target": "file:framework/tools/hdi-gen/codegen/code_generator.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/main.cpp",
+      "target": "file:framework/tools/hdi-gen/hash/hash.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/main.cpp",
+      "target": "file:framework/tools/hdi-gen/parser/parser.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/main.cpp",
+      "target": "file:framework/tools/hdi-gen/preprocessor/preprocessor.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/main.cpp",
+      "target": "file:framework/tools/hdi-gen/util/file.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/main.cpp",
+      "target": "file:framework/tools/hdi-gen/util/logger.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/main.cpp",
+      "target": "file:framework/tools/hdi-gen/util/options.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

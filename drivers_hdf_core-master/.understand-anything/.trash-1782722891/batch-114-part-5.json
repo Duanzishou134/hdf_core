@@ -1,0 +1,1420 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_float_type.h",
+      "type": "file",
+      "name": "ast_float_type.h",
+      "filePath": "framework/tools/hdi-gen/ast/ast_float_type.h",
+      "summary": "浮点类型AST节点的头文件声明，定义浮点类型的类型标识和代码生成接口。",
+      "tags": [
+        "ast节点",
+        "浮点类型",
+        "代码生成",
+        "hdi工具",
+        "头文件",
+        "接口定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "type": "file",
+      "name": "ast_integer_type.cpp",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "summary": "实现整数类型AST节点的代码生成逻辑，生成C/C++/Java三种语言的类型映射、Parcel读写和序列化代码。",
+      "tags": [
+        "ast节点",
+        "整数类型",
+        "代码生成",
+        "hdi工具",
+        "源文件",
+        "实现"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:IsIntegerType",
+      "type": "function",
+      "name": "IsIntegerType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "lineRange": [
+        13,
+        16
+      ],
+      "summary": "类型判断函数，检查当前AST节点是否为Integer类型，返回布尔值。",
+      "tags": [
+        "类型判断",
+        "工具方法"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:ToString",
+      "type": "function",
+      "name": "ToString",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "lineRange": [
+        18,
+        21
+      ],
+      "summary": "将AST节点转换为可读的字符串表示形式，用于调试和日志输出。",
+      "tags": [
+        "调试",
+        "字符串化",
+        "字符串处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:GetTypeKind",
+      "type": "function",
+      "name": "GetTypeKind",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "lineRange": [
+        23,
+        26
+      ],
+      "summary": "获取AST节点对应的类型枚举值，返回类型种类标识。",
+      "tags": [
+        "类型标识",
+        "工具方法"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCType",
+      "type": "function",
+      "name": "EmitCType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "lineRange": [
+        28,
+        42
+      ],
+      "summary": "生成C语言的整数类型声明代码，根据mode参数控制输出格式（声明或引用）。",
+      "tags": [
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCppType",
+      "type": "function",
+      "name": "EmitCppType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "lineRange": [
+        44,
+        58
+      ],
+      "summary": "生成C++语言的整数类型声明代码，根据mode参数控制输出格式。",
+      "tags": [
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitJavaType",
+      "type": "function",
+      "name": "EmitJavaType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "lineRange": [
+        60,
+        63
+      ],
+      "summary": "生成Java语言的整数类型声明代码，支持内部类型和标准类型的区分输出。",
+      "tags": [
+        "工具方法"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCWriteVar",
+      "type": "function",
+      "name": "EmitCWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "lineRange": [
+        65,
+        73
+      ],
+      "summary": "生成C语言将整数类型变量写入Parcel的代码。",
+      "tags": [
+        "序列化",
+        "parcel写入",
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCProxyReadVar",
+      "type": "function",
+      "name": "EmitCProxyReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "lineRange": [
+        75,
+        83
+      ],
+      "summary": "生成C语言代理端从Parcel读取整数类型变量的代码，包含内存分配和错误处理。",
+      "tags": [
+        "反序列化",
+        "parcel读取",
+        "代理端"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCStubReadVar",
+      "type": "function",
+      "name": "EmitCStubReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "lineRange": [
+        85,
+        93
+      ],
+      "summary": "生成C语言桩端从Parcel读取整数类型变量的代码，用于服务端参数解析。",
+      "tags": [
+        "反序列化",
+        "parcel读取",
+        "桩端"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCppWriteVar",
+      "type": "function",
+      "name": "EmitCppWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "lineRange": [
+        95,
+        102
+      ],
+      "summary": "生成C++语言将整数类型变量写入Parcel的代码，支持嵌套层级参数。",
+      "tags": [
+        "序列化",
+        "parcel写入",
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCppReadVar",
+      "type": "function",
+      "name": "EmitCppReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "lineRange": [
+        104,
+        114
+      ],
+      "summary": "生成C++语言从Parcel读取整数类型变量的代码，支持变量初始化和嵌套层级。",
+      "tags": [
+        "反序列化",
+        "parcel读取",
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCMarshalling",
+      "type": "function",
+      "name": "EmitCMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "lineRange": [
+        116,
+        122
+      ],
+      "summary": "生成C语言整数类型数据的序列化代码，将结构体数据打包到缓冲区。",
+      "tags": [
+        "编组",
+        "序列化",
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCUnMarshalling",
+      "type": "function",
+      "name": "EmitCUnMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "lineRange": [
+        124,
+        132
+      ],
+      "summary": "生成C语言整数类型数据的反序列化代码，从缓冲区恢复结构体数据。",
+      "tags": [
+        "解组",
+        "反序列化",
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCppMarshalling",
+      "type": "function",
+      "name": "EmitCppMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "lineRange": [
+        134,
+        141
+      ],
+      "summary": "生成C++语言整数类型数据的序列化代码，将对象数据写入Parcel。",
+      "tags": [
+        "编组",
+        "序列化",
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCppUnMarshalling",
+      "type": "function",
+      "name": "EmitCppUnMarshalling",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "lineRange": [
+        143,
+        153
+      ],
+      "summary": "生成C++语言整数类型数据的反序列化代码，从Parcel恢复对象数据。",
+      "tags": [
+        "解组",
+        "反序列化",
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitJavaWriteVar",
+      "type": "function",
+      "name": "EmitJavaWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "lineRange": [
+        155,
+        159
+      ],
+      "summary": "生成Java语言将整数类型变量写入Parcel的代码。",
+      "tags": [
+        "序列化",
+        "parcel写入",
+        "工具方法"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitJavaReadVar",
+      "type": "function",
+      "name": "EmitJavaReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "lineRange": [
+        161,
+        165
+      ],
+      "summary": "生成Java语言从Parcel读取整数类型变量的代码。",
+      "tags": [
+        "反序列化",
+        "parcel读取",
+        "工具方法"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitJavaReadInnerVar",
+      "type": "function",
+      "name": "EmitJavaReadInnerVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "lineRange": [
+        167,
+        172
+      ],
+      "summary": "生成Java语言从Parcel读取内部整数类型变量的代码，区分嵌套类型场景。",
+      "tags": [
+        "反序列化",
+        "parcel读取",
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_integer_type.h",
+      "type": "file",
+      "name": "ast_integer_type.h",
+      "filePath": "framework/tools/hdi-gen/ast/ast_integer_type.h",
+      "summary": "整数类型AST节点的头文件声明，定义整数类型的类型标识和代码生成接口。",
+      "tags": [
+        "ast节点",
+        "整数类型",
+        "代码生成",
+        "hdi工具",
+        "头文件",
+        "接口定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "type": "file",
+      "name": "ast_interface_type.cpp",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "summary": "实现接口类型AST节点的代码生成逻辑，包括命名空间管理、方法注册、继承处理和C/C++/Java代码生成。",
+      "tags": [
+        "ast节点",
+        "接口类型",
+        "代码生成",
+        "hdi工具",
+        "源文件",
+        "实现"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:SetNamespace",
+      "type": "function",
+      "name": "SetNamespace",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        14,
+        20
+      ],
+      "summary": "设置接口类型的命名空间，定义接口在系统中的完整路径。",
+      "tags": [
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:AddMethod",
+      "type": "function",
+      "name": "AddMethod",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        22,
+        28
+      ],
+      "summary": "向接口类型添加方法定义，注册接口提供的方法签名。",
+      "tags": [
+        "方法管理",
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:GetMethod",
+      "type": "function",
+      "name": "GetMethod",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        30,
+        37
+      ],
+      "summary": "根据索引获取接口中的方法定义，用于按位置访问接口方法。",
+      "tags": [
+        "方法管理",
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:AddExtendsInterface",
+      "type": "function",
+      "name": "AddExtendsInterface",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        39,
+        46
+      ],
+      "summary": "添加接口的父接口引用，建立接口继承关系链。",
+      "tags": [
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:SetVersion",
+      "type": "function",
+      "name": "SetVersion",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        48,
+        52
+      ],
+      "summary": "设置接口的主次版本号，用于接口版本管理和兼容性校验。",
+      "tags": [
+        "版本管理",
+        "工具方法"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:GetMethodsBySystem",
+      "type": "function",
+      "name": "GetMethodsBySystem",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        54,
+        63
+      ],
+      "summary": "根据系统类型筛选接口方法，返回特定系统（如C/C++/Java）适用的方法列表。",
+      "tags": [
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:IsInterfaceType",
+      "type": "function",
+      "name": "IsInterfaceType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        65,
+        68
+      ],
+      "summary": "类型判断函数，检查当前AST节点是否为Interface类型，返回布尔值。",
+      "tags": [
+        "类型判断",
+        "工具方法"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:Dump",
+      "type": "function",
+      "name": "Dump",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        70,
+        89
+      ],
+      "summary": "以指定前缀格式化输出AST节点的树形结构信息，用于调试。",
+      "tags": [
+        "调试",
+        "字符串化",
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:GetTypeKind",
+      "type": "function",
+      "name": "GetTypeKind",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        91,
+        94
+      ],
+      "summary": "获取AST节点对应的类型枚举值，返回类型种类标识。",
+      "tags": [
+        "类型标识",
+        "工具方法"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:GetFullName",
+      "type": "function",
+      "name": "GetFullName",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        96,
+        99
+      ],
+      "summary": "获取接口类型的完整限定名，包含命名空间前缀。",
+      "tags": [
+        "命名空间",
+        "工具方法"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitDescMacroName",
+      "type": "function",
+      "name": "EmitDescMacroName",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        101,
+        104
+      ],
+      "summary": "生成接口描述符宏名称，用于C语言驱动框架的接口注册。",
+      "tags": [
+        "工具方法"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCType",
+      "type": "function",
+      "name": "EmitCType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        106,
+        120
+      ],
+      "summary": "生成C语言的接口类型声明代码，根据mode参数控制输出格式（声明或引用）。",
+      "tags": [
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCppType",
+      "type": "function",
+      "name": "EmitCppType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        122,
+        142
+      ],
+      "summary": "生成C++语言的接口类型声明代码，根据mode参数控制输出格式。",
+      "tags": [
+        "工具方法"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitJavaType",
+      "type": "function",
+      "name": "EmitJavaType",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        144,
+        147
+      ],
+      "summary": "生成Java语言的接口类型声明代码，支持内部类型和标准类型的区分输出。",
+      "tags": [
+        "工具方法"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCWriteVar",
+      "type": "function",
+      "name": "EmitCWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        149,
+        158
+      ],
+      "summary": "生成C语言将接口类型变量写入Parcel的代码。",
+      "tags": [
+        "序列化",
+        "parcel写入",
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCProxyReadVar",
+      "type": "function",
+      "name": "EmitCProxyReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        160,
+        169
+      ],
+      "summary": "生成C语言代理端从Parcel读取接口类型变量的代码，包含内存分配和错误处理。",
+      "tags": [
+        "反序列化",
+        "parcel读取",
+        "代理端"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCStubReadVar",
+      "type": "function",
+      "name": "EmitCStubReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        171,
+        180
+      ],
+      "summary": "生成C语言桩端从Parcel读取接口类型变量的代码，用于服务端参数解析。",
+      "tags": [
+        "反序列化",
+        "parcel读取",
+        "桩端"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCppWriteVar",
+      "type": "function",
+      "name": "EmitCppWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        182,
+        197
+      ],
+      "summary": "生成C++语言将接口类型变量写入Parcel的代码，支持嵌套层级参数。",
+      "tags": [
+        "序列化",
+        "parcel写入",
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCppReadVar",
+      "type": "function",
+      "name": "EmitCppReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        199,
+        219
+      ],
+      "summary": "生成C++语言从Parcel读取接口类型变量的代码，支持变量初始化和嵌套层级。",
+      "tags": [
+        "反序列化",
+        "parcel读取",
+        "工具方法"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitJavaWriteVar",
+      "type": "function",
+      "name": "EmitJavaWriteVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        221,
+        225
+      ],
+      "summary": "生成Java语言将接口类型变量写入Parcel的代码。",
+      "tags": [
+        "序列化",
+        "parcel写入",
+        "工具方法"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitJavaReadVar",
+      "type": "function",
+      "name": "EmitJavaReadVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        227,
+        233
+      ],
+      "summary": "生成Java语言从Parcel读取接口类型变量的代码。",
+      "tags": [
+        "反序列化",
+        "parcel读取",
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitJavaReadInnerVar",
+      "type": "function",
+      "name": "EmitJavaReadInnerVar",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        235,
+        241
+      ],
+      "summary": "生成Java语言从Parcel读取内部接口类型变量的代码，区分嵌套类型场景。",
+      "tags": [
+        "反序列化",
+        "parcel读取",
+        "工具方法"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:RegisterWriteMethod",
+      "type": "function",
+      "name": "RegisterWriteMethod",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        243,
+        249
+      ],
+      "summary": "注册接口类型在指定语言下的写入方法，用于代码生成方法表。",
+      "tags": [
+        "序列化",
+        "parcel写入",
+        "方法注册"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:RegisterReadMethod",
+      "type": "function",
+      "name": "RegisterReadMethod",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        251,
+        264
+      ],
+      "summary": "注册接口类型在指定语言下的读取方法，用于代码生成方法表。",
+      "tags": [
+        "反序列化",
+        "parcel读取",
+        "方法注册"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCWriteMethods",
+      "type": "function",
+      "name": "EmitCWriteMethods",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        266,
+        294
+      ],
+      "summary": "生成C语言接口类型写操作的方法声明或实现，用于驱动接口代码。",
+      "tags": [
+        "代码生成",
+        "工具方法"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCReadMethods",
+      "type": "function",
+      "name": "EmitCReadMethods",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "lineRange": [
+        296,
+        316
+      ],
+      "summary": "生成C语言接口类型读操作的方法声明或实现，包含代理端和桩端的读取逻辑。",
+      "tags": [
+        "代码生成",
+        "工具方法"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_interface_type.h",
+      "type": "file",
+      "name": "ast_interface_type.h",
+      "filePath": "framework/tools/hdi-gen/ast/ast_interface_type.h",
+      "summary": "接口类型AST节点的头文件声明，定义接口的命名空间、方法列表、继承关系和代码生成接口。",
+      "tags": [
+        "ast节点",
+        "接口类型",
+        "代码生成",
+        "hdi工具",
+        "头文件",
+        "接口定义"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:IsIntegerType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:ToString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:GetTypeKind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCppType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitJavaType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCProxyReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCStubReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCppWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCppReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCUnMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCppMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCppUnMarshalling",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitJavaWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitJavaReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitJavaReadInnerVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:IsIntegerType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:ToString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:GetTypeKind",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCppType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitJavaType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCProxyReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCStubReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCppWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCppReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCUnMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCppMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitCppUnMarshalling",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitJavaWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitJavaReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_integer_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_integer_type.cpp:EmitJavaReadInnerVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:SetNamespace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:AddMethod",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:GetMethod",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:AddExtendsInterface",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:SetVersion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:GetMethodsBySystem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:IsInterfaceType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:Dump",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:GetTypeKind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:GetFullName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitDescMacroName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCppType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitJavaType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCProxyReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCStubReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCppWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCppReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitJavaWriteVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitJavaReadVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitJavaReadInnerVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:RegisterWriteMethod",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:RegisterReadMethod",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCWriteMethods",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCReadMethods",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:SetNamespace",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:AddMethod",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:GetMethod",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:AddExtendsInterface",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:SetVersion",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:GetMethodsBySystem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:IsInterfaceType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:Dump",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:GetTypeKind",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:GetFullName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitDescMacroName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCppType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitJavaType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCProxyReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCStubReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCppWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCppReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitJavaWriteVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitJavaReadVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitJavaReadInnerVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:RegisterWriteMethod",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:RegisterReadMethod",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCWriteMethods",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/ast/ast_interface_type.cpp",
+      "target": "function:framework/tools/hdi-gen/ast/ast_interface_type.cpp:EmitCReadMethods",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

@@ -1,0 +1,4499 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "adapter/uhdf2/uhdf.gni",
+      "language": "gni",
+      "fileCategory": "code",
+      "totalLines": 29,
+      "nonEmptyLines": 25,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/utils/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 179,
+      "nonEmptyLines": 167,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/utils/include/hdf_xcollie.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 53,
+      "nonEmptyLines": 47,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/uhdf2/utils/src/hdf_xcollie.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 55,
+      "nonEmptyLines": 50,
+      "callGraph": [
+        {
+          "caller": "HdfXCollie",
+          "callee": "SetTimer",
+          "lineNumber": 25
+        },
+        {
+          "caller": "HdfXCollie",
+          "callee": "HiviewDFX::XCollie::GetInstance",
+          "lineNumber": 25
+        },
+        {
+          "caller": "HdfXCollie",
+          "callee": "HDF_LOGD",
+          "lineNumber": 27
+        },
+        {
+          "caller": "HdfXCollie",
+          "callee": "c_str",
+          "lineNumber": 28
+        },
+        {
+          "caller": "~HdfXCollie",
+          "callee": "CancelHdfXCollie",
+          "lineNumber": 33
+        },
+        {
+          "caller": "CancelHdfXCollie",
+          "callee": "CancelTimer",
+          "lineNumber": 39
+        },
+        {
+          "caller": "CancelHdfXCollie",
+          "callee": "HiviewDFX::XCollie::GetInstance",
+          "lineNumber": 39
+        },
+        {
+          "caller": "CancelHdfXCollie",
+          "callee": "HDF_LOGD",
+          "lineNumber": 41
+        },
+        {
+          "caller": "CancelHdfXCollie",
+          "callee": "c_str",
+          "lineNumber": 41
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/uhdf2/utils/src/shared_mem.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 32,
+      "nonEmptyLines": 28,
+      "functions": [
+        {
+          "name": "SharedMemCreate",
+          "startLine": 19,
+          "endLine": 22,
+          "params": [
+            "name",
+            "size"
+          ]
+        },
+        {
+          "name": "SharedMemSetProt",
+          "startLine": 24,
+          "endLine": 27,
+          "params": [
+            "fd",
+            "prot"
+          ]
+        },
+        {
+          "name": "SharedMemGetSize",
+          "startLine": 29,
+          "endLine": 32,
+          "params": [
+            "fd"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SharedMemCreate",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "SharedMemSetProt",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "SharedMemGetSize",
+          "line": 29,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SharedMemCreate",
+          "callee": "OHOS::AshmemCreate",
+          "lineNumber": 21
+        },
+        {
+          "caller": "SharedMemSetProt",
+          "callee": "OHOS::AshmemSetProt",
+          "lineNumber": 26
+        },
+        {
+          "caller": "SharedMemGetSize",
+          "callee": "OHOS::AshmemGetSize",
+          "lineNumber": 31
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/adapter/syscall/include/hdf_syscall_adapter.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 60,
+      "nonEmptyLines": 52,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/adapter/syscall/src/hdf_devmgr_adapter.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 123,
+      "nonEmptyLines": 115,
+      "functions": [
+        {
+          "name": "HdfLoadDriverByServiceName",
+          "startLine": 16,
+          "endLine": 47,
+          "params": [
+            "serviceName"
+          ]
+        },
+        {
+          "name": "HdfGetServiceNameByDeviceClass",
+          "startLine": 49,
+          "endLine": 81,
+          "params": [
+            "deviceClass",
+            "reply"
+          ]
+        },
+        {
+          "name": "HdfListAllService",
+          "startLine": 83,
+          "endLine": 102,
+          "params": [
+            "reply"
+          ]
+        },
+        {
+          "name": "HdfListAllDevice",
+          "startLine": 104,
+          "endLine": 123,
+          "params": [
+            "reply"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfLoadDriverByServiceName",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "HdfGetServiceNameByDeviceClass",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "HdfListAllService",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "HdfListAllDevice",
+          "line": 104,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfLoadDriverByServiceName",
+          "callee": "strcmp",
+          "lineNumber": 20
+        },
+        {
+          "caller": "HdfLoadDriverByServiceName",
+          "callee": "HdfIoServiceBind",
+          "lineNumber": 23
+        },
+        {
+          "caller": "HdfLoadDriverByServiceName",
+          "callee": "HDF_LOGE",
+          "lineNumber": 25
+        },
+        {
+          "caller": "HdfLoadDriverByServiceName",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 28
+        },
+        {
+          "caller": "HdfLoadDriverByServiceName",
+          "callee": "HDF_LOGE",
+          "lineNumber": 30
+        },
+        {
+          "caller": "HdfLoadDriverByServiceName",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 34
+        },
+        {
+          "caller": "HdfLoadDriverByServiceName",
+          "callee": "HDF_LOGE",
+          "lineNumber": 35
+        },
+        {
+          "caller": "HdfLoadDriverByServiceName",
+          "callee": "Dispatch",
+          "lineNumber": 39
+        },
+        {
+          "caller": "HdfLoadDriverByServiceName",
+          "callee": "HDF_LOGE",
+          "lineNumber": 41
+        },
+        {
+          "caller": "HdfLoadDriverByServiceName",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 44
+        },
+        {
+          "caller": "HdfLoadDriverByServiceName",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 45
+        },
+        {
+          "caller": "HdfGetServiceNameByDeviceClass",
+          "callee": "HDF_LOGE",
+          "lineNumber": 54
+        },
+        {
+          "caller": "HdfGetServiceNameByDeviceClass",
+          "callee": "HdfIoServiceBind",
+          "lineNumber": 57
+        },
+        {
+          "caller": "HdfGetServiceNameByDeviceClass",
+          "callee": "HDF_LOGE",
+          "lineNumber": 59
+        },
+        {
+          "caller": "HdfGetServiceNameByDeviceClass",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 62
+        },
+        {
+          "caller": "HdfGetServiceNameByDeviceClass",
+          "callee": "HDF_LOGE",
+          "lineNumber": 64
+        },
+        {
+          "caller": "HdfGetServiceNameByDeviceClass",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 68
+        },
+        {
+          "caller": "HdfGetServiceNameByDeviceClass",
+          "callee": "HDF_LOGE",
+          "lineNumber": 69
+        },
+        {
+          "caller": "HdfGetServiceNameByDeviceClass",
+          "callee": "Dispatch",
+          "lineNumber": 73
+        },
+        {
+          "caller": "HdfGetServiceNameByDeviceClass",
+          "callee": "HDF_LOGE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "HdfGetServiceNameByDeviceClass",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 78
+        },
+        {
+          "caller": "HdfGetServiceNameByDeviceClass",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 79
+        },
+        {
+          "caller": "HdfListAllService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 87
+        },
+        {
+          "caller": "HdfListAllService",
+          "callee": "HdfIoServiceBind",
+          "lineNumber": 90
+        },
+        {
+          "caller": "HdfListAllService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "HdfListAllService",
+          "callee": "Dispatch",
+          "lineNumber": 96
+        },
+        {
+          "caller": "HdfListAllService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 98
+        },
+        {
+          "caller": "HdfListAllService",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 100
+        },
+        {
+          "caller": "HdfListAllDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 108
+        },
+        {
+          "caller": "HdfListAllDevice",
+          "callee": "HdfIoServiceBind",
+          "lineNumber": 111
+        },
+        {
+          "caller": "HdfListAllDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 113
+        },
+        {
+          "caller": "HdfListAllDevice",
+          "callee": "Dispatch",
+          "lineNumber": 117
+        },
+        {
+          "caller": "HdfListAllDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "HdfListAllDevice",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 121
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/adapter/syscall/src/hdf_syscall_adapter.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 1239,
+      "nonEmptyLines": 1062,
+      "functions": [
+        {
+          "name": "HaveOnlyOneElement",
+          "startLine": 49,
+          "endLine": 56,
+          "params": [
+            "head"
+          ]
+        },
+        {
+          "name": "HdfDevEventGrowReadBuffer",
+          "startLine": 59,
+          "endLine": 77,
+          "params": [
+            "buffer"
+          ]
+        },
+        {
+          "name": "HdfDevEventDispatchLocked",
+          "startLine": 99,
+          "endLine": 147,
+          "params": [
+            "thread",
+            "adapter",
+            "bwr"
+          ]
+        },
+        {
+          "name": "HdfDevEventReadAndDispatch",
+          "startLine": 149,
+          "endLine": 200,
+          "params": [
+            "thread",
+            "fd"
+          ]
+        },
+        {
+          "name": "AssignPfds",
+          "startLine": 202,
+          "endLine": 233,
+          "params": [
+            "thread",
+            "pfds",
+            "pfdSize"
+          ]
+        },
+        {
+          "name": "SetThreadName",
+          "startLine": 235,
+          "endLine": 249,
+          "params": []
+        },
+        {
+          "name": "HdfDevEventListenTask",
+          "startLine": 252,
+          "endLine": 305,
+          "params": [
+            "para"
+          ]
+        },
+        {
+          "name": "HdfAdapterStartListenIoctl",
+          "startLine": 308,
+          "endLine": 318,
+          "params": [
+            "fd"
+          ]
+        },
+        {
+          "name": "HdfAdapterStopListenIoctl",
+          "startLine": 320,
+          "endLine": 330,
+          "params": [
+            "fd"
+          ]
+        },
+        {
+          "name": "HdfAdapterExitListenIoctl",
+          "startLine": 332,
+          "endLine": 342,
+          "params": [
+            "fd"
+          ]
+        },
+        {
+          "name": "HdfDevListenerThreadDoInit",
+          "startLine": 344,
+          "endLine": 365,
+          "params": [
+            "thread"
+          ]
+        },
+        {
+          "name": "HdfDevListenerThreadInit",
+          "startLine": 367,
+          "endLine": 386,
+          "params": [
+            "thread"
+          ]
+        },
+        {
+          "name": "GetValidPfdIndexLocked",
+          "startLine": 388,
+          "endLine": 423,
+          "params": [
+            "thread",
+            "adapter"
+          ]
+        },
+        {
+          "name": "HdfAddAdapterToPfds",
+          "startLine": 425,
+          "endLine": 437,
+          "params": [
+            "thread",
+            "adapter"
+          ]
+        },
+        {
+          "name": "HdfListenThreadInitPollFds",
+          "startLine": 439,
+          "endLine": 455,
+          "params": [
+            "thread"
+          ]
+        },
+        {
+          "name": "HdfDevListenerThreadStart",
+          "startLine": 457,
+          "endLine": 500,
+          "params": [
+            "thread"
+          ]
+        },
+        {
+          "name": "HdfIoServiceGroupThreadInit",
+          "startLine": 516,
+          "endLine": 528,
+          "params": [
+            "group"
+          ]
+        },
+        {
+          "name": "HdfIoServiceGroupThreadStart",
+          "startLine": 531,
+          "endLine": 542,
+          "params": [
+            "group",
+            "policy"
+          ]
+        },
+        {
+          "name": "HdfListenThreadPollAdd",
+          "startLine": 545,
+          "endLine": 599,
+          "params": [
+            "thread",
+            "adapter"
+          ]
+        },
+        {
+          "name": "HdfListenThreadPollDel",
+          "startLine": 602,
+          "endLine": 627,
+          "params": [
+            "thread",
+            "adapter"
+          ]
+        },
+        {
+          "name": "HdfDevListenerThreadFree",
+          "startLine": 630,
+          "endLine": 636,
+          "params": [
+            "thread"
+          ]
+        },
+        {
+          "name": "HdfDevListenerThreadDestroy",
+          "startLine": 638,
+          "endLine": 689,
+          "params": [
+            "thread"
+          ]
+        },
+        {
+          "name": "HdfSyscallAdapterDispatch",
+          "startLine": 692,
+          "endLine": 728,
+          "params": [
+            "object",
+            "code",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "TrytoLoadIoService",
+          "startLine": 731,
+          "endLine": 749,
+          "params": [
+            "serviceName",
+            "devNodePath",
+            "realPath"
+          ]
+        },
+        {
+          "name": "HdfIoServiceAdapterRecycle",
+          "startLine": 814,
+          "endLine": 832,
+          "params": [
+            "service"
+          ]
+        },
+        {
+          "name": "HdfIoServiceThreadBindLocked",
+          "startLine": 834,
+          "endLine": 845,
+          "params": [
+            "adapter"
+          ]
+        },
+        {
+          "name": "HdfIoServiceStartListen",
+          "startLine": 847,
+          "endLine": 856,
+          "params": [
+            "adapter",
+            "policy"
+          ]
+        },
+        {
+          "name": "AddListenerToAdapterLocked",
+          "startLine": 858,
+          "endLine": 875,
+          "params": [
+            "adapter",
+            "listener"
+          ]
+        },
+        {
+          "name": "HdfDeviceRegisterEventListenerWithSchedPolicy",
+          "startLine": 877,
+          "endLine": 917,
+          "params": [
+            "target",
+            "listener",
+            "policy"
+          ]
+        },
+        {
+          "name": "HdfDeviceRegisterEventListener",
+          "startLine": 919,
+          "endLine": 922,
+          "params": [
+            "target",
+            "listener"
+          ]
+        },
+        {
+          "name": "HdfDeviceUnregisterEventListener",
+          "startLine": 925,
+          "endLine": 948,
+          "params": [
+            "target",
+            "listener"
+          ]
+        },
+        {
+          "name": "HdfIoServiceGroupRecycle",
+          "startLine": 967,
+          "endLine": 990,
+          "params": [
+            "group"
+          ]
+        },
+        {
+          "name": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "startLine": 992,
+          "endLine": 1042,
+          "params": [
+            "group",
+            "listener",
+            "policy"
+          ]
+        },
+        {
+          "name": "HdfIoServiceGroupRegisterListener",
+          "startLine": 1044,
+          "endLine": 1047,
+          "params": [
+            "group",
+            "listener"
+          ]
+        },
+        {
+          "name": "GetListenerCount",
+          "startLine": 1049,
+          "endLine": 1080,
+          "params": [
+            "thread"
+          ]
+        },
+        {
+          "name": "HdfIoServiceGroupUnregisterListener",
+          "startLine": 1083,
+          "endLine": 1108,
+          "params": [
+            "group",
+            "listener"
+          ]
+        },
+        {
+          "name": "HdfIoServiceGroupAddService",
+          "startLine": 1111,
+          "endLine": 1161,
+          "params": [
+            "group",
+            "service"
+          ]
+        },
+        {
+          "name": "HdfIoServiceGroupRemoveService",
+          "startLine": 1163,
+          "endLine": 1185,
+          "params": [
+            "group",
+            "service"
+          ]
+        },
+        {
+          "name": "HdfIoserviceGetListenerCount",
+          "startLine": 1187,
+          "endLine": 1199,
+          "params": [
+            "service"
+          ]
+        },
+        {
+          "name": "HdfIoserviceGroupGetListenerCount",
+          "startLine": 1201,
+          "endLine": 1216,
+          "params": [
+            "group"
+          ]
+        },
+        {
+          "name": "HdfIoserviceGroupGetServiceCount",
+          "startLine": 1218,
+          "endLine": 1239,
+          "params": [
+            "group"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfIoServiceAdapterRecycle",
+          "line": 814,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDeviceRegisterEventListenerWithSchedPolicy",
+          "line": 877,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDeviceRegisterEventListener",
+          "line": 919,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDeviceUnregisterEventListener",
+          "line": 925,
+          "isDefault": false
+        },
+        {
+          "name": "HdfIoServiceGroupRecycle",
+          "line": 967,
+          "isDefault": false
+        },
+        {
+          "name": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "line": 992,
+          "isDefault": false
+        },
+        {
+          "name": "HdfIoServiceGroupRegisterListener",
+          "line": 1044,
+          "isDefault": false
+        },
+        {
+          "name": "HdfIoServiceGroupUnregisterListener",
+          "line": 1083,
+          "isDefault": false
+        },
+        {
+          "name": "HdfIoServiceGroupAddService",
+          "line": 1111,
+          "isDefault": false
+        },
+        {
+          "name": "HdfIoServiceGroupRemoveService",
+          "line": 1163,
+          "isDefault": false
+        },
+        {
+          "name": "HdfIoserviceGetListenerCount",
+          "line": 1187,
+          "isDefault": false
+        },
+        {
+          "name": "HdfIoserviceGroupGetListenerCount",
+          "line": 1201,
+          "isDefault": false
+        },
+        {
+          "name": "HdfIoserviceGroupGetServiceCount",
+          "line": 1218,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfDevEventGrowReadBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 64
+        },
+        {
+          "caller": "HdfDevEventGrowReadBuffer",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 68
+        },
+        {
+          "caller": "HdfDevEventGrowReadBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 70
+        },
+        {
+          "caller": "HdfDevEventGrowReadBuffer",
+          "callee": "OsalMemFree",
+          "lineNumber": 74
+        },
+        {
+          "caller": "HdfDevEventDispatchLocked",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "HdfDevEventDispatchLocked",
+          "callee": "HdfSbufBind",
+          "lineNumber": 111
+        },
+        {
+          "caller": "HdfDevEventDispatchLocked",
+          "callee": "HdfSbufObtain",
+          "lineNumber": 113
+        },
+        {
+          "caller": "HdfDevEventDispatchLocked",
+          "callee": "HDF_LOGE",
+          "lineNumber": 117
+        },
+        {
+          "caller": "HdfDevEventDispatchLocked",
+          "callee": "DLIST_FOR_EACH_ENTRY",
+          "lineNumber": 123
+        },
+        {
+          "caller": "HdfDevEventDispatchLocked",
+          "callee": "onReceive",
+          "lineNumber": 125
+        },
+        {
+          "caller": "HdfDevEventDispatchLocked",
+          "callee": "callBack",
+          "lineNumber": 127
+        },
+        {
+          "caller": "HdfDevEventDispatchLocked",
+          "callee": "HdfSbufSetDataSize",
+          "lineNumber": 129
+        },
+        {
+          "caller": "HdfDevEventDispatchLocked",
+          "callee": "OsalMutexLock",
+          "lineNumber": 133
+        },
+        {
+          "caller": "HdfDevEventDispatchLocked",
+          "callee": "DLIST_FOR_EACH_ENTRY",
+          "lineNumber": 135
+        },
+        {
+          "caller": "HdfDevEventDispatchLocked",
+          "callee": "onReceive",
+          "lineNumber": 137
+        },
+        {
+          "caller": "HdfDevEventDispatchLocked",
+          "callee": "callBack",
+          "lineNumber": 139
+        },
+        {
+          "caller": "HdfDevEventDispatchLocked",
+          "callee": "HdfSbufSetDataSize",
+          "lineNumber": 141
+        },
+        {
+          "caller": "HdfDevEventDispatchLocked",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 143
+        },
+        {
+          "caller": "HdfDevEventDispatchLocked",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 145
+        },
+        {
+          "caller": "HdfDevEventReadAndDispatch",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 154
+        },
+        {
+          "caller": "HdfDevEventReadAndDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 156
+        },
+        {
+          "caller": "HdfDevEventReadAndDispatch",
+          "callee": "OsalMutexLock",
+          "lineNumber": 163
+        },
+        {
+          "caller": "HdfDevEventReadAndDispatch",
+          "callee": "HdfFdToAdapterLocked",
+          "lineNumber": 165
+        },
+        {
+          "caller": "HdfDevEventReadAndDispatch",
+          "callee": "HDF_LOGI",
+          "lineNumber": 167
+        },
+        {
+          "caller": "HdfDevEventReadAndDispatch",
+          "callee": "OsalMSleep",
+          "lineNumber": 168
+        },
+        {
+          "caller": "HdfDevEventReadAndDispatch",
+          "callee": "ioctl",
+          "lineNumber": 173
+        },
+        {
+          "caller": "HdfDevEventReadAndDispatch",
+          "callee": "HdfDevEventGrowReadBuffer",
+          "lineNumber": 179
+        },
+        {
+          "caller": "HdfDevEventReadAndDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 188
+        },
+        {
+          "caller": "HdfDevEventReadAndDispatch",
+          "callee": "HdfDevEventDispatchLocked",
+          "lineNumber": 194
+        },
+        {
+          "caller": "HdfDevEventReadAndDispatch",
+          "callee": "OsalMemFree",
+          "lineNumber": 197
+        },
+        {
+          "caller": "HdfDevEventReadAndDispatch",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 198
+        },
+        {
+          "caller": "AssignPfds",
+          "callee": "OsalMutexLock",
+          "lineNumber": 207
+        },
+        {
+          "caller": "AssignPfds",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 209
+        },
+        {
+          "caller": "AssignPfds",
+          "callee": "HDF_LOGE",
+          "lineNumber": 211
+        },
+        {
+          "caller": "AssignPfds",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 212
+        },
+        {
+          "caller": "AssignPfds",
+          "callee": "OsalMemFree",
+          "lineNumber": 217
+        },
+        {
+          "caller": "AssignPfds",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 231
+        },
+        {
+          "caller": "SetThreadName",
+          "callee": "syscall",
+          "lineNumber": 239
+        },
+        {
+          "caller": "SetThreadName",
+          "callee": "sprintf_s",
+          "lineNumber": 240
+        },
+        {
+          "caller": "SetThreadName",
+          "callee": "prctl",
+          "lineNumber": 242
+        },
+        {
+          "caller": "SetThreadName",
+          "callee": "HDF_LOGE",
+          "lineNumber": 244
+        },
+        {
+          "caller": "HdfDevEventListenTask",
+          "callee": "SetThreadName",
+          "lineNumber": 260
+        },
+        {
+          "caller": "HdfDevEventListenTask",
+          "callee": "AssignPfds",
+          "lineNumber": 263
+        },
+        {
+          "caller": "HdfDevEventListenTask",
+          "callee": "poll",
+          "lineNumber": 268
+        },
+        {
+          "caller": "HdfDevEventListenTask",
+          "callee": "HDF_LOGE",
+          "lineNumber": 270
+        },
+        {
+          "caller": "HdfDevEventListenTask",
+          "callee": "strerror",
+          "lineNumber": 270
+        },
+        {
+          "caller": "HdfDevEventListenTask",
+          "callee": "OsalMSleep",
+          "lineNumber": 271
+        },
+        {
+          "caller": "HdfDevEventListenTask",
+          "callee": "HdfDevEventReadAndDispatch",
+          "lineNumber": 279
+        },
+        {
+          "caller": "HdfDevEventListenTask",
+          "callee": "HDF_LOGI",
+          "lineNumber": 282
+        },
+        {
+          "caller": "HdfDevEventListenTask",
+          "callee": "OsalMSleep",
+          "lineNumber": 285
+        },
+        {
+          "caller": "HdfDevEventListenTask",
+          "callee": "HDF_LOGI",
+          "lineNumber": 291
+        },
+        {
+          "caller": "HdfDevEventListenTask",
+          "callee": "OsalMemFree",
+          "lineNumber": 294
+        },
+        {
+          "caller": "HdfDevEventListenTask",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 298
+        },
+        {
+          "caller": "HdfDevEventListenTask",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 299
+        },
+        {
+          "caller": "HdfDevEventListenTask",
+          "callee": "OsalMemFree",
+          "lineNumber": 300
+        },
+        {
+          "caller": "HdfDevEventListenTask",
+          "callee": "OsalMemFree",
+          "lineNumber": 301
+        },
+        {
+          "caller": "HdfAdapterStartListenIoctl",
+          "callee": "ioctl",
+          "lineNumber": 310
+        },
+        {
+          "caller": "HdfAdapterStartListenIoctl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 312
+        },
+        {
+          "caller": "HdfAdapterStartListenIoctl",
+          "callee": "strerror",
+          "lineNumber": 313
+        },
+        {
+          "caller": "HdfAdapterStopListenIoctl",
+          "callee": "ioctl",
+          "lineNumber": 322
+        },
+        {
+          "caller": "HdfAdapterStopListenIoctl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 324
+        },
+        {
+          "caller": "HdfAdapterStopListenIoctl",
+          "callee": "strerror",
+          "lineNumber": 325
+        },
+        {
+          "caller": "HdfAdapterExitListenIoctl",
+          "callee": "ioctl",
+          "lineNumber": 334
+        },
+        {
+          "caller": "HdfAdapterExitListenIoctl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 336
+        },
+        {
+          "caller": "HdfAdapterExitListenIoctl",
+          "callee": "strerror",
+          "lineNumber": 337
+        },
+        {
+          "caller": "HdfAdapterExitListenIoctl",
+          "callee": "HDF_LOGD",
+          "lineNumber": 340
+        },
+        {
+          "caller": "HdfDevListenerThreadDoInit",
+          "callee": "OsalMutexInit",
+          "lineNumber": 346
+        },
+        {
+          "caller": "HdfDevListenerThreadDoInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 347
+        },
+        {
+          "caller": "HdfDevListenerThreadDoInit",
+          "callee": "OsalThreadCreate",
+          "lineNumber": 351
+        },
+        {
+          "caller": "HdfDevListenerThreadDoInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 353
+        },
+        {
+          "caller": "HdfDevListenerThreadDoInit",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 355
+        },
+        {
+          "caller": "HdfDevListenerThreadInit",
+          "callee": "HdfDevListenerThreadDoInit",
+          "lineNumber": 380
+        },
+        {
+          "caller": "GetValidPfdIndexLocked",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 404
+        },
+        {
+          "caller": "GetValidPfdIndexLocked",
+          "callee": "memcpy_s",
+          "lineNumber": 409
+        },
+        {
+          "caller": "GetValidPfdIndexLocked",
+          "callee": "OsalMemFree",
+          "lineNumber": 417
+        },
+        {
+          "caller": "HdfAddAdapterToPfds",
+          "callee": "GetValidPfdIndexLocked",
+          "lineNumber": 427
+        },
+        {
+          "caller": "HdfListenThreadInitPollFds",
+          "callee": "DLIST_FOR_EACH_ENTRY",
+          "lineNumber": 443
+        },
+        {
+          "caller": "HdfListenThreadInitPollFds",
+          "callee": "HdfAddAdapterToPfds",
+          "lineNumber": 444
+        },
+        {
+          "caller": "HdfListenThreadInitPollFds",
+          "callee": "HdfAddAdapterToPfds",
+          "lineNumber": 451
+        },
+        {
+          "caller": "HdfDevListenerThreadStart",
+          "callee": "HdfListenThreadInitPollFds",
+          "lineNumber": 467
+        },
+        {
+          "caller": "HdfDevListenerThreadStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 469
+        },
+        {
+          "caller": "HdfDevListenerThreadStart",
+          "callee": "HdfAdapterStartListenIoctl",
+          "lineNumber": 478
+        },
+        {
+          "caller": "HdfDevListenerThreadStart",
+          "callee": "OsalThreadStart",
+          "lineNumber": 491
+        },
+        {
+          "caller": "HdfDevListenerThreadStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 492
+        },
+        {
+          "caller": "HdfIoServiceGroupThreadInit",
+          "callee": "HdfDevListenerThreadObtain",
+          "lineNumber": 519
+        },
+        {
+          "caller": "HdfIoServiceGroupThreadInit",
+          "callee": "HdfDevListenerThreadInit",
+          "lineNumber": 527
+        },
+        {
+          "caller": "HdfIoServiceGroupThreadStart",
+          "callee": "OsalMutexLock",
+          "lineNumber": 533
+        },
+        {
+          "caller": "HdfIoServiceGroupThreadStart",
+          "callee": "HdfIoServiceGroupThreadInit",
+          "lineNumber": 534
+        },
+        {
+          "caller": "HdfIoServiceGroupThreadStart",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 535
+        },
+        {
+          "caller": "HdfIoServiceGroupThreadStart",
+          "callee": "HdfDevListenerThreadStart",
+          "lineNumber": 539
+        },
+        {
+          "caller": "HdfIoServiceGroupThreadStart",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 540
+        },
+        {
+          "caller": "HdfListenThreadPollAdd",
+          "callee": "OsalMutexLock",
+          "lineNumber": 552
+        },
+        {
+          "caller": "HdfListenThreadPollAdd",
+          "callee": "DListIsEmpty",
+          "lineNumber": 553
+        },
+        {
+          "caller": "HdfListenThreadPollAdd",
+          "callee": "DLIST_FIRST_ENTRY",
+          "lineNumber": 555
+        },
+        {
+          "caller": "HdfListenThreadPollAdd",
+          "callee": "DListInsertTail",
+          "lineNumber": 557
+        },
+        {
+          "caller": "HdfListenThreadPollAdd",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 560
+        },
+        {
+          "caller": "HdfListenThreadPollAdd",
+          "callee": "GetValidPfdIndexLocked",
+          "lineNumber": 566
+        },
+        {
+          "caller": "HdfListenThreadPollAdd",
+          "callee": "ioctl",
+          "lineNumber": 577
+        },
+        {
+          "caller": "HdfListenThreadPollAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 578
+        },
+        {
+          "caller": "HdfListenThreadPollAdd",
+          "callee": "strerror",
+          "lineNumber": 579
+        },
+        {
+          "caller": "HdfListenThreadPollAdd",
+          "callee": "HdfAdapterStartListenIoctl",
+          "lineNumber": 586
+        },
+        {
+          "caller": "HdfListenThreadPollAdd",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 592
+        },
+        {
+          "caller": "HdfListenThreadPollAdd",
+          "callee": "DListRemove",
+          "lineNumber": 596
+        },
+        {
+          "caller": "HdfListenThreadPollAdd",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 597
+        },
+        {
+          "caller": "HdfListenThreadPollDel",
+          "callee": "DListRemove",
+          "lineNumber": 605
+        },
+        {
+          "caller": "HdfListenThreadPollDel",
+          "callee": "OsalMutexLock",
+          "lineNumber": 609
+        },
+        {
+          "caller": "HdfListenThreadPollDel",
+          "callee": "HdfAdapterStopListenIoctl",
+          "lineNumber": 618
+        },
+        {
+          "caller": "HdfListenThreadPollDel",
+          "callee": "ioctl",
+          "lineNumber": 619
+        },
+        {
+          "caller": "HdfListenThreadPollDel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 620
+        },
+        {
+          "caller": "HdfListenThreadPollDel",
+          "callee": "strerror",
+          "lineNumber": 621
+        },
+        {
+          "caller": "HdfListenThreadPollDel",
+          "callee": "DListRemove",
+          "lineNumber": 623
+        },
+        {
+          "caller": "HdfListenThreadPollDel",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 626
+        },
+        {
+          "caller": "HdfDevListenerThreadFree",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 632
+        },
+        {
+          "caller": "HdfDevListenerThreadFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 633
+        },
+        {
+          "caller": "HdfDevListenerThreadFree",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 634
+        },
+        {
+          "caller": "HdfDevListenerThreadFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 635
+        },
+        {
+          "caller": "HdfDevListenerThreadDestroy",
+          "callee": "OsalMutexLock",
+          "lineNumber": 648
+        },
+        {
+          "caller": "HdfDevListenerThreadDestroy",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 652
+        },
+        {
+          "caller": "HdfDevListenerThreadDestroy",
+          "callee": "HdfAdapterExitListenIoctl",
+          "lineNumber": 655
+        },
+        {
+          "caller": "HdfDevListenerThreadDestroy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 663
+        },
+        {
+          "caller": "HdfDevListenerThreadDestroy",
+          "callee": "OsalUSleep",
+          "lineNumber": 667
+        },
+        {
+          "caller": "HdfDevListenerThreadDestroy",
+          "callee": "HDF_LOGI",
+          "lineNumber": 671
+        },
+        {
+          "caller": "HdfDevListenerThreadDestroy",
+          "callee": "HdfDevListenerThreadFree",
+          "lineNumber": 672
+        },
+        {
+          "caller": "HdfDevListenerThreadDestroy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 675
+        },
+        {
+          "caller": "HdfDevListenerThreadDestroy",
+          "callee": "HdfDevListenerThreadFree",
+          "lineNumber": 684
+        },
+        {
+          "caller": "HdfSyscallAdapterDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 696
+        },
+        {
+          "caller": "HdfSyscallAdapterDispatch",
+          "callee": "HdfSbufGetData",
+          "lineNumber": 702
+        },
+        {
+          "caller": "HdfSyscallAdapterDispatch",
+          "callee": "HdfSbufGetCapacity",
+          "lineNumber": 703
+        },
+        {
+          "caller": "HdfSyscallAdapterDispatch",
+          "callee": "HdfSbufGetData",
+          "lineNumber": 709
+        },
+        {
+          "caller": "HdfSyscallAdapterDispatch",
+          "callee": "HdfSbufGetDataSize",
+          "lineNumber": 710
+        },
+        {
+          "caller": "HdfSyscallAdapterDispatch",
+          "callee": "ioctl",
+          "lineNumber": 719
+        },
+        {
+          "caller": "HdfSyscallAdapterDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 721
+        },
+        {
+          "caller": "HdfSyscallAdapterDispatch",
+          "callee": "HdfSbufSetDataSize",
+          "lineNumber": 725
+        },
+        {
+          "caller": "TrytoLoadIoService",
+          "callee": "HdfLoadDriverByServiceName",
+          "lineNumber": 733
+        },
+        {
+          "caller": "TrytoLoadIoService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 734
+        },
+        {
+          "caller": "TrytoLoadIoService",
+          "callee": "realpath",
+          "lineNumber": 739
+        },
+        {
+          "caller": "TrytoLoadIoService",
+          "callee": "OsalMSleep",
+          "lineNumber": 740
+        },
+        {
+          "caller": "TrytoLoadIoService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 744
+        },
+        {
+          "caller": "HdfIoServiceAdapterRecycle",
+          "callee": "HdfDevListenerThreadDestroy",
+          "lineNumber": 818
+        },
+        {
+          "caller": "HdfIoServiceAdapterRecycle",
+          "callee": "fdsan_close_with_tag",
+          "lineNumber": 823
+        },
+        {
+          "caller": "HdfIoServiceAdapterRecycle",
+          "callee": "close",
+          "lineNumber": 825
+        },
+        {
+          "caller": "HdfIoServiceAdapterRecycle",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 829
+        },
+        {
+          "caller": "HdfIoServiceAdapterRecycle",
+          "callee": "OsalMemFree",
+          "lineNumber": 830
+        },
+        {
+          "caller": "HdfIoServiceThreadBindLocked",
+          "callee": "HdfDevListenerThreadObtain",
+          "lineNumber": 837
+        },
+        {
+          "caller": "HdfIoServiceThreadBindLocked",
+          "callee": "HdfDevListenerThreadInit",
+          "lineNumber": 844
+        },
+        {
+          "caller": "HdfIoServiceStartListen",
+          "callee": "HdfIoServiceThreadBindLocked",
+          "lineNumber": 849
+        },
+        {
+          "caller": "HdfIoServiceStartListen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 850
+        },
+        {
+          "caller": "HdfIoServiceStartListen",
+          "callee": "HdfDevListenerThreadStart",
+          "lineNumber": 855
+        },
+        {
+          "caller": "AddListenerToAdapterLocked",
+          "callee": "HDF_LOGE",
+          "lineNumber": 863
+        },
+        {
+          "caller": "AddListenerToAdapterLocked",
+          "callee": "DLIST_FOR_EACH_ENTRY",
+          "lineNumber": 867
+        },
+        {
+          "caller": "AddListenerToAdapterLocked",
+          "callee": "HDF_LOGE",
+          "lineNumber": 869
+        },
+        {
+          "caller": "AddListenerToAdapterLocked",
+          "callee": "DListInsertTail",
+          "lineNumber": 873
+        },
+        {
+          "caller": "HdfDeviceRegisterEventListenerWithSchedPolicy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 885
+        },
+        {
+          "caller": "HdfDeviceRegisterEventListenerWithSchedPolicy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 890
+        },
+        {
+          "caller": "HdfDeviceRegisterEventListenerWithSchedPolicy",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 894
+        },
+        {
+          "caller": "HdfDeviceRegisterEventListenerWithSchedPolicy",
+          "callee": "OsalMutexLock",
+          "lineNumber": 897
+        },
+        {
+          "caller": "HdfDeviceRegisterEventListenerWithSchedPolicy",
+          "callee": "AddListenerToAdapterLocked",
+          "lineNumber": 898
+        },
+        {
+          "caller": "HdfDeviceRegisterEventListenerWithSchedPolicy",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 899
+        },
+        {
+          "caller": "HdfDeviceRegisterEventListenerWithSchedPolicy",
+          "callee": "HdfIoServiceGroupThreadStart",
+          "lineNumber": 905
+        },
+        {
+          "caller": "HdfDeviceRegisterEventListenerWithSchedPolicy",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 906
+        },
+        {
+          "caller": "HdfDeviceRegisterEventListenerWithSchedPolicy",
+          "callee": "HdfIoServiceStartListen",
+          "lineNumber": 910
+        },
+        {
+          "caller": "HdfDeviceRegisterEventListenerWithSchedPolicy",
+          "callee": "DListRemove",
+          "lineNumber": 911
+        },
+        {
+          "caller": "HdfDeviceRegisterEventListenerWithSchedPolicy",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 915
+        },
+        {
+          "caller": "HdfDeviceRegisterEventListener",
+          "callee": "HdfDeviceRegisterEventListenerWithSchedPolicy",
+          "lineNumber": 921
+        },
+        {
+          "caller": "HdfDeviceUnregisterEventListener",
+          "callee": "HDF_LOGE",
+          "lineNumber": 932
+        },
+        {
+          "caller": "HdfDeviceUnregisterEventListener",
+          "callee": "OsalMutexLock",
+          "lineNumber": 937
+        },
+        {
+          "caller": "HdfDeviceUnregisterEventListener",
+          "callee": "DListRemove",
+          "lineNumber": 939
+        },
+        {
+          "caller": "HdfDeviceUnregisterEventListener",
+          "callee": "DListIsEmpty",
+          "lineNumber": 941
+        },
+        {
+          "caller": "HdfDeviceUnregisterEventListener",
+          "callee": "HdfDevListenerThreadDestroy",
+          "lineNumber": 942
+        },
+        {
+          "caller": "HdfDeviceUnregisterEventListener",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 945
+        },
+        {
+          "caller": "HdfIoServiceGroupRecycle",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 973
+        },
+        {
+          "caller": "HdfIoServiceGroupRecycle",
+          "callee": "OsalMutexLock",
+          "lineNumber": 974
+        },
+        {
+          "caller": "HdfIoServiceGroupRecycle",
+          "callee": "HdfDevListenerThreadDestroy",
+          "lineNumber": 976
+        },
+        {
+          "caller": "HdfIoServiceGroupRecycle",
+          "callee": "DLIST_FOR_EACH_ENTRY_SAFE",
+          "lineNumber": 981
+        },
+        {
+          "caller": "HdfIoServiceGroupRecycle",
+          "callee": "DListRemove",
+          "lineNumber": 982
+        },
+        {
+          "caller": "HdfIoServiceGroupRecycle",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 986
+        },
+        {
+          "caller": "HdfIoServiceGroupRecycle",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 988
+        },
+        {
+          "caller": "HdfIoServiceGroupRecycle",
+          "callee": "OsalMemFree",
+          "lineNumber": 989
+        },
+        {
+          "caller": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1000
+        },
+        {
+          "caller": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1005
+        },
+        {
+          "caller": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 1008
+        },
+        {
+          "caller": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "callee": "OsalMutexLock",
+          "lineNumber": 1010
+        },
+        {
+          "caller": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "callee": "HdfIoServiceGroupThreadInit",
+          "lineNumber": 1011
+        },
+        {
+          "caller": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1012
+        },
+        {
+          "caller": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 1013
+        },
+        {
+          "caller": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "callee": "OsalMutexLock",
+          "lineNumber": 1021
+        },
+        {
+          "caller": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "callee": "DLIST_FOR_EACH_ENTRY",
+          "lineNumber": 1023
+        },
+        {
+          "caller": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1025
+        },
+        {
+          "caller": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "callee": "DListInsertTail",
+          "lineNumber": 1030
+        },
+        {
+          "caller": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "callee": "DListIsEmpty",
+          "lineNumber": 1031
+        },
+        {
+          "caller": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "callee": "HdfDevListenerThreadStart",
+          "lineNumber": 1032
+        },
+        {
+          "caller": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "callee": "DListRemove",
+          "lineNumber": 1034
+        },
+        {
+          "caller": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 1039
+        },
+        {
+          "caller": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 1040
+        },
+        {
+          "caller": "HdfIoServiceGroupRegisterListener",
+          "callee": "HdfIoServiceGroupRegisterListenerWithSchedPolicy",
+          "lineNumber": 1046
+        },
+        {
+          "caller": "GetListenerCount",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1055
+        },
+        {
+          "caller": "GetListenerCount",
+          "callee": "OsalMutexLock",
+          "lineNumber": 1059
+        },
+        {
+          "caller": "GetListenerCount",
+          "callee": "DLIST_FOR_EACH_ENTRY",
+          "lineNumber": 1061
+        },
+        {
+          "caller": "GetListenerCount",
+          "callee": "DLIST_FOR_EACH_ENTRY",
+          "lineNumber": 1069
+        },
+        {
+          "caller": "GetListenerCount",
+          "callee": "OsalMutexLock",
+          "lineNumber": 1070
+        },
+        {
+          "caller": "GetListenerCount",
+          "callee": "DLIST_FOR_EACH_ENTRY",
+          "lineNumber": 1071
+        },
+        {
+          "caller": "GetListenerCount",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 1074
+        },
+        {
+          "caller": "GetListenerCount",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 1077
+        },
+        {
+          "caller": "HdfIoServiceGroupUnregisterListener",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1090
+        },
+        {
+          "caller": "HdfIoServiceGroupUnregisterListener",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 1094
+        },
+        {
+          "caller": "HdfIoServiceGroupUnregisterListener",
+          "callee": "OsalMutexLock",
+          "lineNumber": 1096
+        },
+        {
+          "caller": "HdfIoServiceGroupUnregisterListener",
+          "callee": "DListRemove",
+          "lineNumber": 1099
+        },
+        {
+          "caller": "HdfIoServiceGroupUnregisterListener",
+          "callee": "GetListenerCount",
+          "lineNumber": 1101
+        },
+        {
+          "caller": "HdfIoServiceGroupUnregisterListener",
+          "callee": "HdfDevListenerThreadDestroy",
+          "lineNumber": 1102
+        },
+        {
+          "caller": "HdfIoServiceGroupUnregisterListener",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 1105
+        },
+        {
+          "caller": "HdfIoServiceGroupAddService",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 1116
+        },
+        {
+          "caller": "HdfIoServiceGroupAddService",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 1117
+        },
+        {
+          "caller": "HdfIoServiceGroupAddService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1120
+        },
+        {
+          "caller": "HdfIoServiceGroupAddService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1125
+        },
+        {
+          "caller": "HdfIoServiceGroupAddService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1130
+        },
+        {
+          "caller": "HdfIoServiceGroupAddService",
+          "callee": "OsalMutexLock",
+          "lineNumber": 1134
+        },
+        {
+          "caller": "HdfIoServiceGroupAddService",
+          "callee": "HdfIoServiceGroupThreadInit",
+          "lineNumber": 1135
+        },
+        {
+          "caller": "HdfIoServiceGroupAddService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1136
+        },
+        {
+          "caller": "HdfIoServiceGroupAddService",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 1137
+        },
+        {
+          "caller": "HdfIoServiceGroupAddService",
+          "callee": "HdfListenThreadPollAdd",
+          "lineNumber": 1142
+        },
+        {
+          "caller": "HdfIoServiceGroupAddService",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 1144
+        },
+        {
+          "caller": "HdfIoServiceGroupAddService",
+          "callee": "OsalMutexLock",
+          "lineNumber": 1150
+        },
+        {
+          "caller": "HdfIoServiceGroupAddService",
+          "callee": "DListIsEmpty",
+          "lineNumber": 1151
+        },
+        {
+          "caller": "HdfIoServiceGroupAddService",
+          "callee": "DListIsEmpty",
+          "lineNumber": 1151
+        },
+        {
+          "caller": "HdfIoServiceGroupAddService",
+          "callee": "HdfDevListenerThreadStart",
+          "lineNumber": 1153
+        },
+        {
+          "caller": "HdfIoServiceGroupAddService",
+          "callee": "HdfListenThreadPollDel",
+          "lineNumber": 1155
+        },
+        {
+          "caller": "HdfIoServiceGroupAddService",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 1158
+        },
+        {
+          "caller": "HdfIoServiceGroupAddService",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 1159
+        },
+        {
+          "caller": "HdfIoServiceGroupRemoveService",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 1168
+        },
+        {
+          "caller": "HdfIoServiceGroupRemoveService",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 1169
+        },
+        {
+          "caller": "HdfIoServiceGroupRemoveService",
+          "callee": "OsalMutexLock",
+          "lineNumber": 1174
+        },
+        {
+          "caller": "HdfIoServiceGroupRemoveService",
+          "callee": "HaveOnlyOneElement",
+          "lineNumber": 1175
+        },
+        {
+          "caller": "HdfIoServiceGroupRemoveService",
+          "callee": "HdfDevListenerThreadDestroy",
+          "lineNumber": 1176
+        },
+        {
+          "caller": "HdfIoServiceGroupRemoveService",
+          "callee": "DListRemove",
+          "lineNumber": 1178
+        },
+        {
+          "caller": "HdfIoServiceGroupRemoveService",
+          "callee": "HdfListenThreadPollDel",
+          "lineNumber": 1181
+        },
+        {
+          "caller": "HdfIoServiceGroupRemoveService",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 1183
+        },
+        {
+          "caller": "HdfIoserviceGetListenerCount",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 1193
+        },
+        {
+          "caller": "HdfIoserviceGetListenerCount",
+          "callee": "OsalMutexLock",
+          "lineNumber": 1195
+        },
+        {
+          "caller": "HdfIoserviceGetListenerCount",
+          "callee": "DListGetCount",
+          "lineNumber": 1196
+        },
+        {
+          "caller": "HdfIoserviceGetListenerCount",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 1197
+        },
+        {
+          "caller": "HdfIoserviceGroupGetListenerCount",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 1207
+        },
+        {
+          "caller": "HdfIoserviceGroupGetListenerCount",
+          "callee": "OsalMutexLock",
+          "lineNumber": 1208
+        },
+        {
+          "caller": "HdfIoserviceGroupGetListenerCount",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 1210
+        },
+        {
+          "caller": "HdfIoserviceGroupGetListenerCount",
+          "callee": "GetListenerCount",
+          "lineNumber": 1213
+        },
+        {
+          "caller": "HdfIoserviceGroupGetListenerCount",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 1214
+        },
+        {
+          "caller": "HdfIoserviceGroupGetServiceCount",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 1224
+        },
+        {
+          "caller": "HdfIoserviceGroupGetServiceCount",
+          "callee": "OsalMutexLock",
+          "lineNumber": 1226
+        },
+        {
+          "caller": "HdfIoserviceGroupGetServiceCount",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 1228
+        },
+        {
+          "caller": "HdfIoserviceGroupGetServiceCount",
+          "callee": "OsalMutexLock",
+          "lineNumber": 1232
+        },
+        {
+          "caller": "HdfIoserviceGroupGetServiceCount",
+          "callee": "DListGetCount",
+          "lineNumber": 1233
+        },
+        {
+          "caller": "HdfIoserviceGroupGetServiceCount",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 1234
+        },
+        {
+          "caller": "HdfIoserviceGroupGetServiceCount",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 1236
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 13,
+        "functionCount": 41,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/adapter/vnode/include/hdf_vnode_adapter.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 33,
+      "nonEmptyLines": 27,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/adapter/vnode/src/hdf_vnode_adapter.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 826,
+      "nonEmptyLines": 721,
+      "functions": [
+        {
+          "name": "HdfKIoServiceDispatch",
+          "startLine": 55,
+          "endLine": 71,
+          "params": [
+            "service",
+            "cmdId",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "HdfIoServiceAdapterRecycle",
+          "startLine": 123,
+          "endLine": 137,
+          "params": [
+            "ioService"
+          ]
+        },
+        {
+          "name": "HdfSbufCopyToUser",
+          "startLine": 168,
+          "endLine": 185,
+          "params": [
+            "sbuf",
+            "dstUser",
+            "dstUserSize"
+          ]
+        },
+        {
+          "name": "DevEventFree",
+          "startLine": 187,
+          "endLine": 197,
+          "params": [
+            "event"
+          ]
+        },
+        {
+          "name": "HdfVNodeAdapterServCall",
+          "startLine": 199,
+          "endLine": 252,
+          "params": [
+            "client",
+            "arg"
+          ]
+        },
+        {
+          "name": "EventDataProcess",
+          "startLine": 254,
+          "endLine": 274,
+          "params": [
+            "event",
+            "bwr",
+            "bwrUser"
+          ]
+        },
+        {
+          "name": "ReadDeviceEventInRingBuffer",
+          "startLine": 276,
+          "endLine": 312,
+          "params": [
+            "client",
+            "bwr",
+            "bwrUser"
+          ]
+        },
+        {
+          "name": "ReadDeviceEventInEventQueue",
+          "startLine": 314,
+          "endLine": 338,
+          "params": [
+            "client",
+            "bwr",
+            "bwrUser"
+          ]
+        },
+        {
+          "name": "HdfVNodeAdapterReadDevEvent",
+          "startLine": 340,
+          "endLine": 366,
+          "params": [
+            "client",
+            "arg"
+          ]
+        },
+        {
+          "name": "HdfVnodeAdapterDropOldEventLocked",
+          "startLine": 368,
+          "endLine": 379,
+          "params": [
+            "client"
+          ]
+        },
+        {
+          "name": "VNodeAdapterSendDevEventToClient",
+          "startLine": 381,
+          "endLine": 413,
+          "params": [
+            "vnodeClient",
+            "id",
+            "data"
+          ]
+        },
+        {
+          "name": "DropOldEventInRingBuffer",
+          "startLine": 415,
+          "endLine": 437,
+          "params": [
+            "vnodeClient"
+          ]
+        },
+        {
+          "name": "AddEventToRingBuffer",
+          "startLine": 439,
+          "endLine": 452,
+          "params": [
+            "vnodeClient",
+            "event"
+          ]
+        },
+        {
+          "name": "VNodeAdapterSendDevEventToClientNoLock",
+          "startLine": 454,
+          "endLine": 480,
+          "params": [
+            "vnodeClient",
+            "id",
+            "data"
+          ]
+        },
+        {
+          "name": "HdfVNodeAdapterSendDevEvent",
+          "startLine": 482,
+          "endLine": 503,
+          "params": [
+            "adapter",
+            "vnodeClient",
+            "id",
+            "data"
+          ]
+        },
+        {
+          "name": "HdfVNodeAdapterSendDevEventNoLock",
+          "startLine": 505,
+          "endLine": 516,
+          "params": [
+            "adapter",
+            "vnodeClient",
+            "id",
+            "data"
+          ]
+        },
+        {
+          "name": "HdfVNodeAdapterClientStartListening",
+          "startLine": 518,
+          "endLine": 523,
+          "params": [
+            "client"
+          ]
+        },
+        {
+          "name": "HdfVnodeCleanEventQueue",
+          "startLine": 525,
+          "endLine": 533,
+          "params": [
+            "client"
+          ]
+        },
+        {
+          "name": "HdfVNodeAdapterClientStopListening",
+          "startLine": 535,
+          "endLine": 542,
+          "params": [
+            "client"
+          ]
+        },
+        {
+          "name": "HdfVNodeAdapterClientExitListening",
+          "startLine": 544,
+          "endLine": 551,
+          "params": [
+            "client"
+          ]
+        },
+        {
+          "name": "HdfVNodeAdapterClientWakeup",
+          "startLine": 553,
+          "endLine": 563,
+          "params": [
+            "client"
+          ]
+        },
+        {
+          "name": "HdfVNodeAdapterIoctl",
+          "startLine": 565,
+          "endLine": 593,
+          "params": [
+            "filep",
+            "cmd",
+            "arg"
+          ]
+        },
+        {
+          "name": "HdfDestoryVNodeAdapterClient",
+          "startLine": 627,
+          "endLine": 646,
+          "params": [
+            "client"
+          ]
+        },
+        {
+          "name": "HdfVNodeAdapterOpen",
+          "startLine": 648,
+          "endLine": 673,
+          "params": [
+            "cdev",
+            "filep"
+          ]
+        },
+        {
+          "name": "HdfVNodeAdapterPoll",
+          "startLine": 675,
+          "endLine": 698,
+          "params": [
+            "filep",
+            "wait"
+          ]
+        },
+        {
+          "name": "HdfVNodeAdapterClose",
+          "startLine": 700,
+          "endLine": 712,
+          "params": [
+            "cdev",
+            "filep"
+          ]
+        },
+        {
+          "name": "HdfIoServiceAdapterRemove",
+          "startLine": 781,
+          "endLine": 793,
+          "params": [
+            "service"
+          ]
+        },
+        {
+          "name": "HdfDeviceSendEvent",
+          "startLine": 795,
+          "endLine": 811,
+          "params": [
+            "deviceObject",
+            "id",
+            "data"
+          ]
+        },
+        {
+          "name": "HdfDeviceSendEventToClient",
+          "startLine": 813,
+          "endLine": 826,
+          "params": [
+            "client",
+            "id",
+            "data"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfVNodeAdapterClient",
+          "startLine": 33,
+          "endLine": 48,
+          "methods": [],
+          "properties": [
+            "adapter",
+            "ioServiceClient",
+            "pollWait",
+            "serv",
+            "mutex",
+            "eventQueue",
+            "listNode",
+            "eventQueueSize",
+            "wakeup",
+            "status",
+            "eventRingBuffer",
+            "readCursor",
+            "writeCursor",
+            "writeHeadEvent"
+          ]
+        },
+        {
+          "name": "HdfIoServiceKClient",
+          "startLine": 50,
+          "endLine": 53,
+          "methods": [],
+          "properties": [
+            "ioService",
+            "client"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfVNodeAdapterClient",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "HdfIoServiceKClient",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "HdfKIoServiceDispatch",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "HdfIoServiceAdapterRecycle",
+          "line": 123,
+          "isDefault": false
+        },
+        {
+          "name": "HdfVNodeAdapterOpen",
+          "line": 648,
+          "isDefault": false
+        },
+        {
+          "name": "HdfIoServiceAdapterRemove",
+          "line": 781,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDeviceSendEvent",
+          "line": 795,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDeviceSendEventToClient",
+          "line": 813,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfKIoServiceDispatch",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 64
+        },
+        {
+          "caller": "HdfKIoServiceDispatch",
+          "callee": "Dispatch",
+          "lineNumber": 70
+        },
+        {
+          "caller": "HdfIoServiceAdapterRecycle",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 131
+        },
+        {
+          "caller": "HdfIoServiceAdapterRecycle",
+          "callee": "Release",
+          "lineNumber": 134
+        },
+        {
+          "caller": "HdfIoServiceAdapterRecycle",
+          "callee": "OsalMemFree",
+          "lineNumber": 136
+        },
+        {
+          "caller": "HdfSbufCopyToUser",
+          "callee": "HdfSbufGetDataSize",
+          "lineNumber": 170
+        },
+        {
+          "caller": "HdfSbufCopyToUser",
+          "callee": "HDF_LOGE",
+          "lineNumber": 175
+        },
+        {
+          "caller": "HdfSbufCopyToUser",
+          "callee": "CopyToUser",
+          "lineNumber": 179
+        },
+        {
+          "caller": "HdfSbufCopyToUser",
+          "callee": "HdfSbufGetData",
+          "lineNumber": 179
+        },
+        {
+          "caller": "HdfSbufCopyToUser",
+          "callee": "HDF_LOGE",
+          "lineNumber": 180
+        },
+        {
+          "caller": "DevEventFree",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 193
+        },
+        {
+          "caller": "DevEventFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 196
+        },
+        {
+          "caller": "HdfVNodeAdapterServCall",
+          "callee": "CopyFromUser",
+          "lineNumber": 216
+        },
+        {
+          "caller": "HdfVNodeAdapterServCall",
+          "callee": "HDF_LOGE",
+          "lineNumber": 217
+        },
+        {
+          "caller": "HdfVNodeAdapterServCall",
+          "callee": "HdfSbufCopyFromUser",
+          "lineNumber": 224
+        },
+        {
+          "caller": "HdfVNodeAdapterServCall",
+          "callee": "HDF_LOGE",
+          "lineNumber": 226
+        },
+        {
+          "caller": "HdfVNodeAdapterServCall",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 229
+        },
+        {
+          "caller": "HdfVNodeAdapterServCall",
+          "callee": "HDF_LOGE",
+          "lineNumber": 231
+        },
+        {
+          "caller": "HdfVNodeAdapterServCall",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 232
+        },
+        {
+          "caller": "HdfVNodeAdapterServCall",
+          "callee": "HdfSbufWriteUint64",
+          "lineNumber": 235
+        },
+        {
+          "caller": "HdfVNodeAdapterServCall",
+          "callee": "Dispatch",
+          "lineNumber": 236
+        },
+        {
+          "caller": "HdfVNodeAdapterServCall",
+          "callee": "HdfSbufCopyToUser",
+          "lineNumber": 238
+        },
+        {
+          "caller": "HdfVNodeAdapterServCall",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 239
+        },
+        {
+          "caller": "HdfVNodeAdapterServCall",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 240
+        },
+        {
+          "caller": "HdfVNodeAdapterServCall",
+          "callee": "HdfSbufGetDataSize",
+          "lineNumber": 243
+        },
+        {
+          "caller": "HdfVNodeAdapterServCall",
+          "callee": "CopyToUser",
+          "lineNumber": 244
+        },
+        {
+          "caller": "HdfVNodeAdapterServCall",
+          "callee": "HDF_LOGE",
+          "lineNumber": 245
+        },
+        {
+          "caller": "HdfVNodeAdapterServCall",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 249
+        },
+        {
+          "caller": "HdfVNodeAdapterServCall",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 250
+        },
+        {
+          "caller": "EventDataProcess",
+          "callee": "HdfSbufGetDataSize",
+          "lineNumber": 257
+        },
+        {
+          "caller": "EventDataProcess",
+          "callee": "HdfSbufCopyToUser",
+          "lineNumber": 262
+        },
+        {
+          "caller": "EventDataProcess",
+          "callee": "CopyToUser",
+          "lineNumber": 268
+        },
+        {
+          "caller": "EventDataProcess",
+          "callee": "HDF_LOGE",
+          "lineNumber": 269
+        },
+        {
+          "caller": "ReadDeviceEventInRingBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 289
+        },
+        {
+          "caller": "ReadDeviceEventInRingBuffer",
+          "callee": "__sync_bool_compare_and_swap",
+          "lineNumber": 294
+        },
+        {
+          "caller": "ReadDeviceEventInRingBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 297
+        },
+        {
+          "caller": "ReadDeviceEventInRingBuffer",
+          "callee": "EventDataProcess",
+          "lineNumber": 301
+        },
+        {
+          "caller": "ReadDeviceEventInRingBuffer",
+          "callee": "__sync_bool_compare_and_swap",
+          "lineNumber": 303
+        },
+        {
+          "caller": "ReadDeviceEventInRingBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 304
+        },
+        {
+          "caller": "ReadDeviceEventInRingBuffer",
+          "callee": "DevEventFree",
+          "lineNumber": 305
+        },
+        {
+          "caller": "ReadDeviceEventInRingBuffer",
+          "callee": "DevEventFree",
+          "lineNumber": 309
+        },
+        {
+          "caller": "ReadDeviceEventInEventQueue",
+          "callee": "OsalMutexLock",
+          "lineNumber": 320
+        },
+        {
+          "caller": "ReadDeviceEventInEventQueue",
+          "callee": "DListIsEmpty",
+          "lineNumber": 321
+        },
+        {
+          "caller": "ReadDeviceEventInEventQueue",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 322
+        },
+        {
+          "caller": "ReadDeviceEventInEventQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 323
+        },
+        {
+          "caller": "ReadDeviceEventInEventQueue",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 326
+        },
+        {
+          "caller": "ReadDeviceEventInEventQueue",
+          "callee": "EventDataProcess",
+          "lineNumber": 327
+        },
+        {
+          "caller": "ReadDeviceEventInEventQueue",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 329
+        },
+        {
+          "caller": "ReadDeviceEventInEventQueue",
+          "callee": "DListRemove",
+          "lineNumber": 332
+        },
+        {
+          "caller": "ReadDeviceEventInEventQueue",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 334
+        },
+        {
+          "caller": "ReadDeviceEventInEventQueue",
+          "callee": "DevEventFree",
+          "lineNumber": 335
+        },
+        {
+          "caller": "HdfVNodeAdapterReadDevEvent",
+          "callee": "CopyFromUser",
+          "lineNumber": 350
+        },
+        {
+          "caller": "HdfVNodeAdapterReadDevEvent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 351
+        },
+        {
+          "caller": "HdfVNodeAdapterReadDevEvent",
+          "callee": "DListIsEmpty",
+          "lineNumber": 359
+        },
+        {
+          "caller": "HdfVNodeAdapterReadDevEvent",
+          "callee": "ReadDeviceEventInEventQueue",
+          "lineNumber": 360
+        },
+        {
+          "caller": "HdfVNodeAdapterReadDevEvent",
+          "callee": "ReadDeviceEventInRingBuffer",
+          "lineNumber": 362
+        },
+        {
+          "caller": "HdfVnodeAdapterDropOldEventLocked",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 370
+        },
+        {
+          "caller": "HdfVnodeAdapterDropOldEventLocked",
+          "callee": "HDF_LOGE",
+          "lineNumber": 373
+        },
+        {
+          "caller": "HdfVnodeAdapterDropOldEventLocked",
+          "callee": "DListRemove",
+          "lineNumber": 376
+        },
+        {
+          "caller": "HdfVnodeAdapterDropOldEventLocked",
+          "callee": "DevEventFree",
+          "lineNumber": 377
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClient",
+          "callee": "OsalMutexLock",
+          "lineNumber": 386
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClient",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 388
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClient",
+          "callee": "HdfVnodeAdapterDropOldEventLocked",
+          "lineNumber": 392
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClient",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 394
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClient",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 396
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClient",
+          "callee": "HdfSbufCopy",
+          "lineNumber": 400
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClient",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 402
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClient",
+          "callee": "HDF_LOGE",
+          "lineNumber": 403
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClient",
+          "callee": "OsalMemFree",
+          "lineNumber": 404
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClient",
+          "callee": "DListInsertTail",
+          "lineNumber": 407
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClient",
+          "callee": "wake_up_interruptible",
+          "lineNumber": 409
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClient",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 410
+        },
+        {
+          "caller": "DropOldEventInRingBuffer",
+          "callee": "__sync_bool_compare_and_swap",
+          "lineNumber": 428
+        },
+        {
+          "caller": "DropOldEventInRingBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 433
+        },
+        {
+          "caller": "DropOldEventInRingBuffer",
+          "callee": "DevEventFree",
+          "lineNumber": 435
+        },
+        {
+          "caller": "AddEventToRingBuffer",
+          "callee": "__sync_bool_compare_and_swap",
+          "lineNumber": 448
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClientNoLock",
+          "callee": "DropOldEventInRingBuffer",
+          "lineNumber": 462
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClientNoLock",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 464
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClientNoLock",
+          "callee": "HdfSbufCopy",
+          "lineNumber": 469
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClientNoLock",
+          "callee": "HDF_LOGE",
+          "lineNumber": 471
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClientNoLock",
+          "callee": "OsalMemFree",
+          "lineNumber": 472
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClientNoLock",
+          "callee": "AddEventToRingBuffer",
+          "lineNumber": 476
+        },
+        {
+          "caller": "VNodeAdapterSendDevEventToClientNoLock",
+          "callee": "wake_up_interruptible",
+          "lineNumber": 477
+        },
+        {
+          "caller": "HdfVNodeAdapterSendDevEvent",
+          "callee": "HdfSbufGetDataSize",
+          "lineNumber": 488
+        },
+        {
+          "caller": "HdfVNodeAdapterSendDevEvent",
+          "callee": "OsalMutexLock",
+          "lineNumber": 491
+        },
+        {
+          "caller": "HdfVNodeAdapterSendDevEvent",
+          "callee": "DLIST_FOR_EACH_ENTRY",
+          "lineNumber": 492
+        },
+        {
+          "caller": "HdfVNodeAdapterSendDevEvent",
+          "callee": "VNodeAdapterSendDevEventToClient",
+          "lineNumber": 496
+        },
+        {
+          "caller": "HdfVNodeAdapterSendDevEvent",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 501
+        },
+        {
+          "caller": "HdfVNodeAdapterSendDevEventNoLock",
+          "callee": "HdfSbufGetDataSize",
+          "lineNumber": 508
+        },
+        {
+          "caller": "HdfVNodeAdapterSendDevEventNoLock",
+          "callee": "VNodeAdapterSendDevEventToClientNoLock",
+          "lineNumber": 512
+        },
+        {
+          "caller": "HdfVNodeAdapterClientStartListening",
+          "callee": "OsalMutexLock",
+          "lineNumber": 520
+        },
+        {
+          "caller": "HdfVNodeAdapterClientStartListening",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 522
+        },
+        {
+          "caller": "HdfVnodeCleanEventQueue",
+          "callee": "DLIST_FOR_EACH_ENTRY_SAFE",
+          "lineNumber": 529
+        },
+        {
+          "caller": "HdfVnodeCleanEventQueue",
+          "callee": "DListRemove",
+          "lineNumber": 530
+        },
+        {
+          "caller": "HdfVnodeCleanEventQueue",
+          "callee": "DevEventFree",
+          "lineNumber": 531
+        },
+        {
+          "caller": "HdfVNodeAdapterClientStopListening",
+          "callee": "OsalMutexLock",
+          "lineNumber": 537
+        },
+        {
+          "caller": "HdfVNodeAdapterClientStopListening",
+          "callee": "HdfVnodeCleanEventQueue",
+          "lineNumber": 539
+        },
+        {
+          "caller": "HdfVNodeAdapterClientStopListening",
+          "callee": "wake_up_interruptible",
+          "lineNumber": 540
+        },
+        {
+          "caller": "HdfVNodeAdapterClientStopListening",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 541
+        },
+        {
+          "caller": "HdfVNodeAdapterClientExitListening",
+          "callee": "OsalMutexLock",
+          "lineNumber": 546
+        },
+        {
+          "caller": "HdfVNodeAdapterClientExitListening",
+          "callee": "HdfVnodeCleanEventQueue",
+          "lineNumber": 548
+        },
+        {
+          "caller": "HdfVNodeAdapterClientExitListening",
+          "callee": "wake_up_interruptible",
+          "lineNumber": 549
+        },
+        {
+          "caller": "HdfVNodeAdapterClientExitListening",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 550
+        },
+        {
+          "caller": "HdfVNodeAdapterClientWakeup",
+          "callee": "OsalMutexLock",
+          "lineNumber": 555
+        },
+        {
+          "caller": "HdfVNodeAdapterClientWakeup",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 557
+        },
+        {
+          "caller": "HdfVNodeAdapterClientWakeup",
+          "callee": "wake_up_interruptible",
+          "lineNumber": 561
+        },
+        {
+          "caller": "HdfVNodeAdapterClientWakeup",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 562
+        },
+        {
+          "caller": "HdfVNodeAdapterIoctl",
+          "callee": "OsalGetFilePriv",
+          "lineNumber": 567
+        },
+        {
+          "caller": "HdfVNodeAdapterIoctl",
+          "callee": "HdfVNodeAdapterServCall",
+          "lineNumber": 573
+        },
+        {
+          "caller": "HdfVNodeAdapterIoctl",
+          "callee": "HdfVNodeAdapterReadDevEvent",
+          "lineNumber": 575
+        },
+        {
+          "caller": "HdfVNodeAdapterIoctl",
+          "callee": "HdfVNodeAdapterClientStartListening",
+          "lineNumber": 577
+        },
+        {
+          "caller": "HdfVNodeAdapterIoctl",
+          "callee": "HdfVNodeAdapterClientStopListening",
+          "lineNumber": 580
+        },
+        {
+          "caller": "HdfVNodeAdapterIoctl",
+          "callee": "HdfVNodeAdapterClientWakeup",
+          "lineNumber": 583
+        },
+        {
+          "caller": "HdfVNodeAdapterIoctl",
+          "callee": "HdfVNodeAdapterClientExitListening",
+          "lineNumber": 586
+        },
+        {
+          "caller": "HdfDestoryVNodeAdapterClient",
+          "callee": "OsalMutexLock",
+          "lineNumber": 634
+        },
+        {
+          "caller": "HdfDestoryVNodeAdapterClient",
+          "callee": "DListRemove",
+          "lineNumber": 635
+        },
+        {
+          "caller": "HdfDestoryVNodeAdapterClient",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 636
+        },
+        {
+          "caller": "HdfDestoryVNodeAdapterClient",
+          "callee": "OsalMutexLock",
+          "lineNumber": 638
+        },
+        {
+          "caller": "HdfDestoryVNodeAdapterClient",
+          "callee": "DLIST_FOR_EACH_ENTRY_SAFE",
+          "lineNumber": 639
+        },
+        {
+          "caller": "HdfDestoryVNodeAdapterClient",
+          "callee": "DListRemove",
+          "lineNumber": 640
+        },
+        {
+          "caller": "HdfDestoryVNodeAdapterClient",
+          "callee": "DevEventFree",
+          "lineNumber": 641
+        },
+        {
+          "caller": "HdfDestoryVNodeAdapterClient",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 643
+        },
+        {
+          "caller": "HdfDestoryVNodeAdapterClient",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 644
+        },
+        {
+          "caller": "HdfDestoryVNodeAdapterClient",
+          "callee": "OsalMemFree",
+          "lineNumber": 645
+        },
+        {
+          "caller": "HdfVNodeAdapterOpen",
+          "callee": "OsalGetCdevPriv",
+          "lineNumber": 650
+        },
+        {
+          "caller": "HdfVNodeAdapterOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 655
+        },
+        {
+          "caller": "HdfVNodeAdapterOpen",
+          "callee": "HdfNewVNodeAdapterClient",
+          "lineNumber": 658
+        },
+        {
+          "caller": "HdfVNodeAdapterOpen",
+          "callee": "OsalSetFilePriv",
+          "lineNumber": 662
+        },
+        {
+          "caller": "HdfVNodeAdapterOpen",
+          "callee": "Open",
+          "lineNumber": 665
+        },
+        {
+          "caller": "HdfVNodeAdapterOpen",
+          "callee": "HdfDestoryVNodeAdapterClient",
+          "lineNumber": 667
+        },
+        {
+          "caller": "HdfVNodeAdapterPoll",
+          "callee": "OsalGetFilePriv",
+          "lineNumber": 678
+        },
+        {
+          "caller": "HdfVNodeAdapterPoll",
+          "callee": "poll_wait",
+          "lineNumber": 683
+        },
+        {
+          "caller": "HdfVNodeAdapterPoll",
+          "callee": "OsalMutexLock",
+          "lineNumber": 684
+        },
+        {
+          "caller": "HdfVNodeAdapterPoll",
+          "callee": "DListIsEmpty",
+          "lineNumber": 687
+        },
+        {
+          "caller": "HdfVNodeAdapterPoll",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 695
+        },
+        {
+          "caller": "HdfVNodeAdapterClose",
+          "callee": "OsalGetFilePriv",
+          "lineNumber": 704
+        },
+        {
+          "caller": "HdfVNodeAdapterClose",
+          "callee": "Release",
+          "lineNumber": 707
+        },
+        {
+          "caller": "HdfVNodeAdapterClose",
+          "callee": "HdfDestoryVNodeAdapterClient",
+          "lineNumber": 709
+        },
+        {
+          "caller": "HdfVNodeAdapterClose",
+          "callee": "OsalSetFilePriv",
+          "lineNumber": 710
+        },
+        {
+          "caller": "HdfIoServiceAdapterRemove",
+          "callee": "OsalUnregisterCdev",
+          "lineNumber": 786
+        },
+        {
+          "caller": "HdfIoServiceAdapterRemove",
+          "callee": "OsalFreeCdev",
+          "lineNumber": 787
+        },
+        {
+          "caller": "HdfIoServiceAdapterRemove",
+          "callee": "OsalMemFree",
+          "lineNumber": 788
+        },
+        {
+          "caller": "HdfIoServiceAdapterRemove",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 790
+        },
+        {
+          "caller": "HdfIoServiceAdapterRemove",
+          "callee": "OsalMemFree",
+          "lineNumber": 791
+        },
+        {
+          "caller": "HdfDeviceSendEvent",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 804
+        },
+        {
+          "caller": "HdfDeviceSendEvent",
+          "callee": "HdfVNodeAdapterSendDevEvent",
+          "lineNumber": 810
+        },
+        {
+          "caller": "HdfDeviceSendEventToClient",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 820
+        },
+        {
+          "caller": "HdfDeviceSendEventToClient",
+          "callee": "HdfVNodeAdapterSendDevEventNoLock",
+          "lineNumber": 825
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 29,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/core/common/include/host/hdf_device_section.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 36,
+      "nonEmptyLines": 30,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/common/include/manager/devmgr_service_start.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/common/include/manager/hdf_device_node_ext.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 24,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/common/src/buildin_config_entry.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 14,
+      "nonEmptyLines": 12,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/common/src/devlite_object_config.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 70,
+      "nonEmptyLines": 67,
+      "classes": [
+        {
+          "name": "HdfObjectCreator",
+          "startLine": 20,
+          "endLine": 20,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfObjectCreator",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/core/common/src/devmgr_service_start.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 154,
+      "nonEmptyLines": 138,
+      "functions": [
+        {
+          "name": "GetDeviceServiceNameByClass",
+          "startLine": 25,
+          "endLine": 41,
+          "params": [
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "ListAllService",
+          "startLine": 43,
+          "endLine": 53,
+          "params": [
+            "reply"
+          ]
+        },
+        {
+          "name": "ListAllDevice",
+          "startLine": 55,
+          "endLine": 64,
+          "params": [
+            "devMgrSvc",
+            "reply"
+          ]
+        },
+        {
+          "name": "DeviceManagerDispatch",
+          "startLine": 66,
+          "endLine": 105,
+          "params": [
+            "stub",
+            "code",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "DeviceManagerSetQuickLoad",
+          "startLine": 107,
+          "endLine": 110,
+          "params": [
+            "loadFlag"
+          ]
+        },
+        {
+          "name": "DeviceManagerIsQuickLoad",
+          "startLine": 112,
+          "endLine": 115,
+          "params": []
+        },
+        {
+          "name": "DeviceManagerStart",
+          "startLine": 117,
+          "endLine": 142,
+          "params": []
+        },
+        {
+          "name": "DeviceManagerStartStep2",
+          "startLine": 144,
+          "endLine": 153,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "DeviceManagerDispatch",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceManagerSetQuickLoad",
+          "line": 107,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceManagerIsQuickLoad",
+          "line": 112,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceManagerStart",
+          "line": 117,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceManagerStartStep2",
+          "line": 144,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GetDeviceServiceNameByClass",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 32
+        },
+        {
+          "caller": "GetDeviceServiceNameByClass",
+          "callee": "HDF_LOGE",
+          "lineNumber": 33
+        },
+        {
+          "caller": "GetDeviceServiceNameByClass",
+          "callee": "HdfSbufFlush",
+          "lineNumber": 37
+        },
+        {
+          "caller": "GetDeviceServiceNameByClass",
+          "callee": "DevSvcManagerListService",
+          "lineNumber": 38
+        },
+        {
+          "caller": "GetDeviceServiceNameByClass",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 39
+        },
+        {
+          "caller": "ListAllService",
+          "callee": "DevSvcManagerGetInstance",
+          "lineNumber": 45
+        },
+        {
+          "caller": "ListAllService",
+          "callee": "HdfSbufFlush",
+          "lineNumber": 49
+        },
+        {
+          "caller": "ListAllService",
+          "callee": "ListAllService",
+          "lineNumber": 50
+        },
+        {
+          "caller": "ListAllService",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 51
+        },
+        {
+          "caller": "ListAllDevice",
+          "callee": "HdfSbufFlush",
+          "lineNumber": 60
+        },
+        {
+          "caller": "ListAllDevice",
+          "callee": "ListAllDevice",
+          "lineNumber": 61
+        },
+        {
+          "caller": "ListAllDevice",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 62
+        },
+        {
+          "caller": "DeviceManagerDispatch",
+          "callee": "DevmgrServiceGetInstance",
+          "lineNumber": 70
+        },
+        {
+          "caller": "DeviceManagerDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 77
+        },
+        {
+          "caller": "DeviceManagerDispatch",
+          "callee": "OsalMutexLock",
+          "lineNumber": 80
+        },
+        {
+          "caller": "DeviceManagerDispatch",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 83
+        },
+        {
+          "caller": "DeviceManagerDispatch",
+          "callee": "DevSvcManagerClntSubscribeService",
+          "lineNumber": 84
+        },
+        {
+          "caller": "DeviceManagerDispatch",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 87
+        },
+        {
+          "caller": "DeviceManagerDispatch",
+          "callee": "DevSvcManagerClntUnsubscribeService",
+          "lineNumber": 88
+        },
+        {
+          "caller": "DeviceManagerDispatch",
+          "callee": "GetDeviceServiceNameByClass",
+          "lineNumber": 91
+        },
+        {
+          "caller": "DeviceManagerDispatch",
+          "callee": "ListAllService",
+          "lineNumber": 94
+        },
+        {
+          "caller": "DeviceManagerDispatch",
+          "callee": "ListAllDevice",
+          "lineNumber": 97
+        },
+        {
+          "caller": "DeviceManagerDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 100
+        },
+        {
+          "caller": "DeviceManagerDispatch",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 103
+        },
+        {
+          "caller": "DeviceManagerStart",
+          "callee": "DevmgrServiceGetInstance",
+          "lineNumber": 121
+        },
+        {
+          "caller": "DeviceManagerStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 124
+        },
+        {
+          "caller": "DeviceManagerStart",
+          "callee": "HdfIoServicePublish",
+          "lineNumber": 127
+        },
+        {
+          "caller": "DeviceManagerStart",
+          "callee": "StartService",
+          "lineNumber": 135
+        },
+        {
+          "caller": "DeviceManagerStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 137
+        },
+        {
+          "caller": "DeviceManagerStart",
+          "callee": "HdfPowerManagerInit",
+          "lineNumber": 141
+        },
+        {
+          "caller": "DeviceManagerStartStep2",
+          "callee": "DeviceManagerIsQuickLoad",
+          "lineNumber": 147
+        },
+        {
+          "caller": "DeviceManagerStartStep2",
+          "callee": "HDF_LOGW",
+          "lineNumber": 148
+        },
+        {
+          "caller": "DeviceManagerStartStep2",
+          "callee": "DevmgrServiceGetInstance",
+          "lineNumber": 151
+        },
+        {
+          "caller": "DeviceManagerStartStep2",
+          "callee": "DevmgrServiceLoadLeftDriver",
+          "lineNumber": 152
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 8,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/common/src/hdf_attribute_macro.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 231,
+      "nonEmptyLines": 196,
+      "functions": [
+        {
+          "name": "HdfHostListCompareMacro",
+          "startLine": 20,
+          "endLine": 30,
+          "params": [
+            "listEntryFirst",
+            "listEntrySecond"
+          ]
+        },
+        {
+          "name": "GetHostInfoMacro",
+          "startLine": 32,
+          "endLine": 46,
+          "params": [
+            "hostNode",
+            "hostInfo"
+          ]
+        },
+        {
+          "name": "AttributeManagerFreeDevHost",
+          "startLine": 48,
+          "endLine": 57,
+          "params": [
+            "hostMgr"
+          ]
+        },
+        {
+          "name": "HdfAttributeManagerGetHostList",
+          "startLine": 59,
+          "endLine": 101,
+          "params": [
+            "hostList"
+          ]
+        },
+        {
+          "name": "HdfDeviceListCompareMacro",
+          "startLine": 103,
+          "endLine": 113,
+          "params": [
+            "listEntryFirst",
+            "listEntrySecond"
+          ]
+        },
+        {
+          "name": "CheckDeviceInfoMacro",
+          "startLine": 115,
+          "endLine": 133,
+          "params": [
+            "deviceNodeInfo"
+          ]
+        },
+        {
+          "name": "GetDeviceNodeInfo",
+          "startLine": 135,
+          "endLine": 147,
+          "params": [
+            "deviceNode",
+            "deviceNodeInfo"
+          ]
+        },
+        {
+          "name": "GetDevcieNodeList",
+          "startLine": 149,
+          "endLine": 182,
+          "params": [
+            "device",
+            "hostClnt",
+            "deviceIdx"
+          ]
+        },
+        {
+          "name": "AttributeManagerFreeHost",
+          "startLine": 184,
+          "endLine": 199,
+          "params": [
+            "host"
+          ]
+        },
+        {
+          "name": "HdfAttributeManagerGetDeviceList",
+          "startLine": 201,
+          "endLine": 231,
+          "params": [
+            "hostClnt"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfAttributeManagerGetHostList",
+          "line": 59,
+          "isDefault": false
+        },
+        {
+          "name": "HdfAttributeManagerGetDeviceList",
+          "line": 201,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GetHostInfoMacro",
+          "callee": "strcmp",
+          "lineNumber": 36
+        },
+        {
+          "caller": "GetHostInfoMacro",
+          "callee": "HDF_LOGW",
+          "lineNumber": 37
+        },
+        {
+          "caller": "GetHostInfoMacro",
+          "callee": "HDF_LOGW",
+          "lineNumber": 41
+        },
+        {
+          "caller": "AttributeManagerFreeDevHost",
+          "callee": "DLIST_FOR_EACH_ENTRY_SAFE",
+          "lineNumber": 53
+        },
+        {
+          "caller": "AttributeManagerFreeDevHost",
+          "callee": "OsalMemFree",
+          "lineNumber": 54
+        },
+        {
+          "caller": "AttributeManagerFreeDevHost",
+          "callee": "OsalMemFree",
+          "lineNumber": 56
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 69
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "DListHeadInit",
+          "lineNumber": 74
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "HCS_FOREACH_CHILD_VARGS",
+          "lineNumber": 76
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "DLIST_FOR_EACH_ENTRY",
+          "lineNumber": 78
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "HdfHostInfoNewInstance",
+          "lineNumber": 79
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "HdfSListFlush",
+          "lineNumber": 81
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "HDF_LOGE",
+          "lineNumber": 82
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "GetHostInfoMacro",
+          "lineNumber": 86
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "HdfHostInfoFreeInstance",
+          "lineNumber": 87
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "HdfSListAddOrder",
+          "lineNumber": 92
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "HdfHostInfoFreeInstance",
+          "lineNumber": 93
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "AttributeManagerFreeDevHost",
+          "lineNumber": 98
+        },
+        {
+          "caller": "CheckDeviceInfoMacro",
+          "callee": "HDF_LOGE",
+          "lineNumber": 118
+        },
+        {
+          "caller": "CheckDeviceInfoMacro",
+          "callee": "HDF_LOGE",
+          "lineNumber": 123
+        },
+        {
+          "caller": "CheckDeviceInfoMacro",
+          "callee": "HDF_LOGE",
+          "lineNumber": 128
+        },
+        {
+          "caller": "CheckDeviceInfoMacro",
+          "callee": "strcmp",
+          "lineNumber": 132
+        },
+        {
+          "caller": "GetDeviceNodeInfo",
+          "callee": "CheckDeviceInfoMacro",
+          "lineNumber": 146
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "DLIST_FOR_EACH_ENTRY",
+          "lineNumber": 157
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "HdfDeviceInfoNewInstance",
+          "lineNumber": 158
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "GetDeviceNodeInfo",
+          "lineNumber": 162
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "HdfDeviceInfoFreeInstance",
+          "lineNumber": 163
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "HDF_LOGE",
+          "lineNumber": 164
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "MK_DEVID",
+          "lineNumber": 168
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "HdfSListAddOrder",
+          "lineNumber": 170
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "HDF_LOGE",
+          "lineNumber": 171
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "HdfDeviceInfoFreeInstance",
+          "lineNumber": 172
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "HdfSListAdd",
+          "lineNumber": 176
+        },
+        {
+          "caller": "AttributeManagerFreeHost",
+          "callee": "DLIST_FOR_EACH_ENTRY_SAFE",
+          "lineNumber": 191
+        },
+        {
+          "caller": "AttributeManagerFreeHost",
+          "callee": "DLIST_FOR_EACH_ENTRY_SAFE",
+          "lineNumber": 192
+        },
+        {
+          "caller": "AttributeManagerFreeHost",
+          "callee": "OsalMemFree",
+          "lineNumber": 194
+        },
+        {
+          "caller": "AttributeManagerFreeHost",
+          "callee": "OsalMemFree",
+          "lineNumber": 196
+        },
+        {
+          "caller": "AttributeManagerFreeHost",
+          "callee": "OsalMemFree",
+          "lineNumber": 198
+        },
+        {
+          "caller": "HdfAttributeManagerGetDeviceList",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 214
+        },
+        {
+          "caller": "HdfAttributeManagerGetDeviceList",
+          "callee": "DListHeadInit",
+          "lineNumber": 219
+        },
+        {
+          "caller": "HdfAttributeManagerGetDeviceList",
+          "callee": "HCS_FOREACH_CHILD_VARGS",
+          "lineNumber": 221
+        },
+        {
+          "caller": "HdfAttributeManagerGetDeviceList",
+          "callee": "DLIST_FOR_EACH_ENTRY",
+          "lineNumber": 223
+        },
+        {
+          "caller": "HdfAttributeManagerGetDeviceList",
+          "callee": "GetDevcieNodeList",
+          "lineNumber": 224
+        },
+        {
+          "caller": "HdfAttributeManagerGetDeviceList",
+          "callee": "AttributeManagerFreeHost",
+          "lineNumber": 229
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 10,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/common/src/hdf_attribute.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 239,
+      "nonEmptyLines": 212,
+      "functions": [
+        {
+          "name": "HdfHostListCompare",
+          "startLine": 31,
+          "endLine": 41,
+          "params": [
+            "listEntryFirst",
+            "listEntrySecond"
+          ]
+        },
+        {
+          "name": "GetHostInfo",
+          "startLine": 48,
+          "endLine": 62,
+          "params": [
+            "hostNode",
+            "hostInfo"
+          ]
+        },
+        {
+          "name": "HdfAttributeManagerGetHostList",
+          "startLine": 64,
+          "endLine": 99,
+          "params": [
+            "hostList"
+          ]
+        },
+        {
+          "name": "HdfDeviceListCompare",
+          "startLine": 101,
+          "endLine": 111,
+          "params": [
+            "listEntryFirst",
+            "listEntrySecond"
+          ]
+        },
+        {
+          "name": "CheckDeviceInfo",
+          "startLine": 139,
+          "endLine": 157,
+          "params": [
+            "deviceNodeInfo"
+          ]
+        },
+        {
+          "name": "GetDeviceNodeInfo",
+          "startLine": 159,
+          "endLine": 178,
+          "params": [
+            "deviceNode",
+            "deviceNodeInfo"
+          ]
+        },
+        {
+          "name": "GetDevcieNodeList",
+          "startLine": 180,
+          "endLine": 214,
+          "params": [
+            "device",
+            "hostClnt",
+            "deviceIdx"
+          ]
+        },
+        {
+          "name": "HdfAttributeManagerGetDeviceList",
+          "startLine": 216,
+          "endLine": 239,
+          "params": [
+            "hostClnt"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfAttributeManagerGetHostList",
+          "line": 64,
+          "isDefault": false
+        },
+        {
+          "name": "HdfAttributeManagerGetDeviceList",
+          "line": 216,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GetHostInfo",
+          "callee": "HcsGetString",
+          "lineNumber": 51
+        },
+        {
+          "caller": "GetHostInfo",
+          "callee": "strcmp",
+          "lineNumber": 52
+        },
+        {
+          "caller": "GetHostInfo",
+          "callee": "HDF_LOGW",
+          "lineNumber": 53
+        },
+        {
+          "caller": "GetHostInfo",
+          "callee": "HcsGetUint16",
+          "lineNumber": 56
+        },
+        {
+          "caller": "GetHostInfo",
+          "callee": "HDF_LOGW",
+          "lineNumber": 57
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "GetHdfManagerNode",
+          "lineNumber": 73
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "HdfGetHcsRootNode",
+          "lineNumber": 73
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "HDF_LOGE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "HdfHostInfoNewInstance",
+          "lineNumber": 81
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "HdfSListFlush",
+          "lineNumber": 83
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "GetHostInfo",
+          "lineNumber": 87
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "HdfHostInfoFreeInstance",
+          "lineNumber": 88
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "HdfSListAddOrder",
+          "lineNumber": 92
+        },
+        {
+          "caller": "HdfAttributeManagerGetHostList",
+          "callee": "HdfHostInfoFreeInstance",
+          "lineNumber": 93
+        },
+        {
+          "caller": "CheckDeviceInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 142
+        },
+        {
+          "caller": "CheckDeviceInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 147
+        },
+        {
+          "caller": "CheckDeviceInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 152
+        },
+        {
+          "caller": "CheckDeviceInfo",
+          "callee": "strcmp",
+          "lineNumber": 156
+        },
+        {
+          "caller": "GetDeviceNodeInfo",
+          "callee": "HcsGetUint16",
+          "lineNumber": 161
+        },
+        {
+          "caller": "GetDeviceNodeInfo",
+          "callee": "HcsGetUint16",
+          "lineNumber": 162
+        },
+        {
+          "caller": "GetDeviceNodeInfo",
+          "callee": "HcsGetUint16",
+          "lineNumber": 163
+        },
+        {
+          "caller": "GetDeviceNodeInfo",
+          "callee": "HcsGetUint16",
+          "lineNumber": 164
+        },
+        {
+          "caller": "GetDeviceNodeInfo",
+          "callee": "HcsGetString",
+          "lineNumber": 165
+        },
+        {
+          "caller": "GetDeviceNodeInfo",
+          "callee": "HcsGetString",
+          "lineNumber": 167
+        },
+        {
+          "caller": "GetDeviceNodeInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 168
+        },
+        {
+          "caller": "GetDeviceNodeInfo",
+          "callee": "HcsGetString",
+          "lineNumber": 172
+        },
+        {
+          "caller": "GetDeviceNodeInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 173
+        },
+        {
+          "caller": "GetDeviceNodeInfo",
+          "callee": "CheckDeviceInfo",
+          "lineNumber": 177
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "HdfDeviceInfoNewInstance",
+          "lineNumber": 189
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "GetDeviceNodeInfo",
+          "lineNumber": 193
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "HdfDeviceInfoFreeInstance",
+          "lineNumber": 194
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "HDF_LOGE",
+          "lineNumber": 195
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "MK_DEVID",
+          "lineNumber": 199
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "HdfSListAddOrder",
+          "lineNumber": 201
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "HDF_LOGE",
+          "lineNumber": 202
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "HdfDeviceInfoFreeInstance",
+          "lineNumber": 204
+        },
+        {
+          "caller": "GetDevcieNodeList",
+          "callee": "HdfSListAdd",
+          "lineNumber": 208
+        },
+        {
+          "caller": "HdfAttributeManagerGetDeviceList",
+          "callee": "GetHostNode",
+          "lineNumber": 227
+        },
+        {
+          "caller": "HdfAttributeManagerGetDeviceList",
+          "callee": "GetDevcieNodeList",
+          "lineNumber": 233
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 8,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/common/src/hdf_device_node_ext.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 142,
+      "nonEmptyLines": 125,
+      "functions": [
+        {
+          "name": "DeviceNodeExtDispatch",
+          "startLine": 20,
+          "endLine": 50,
+          "params": [
+            "stub",
+            "code",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "DeviceNodeExtPublishService",
+          "startLine": 52,
+          "endLine": 89,
+          "params": [
+            "devNode"
+          ]
+        },
+        {
+          "name": "DeviceNodeExtRemoveService",
+          "startLine": 91,
+          "endLine": 105,
+          "params": [
+            "devNode"
+          ]
+        },
+        {
+          "name": "DeviceNodeExtConstruct",
+          "startLine": 107,
+          "endLine": 115,
+          "params": [
+            "inst"
+          ]
+        },
+        {
+          "name": "DeviceNodeExtDestruct",
+          "startLine": 117,
+          "endLine": 123,
+          "params": [
+            "devnode"
+          ]
+        },
+        {
+          "name": "DeviceNodeExtRelease",
+          "startLine": 135,
+          "endLine": 142,
+          "params": [
+            "object"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DeviceNodeExtRemoveService",
+          "line": 91,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceNodeExtRelease",
+          "line": 135,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DeviceNodeExtDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 27
+        },
+        {
+          "caller": "DeviceNodeExtDispatch",
+          "callee": "HdfSbufReadUint64",
+          "lineNumber": 30
+        },
+        {
+          "caller": "DeviceNodeExtDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 31
+        },
+        {
+          "caller": "DeviceNodeExtDispatch",
+          "callee": "HdfSbufFlush",
+          "lineNumber": 34
+        },
+        {
+          "caller": "DeviceNodeExtDispatch",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 35
+        },
+        {
+          "caller": "DeviceNodeExtDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 38
+        },
+        {
+          "caller": "DeviceNodeExtDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 44
+        },
+        {
+          "caller": "DeviceNodeExtDispatch",
+          "callee": "Dispatch",
+          "lineNumber": 47
+        },
+        {
+          "caller": "DeviceNodeExtPublishService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 65
+        },
+        {
+          "caller": "DeviceNodeExtPublishService",
+          "callee": "HdfIoServicePublish",
+          "lineNumber": 69
+        },
+        {
+          "caller": "DeviceNodeExtPublishService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 74
+        },
+        {
+          "caller": "DeviceNodeExtPublishService",
+          "callee": "HdfDeviceNodePublishPublicService",
+          "lineNumber": 80
+        },
+        {
+          "caller": "DeviceNodeExtPublishService",
+          "callee": "HDF_LOGE",
+          "lineNumber": 82
+        },
+        {
+          "caller": "DeviceNodeExtPublishService",
+          "callee": "HdfIoServiceRemove",
+          "lineNumber": 83
+        },
+        {
+          "caller": "DeviceNodeExtRemoveService",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 93
+        },
+        {
+          "caller": "DeviceNodeExtRemoveService",
+          "callee": "HdfIoServiceRemove",
+          "lineNumber": 99
+        },
+        {
+          "caller": "DeviceNodeExtRemoveService",
+          "callee": "HdfDeviceNodeRemoveService",
+          "lineNumber": 104
+        },
+        {
+          "caller": "DeviceNodeExtConstruct",
+          "callee": "HdfDeviceNodeConstruct",
+          "lineNumber": 111
+        },
+        {
+          "caller": "DeviceNodeExtDestruct",
+          "callee": "DeviceNodeExtRemoveService",
+          "lineNumber": 119
+        },
+        {
+          "caller": "DeviceNodeExtDestruct",
+          "callee": "HDF_LOGE",
+          "lineNumber": 120
+        },
+        {
+          "caller": "DeviceNodeExtDestruct",
+          "callee": "HdfDeviceNodeDestruct",
+          "lineNumber": 122
+        },
+        {
+          "caller": "DeviceNodeExtRelease",
+          "callee": "DeviceNodeExtDestruct",
+          "lineNumber": 139
+        },
+        {
+          "caller": "DeviceNodeExtRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 140
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 6,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/host/include/devhost_service.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 43,
+      "nonEmptyLines": 36,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/host/include/devmgr_service_clnt.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 27,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/host/include/devsvc_manager_clnt.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 27,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/host/include/hdf_device_token.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 26,
+      "nonEmptyLines": 21,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/host/include/hdf_driver_loader.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 35,
+      "nonEmptyLines": 29,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/core/host/include/hdf_observer_record.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 29,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

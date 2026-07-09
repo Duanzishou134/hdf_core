@@ -1,0 +1,1179 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 4,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "adapter/uhdf2/host/test/unittest/sample_driver/sample_driver.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 92,
+      "nonEmptyLines": 79,
+      "functions": [
+        {
+          "name": "SampleServiceDispatch",
+          "startLine": 24,
+          "endLine": 28,
+          "params": [
+            "client",
+            "cmdId",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "HdfSampleDriverRelease",
+          "startLine": 30,
+          "endLine": 34,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfSampleDriverBind",
+          "startLine": 36,
+          "endLine": 51,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "DevHostSampleDumpService",
+          "startLine": 53,
+          "endLine": 70,
+          "params": [
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "HdfSampleDriverInit",
+          "startLine": 72,
+          "endLine": 80,
+          "params": [
+            "deviceObject"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 82,
+          "endLine": 82,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfDriverEntry",
+          "line": 82,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SampleServiceDispatch",
+          "callee": "SampleServiceOnRemoteRequest",
+          "lineNumber": 27
+        },
+        {
+          "caller": "HdfSampleDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 38
+        },
+        {
+          "caller": "HdfSampleDriverBind",
+          "callee": "HdfDeviceObjectSetInterfaceDesc",
+          "lineNumber": 44
+        },
+        {
+          "caller": "HdfSampleDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 46
+        },
+        {
+          "caller": "DevHostSampleDumpService",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 57
+        },
+        {
+          "caller": "DevHostSampleDumpService",
+          "callee": "HDF_LOGI",
+          "lineNumber": 58
+        },
+        {
+          "caller": "DevHostSampleDumpService",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 60
+        },
+        {
+          "caller": "DevHostSampleDumpService",
+          "callee": "HDF_LOGI",
+          "lineNumber": 62
+        },
+        {
+          "caller": "DevHostSampleDumpService",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 63
+        },
+        {
+          "caller": "DevHostSampleDumpService",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 67
+        },
+        {
+          "caller": "HdfSampleDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 74
+        },
+        {
+          "caller": "HdfSampleDriverInit",
+          "callee": "HdfDeviceObjectSetServInfo",
+          "lineNumber": 75
+        },
+        {
+          "caller": "HdfSampleDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 76
+        },
+        {
+          "caller": "HdfSampleDriverInit",
+          "callee": "DevHostRegisterDumpService",
+          "lineNumber": 78
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/uhdf2/host/test/unittest/sample_driver/sample_hdi.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 133,
+      "nonEmptyLines": 111,
+      "callGraph": [
+        {
+          "caller": "DataBlockFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 76
+        },
+        {
+          "caller": "DataBlockFree",
+          "callee": "const_cast<void *>",
+          "lineNumber": 76
+        },
+        {
+          "caller": "DataBlockFree",
+          "callee": "static_cast<const void *>",
+          "lineNumber": 76
+        },
+        {
+          "caller": "DataBlockFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 77
+        },
+        {
+          "caller": "DataBlockBlockMarshalling",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 122
+        },
+        {
+          "caller": "DataBlockBlockMarshalling",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 126
+        },
+        {
+          "caller": "DataBlockBlockMarshalling",
+          "callee": "strlen",
+          "lineNumber": 126
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/uhdf2/host/test/unittest/sample_driver/sample_hdi_service.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 235,
+      "nonEmptyLines": 207,
+      "functions": [
+        {
+          "name": "SampleServicePing",
+          "startLine": 38,
+          "endLine": 44,
+          "params": [
+            "device",
+            "info",
+            "infoOut"
+          ]
+        },
+        {
+          "name": "SampleServiceSum",
+          "startLine": 46,
+          "endLine": 51,
+          "params": [
+            "device",
+            "x0",
+            "x1",
+            "result"
+          ]
+        },
+        {
+          "name": "SampleServiceCallback",
+          "startLine": 53,
+          "endLine": 64,
+          "params": [
+            "device",
+            "callback",
+            "code"
+          ]
+        },
+        {
+          "name": "SampleServiceRegisterDevice",
+          "startLine": 66,
+          "endLine": 101,
+          "params": [
+            "device",
+            "servName"
+          ]
+        },
+        {
+          "name": "SampleServiceUnregisterDevice",
+          "startLine": 103,
+          "endLine": 126,
+          "params": [
+            "device",
+            "servName"
+          ]
+        },
+        {
+          "name": "SampleServiceUpdateDevice",
+          "startLine": 128,
+          "endLine": 135,
+          "params": [
+            "device",
+            "servInfo"
+          ]
+        },
+        {
+          "name": "SampleServiceTansSmq",
+          "startLine": 137,
+          "endLine": 182,
+          "params": [
+            "device",
+            "smqMeta",
+            "element"
+          ]
+        },
+        {
+          "name": "SampleServiceEndHost",
+          "startLine": 184,
+          "endLine": 201,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "InjectPmState",
+          "startLine": 203,
+          "endLine": 218,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SampleDevice",
+          "startLine": 31,
+          "endLine": 34,
+          "methods": [],
+          "properties": [
+            "listNode",
+            "devobj"
+          ]
+        },
+        {
+          "name": "DListHead",
+          "startLine": 36,
+          "endLine": 36,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "SampleHdi",
+          "startLine": 220,
+          "endLine": 220,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SampleDevice",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "DListHead",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "SampleHdi",
+          "line": 220,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SampleServicePing",
+          "callee": "HDF_LOGI",
+          "lineNumber": 41
+        },
+        {
+          "caller": "SampleServicePing",
+          "callee": "strdup",
+          "lineNumber": 42
+        },
+        {
+          "caller": "SampleServiceCallback",
+          "callee": "HdfSbufTypedObtain",
+          "lineNumber": 56
+        },
+        {
+          "caller": "SampleServiceCallback",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 57
+        },
+        {
+          "caller": "SampleServiceCallback",
+          "callee": "Dispatch",
+          "lineNumber": 58
+        },
+        {
+          "caller": "SampleServiceCallback",
+          "callee": "HDF_LOGE",
+          "lineNumber": 60
+        },
+        {
+          "caller": "SampleServiceCallback",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 62
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "HdfDeviceObjectAlloc",
+          "lineNumber": 68
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 70
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "HdfDeviceObjectRegister",
+          "lineNumber": 74
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "HdfDeviceObjectRelease",
+          "lineNumber": 76
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "HdfDeviceObjectPublishService",
+          "lineNumber": 80
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 81
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "HdfDeviceObjectRelease",
+          "lineNumber": 82
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 86
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "static_cast<struct SampleDevice *>",
+          "lineNumber": 87
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 87
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "HdfDeviceObjectRelease",
+          "lineNumber": 89
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "DListHeadInit",
+          "lineNumber": 95
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "DListInsertTail",
+          "lineNumber": 97
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "HDF_LOGI",
+          "lineNumber": 99
+        },
+        {
+          "caller": "SampleServiceUnregisterDevice",
+          "callee": "HDF_LOGI",
+          "lineNumber": 107
+        },
+        {
+          "caller": "SampleServiceUnregisterDevice",
+          "callee": "DLIST_FOR_EACH_ENTRY_SAFE",
+          "lineNumber": 109
+        },
+        {
+          "caller": "SampleServiceUnregisterDevice",
+          "callee": "HdfDeviceGetServiceName",
+          "lineNumber": 111
+        },
+        {
+          "caller": "SampleServiceUnregisterDevice",
+          "callee": "DListRemove",
+          "lineNumber": 112
+        },
+        {
+          "caller": "SampleServiceUnregisterDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 113
+        },
+        {
+          "caller": "SampleServiceUnregisterDevice",
+          "callee": "strcmp",
+          "lineNumber": 117
+        },
+        {
+          "caller": "SampleServiceUnregisterDevice",
+          "callee": "HdfDeviceGetServiceName",
+          "lineNumber": 117
+        },
+        {
+          "caller": "SampleServiceUnregisterDevice",
+          "callee": "HdfDeviceObjectRelease",
+          "lineNumber": 118
+        },
+        {
+          "caller": "SampleServiceUnregisterDevice",
+          "callee": "DListRemove",
+          "lineNumber": 119
+        },
+        {
+          "caller": "SampleServiceUnregisterDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 120
+        },
+        {
+          "caller": "SampleServiceUnregisterDevice",
+          "callee": "HDF_LOGI",
+          "lineNumber": 121
+        },
+        {
+          "caller": "SampleServiceUpdateDevice",
+          "callee": "HdfDeviceObjectSetServInfo",
+          "lineNumber": 130
+        },
+        {
+          "caller": "SampleServiceUpdateDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 131
+        },
+        {
+          "caller": "SampleServiceUpdateDevice",
+          "callee": "HdfDeviceObjectUpdate",
+          "lineNumber": 134
+        },
+        {
+          "caller": "SampleServiceTansSmq",
+          "callee": "HDF_LOGI",
+          "lineNumber": 142
+        },
+        {
+          "caller": "SampleServiceTansSmq",
+          "callee": "std::make_shared<SharedMemQueue<SampleSmqElement>>",
+          "lineNumber": 148
+        },
+        {
+          "caller": "SampleServiceTansSmq",
+          "callee": "IsGood",
+          "lineNumber": 149
+        },
+        {
+          "caller": "SampleServiceTansSmq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 150
+        },
+        {
+          "caller": "SampleServiceTansSmq",
+          "callee": "static_cast<size_t>",
+          "lineNumber": 153
+        },
+        {
+          "caller": "SampleServiceTansSmq",
+          "callee": "HDF_LOGI",
+          "lineNumber": 155
+        },
+        {
+          "caller": "SampleServiceTansSmq",
+          "callee": "GetType",
+          "lineNumber": 163
+        },
+        {
+          "caller": "SampleServiceTansSmq",
+          "callee": "GetMeta",
+          "lineNumber": 163
+        },
+        {
+          "caller": "SampleServiceTansSmq",
+          "callee": "Read",
+          "lineNumber": 164
+        },
+        {
+          "caller": "SampleServiceTansSmq",
+          "callee": "OHOS::MillisecToNanosec",
+          "lineNumber": 164
+        },
+        {
+          "caller": "SampleServiceTansSmq",
+          "callee": "ReadNonBlocking",
+          "lineNumber": 166
+        },
+        {
+          "caller": "SampleServiceTansSmq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 169
+        },
+        {
+          "caller": "SampleServiceTansSmq",
+          "callee": "HDF_LOGI",
+          "lineNumber": 173
+        },
+        {
+          "caller": "SampleServiceTansSmq",
+          "callee": "static_cast<unsigned long long>",
+          "lineNumber": 175
+        },
+        {
+          "caller": "SampleServiceTansSmq",
+          "callee": "detach",
+          "lineNumber": 179
+        },
+        {
+          "caller": "SampleServiceEndHost",
+          "callee": "DevHostServiceNewInstance",
+          "lineNumber": 187
+        },
+        {
+          "caller": "SampleServiceEndHost",
+          "callee": "HDF_LOGE",
+          "lineNumber": 190
+        },
+        {
+          "caller": "SampleServiceEndHost",
+          "callee": "reinterpret_cast<struct DevHostServiceFull *>",
+          "lineNumber": 194
+        },
+        {
+          "caller": "SampleServiceEndHost",
+          "callee": "HDF_LOGW",
+          "lineNumber": 196
+        },
+        {
+          "caller": "SampleServiceEndHost",
+          "callee": "Stop",
+          "lineNumber": 198
+        },
+        {
+          "caller": "InjectPmState",
+          "callee": "DevHostServiceNewInstance",
+          "lineNumber": 206
+        },
+        {
+          "caller": "InjectPmState",
+          "callee": "HDF_LOGE",
+          "lineNumber": 209
+        },
+        {
+          "caller": "InjectPmState",
+          "callee": "PmNotify",
+          "lineNumber": 212
+        },
+        {
+          "caller": "InjectPmState",
+          "callee": "PmNotify",
+          "lineNumber": 213
+        },
+        {
+          "caller": "InjectPmState",
+          "callee": "PmNotify",
+          "lineNumber": 214
+        },
+        {
+          "caller": "InjectPmState",
+          "callee": "PmNotify",
+          "lineNumber": 215
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 3,
+        "functionCount": 9,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "adapter/uhdf2/host/test/unittest/sample_driver/sample_hdi_service_stub.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 251,
+      "nonEmptyLines": 221,
+      "functions": [
+        {
+          "name": "SampleServiceStubPing",
+          "startLine": 27,
+          "endLine": 40,
+          "params": [
+            "client",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "SampleServiceStubSum",
+          "startLine": 42,
+          "endLine": 69,
+          "params": [
+            "client",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "SampleServiceStubCallback",
+          "startLine": 71,
+          "endLine": 89,
+          "params": [
+            "client",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "SampleServiceStubStructTrans",
+          "startLine": 91,
+          "endLine": 113,
+          "params": [
+            "client",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "SampleServiceStubBufferTrans",
+          "startLine": 115,
+          "endLine": 137,
+          "params": [
+            "client",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "SampleServiceRegisterDevice",
+          "startLine": 139,
+          "endLine": 152,
+          "params": [
+            "client",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "SampleServiceUnregisterDevice",
+          "startLine": 154,
+          "endLine": 167,
+          "params": [
+            "client",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "SampleServiceUpdateDevice",
+          "startLine": 169,
+          "endLine": 180,
+          "params": [
+            "client",
+            "data"
+          ]
+        },
+        {
+          "name": "SampleServiceSmqTrans",
+          "startLine": 182,
+          "endLine": 201,
+          "params": [
+            "client",
+            "data"
+          ]
+        },
+        {
+          "name": "SampleServiceEndHost",
+          "startLine": 203,
+          "endLine": 210,
+          "params": [
+            "client",
+            "data"
+          ]
+        },
+        {
+          "name": "SampleServiceInjectPm",
+          "startLine": 212,
+          "endLine": 218,
+          "params": [
+            "client",
+            "data"
+          ]
+        },
+        {
+          "name": "SampleServiceOnRemoteRequest",
+          "startLine": 220,
+          "endLine": 251,
+          "params": [
+            "client",
+            "cmdId",
+            "data",
+            "reply"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SampleServiceOnRemoteRequest",
+          "line": 220,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SampleServiceStubPing",
+          "callee": "HdfDeviceObjectCheckInterfaceDesc",
+          "lineNumber": 29
+        },
+        {
+          "caller": "SampleServiceStubPing",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 33
+        },
+        {
+          "caller": "SampleServiceStubPing",
+          "callee": "ping",
+          "lineNumber": 35
+        },
+        {
+          "caller": "SampleServiceStubPing",
+          "callee": "SampleHdiImplInstance",
+          "lineNumber": 35
+        },
+        {
+          "caller": "SampleServiceStubPing",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 37
+        },
+        {
+          "caller": "SampleServiceStubPing",
+          "callee": "OsalMemFree",
+          "lineNumber": 38
+        },
+        {
+          "caller": "SampleServiceStubSum",
+          "callee": "HdfDeviceObjectCheckInterfaceDesc",
+          "lineNumber": 47
+        },
+        {
+          "caller": "SampleServiceStubSum",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 50
+        },
+        {
+          "caller": "SampleServiceStubSum",
+          "callee": "HDF_LOGE",
+          "lineNumber": 51
+        },
+        {
+          "caller": "SampleServiceStubSum",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 55
+        },
+        {
+          "caller": "SampleServiceStubSum",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "SampleServiceStubSum",
+          "callee": "sum",
+          "lineNumber": 60
+        },
+        {
+          "caller": "SampleServiceStubSum",
+          "callee": "SampleHdiImplInstance",
+          "lineNumber": 60
+        },
+        {
+          "caller": "SampleServiceStubSum",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 62
+        },
+        {
+          "caller": "SampleServiceStubSum",
+          "callee": "HDF_LOGE",
+          "lineNumber": 63
+        },
+        {
+          "caller": "SampleServiceStubCallback",
+          "callee": "HdfDeviceObjectCheckInterfaceDesc",
+          "lineNumber": 75
+        },
+        {
+          "caller": "SampleServiceStubCallback",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 78
+        },
+        {
+          "caller": "SampleServiceStubCallback",
+          "callee": "HDF_LOGE",
+          "lineNumber": 79
+        },
+        {
+          "caller": "SampleServiceStubCallback",
+          "callee": "HdfSbufReadRemoteService",
+          "lineNumber": 83
+        },
+        {
+          "caller": "SampleServiceStubCallback",
+          "callee": "HDF_LOGE",
+          "lineNumber": 85
+        },
+        {
+          "caller": "SampleServiceStubCallback",
+          "callee": "callback",
+          "lineNumber": 88
+        },
+        {
+          "caller": "SampleServiceStubCallback",
+          "callee": "SampleHdiImplInstance",
+          "lineNumber": 88
+        },
+        {
+          "caller": "SampleServiceStubStructTrans",
+          "callee": "HDF_LOGI",
+          "lineNumber": 94
+        },
+        {
+          "caller": "SampleServiceStubStructTrans",
+          "callee": "HdfDeviceObjectCheckInterfaceDesc",
+          "lineNumber": 95
+        },
+        {
+          "caller": "SampleServiceStubStructTrans",
+          "callee": "DataBlockBlockUnmarshalling",
+          "lineNumber": 98
+        },
+        {
+          "caller": "SampleServiceStubStructTrans",
+          "callee": "HDF_LOGE",
+          "lineNumber": 100
+        },
+        {
+          "caller": "SampleServiceStubStructTrans",
+          "callee": "DataBlockBlockMarshalling",
+          "lineNumber": 105
+        },
+        {
+          "caller": "SampleServiceStubStructTrans",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "SampleServiceStubStructTrans",
+          "callee": "HDF_LOGI",
+          "lineNumber": 109
+        },
+        {
+          "caller": "SampleServiceStubStructTrans",
+          "callee": "DataBlockFree",
+          "lineNumber": 111
+        },
+        {
+          "caller": "SampleServiceStubBufferTrans",
+          "callee": "HDF_LOGI",
+          "lineNumber": 118
+        },
+        {
+          "caller": "SampleServiceStubBufferTrans",
+          "callee": "HdfDeviceObjectCheckInterfaceDesc",
+          "lineNumber": 119
+        },
+        {
+          "caller": "SampleServiceStubBufferTrans",
+          "callee": "HdfSbufReadUnpadBuffer",
+          "lineNumber": 123
+        },
+        {
+          "caller": "SampleServiceStubBufferTrans",
+          "callee": "HDF_LOGI",
+          "lineNumber": 125
+        },
+        {
+          "caller": "SampleServiceStubBufferTrans",
+          "callee": "HdfSbufWriteUnpadBuffer",
+          "lineNumber": 129
+        },
+        {
+          "caller": "SampleServiceStubBufferTrans",
+          "callee": "HDF_LOGE",
+          "lineNumber": 130
+        },
+        {
+          "caller": "SampleServiceStubBufferTrans",
+          "callee": "HDF_LOGI",
+          "lineNumber": 133
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "HdfDeviceObjectCheckInterfaceDesc",
+          "lineNumber": 142
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 146
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "registerDevice",
+          "lineNumber": 151
+        },
+        {
+          "caller": "SampleServiceRegisterDevice",
+          "callee": "SampleHdiImplInstance",
+          "lineNumber": 151
+        },
+        {
+          "caller": "SampleServiceUnregisterDevice",
+          "callee": "HdfDeviceObjectCheckInterfaceDesc",
+          "lineNumber": 158
+        },
+        {
+          "caller": "SampleServiceUnregisterDevice",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 161
+        },
+        {
+          "caller": "SampleServiceUnregisterDevice",
+          "callee": "unregisterDevice",
+          "lineNumber": 166
+        },
+        {
+          "caller": "SampleServiceUnregisterDevice",
+          "callee": "SampleHdiImplInstance",
+          "lineNumber": 166
+        },
+        {
+          "caller": "SampleServiceUpdateDevice",
+          "callee": "HdfDeviceObjectCheckInterfaceDesc",
+          "lineNumber": 171
+        },
+        {
+          "caller": "SampleServiceUpdateDevice",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 174
+        },
+        {
+          "caller": "SampleServiceUpdateDevice",
+          "callee": "updateService",
+          "lineNumber": 179
+        },
+        {
+          "caller": "SampleServiceUpdateDevice",
+          "callee": "SampleHdiImplInstance",
+          "lineNumber": 179
+        },
+        {
+          "caller": "SampleServiceSmqTrans",
+          "callee": "HdfDeviceObjectCheckInterfaceDesc",
+          "lineNumber": 184
+        },
+        {
+          "caller": "SampleServiceSmqTrans",
+          "callee": "SbufToParcel",
+          "lineNumber": 188
+        },
+        {
+          "caller": "SampleServiceSmqTrans",
+          "callee": "SharedMemQueueMeta<SampleSmqElement>::UnMarshalling",
+          "lineNumber": 192
+        },
+        {
+          "caller": "SampleServiceSmqTrans",
+          "callee": "HDF_LOGE",
+          "lineNumber": 194
+        },
+        {
+          "caller": "SampleServiceSmqTrans",
+          "callee": "ReadUint32",
+          "lineNumber": 198
+        },
+        {
+          "caller": "SampleServiceSmqTrans",
+          "callee": "tansSmq",
+          "lineNumber": 200
+        },
+        {
+          "caller": "SampleServiceSmqTrans",
+          "callee": "SampleHdiImplInstance",
+          "lineNumber": 200
+        },
+        {
+          "caller": "SampleServiceSmqTrans",
+          "callee": "get",
+          "lineNumber": 200
+        },
+        {
+          "caller": "SampleServiceEndHost",
+          "callee": "HdfDeviceObjectCheckInterfaceDesc",
+          "lineNumber": 205
+        },
+        {
+          "caller": "SampleServiceEndHost",
+          "callee": "endHost",
+          "lineNumber": 209
+        },
+        {
+          "caller": "SampleServiceEndHost",
+          "callee": "SampleHdiImplInstance",
+          "lineNumber": 209
+        },
+        {
+          "caller": "SampleServiceInjectPm",
+          "callee": "HdfDeviceObjectCheckInterfaceDesc",
+          "lineNumber": 214
+        },
+        {
+          "caller": "SampleServiceInjectPm",
+          "callee": "injectPmState",
+          "lineNumber": 217
+        },
+        {
+          "caller": "SampleServiceInjectPm",
+          "callee": "SampleHdiImplInstance",
+          "lineNumber": 217
+        },
+        {
+          "caller": "SampleServiceOnRemoteRequest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 223
+        },
+        {
+          "caller": "SampleServiceOnRemoteRequest",
+          "callee": "SampleServiceStubPing",
+          "lineNumber": 226
+        },
+        {
+          "caller": "SampleServiceOnRemoteRequest",
+          "callee": "SampleServiceStubSum",
+          "lineNumber": 228
+        },
+        {
+          "caller": "SampleServiceOnRemoteRequest",
+          "callee": "SampleServiceStubCallback",
+          "lineNumber": 230
+        },
+        {
+          "caller": "SampleServiceOnRemoteRequest",
+          "callee": "SampleServiceStubStructTrans",
+          "lineNumber": 232
+        },
+        {
+          "caller": "SampleServiceOnRemoteRequest",
+          "callee": "SampleServiceStubBufferTrans",
+          "lineNumber": 234
+        },
+        {
+          "caller": "SampleServiceOnRemoteRequest",
+          "callee": "SampleServiceRegisterDevice",
+          "lineNumber": 236
+        },
+        {
+          "caller": "SampleServiceOnRemoteRequest",
+          "callee": "SampleServiceUnregisterDevice",
+          "lineNumber": 238
+        },
+        {
+          "caller": "SampleServiceOnRemoteRequest",
+          "callee": "SampleServiceUpdateDevice",
+          "lineNumber": 240
+        },
+        {
+          "caller": "SampleServiceOnRemoteRequest",
+          "callee": "SampleServiceSmqTrans",
+          "lineNumber": 242
+        },
+        {
+          "caller": "SampleServiceOnRemoteRequest",
+          "callee": "SampleServiceEndHost",
+          "lineNumber": 244
+        },
+        {
+          "caller": "SampleServiceOnRemoteRequest",
+          "callee": "SampleServiceInjectPm",
+          "lineNumber": 246
+        },
+        {
+          "caller": "SampleServiceOnRemoteRequest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 248
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 12,
+        "classCount": 0
+      }
+    }
+  ]
+}

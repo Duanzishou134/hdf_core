@@ -1,0 +1,54 @@
+{
+  "nodes": [
+    {
+      "id": "document:adapter/khdf/liteos_m/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "adapter/khdf/liteos_m/README.md",
+      "summary": "HDF LiteOS-M适配模块英文文档，包含模块介绍、目录结构和相关仓库信息。",
+      "tags": [
+        "文档",
+        "markdown",
+        "英文",
+        "liteos-m"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/BUILD.gn",
+      "type": "file",
+      "name": "BUILD.gn",
+      "filePath": "adapter/khdf/liteos/BUILD.gn",
+      "summary": "LiteOS平台BUILD.gn构建配置，定义标准系统的编译目标。",
+      "tags": [
+        "构建系统",
+        "gn",
+        "liteos",
+        "编译目标"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/hdf_driver.mk",
+      "type": "file",
+      "name": "hdf_driver.mk",
+      "filePath": "adapter/khdf/liteos/hdf_driver.mk",
+      "summary": "HDF驱动编译配置片段，定义驱动模块的构建选项。",
+      "tags": [
+        "构建系统",
+        "makefile片段",
+        "驱动配置"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/khdf/liteos/BUILD.gn",
+      "target": "file:adapter/khdf/liteos/hdf_driver.mk",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

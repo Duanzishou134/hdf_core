@@ -1,0 +1,204 @@
+{
+  "nodes": [
+    {
+      "id": "file:adapter/uhdf2/utils/src/hcs_parser/hcs_blob_load.c",
+      "type": "file",
+      "name": "hcs_blob_load.c",
+      "filePath": "adapter/uhdf2/utils/src/hcs_parser/hcs_blob_load.c",
+      "summary": "HCS Blob加载器实现，负责从设备树Blob（二进制设备配置）中加载和验证HCS配置数据。",
+      "tags": [
+        "hcs-parser",
+        "blob-loader",
+        "device-tree",
+        "uhdf2"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/utils/src/hcs_parser/hcs_blob_load.c:OpenHcsBlobFile",
+      "type": "function",
+      "name": "OpenHcsBlobFile",
+      "filePath": "adapter/uhdf2/utils/src/hcs_parser/hcs_blob_load.c",
+      "lineRange": [
+        35,
+        75
+      ],
+      "summary": "适配器层函数，封装底层平台接口以适配HDF统一驱动框架的调用规范。",
+      "tags": [
+        "adapter",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/uhdf2/utils/src/hcs_parser/hcs_blob_load.h",
+      "type": "file",
+      "name": "hcs_blob_load.h",
+      "filePath": "adapter/uhdf2/utils/src/hcs_parser/hcs_blob_load.h",
+      "summary": "HCS Blob加载器头文件，声明Blob加载和校验接口函数。",
+      "tags": [
+        "hcs-parser",
+        "header",
+        "uhdf2"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c",
+      "type": "file",
+      "name": "hcs_dm_parser.c",
+      "filePath": "adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c",
+      "summary": "HCS设备管理器解析器实现，将Blob中的配置数据转换为内部设备管理结构，支持设备属性和服务节点的遍历解析。",
+      "tags": [
+        "hcs-parser",
+        "device-manager",
+        "uhdf2",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c:ReleaseHcsTree",
+      "type": "function",
+      "name": "ReleaseHcsTree",
+      "filePath": "adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c",
+      "lineRange": [
+        30,
+        36
+      ],
+      "summary": "驱动资源释放函数，负责回收初始化阶段分配的内存、关闭硬件设备并清理状态。",
+      "tags": [
+        "driver-release",
+        "cleanup"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c:SetHcsBlobPath",
+      "type": "function",
+      "name": "SetHcsBlobPath",
+      "filePath": "adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c",
+      "lineRange": [
+        38,
+        47
+      ],
+      "summary": "属性配置函数，设置设备或驱动的指定参数/状态。",
+      "tags": [
+        "setter",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c:CreateHcsToTree",
+      "type": "function",
+      "name": "CreateHcsToTree",
+      "filePath": "adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c",
+      "lineRange": [
+        49,
+        72
+      ],
+      "summary": "资源分配函数，动态分配设备所需的内存缓冲区或创建内核对象。",
+      "tags": [
+        "memory-allocation",
+        "resource-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c:DeviceResourceNode",
+      "type": "class",
+      "name": "DeviceResourceNode",
+      "filePath": "adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c",
+      "lineRange": [
+        26,
+        26
+      ],
+      "summary": "DeviceResourceNode数据结构定义。",
+      "tags": [
+        "data-model",
+        "struct"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/uhdf2/utils/src/hcs_parser/hcs_blob_load.c",
+      "target": "function:adapter/uhdf2/utils/src/hcs_parser/hcs_blob_load.c:OpenHcsBlobFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/utils/src/hcs_parser/hcs_blob_load.c",
+      "target": "function:adapter/uhdf2/utils/src/hcs_parser/hcs_blob_load.c:OpenHcsBlobFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/utils/src/hcs_parser/hcs_blob_load.c",
+      "target": "file:adapter/uhdf2/utils/src/hcs_parser/hcs_blob_load.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c",
+      "target": "function:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c:ReleaseHcsTree",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c",
+      "target": "function:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c:ReleaseHcsTree",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c",
+      "target": "function:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c:SetHcsBlobPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c",
+      "target": "function:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c:SetHcsBlobPath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c",
+      "target": "function:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c:CreateHcsToTree",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c",
+      "target": "class:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c:DeviceResourceNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c",
+      "target": "class:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c:DeviceResourceNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c",
+      "target": "file:adapter/uhdf2/utils/src/hcs_parser/hcs_blob_load.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

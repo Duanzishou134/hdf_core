@@ -1,0 +1,4140 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "adapter/khdf/liteos/model/storage/src/mtd/mtd_char_lite.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 629,
+      "nonEmptyLines": 546,
+      "functions": [
+        {
+          "name": "MtdCharOpen",
+          "startLine": 55,
+          "endLine": 91,
+          "params": [
+            "filep"
+          ]
+        },
+        {
+          "name": "MtdCharClose",
+          "startLine": 96,
+          "endLine": 123,
+          "params": [
+            "filep"
+          ]
+        },
+        {
+          "name": "MtdCharRead",
+          "startLine": 128,
+          "endLine": 197,
+          "params": [
+            "filep",
+            "buffer",
+            "buflen"
+          ]
+        },
+        {
+          "name": "MtdCharWrite",
+          "startLine": 202,
+          "endLine": 271,
+          "params": [
+            "filep",
+            "buffer",
+            "buflen"
+          ]
+        },
+        {
+          "name": "MtdCharLseek",
+          "startLine": 276,
+          "endLine": 330,
+          "params": [
+            "filep",
+            "offset",
+            "whence"
+          ]
+        },
+        {
+          "name": "MtdCharGetMtdInfo",
+          "startLine": 332,
+          "endLine": 340,
+          "params": [
+            "mtdDevice",
+            "mtdInfo"
+          ]
+        },
+        {
+          "name": "MtdCharIoctlGetInfo",
+          "startLine": 342,
+          "endLine": 357,
+          "params": [
+            "part",
+            "mtdDevice",
+            "cmd",
+            "arg"
+          ]
+        },
+        {
+          "name": "MtdCharIoctlErase",
+          "startLine": 359,
+          "endLine": 379,
+          "params": [
+            "part",
+            "mtdDevice",
+            "cmd",
+            "arg"
+          ]
+        },
+        {
+          "name": "MtdCharIoctlGetBadBlock",
+          "startLine": 381,
+          "endLine": 396,
+          "params": [
+            "part",
+            "mtdDevice",
+            "cmd",
+            "arg"
+          ]
+        },
+        {
+          "name": "MtdCharIoctlSetBadBlock",
+          "startLine": 398,
+          "endLine": 413,
+          "params": [
+            "part",
+            "mtdDevice",
+            "cmd",
+            "arg"
+          ]
+        },
+        {
+          "name": "MtdCharIoctl",
+          "startLine": 418,
+          "endLine": 468,
+          "params": [
+            "filep",
+            "cmd",
+            "arg"
+          ]
+        },
+        {
+          "name": "MtdCharMap",
+          "startLine": 470,
+          "endLine": 477,
+          "params": [
+            "filep"
+          ]
+        },
+        {
+          "name": "ToLiteOsMtdType",
+          "startLine": 493,
+          "endLine": 511,
+          "params": [
+            "hdfType"
+          ]
+        },
+        {
+          "name": "HdfMtdDevErase",
+          "startLine": 513,
+          "endLine": 531,
+          "params": [
+            "mtdDev",
+            "start",
+            "len",
+            "failAddr"
+          ]
+        },
+        {
+          "name": "HdfMtdDevRead",
+          "startLine": 533,
+          "endLine": 540,
+          "params": [
+            "mtdDev",
+            "start",
+            "len",
+            "buf"
+          ]
+        },
+        {
+          "name": "HdfMtdDevWrite",
+          "startLine": 542,
+          "endLine": 549,
+          "params": [
+            "mtdDev",
+            "start",
+            "len",
+            "buf"
+          ]
+        },
+        {
+          "name": "MtdCharOsInit",
+          "startLine": 564,
+          "endLine": 603,
+          "params": [
+            "mtdDevice"
+          ]
+        },
+        {
+          "name": "MtdCharOsUninit",
+          "startLine": 605,
+          "endLine": 624,
+          "params": [
+            "mtdDevice"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "MtdFileInfo",
+          "startLine": 47,
+          "endLine": 50,
+          "methods": [],
+          "properties": [
+            "partIndex",
+            "mode"
+          ]
+        },
+        {
+          "name": "file_operations_vfs",
+          "startLine": 479,
+          "endLine": 479,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "MtdFileInfo",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "file_operations_vfs",
+          "line": 479,
+          "isDefault": false
+        },
+        {
+          "name": "MtdCharOsInit",
+          "line": 564,
+          "isDefault": false
+        },
+        {
+          "name": "MtdCharOsUninit",
+          "line": 605,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MtdCharOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 60
+        },
+        {
+          "caller": "MtdCharOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 66
+        },
+        {
+          "caller": "MtdCharOpen",
+          "callee": "malloc",
+          "lineNumber": 75
+        },
+        {
+          "caller": "MtdCharOpen",
+          "callee": "PRINTK",
+          "lineNumber": 77
+        },
+        {
+          "caller": "MtdCharOpen",
+          "callee": "LOS_MuxLock",
+          "lineNumber": 81
+        },
+        {
+          "caller": "MtdCharOpen",
+          "callee": "LOS_MuxUnlock",
+          "lineNumber": 85
+        },
+        {
+          "caller": "MtdCharClose",
+          "callee": "HDF_LOGE",
+          "lineNumber": 99
+        },
+        {
+          "caller": "MtdCharClose",
+          "callee": "HDF_LOGE",
+          "lineNumber": 105
+        },
+        {
+          "caller": "MtdCharClose",
+          "callee": "LOS_MuxLock",
+          "lineNumber": 113
+        },
+        {
+          "caller": "MtdCharClose",
+          "callee": "LOS_MuxUnlock",
+          "lineNumber": 117
+        },
+        {
+          "caller": "MtdCharClose",
+          "callee": "free",
+          "lineNumber": 118
+        },
+        {
+          "caller": "MtdCharRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 133
+        },
+        {
+          "caller": "MtdCharRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 139
+        },
+        {
+          "caller": "MtdCharRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 146
+        },
+        {
+          "caller": "MtdCharRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 157
+        },
+        {
+          "caller": "MtdCharRead",
+          "callee": "LOS_MuxLock",
+          "lineNumber": 161
+        },
+        {
+          "caller": "MtdCharRead",
+          "callee": "PRINTK",
+          "lineNumber": 163
+        },
+        {
+          "caller": "MtdCharRead",
+          "callee": "PRINTK",
+          "lineNumber": 170
+        },
+        {
+          "caller": "MtdCharRead",
+          "callee": "MtdDeviceReadWithOob",
+          "lineNumber": 181
+        },
+        {
+          "caller": "MtdCharRead",
+          "callee": "MtdDeviceRead",
+          "lineNumber": 183
+        },
+        {
+          "caller": "MtdCharRead",
+          "callee": "PRINTK",
+          "lineNumber": 187
+        },
+        {
+          "caller": "MtdCharRead",
+          "callee": "LOS_MuxUnlock",
+          "lineNumber": 195
+        },
+        {
+          "caller": "MtdCharWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 207
+        },
+        {
+          "caller": "MtdCharWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 213
+        },
+        {
+          "caller": "MtdCharWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 220
+        },
+        {
+          "caller": "MtdCharWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 231
+        },
+        {
+          "caller": "MtdCharWrite",
+          "callee": "LOS_MuxLock",
+          "lineNumber": 235
+        },
+        {
+          "caller": "MtdCharWrite",
+          "callee": "PRINTK",
+          "lineNumber": 237
+        },
+        {
+          "caller": "MtdCharWrite",
+          "callee": "PRINTK",
+          "lineNumber": 244
+        },
+        {
+          "caller": "MtdCharWrite",
+          "callee": "MtdDeviceWriteWithOob",
+          "lineNumber": 255
+        },
+        {
+          "caller": "MtdCharWrite",
+          "callee": "MtdDeviceWrite",
+          "lineNumber": 257
+        },
+        {
+          "caller": "MtdCharWrite",
+          "callee": "PRINTK",
+          "lineNumber": 261
+        },
+        {
+          "caller": "MtdCharWrite",
+          "callee": "LOS_MuxUnlock",
+          "lineNumber": 269
+        },
+        {
+          "caller": "MtdCharLseek",
+          "callee": "HDF_LOGE",
+          "lineNumber": 279
+        },
+        {
+          "caller": "MtdCharLseek",
+          "callee": "HDF_LOGE",
+          "lineNumber": 285
+        },
+        {
+          "caller": "MtdCharLseek",
+          "callee": "LOS_MuxLock",
+          "lineNumber": 293
+        },
+        {
+          "caller": "MtdCharLseek",
+          "callee": "(off_t)",
+          "lineNumber": 315
+        },
+        {
+          "caller": "MtdCharLseek",
+          "callee": "LOS_MuxUnlock",
+          "lineNumber": 325
+        },
+        {
+          "caller": "MtdCharLseek",
+          "callee": "LOS_MuxUnlock",
+          "lineNumber": 328
+        },
+        {
+          "caller": "MtdCharIoctlGetInfo",
+          "callee": "MtdCharGetMtdInfo",
+          "lineNumber": 351
+        },
+        {
+          "caller": "MtdCharIoctlGetInfo",
+          "callee": "LOS_CopyFromKernel",
+          "lineNumber": 355
+        },
+        {
+          "caller": "MtdCharIoctlErase",
+          "callee": "LOS_CopyToKernel",
+          "lineNumber": 367
+        },
+        {
+          "caller": "MtdCharIoctlErase",
+          "callee": "HDF_LOGE",
+          "lineNumber": 375
+        },
+        {
+          "caller": "MtdCharIoctlErase",
+          "callee": "MtdDeviceErase",
+          "lineNumber": 378
+        },
+        {
+          "caller": "MtdCharIoctlGetBadBlock",
+          "callee": "LOS_CopyToKernel",
+          "lineNumber": 389
+        },
+        {
+          "caller": "MtdCharIoctlGetBadBlock",
+          "callee": "MtdDeviceIsBadBlock",
+          "lineNumber": 395
+        },
+        {
+          "caller": "MtdCharIoctlSetBadBlock",
+          "callee": "LOS_CopyToKernel",
+          "lineNumber": 406
+        },
+        {
+          "caller": "MtdCharIoctlSetBadBlock",
+          "callee": "MtdDeviceMarkBadBlock",
+          "lineNumber": 412
+        },
+        {
+          "caller": "MtdCharIoctl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 428
+        },
+        {
+          "caller": "MtdCharIoctl",
+          "callee": "LOS_MuxLock",
+          "lineNumber": 432
+        },
+        {
+          "caller": "MtdCharIoctl",
+          "callee": "MtdCharIoctlGetInfo",
+          "lineNumber": 436
+        },
+        {
+          "caller": "MtdCharIoctl",
+          "callee": "MtdCharIoctlErase",
+          "lineNumber": 441
+        },
+        {
+          "caller": "MtdCharIoctl",
+          "callee": "MtdCharIoctlGetBadBlock",
+          "lineNumber": 445
+        },
+        {
+          "caller": "MtdCharIoctl",
+          "callee": "MtdCharIoctlSetBadBlock",
+          "lineNumber": 449
+        },
+        {
+          "caller": "MtdCharIoctl",
+          "callee": "PRINTK",
+          "lineNumber": 455
+        },
+        {
+          "caller": "MtdCharIoctl",
+          "callee": "LOS_MuxUnlock",
+          "lineNumber": 465
+        },
+        {
+          "caller": "MtdCharMap",
+          "callee": "PRINTK",
+          "lineNumber": 475
+        },
+        {
+          "caller": "HdfMtdDevErase",
+          "callee": "HDF_LOGE",
+          "lineNumber": 519
+        },
+        {
+          "caller": "HdfMtdDevErase",
+          "callee": "HDF_LOGE",
+          "lineNumber": 523
+        },
+        {
+          "caller": "HdfMtdDevErase",
+          "callee": "MtdDeviceErase",
+          "lineNumber": 526
+        },
+        {
+          "caller": "HdfMtdDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 536
+        },
+        {
+          "caller": "HdfMtdDevRead",
+          "callee": "MtdDeviceRead",
+          "lineNumber": 539
+        },
+        {
+          "caller": "HdfMtdDevWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 545
+        },
+        {
+          "caller": "HdfMtdDevWrite",
+          "callee": "MtdDeviceWrite",
+          "lineNumber": 548
+        },
+        {
+          "caller": "MtdCharOsInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 570
+        },
+        {
+          "caller": "MtdCharOsInit",
+          "callee": "MtdCharGetName",
+          "lineNumber": 574
+        },
+        {
+          "caller": "MtdCharOsInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 576
+        },
+        {
+          "caller": "MtdCharOsInit",
+          "callee": "GetMtdInfo",
+          "lineNumber": 580
+        },
+        {
+          "caller": "MtdCharOsInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 581
+        },
+        {
+          "caller": "MtdCharOsInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 585
+        },
+        {
+          "caller": "MtdCharOsInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 587
+        },
+        {
+          "caller": "MtdCharOsInit",
+          "callee": "ToLiteOsMtdType",
+          "lineNumber": 591
+        },
+        {
+          "caller": "MtdCharOsInit",
+          "callee": "AddMtdList",
+          "lineNumber": 597
+        },
+        {
+          "caller": "MtdCharOsInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 598
+        },
+        {
+          "caller": "MtdCharOsInit",
+          "callee": "MtdDeviceLegacyFillMtdInfo",
+          "lineNumber": 601
+        },
+        {
+          "caller": "MtdCharOsUninit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 611
+        },
+        {
+          "caller": "MtdCharOsUninit",
+          "callee": "MtdCharGetName",
+          "lineNumber": 615
+        },
+        {
+          "caller": "MtdCharOsUninit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 617
+        },
+        {
+          "caller": "MtdCharOsUninit",
+          "callee": "DelMtdList",
+          "lineNumber": 622
+        },
+        {
+          "caller": "MtdCharOsUninit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 623
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 18,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/model/storage/src/mtd/mtd_legacy_lite.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 374,
+      "nonEmptyLines": 317,
+      "functions": [
+        {
+          "name": "GetMtdInfo",
+          "startLine": 64,
+          "endLine": 78,
+          "params": [
+            "type"
+          ]
+        },
+        {
+          "name": "FreeMtd",
+          "startLine": 80,
+          "endLine": 96,
+          "params": [
+            "mtdDev"
+          ]
+        },
+        {
+          "name": "DelMtdList",
+          "startLine": 98,
+          "endLine": 118,
+          "params": [
+            "mtdDev"
+          ]
+        },
+        {
+          "name": "AddMtdList",
+          "startLine": 120,
+          "endLine": 140,
+          "params": [
+            "type",
+            "mtdDev"
+          ]
+        },
+        {
+          "name": "nand_init",
+          "startLine": 147,
+          "endLine": 151,
+          "params": []
+        },
+        {
+          "name": "hinand_read",
+          "startLine": 154,
+          "endLine": 167,
+          "params": [
+            "memaddr",
+            "start",
+            "size"
+          ]
+        },
+        {
+          "name": "hinand_write",
+          "startLine": 169,
+          "endLine": 182,
+          "params": [
+            "memaddr",
+            "start",
+            "size"
+          ]
+        },
+        {
+          "name": "hinand_erase",
+          "startLine": 184,
+          "endLine": 198,
+          "params": [
+            "start",
+            "size"
+          ]
+        },
+        {
+          "name": "hinand_yaffs_read",
+          "startLine": 200,
+          "endLine": 213,
+          "params": [
+            "memaddr",
+            "start",
+            "size"
+          ]
+        },
+        {
+          "name": "hinand_yaffs_write",
+          "startLine": 215,
+          "endLine": 228,
+          "params": [
+            "memaddr",
+            "start",
+            "size"
+          ]
+        },
+        {
+          "name": "hinand_yaffs_nand_block_isbad",
+          "startLine": 230,
+          "endLine": 237,
+          "params": [
+            "ofs"
+          ]
+        },
+        {
+          "name": "hinand_yaffs_nand_block_markbad",
+          "startLine": 239,
+          "endLine": 246,
+          "params": [
+            "ofs"
+          ]
+        },
+        {
+          "name": "spinor_init",
+          "startLine": 248,
+          "endLine": 252,
+          "params": []
+        },
+        {
+          "name": "MtdDeviceLegacyNandErase",
+          "startLine": 254,
+          "endLine": 270,
+          "params": [
+            "mtd",
+            "ops"
+          ]
+        },
+        {
+          "name": "MtdDeviceLegacyNandRead",
+          "startLine": 272,
+          "endLine": 284,
+          "params": [
+            "mtd",
+            "addr",
+            "len",
+            "retlen",
+            "buf"
+          ]
+        },
+        {
+          "name": "MtdDeviceLegacyNandWrite",
+          "startLine": 286,
+          "endLine": 298,
+          "params": [
+            "mtd",
+            "addr",
+            "len",
+            "retlen",
+            "buf"
+          ]
+        },
+        {
+          "name": "MtdDeviceLegacyNandReadOob",
+          "startLine": 300,
+          "endLine": 312,
+          "params": [
+            "mtd",
+            "addr",
+            "len",
+            "retlen",
+            "buf"
+          ]
+        },
+        {
+          "name": "MtdDeviceLegacyNandWriteOob",
+          "startLine": 314,
+          "endLine": 326,
+          "params": [
+            "mtd",
+            "addr",
+            "len",
+            "retlen",
+            "buf"
+          ]
+        },
+        {
+          "name": "MtdDeviceLegacyBlockIsBad",
+          "startLine": 328,
+          "endLine": 336,
+          "params": [
+            "mtd",
+            "ofs"
+          ]
+        },
+        {
+          "name": "MtdDeviceLegacyBlockMarkBad",
+          "startLine": 338,
+          "endLine": 346,
+          "params": [
+            "mtd",
+            "ofs"
+          ]
+        },
+        {
+          "name": "MtdDeviceLegacyFillMtdInfo",
+          "startLine": 348,
+          "endLine": 374,
+          "params": [
+            "mtdDevice"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "MtdDevNode",
+          "startLine": 38,
+          "endLine": 43,
+          "methods": [],
+          "properties": [
+            "type",
+            "status",
+            "mtdDev",
+            "next"
+          ]
+        },
+        {
+          "name": "MtdDevNode",
+          "startLine": 45,
+          "endLine": 45,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "MtdDevice",
+          "startLine": 144,
+          "endLine": 144,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "MtdDevNode",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "MtdDevNode",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "GetMtdInfo",
+          "line": 64,
+          "isDefault": false
+        },
+        {
+          "name": "FreeMtd",
+          "line": 80,
+          "isDefault": false
+        },
+        {
+          "name": "DelMtdList",
+          "line": 98,
+          "isDefault": false
+        },
+        {
+          "name": "AddMtdList",
+          "line": 120,
+          "isDefault": false
+        },
+        {
+          "name": "MtdDevice",
+          "line": 144,
+          "isDefault": false
+        },
+        {
+          "name": "nand_init",
+          "line": 147,
+          "isDefault": false
+        },
+        {
+          "name": "hinand_read",
+          "line": 154,
+          "isDefault": false
+        },
+        {
+          "name": "hinand_write",
+          "line": 169,
+          "isDefault": false
+        },
+        {
+          "name": "hinand_erase",
+          "line": 184,
+          "isDefault": false
+        },
+        {
+          "name": "hinand_yaffs_read",
+          "line": 200,
+          "isDefault": false
+        },
+        {
+          "name": "hinand_yaffs_write",
+          "line": 215,
+          "isDefault": false
+        },
+        {
+          "name": "hinand_yaffs_nand_block_isbad",
+          "line": 230,
+          "isDefault": false
+        },
+        {
+          "name": "hinand_yaffs_nand_block_markbad",
+          "line": 239,
+          "isDefault": false
+        },
+        {
+          "name": "spinor_init",
+          "line": 248,
+          "isDefault": false
+        },
+        {
+          "name": "MtdDeviceLegacyFillMtdInfo",
+          "line": 348,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GetMtdInfo",
+          "callee": "strcmp",
+          "lineNumber": 73
+        },
+        {
+          "caller": "DelMtdList",
+          "callee": "free",
+          "lineNumber": 111
+        },
+        {
+          "caller": "AddMtdList",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 130
+        },
+        {
+          "caller": "nand_init",
+          "callee": "HDF_LOGI",
+          "lineNumber": 149
+        },
+        {
+          "caller": "hinand_read",
+          "callee": "HDF_LOGE",
+          "lineNumber": 159
+        },
+        {
+          "caller": "hinand_read",
+          "callee": "MtdDeviceRead",
+          "lineNumber": 162
+        },
+        {
+          "caller": "hinand_read",
+          "callee": "HDF_LOGE",
+          "lineNumber": 164
+        },
+        {
+          "caller": "hinand_write",
+          "callee": "HDF_LOGE",
+          "lineNumber": 174
+        },
+        {
+          "caller": "hinand_write",
+          "callee": "MtdDeviceWrite",
+          "lineNumber": 177
+        },
+        {
+          "caller": "hinand_write",
+          "callee": "HDF_LOGE",
+          "lineNumber": 179
+        },
+        {
+          "caller": "hinand_erase",
+          "callee": "HDF_LOGE",
+          "lineNumber": 190
+        },
+        {
+          "caller": "hinand_erase",
+          "callee": "MtdDeviceErase",
+          "lineNumber": 193
+        },
+        {
+          "caller": "hinand_erase",
+          "callee": "HDF_LOGE",
+          "lineNumber": 195
+        },
+        {
+          "caller": "hinand_yaffs_read",
+          "callee": "HDF_LOGE",
+          "lineNumber": 205
+        },
+        {
+          "caller": "hinand_yaffs_read",
+          "callee": "MtdDeviceReadWithOob",
+          "lineNumber": 208
+        },
+        {
+          "caller": "hinand_yaffs_read",
+          "callee": "HDF_LOGE",
+          "lineNumber": 210
+        },
+        {
+          "caller": "hinand_yaffs_write",
+          "callee": "HDF_LOGE",
+          "lineNumber": 220
+        },
+        {
+          "caller": "hinand_yaffs_write",
+          "callee": "MtdDeviceWriteWithOob",
+          "lineNumber": 223
+        },
+        {
+          "caller": "hinand_yaffs_write",
+          "callee": "HDF_LOGE",
+          "lineNumber": 225
+        },
+        {
+          "caller": "hinand_yaffs_nand_block_isbad",
+          "callee": "HDF_LOGE",
+          "lineNumber": 233
+        },
+        {
+          "caller": "hinand_yaffs_nand_block_isbad",
+          "callee": "MtdDeviceIsBadBlock",
+          "lineNumber": 236
+        },
+        {
+          "caller": "hinand_yaffs_nand_block_markbad",
+          "callee": "HDF_LOGE",
+          "lineNumber": 242
+        },
+        {
+          "caller": "hinand_yaffs_nand_block_markbad",
+          "callee": "MtdDeviceMarkBadBlock",
+          "lineNumber": 245
+        },
+        {
+          "caller": "spinor_init",
+          "callee": "HDF_LOGI",
+          "lineNumber": 250
+        },
+        {
+          "caller": "MtdDeviceLegacyNandErase",
+          "callee": "HDF_LOGE",
+          "lineNumber": 260
+        },
+        {
+          "caller": "MtdDeviceLegacyNandErase",
+          "callee": "MtdDeviceErase",
+          "lineNumber": 265
+        },
+        {
+          "caller": "MtdDeviceLegacyNandRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 277
+        },
+        {
+          "caller": "MtdDeviceLegacyNandRead",
+          "callee": "MtdDeviceRead",
+          "lineNumber": 281
+        },
+        {
+          "caller": "MtdDeviceLegacyNandWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 291
+        },
+        {
+          "caller": "MtdDeviceLegacyNandWrite",
+          "callee": "MtdDeviceWrite",
+          "lineNumber": 295
+        },
+        {
+          "caller": "MtdDeviceLegacyNandReadOob",
+          "callee": "HDF_LOGE",
+          "lineNumber": 305
+        },
+        {
+          "caller": "MtdDeviceLegacyNandReadOob",
+          "callee": "MtdDeviceReadWithOob",
+          "lineNumber": 309
+        },
+        {
+          "caller": "MtdDeviceLegacyNandWriteOob",
+          "callee": "HDF_LOGE",
+          "lineNumber": 319
+        },
+        {
+          "caller": "MtdDeviceLegacyNandWriteOob",
+          "callee": "MtdDeviceWriteWithOob",
+          "lineNumber": 323
+        },
+        {
+          "caller": "MtdDeviceLegacyBlockIsBad",
+          "callee": "HDF_LOGE",
+          "lineNumber": 331
+        },
+        {
+          "caller": "MtdDeviceLegacyBlockIsBad",
+          "callee": "MtdDeviceIsBadBlock",
+          "lineNumber": 335
+        },
+        {
+          "caller": "MtdDeviceLegacyBlockMarkBad",
+          "callee": "HDF_LOGE",
+          "lineNumber": 341
+        },
+        {
+          "caller": "MtdDeviceLegacyBlockMarkBad",
+          "callee": "MtdDeviceMarkBadBlock",
+          "lineNumber": 345
+        },
+        {
+          "caller": "MtdDeviceLegacyFillMtdInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 351
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 17,
+        "functionCount": 21,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/model/usb/device/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 83,
+      "nonEmptyLines": 77,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/model/usb/device/Kconfig",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 55,
+      "nonEmptyLines": 51,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/model/usb/device/Makefile",
+      "language": "makefile",
+      "fileCategory": "infra",
+      "totalLines": 75,
+      "nonEmptyLines": 64,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "stepCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 103,
+      "nonEmptyLines": 97,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/model/usb/host/include/usb_pnp_notify.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 127,
+      "nonEmptyLines": 110,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/model/usb/host/Kconfig",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 48,
+      "nonEmptyLines": 45,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/model/usb/host/Makefile",
+      "language": "makefile",
+      "fileCategory": "infra",
+      "totalLines": 94,
+      "nonEmptyLines": 81,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "stepCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/model/usb/host/src/usb_pnp_manager.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 121,
+      "nonEmptyLines": 98,
+      "functions": [
+        {
+          "name": "UsbPnpManagerWriteModuleName",
+          "startLine": 40,
+          "endLine": 43,
+          "params": [
+            "sbuf",
+            "moduleName"
+          ]
+        },
+        {
+          "name": "UsbPnpManagerDispatch",
+          "startLine": 45,
+          "endLine": 57,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "UsbPnpManagerBind",
+          "startLine": 59,
+          "endLine": 76,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "UsbPnpManagerInit",
+          "startLine": 78,
+          "endLine": 98,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "UsbPnpManagerRelease",
+          "startLine": 100,
+          "endLine": 110,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 112,
+          "endLine": 112,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "UsbPnpManagerWriteModuleName",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 112,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "UsbPnpManagerWriteModuleName",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 42
+        },
+        {
+          "caller": "UsbPnpManagerDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "UsbPnpManagerDispatch",
+          "callee": "HDF_LOGI",
+          "lineNumber": 54
+        },
+        {
+          "caller": "UsbPnpManagerDispatch",
+          "callee": "UsbDdkPnpLoaderEventReceived",
+          "lineNumber": 56
+        },
+        {
+          "caller": "UsbPnpManagerBind",
+          "callee": "dprintf",
+          "lineNumber": 65
+        },
+        {
+          "caller": "UsbPnpManagerBind",
+          "callee": "dprintf",
+          "lineNumber": 68
+        },
+        {
+          "caller": "UsbPnpManagerBind",
+          "callee": "dprintf",
+          "lineNumber": 73
+        },
+        {
+          "caller": "UsbPnpManagerInit",
+          "callee": "dprintf",
+          "lineNumber": 82
+        },
+        {
+          "caller": "UsbPnpManagerInit",
+          "callee": "dprintf",
+          "lineNumber": 85
+        },
+        {
+          "caller": "UsbPnpManagerInit",
+          "callee": "UsbDdkPnpLoaderEventHandle",
+          "lineNumber": 89
+        },
+        {
+          "caller": "UsbPnpManagerInit",
+          "callee": "dprintf",
+          "lineNumber": 91
+        },
+        {
+          "caller": "UsbPnpManagerInit",
+          "callee": "dprintf",
+          "lineNumber": 95
+        },
+        {
+          "caller": "UsbPnpManagerRelease",
+          "callee": "dprintf",
+          "lineNumber": 103
+        },
+        {
+          "caller": "UsbPnpManagerRelease",
+          "callee": "dprintf",
+          "lineNumber": 107
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/model/usb/host/src/usb_pnp_notify.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 1035,
+      "nonEmptyLines": 881,
+      "functions": [
+        {
+          "name": "UsbPnpNotifyFindDeviceList",
+          "startLine": 69,
+          "endLine": 95,
+          "params": [
+            "deviceObj",
+            "freeFlag"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyDestroyInfo",
+          "startLine": 166,
+          "endLine": 200,
+          "params": [
+            "deviceInfo"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyAddInitInfo",
+          "startLine": 202,
+          "endLine": 247,
+          "params": [
+            "deviceInfo",
+            "infoData"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyAddInterfaceInitInfo",
+          "startLine": 249,
+          "endLine": 291,
+          "params": [
+            "deviceInfo",
+            "infoData",
+            "infoTable"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyInitInfo",
+          "startLine": 293,
+          "endLine": 337,
+          "params": [
+            "sbuf",
+            "deviceInfo",
+            "infoData"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifySendEventLoader",
+          "startLine": 339,
+          "endLine": 359,
+          "params": [
+            "data"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyGetDeviceInfo",
+          "startLine": 361,
+          "endLine": 396,
+          "params": [
+            "eventData",
+            "pnpInfoData",
+            "deviceInfo"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyHdfSendEvent",
+          "startLine": 398,
+          "endLine": 455,
+          "params": [
+            "deviceObject",
+            "eventData"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyFirstReportDevice",
+          "startLine": 546,
+          "endLine": 569,
+          "params": [
+            "client"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyReportThread",
+          "startLine": 571,
+          "endLine": 619,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyCreateDeviceList",
+          "startLine": 621,
+          "endLine": 637,
+          "params": [
+            "udev"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyAddDevice",
+          "startLine": 639,
+          "endLine": 658,
+          "params": [
+            "udev"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyAttachDevice",
+          "startLine": 660,
+          "endLine": 689,
+          "params": [
+            "udev"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyDetachDevice",
+          "startLine": 691,
+          "endLine": 718,
+          "params": [
+            "udev"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyDevice",
+          "startLine": 720,
+          "endLine": 729,
+          "params": [
+            "type",
+            "udev"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyReadPnpInfo",
+          "startLine": 767,
+          "endLine": 809,
+          "params": [
+            "data"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyDriverRegisterDevice",
+          "startLine": 811,
+          "endLine": 848,
+          "params": [
+            "device",
+            "data"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyDriverUnregisterDevice",
+          "startLine": 850,
+          "endLine": 871,
+          "params": [
+            "data"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyDispatch",
+          "startLine": 873,
+          "endLine": 929,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyBind",
+          "startLine": 931,
+          "endLine": 948,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyInit",
+          "startLine": 950,
+          "endLine": 1001,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "UsbPnpNotifyRelease",
+          "startLine": 1003,
+          "endLine": 1025,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "OsalThread",
+          "startLine": 53,
+          "endLine": 53,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "OsalMutex",
+          "startLine": 57,
+          "endLine": 57,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "usb_device",
+          "startLine": 58,
+          "endLine": 58,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "UsbPnpAddRemoveInfo",
+          "startLine": 59,
+          "endLine": 59,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "DListHead",
+          "startLine": 60,
+          "endLine": 60,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "DListHead",
+          "startLine": 66,
+          "endLine": 66,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "OsalMutex",
+          "startLine": 67,
+          "endLine": 67,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 1027,
+          "endLine": 1027,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "OsalThread",
+          "line": 53,
+          "isDefault": false
+        },
+        {
+          "name": "OsalMutex",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "usb_device",
+          "line": 58,
+          "isDefault": false
+        },
+        {
+          "name": "UsbPnpAddRemoveInfo",
+          "line": 59,
+          "isDefault": false
+        },
+        {
+          "name": "DListHead",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "DListHead",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "OsalMutex",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "UsbPnpNotifyDevice",
+          "line": 720,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 1027,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "UsbPnpNotifyFindDeviceList",
+          "callee": "DListIsEmpty",
+          "lineNumber": 75
+        },
+        {
+          "caller": "UsbPnpNotifyFindDeviceList",
+          "callee": "PRINTK",
+          "lineNumber": 76
+        },
+        {
+          "caller": "UsbPnpNotifyFindDeviceList",
+          "callee": "OsalMutexLock",
+          "lineNumber": 80
+        },
+        {
+          "caller": "UsbPnpNotifyFindDeviceList",
+          "callee": "DLIST_FOR_EACH_ENTRY_SAFE",
+          "lineNumber": 81
+        },
+        {
+          "caller": "UsbPnpNotifyFindDeviceList",
+          "callee": "DListRemove",
+          "lineNumber": 86
+        },
+        {
+          "caller": "UsbPnpNotifyFindDeviceList",
+          "callee": "OsalMemFree",
+          "lineNumber": 87
+        },
+        {
+          "caller": "UsbPnpNotifyFindDeviceList",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 92
+        },
+        {
+          "caller": "UsbPnpNotifyDestroyInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 175
+        },
+        {
+          "caller": "UsbPnpNotifyDestroyInfo",
+          "callee": "DListIsEmpty",
+          "lineNumber": 179
+        },
+        {
+          "caller": "UsbPnpNotifyDestroyInfo",
+          "callee": "HDF_LOGI",
+          "lineNumber": 180
+        },
+        {
+          "caller": "UsbPnpNotifyDestroyInfo",
+          "callee": "DLIST_FOR_EACH_ENTRY_SAFE",
+          "lineNumber": 184
+        },
+        {
+          "caller": "UsbPnpNotifyDestroyInfo",
+          "callee": "DListRemove",
+          "lineNumber": 187
+        },
+        {
+          "caller": "UsbPnpNotifyDestroyInfo",
+          "callee": "OsalMemFree",
+          "lineNumber": 188
+        },
+        {
+          "caller": "UsbPnpNotifyDestroyInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 196
+        },
+        {
+          "caller": "UsbPnpNotifyAddInitInfo",
+          "callee": "UGETW",
+          "lineNumber": 210
+        },
+        {
+          "caller": "UsbPnpNotifyAddInitInfo",
+          "callee": "UGETW",
+          "lineNumber": 211
+        },
+        {
+          "caller": "UsbPnpNotifyAddInitInfo",
+          "callee": "UGETW",
+          "lineNumber": 212
+        },
+        {
+          "caller": "UsbPnpNotifyAddInitInfo",
+          "callee": "UGETW",
+          "lineNumber": 213
+        },
+        {
+          "caller": "UsbPnpNotifyAddInitInfo",
+          "callee": "DPRINTFN",
+          "lineNumber": 219
+        },
+        {
+          "caller": "UsbPnpNotifyAddInitInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 225
+        },
+        {
+          "caller": "UsbPnpNotifyAddInitInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 231
+        },
+        {
+          "caller": "UsbPnpNotifyAddInitInfo",
+          "callee": "HDF_LOGI",
+          "lineNumber": 240
+        },
+        {
+          "caller": "UsbPnpNotifyAddInterfaceInitInfo",
+          "callee": "HDF_LOGI",
+          "lineNumber": 276
+        },
+        {
+          "caller": "UsbPnpNotifyAddInterfaceInitInfo",
+          "callee": "HDF_LOGI",
+          "lineNumber": 285
+        },
+        {
+          "caller": "UsbPnpNotifyInitInfo",
+          "callee": "UsbPnpNotifyAddInterfaceInitInfo",
+          "lineNumber": 315
+        },
+        {
+          "caller": "UsbPnpNotifyInitInfo",
+          "callee": "UsbPnpNotifyAddInitInfo",
+          "lineNumber": 319
+        },
+        {
+          "caller": "UsbPnpNotifyInitInfo",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 329
+        },
+        {
+          "caller": "UsbPnpNotifyInitInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 330
+        },
+        {
+          "caller": "UsbPnpNotifySendEventLoader",
+          "callee": "HdfIoServiceBind",
+          "lineNumber": 343
+        },
+        {
+          "caller": "UsbPnpNotifySendEventLoader",
+          "callee": "HDF_LOGE",
+          "lineNumber": 345
+        },
+        {
+          "caller": "UsbPnpNotifySendEventLoader",
+          "callee": "Dispatch",
+          "lineNumber": 349
+        },
+        {
+          "caller": "UsbPnpNotifySendEventLoader",
+          "callee": "HDF_LOGE",
+          "lineNumber": 351
+        },
+        {
+          "caller": "UsbPnpNotifySendEventLoader",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 356
+        },
+        {
+          "caller": "UsbPnpNotifyGetDeviceInfo",
+          "callee": "UsbPnpNotifyFindInfo",
+          "lineNumber": 378
+        },
+        {
+          "caller": "UsbPnpNotifyGetDeviceInfo",
+          "callee": "UsbPnpNotifyFindInfo",
+          "lineNumber": 383
+        },
+        {
+          "caller": "UsbPnpNotifyGetDeviceInfo",
+          "callee": "UsbPnpNotifyCreateInfo",
+          "lineNumber": 385
+        },
+        {
+          "caller": "UsbPnpNotifyGetDeviceInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 389
+        },
+        {
+          "caller": "UsbPnpNotifyHdfSendEvent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 406
+        },
+        {
+          "caller": "UsbPnpNotifyHdfSendEvent",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 410
+        },
+        {
+          "caller": "UsbPnpNotifyHdfSendEvent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 412
+        },
+        {
+          "caller": "UsbPnpNotifyHdfSendEvent",
+          "callee": "UsbPnpNotifyGetDeviceInfo",
+          "lineNumber": 416
+        },
+        {
+          "caller": "UsbPnpNotifyHdfSendEvent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 418
+        },
+        {
+          "caller": "UsbPnpNotifyHdfSendEvent",
+          "callee": "UsbPnpNotifyInitInfo",
+          "lineNumber": 422
+        },
+        {
+          "caller": "UsbPnpNotifyHdfSendEvent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 424
+        },
+        {
+          "caller": "UsbPnpNotifyHdfSendEvent",
+          "callee": "HDF_LOGI",
+          "lineNumber": 428
+        },
+        {
+          "caller": "UsbPnpNotifyHdfSendEvent",
+          "callee": "OsalMutexLock",
+          "lineNumber": 432
+        },
+        {
+          "caller": "UsbPnpNotifyHdfSendEvent",
+          "callee": "UsbPnpNotifySendEventLoader",
+          "lineNumber": 434
+        },
+        {
+          "caller": "UsbPnpNotifyHdfSendEvent",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 436
+        },
+        {
+          "caller": "UsbPnpNotifyHdfSendEvent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 437
+        },
+        {
+          "caller": "UsbPnpNotifyHdfSendEvent",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 444
+        },
+        {
+          "caller": "UsbPnpNotifyHdfSendEvent",
+          "callee": "UsbPnpNotifyDestroyInfo",
+          "lineNumber": 448
+        },
+        {
+          "caller": "UsbPnpNotifyHdfSendEvent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 449
+        },
+        {
+          "caller": "UsbPnpNotifyHdfSendEvent",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 453
+        },
+        {
+          "caller": "TestReadPnpInfo",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 463
+        },
+        {
+          "caller": "TestReadPnpInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 465
+        },
+        {
+          "caller": "TestReadPnpInfo",
+          "callee": "HDF_LOGI",
+          "lineNumber": 469
+        },
+        {
+          "caller": "TestPnpNotifyHdfSendEvent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 510
+        },
+        {
+          "caller": "TestPnpNotifyHdfSendEvent",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 514
+        },
+        {
+          "caller": "TestPnpNotifyHdfSendEvent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 516
+        },
+        {
+          "caller": "TestPnpNotifyHdfSendEvent",
+          "callee": "TestPnpNotifyFillInfoTable",
+          "lineNumber": 520
+        },
+        {
+          "caller": "TestPnpNotifyHdfSendEvent",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 522
+        },
+        {
+          "caller": "TestPnpNotifyHdfSendEvent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 523
+        },
+        {
+          "caller": "TestPnpNotifyHdfSendEvent",
+          "callee": "HDF_LOGI",
+          "lineNumber": 527
+        },
+        {
+          "caller": "TestPnpNotifyHdfSendEvent",
+          "callee": "UsbPnpNotifySendEventLoader",
+          "lineNumber": 531
+        },
+        {
+          "caller": "TestPnpNotifyHdfSendEvent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 533
+        },
+        {
+          "caller": "TestPnpNotifyHdfSendEvent",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 537
+        },
+        {
+          "caller": "TestPnpNotifyHdfSendEvent",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 541
+        },
+        {
+          "caller": "UsbPnpNotifyFirstReportDevice",
+          "callee": "dprintf",
+          "lineNumber": 548
+        },
+        {
+          "caller": "UsbPnpNotifyFirstReportDevice",
+          "callee": "DListIsEmpty",
+          "lineNumber": 549
+        },
+        {
+          "caller": "UsbPnpNotifyFirstReportDevice",
+          "callee": "dprintf",
+          "lineNumber": 550
+        },
+        {
+          "caller": "UsbPnpNotifyFirstReportDevice",
+          "callee": "OsalMutexLock",
+          "lineNumber": 556
+        },
+        {
+          "caller": "UsbPnpNotifyFirstReportDevice",
+          "callee": "DLIST_FOR_EACH_ENTRY_SAFE",
+          "lineNumber": 557
+        },
+        {
+          "caller": "UsbPnpNotifyFirstReportDevice",
+          "callee": "UsbPnpNotifyHdfSendEvent",
+          "lineNumber": 559
+        },
+        {
+          "caller": "UsbPnpNotifyFirstReportDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 561
+        },
+        {
+          "caller": "UsbPnpNotifyFirstReportDevice",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 564
+        },
+        {
+          "caller": "UsbPnpNotifyFirstReportDevice",
+          "callee": "dprintf",
+          "lineNumber": 566
+        },
+        {
+          "caller": "UsbPnpNotifyReportThread",
+          "callee": "wait_event_interruptible",
+          "lineNumber": 578
+        },
+        {
+          "caller": "UsbPnpNotifyReportThread",
+          "callee": "wait_event_interruptible",
+          "lineNumber": 580
+        },
+        {
+          "caller": "UsbPnpNotifyReportThread",
+          "callee": "HDF_LOGI",
+          "lineNumber": 583
+        },
+        {
+          "caller": "UsbPnpNotifyReportThread",
+          "callee": "OsalMutexLock",
+          "lineNumber": 586
+        },
+        {
+          "caller": "UsbPnpNotifyReportThread",
+          "callee": "TestPnpNotifyHdfSendEvent",
+          "lineNumber": 590
+        },
+        {
+          "caller": "UsbPnpNotifyReportThread",
+          "callee": "OsalMSleep",
+          "lineNumber": 595
+        },
+        {
+          "caller": "UsbPnpNotifyReportThread",
+          "callee": "UsbPnpNotifyHdfSendEvent",
+          "lineNumber": 596
+        },
+        {
+          "caller": "UsbPnpNotifyReportThread",
+          "callee": "UsbPnpNotifyHdfSendEvent",
+          "lineNumber": 598
+        },
+        {
+          "caller": "UsbPnpNotifyReportThread",
+          "callee": "HDF_LOGI",
+          "lineNumber": 604
+        },
+        {
+          "caller": "UsbPnpNotifyReportThread",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 611
+        },
+        {
+          "caller": "UsbPnpNotifyReportThread",
+          "callee": "OsalMSleep",
+          "lineNumber": 613
+        },
+        {
+          "caller": "UsbPnpNotifyReportThread",
+          "callee": "HDF_LOGI",
+          "lineNumber": 616
+        },
+        {
+          "caller": "UsbPnpNotifyCreateDeviceList",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 625
+        },
+        {
+          "caller": "UsbPnpNotifyCreateDeviceList",
+          "callee": "HDF_LOGE",
+          "lineNumber": 627
+        },
+        {
+          "caller": "UsbPnpNotifyCreateDeviceList",
+          "callee": "DListHeadInit",
+          "lineNumber": 632
+        },
+        {
+          "caller": "UsbPnpNotifyCreateDeviceList",
+          "callee": "OsalMutexLock",
+          "lineNumber": 634
+        },
+        {
+          "caller": "UsbPnpNotifyCreateDeviceList",
+          "callee": "DListInsertTail",
+          "lineNumber": 635
+        },
+        {
+          "caller": "UsbPnpNotifyCreateDeviceList",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 636
+        },
+        {
+          "caller": "UsbPnpNotifyAddDevice",
+          "callee": "UsbPnpNotifyCreateInfo",
+          "lineNumber": 643
+        },
+        {
+          "caller": "UsbPnpNotifyAddDevice",
+          "callee": "DPRINTFN",
+          "lineNumber": 645
+        },
+        {
+          "caller": "UsbPnpNotifyAddDevice",
+          "callee": "UsbPnpNotifyAddInitInfo",
+          "lineNumber": 647
+        },
+        {
+          "caller": "UsbPnpNotifyAddDevice",
+          "callee": "PRINTK",
+          "lineNumber": 649
+        },
+        {
+          "caller": "UsbPnpNotifyAddDevice",
+          "callee": "OsalMutexLock",
+          "lineNumber": 651
+        },
+        {
+          "caller": "UsbPnpNotifyAddDevice",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 654
+        },
+        {
+          "caller": "UsbPnpNotifyAddDevice",
+          "callee": "wake_up_interruptible",
+          "lineNumber": 655
+        },
+        {
+          "caller": "UsbPnpNotifyAttachDevice",
+          "callee": "UsbPnpNotifyFindDeviceList",
+          "lineNumber": 665
+        },
+        {
+          "caller": "UsbPnpNotifyAttachDevice",
+          "callee": "PRINTK",
+          "lineNumber": 666
+        },
+        {
+          "caller": "UsbPnpNotifyAttachDevice",
+          "callee": "OsalMutexInit",
+          "lineNumber": 671
+        },
+        {
+          "caller": "UsbPnpNotifyAttachDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 673
+        },
+        {
+          "caller": "UsbPnpNotifyAttachDevice",
+          "callee": "usb_create_usb_device",
+          "lineNumber": 679
+        },
+        {
+          "caller": "UsbPnpNotifyAttachDevice",
+          "callee": "PRINTK",
+          "lineNumber": 681
+        },
+        {
+          "caller": "UsbPnpNotifyAttachDevice",
+          "callee": "UsbPnpNotifyCreateDeviceList",
+          "lineNumber": 685
+        },
+        {
+          "caller": "UsbPnpNotifyAttachDevice",
+          "callee": "UsbPnpNotifyAddDevice",
+          "lineNumber": 686
+        },
+        {
+          "caller": "UsbPnpNotifyDetachDevice",
+          "callee": "UsbPnpNotifyFindDeviceList",
+          "lineNumber": 696
+        },
+        {
+          "caller": "UsbPnpNotifyDetachDevice",
+          "callee": "UsbPnpNotifyFindInfo",
+          "lineNumber": 699
+        },
+        {
+          "caller": "UsbPnpNotifyDetachDevice",
+          "callee": "PRINTK",
+          "lineNumber": 701
+        },
+        {
+          "caller": "UsbPnpNotifyDetachDevice",
+          "callee": "OsalMutexLock",
+          "lineNumber": 703
+        },
+        {
+          "caller": "UsbPnpNotifyDetachDevice",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 709
+        },
+        {
+          "caller": "UsbPnpNotifyDetachDevice",
+          "callee": "OsalMutexLock",
+          "lineNumber": 710
+        },
+        {
+          "caller": "UsbPnpNotifyDetachDevice",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 714
+        },
+        {
+          "caller": "UsbPnpNotifyDetachDevice",
+          "callee": "wake_up_interruptible",
+          "lineNumber": 715
+        },
+        {
+          "caller": "UsbPnpNotifyDevice",
+          "callee": "strcmp",
+          "lineNumber": 722
+        },
+        {
+          "caller": "UsbPnpNotifyDevice",
+          "callee": "UsbPnpNotifyAttachDevice",
+          "lineNumber": 723
+        },
+        {
+          "caller": "UsbPnpNotifyDevice",
+          "callee": "strcmp",
+          "lineNumber": 724
+        },
+        {
+          "caller": "UsbPnpNotifyDevice",
+          "callee": "UsbPnpNotifyDetachDevice",
+          "lineNumber": 725
+        },
+        {
+          "caller": "UsbPnpNotifyDevice",
+          "callee": "PRINTK",
+          "lineNumber": 727
+        },
+        {
+          "caller": "UsbPnpNotifyReadPnpInfo",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 775
+        },
+        {
+          "caller": "UsbPnpNotifyReadPnpInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 777
+        },
+        {
+          "caller": "UsbPnpNotifyReadPnpInfo",
+          "callee": "UsbPnpNotifyFindInfo",
+          "lineNumber": 793
+        },
+        {
+          "caller": "UsbPnpNotifyReadPnpInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 795
+        },
+        {
+          "caller": "UsbPnpNotifyReadPnpInfo",
+          "callee": "OsalMutexLock",
+          "lineNumber": 797
+        },
+        {
+          "caller": "UsbPnpNotifyReadPnpInfo",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 803
+        },
+        {
+          "caller": "UsbPnpNotifyReadPnpInfo",
+          "callee": "HDF_LOGI",
+          "lineNumber": 806
+        },
+        {
+          "caller": "UsbPnpNotifyDriverRegisterDevice",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 817
+        },
+        {
+          "caller": "UsbPnpNotifyDriverRegisterDevice",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 821
+        },
+        {
+          "caller": "UsbPnpNotifyDriverRegisterDevice",
+          "callee": "HdfDeviceObjectAlloc",
+          "lineNumber": 827
+        },
+        {
+          "caller": "UsbPnpNotifyDriverRegisterDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 829
+        },
+        {
+          "caller": "UsbPnpNotifyDriverRegisterDevice",
+          "callee": "HdfDeviceObjectRegister",
+          "lineNumber": 833
+        },
+        {
+          "caller": "UsbPnpNotifyDriverRegisterDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 835
+        },
+        {
+          "caller": "UsbPnpNotifyDriverRegisterDevice",
+          "callee": "HdfDeviceObjectRelease",
+          "lineNumber": 836
+        },
+        {
+          "caller": "UsbPnpNotifyDriverRegisterDevice",
+          "callee": "HdfDeviceObjectPublishService",
+          "lineNumber": 840
+        },
+        {
+          "caller": "UsbPnpNotifyDriverRegisterDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 843
+        },
+        {
+          "caller": "UsbPnpNotifyDriverRegisterDevice",
+          "callee": "HdfDeviceObjectRelease",
+          "lineNumber": 844
+        },
+        {
+          "caller": "UsbPnpNotifyDriverUnregisterDevice",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 856
+        },
+        {
+          "caller": "UsbPnpNotifyDriverUnregisterDevice",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 860
+        },
+        {
+          "caller": "UsbPnpNotifyDriverUnregisterDevice",
+          "callee": "DevSvcManagerClntGetDeviceObject",
+          "lineNumber": 865
+        },
+        {
+          "caller": "UsbPnpNotifyDriverUnregisterDevice",
+          "callee": "HdfDeviceObjectRelease",
+          "lineNumber": 869
+        },
+        {
+          "caller": "UsbPnpNotifyDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 879
+        },
+        {
+          "caller": "UsbPnpNotifyDispatch",
+          "callee": "dprintf",
+          "lineNumber": 883
+        },
+        {
+          "caller": "UsbPnpNotifyDispatch",
+          "callee": "OsalMutexLock",
+          "lineNumber": 885
+        },
+        {
+          "caller": "UsbPnpNotifyDispatch",
+          "callee": "UsbPnpNotifyReadPnpInfo",
+          "lineNumber": 890
+        },
+        {
+          "caller": "UsbPnpNotifyDispatch",
+          "callee": "wake_up_interruptible",
+          "lineNumber": 891
+        },
+        {
+          "caller": "UsbPnpNotifyDispatch",
+          "callee": "UsbPnpNotifyReadPnpInfo",
+          "lineNumber": 894
+        },
+        {
+          "caller": "UsbPnpNotifyDispatch",
+          "callee": "wake_up_interruptible",
+          "lineNumber": 896
+        },
+        {
+          "caller": "UsbPnpNotifyDispatch",
+          "callee": "UsbPnpNotifyFirstReportDevice",
+          "lineNumber": 899
+        },
+        {
+          "caller": "UsbPnpNotifyDispatch",
+          "callee": "TestReadPnpInfo",
+          "lineNumber": 903
+        },
+        {
+          "caller": "UsbPnpNotifyDispatch",
+          "callee": "wake_up_interruptible",
+          "lineNumber": 904
+        },
+        {
+          "caller": "UsbPnpNotifyDispatch",
+          "callee": "TestReadPnpInfo",
+          "lineNumber": 907
+        },
+        {
+          "caller": "UsbPnpNotifyDispatch",
+          "callee": "wake_up_interruptible",
+          "lineNumber": 909
+        },
+        {
+          "caller": "UsbPnpNotifyDispatch",
+          "callee": "UsbPnpNotifyDriverRegisterDevice",
+          "lineNumber": 913
+        },
+        {
+          "caller": "UsbPnpNotifyDispatch",
+          "callee": "UsbPnpNotifyDriverUnregisterDevice",
+          "lineNumber": 916
+        },
+        {
+          "caller": "UsbPnpNotifyDispatch",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 922
+        },
+        {
+          "caller": "UsbPnpNotifyDispatch",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 924
+        },
+        {
+          "caller": "UsbPnpNotifyDispatch",
+          "callee": "dprintf",
+          "lineNumber": 925
+        },
+        {
+          "caller": "UsbPnpNotifyBind",
+          "callee": "dprintf",
+          "lineNumber": 937
+        },
+        {
+          "caller": "UsbPnpNotifyBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 940
+        },
+        {
+          "caller": "UsbPnpNotifyBind",
+          "callee": "dprintf",
+          "lineNumber": 945
+        },
+        {
+          "caller": "UsbPnpNotifyInit",
+          "callee": "dprintf",
+          "lineNumber": 956
+        },
+        {
+          "caller": "UsbPnpNotifyInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 959
+        },
+        {
+          "caller": "UsbPnpNotifyInit",
+          "callee": "DListHeadInit",
+          "lineNumber": 966
+        },
+        {
+          "caller": "UsbPnpNotifyInit",
+          "callee": "DListHeadInit",
+          "lineNumber": 967
+        },
+        {
+          "caller": "UsbPnpNotifyInit",
+          "callee": "init_waitqueue_head",
+          "lineNumber": 970
+        },
+        {
+          "caller": "UsbPnpNotifyInit",
+          "callee": "OsalMutexInit",
+          "lineNumber": 972
+        },
+        {
+          "caller": "UsbPnpNotifyInit",
+          "callee": "memset_s",
+          "lineNumber": 975
+        },
+        {
+          "caller": "UsbPnpNotifyInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 977
+        },
+        {
+          "caller": "UsbPnpNotifyInit",
+          "callee": "OsalThreadCreate",
+          "lineNumber": 986
+        },
+        {
+          "caller": "UsbPnpNotifyInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 988
+        },
+        {
+          "caller": "UsbPnpNotifyInit",
+          "callee": "OsalThreadStart",
+          "lineNumber": 992
+        },
+        {
+          "caller": "UsbPnpNotifyInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 994
+        },
+        {
+          "caller": "UsbPnpNotifyInit",
+          "callee": "dprintf",
+          "lineNumber": 998
+        },
+        {
+          "caller": "UsbPnpNotifyRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 1008
+        },
+        {
+          "caller": "UsbPnpNotifyRelease",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 1014
+        },
+        {
+          "caller": "UsbPnpNotifyRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1016
+        },
+        {
+          "caller": "UsbPnpNotifyRelease",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 1020
+        },
+        {
+          "caller": "UsbPnpNotifyRelease",
+          "callee": "dprintf",
+          "lineNumber": 1022
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 22,
+        "classCount": 8
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/model/usb/host/src/usb_test_pnp_notify.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 94,
+      "nonEmptyLines": 82,
+      "functions": [
+        {
+          "name": "UsbTestPnpNotifyDispatch",
+          "startLine": 41,
+          "endLine": 53,
+          "params": [
+            "client",
+            "cmdId",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "UsbTestPnpNotifyBind",
+          "startLine": 55,
+          "endLine": 67,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "UsbTestPnpNotifyInit",
+          "startLine": 69,
+          "endLine": 77,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "UsbTestPnpNotifyRelease",
+          "startLine": 79,
+          "endLine": 84,
+          "params": [
+            "deviceObject"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 86,
+          "endLine": 86,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfDriverEntry",
+          "line": 86,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "UsbTestPnpNotifyDispatch",
+          "callee": "HDF_LOGD",
+          "lineNumber": 50
+        },
+        {
+          "caller": "UsbTestPnpNotifyInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 72
+        },
+        {
+          "caller": "UsbTestPnpNotifyRelease",
+          "callee": "HDF_LOGD",
+          "lineNumber": 82
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/ndk/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 111,
+      "nonEmptyLines": 97,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/network/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 42,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/network/include/net_device_adapter.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 49,
+      "nonEmptyLines": 44,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/network/include/net_device_types_adapter.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 46,
+      "nonEmptyLines": 42,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/network/include/netbuf_adapter.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 165,
+      "nonEmptyLines": 151,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/network/Kconfig",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 33,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/network/src/net_device_adapter.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 634,
+      "nonEmptyLines": 587,
+      "functions": [
+        {
+          "name": "IsInSystemTaskContext",
+          "startLine": 46,
+          "endLine": 54,
+          "params": []
+        },
+        {
+          "name": "SetNetIfLinkStatus",
+          "startLine": 56,
+          "endLine": 80,
+          "params": [
+            "lwipNf",
+            "status"
+          ]
+        },
+        {
+          "name": "LiteNetDevInit",
+          "startLine": 82,
+          "endLine": 97,
+          "params": [
+            "netDeviceImpl"
+          ]
+        },
+        {
+          "name": "LiteNetDevDeInit",
+          "startLine": 98,
+          "endLine": 110,
+          "params": [
+            "netDeviceImpl"
+          ]
+        },
+        {
+          "name": "LwipSendCheck",
+          "startLine": 129,
+          "endLine": 141,
+          "params": [
+            "netif",
+            "lwipBuf"
+          ]
+        },
+        {
+          "name": "LwipSend",
+          "startLine": 143,
+          "endLine": 164,
+          "params": [
+            "netif",
+            "lwipBuf"
+          ]
+        },
+        {
+          "name": "LwipSetHwaddr",
+          "startLine": 166,
+          "endLine": 190,
+          "params": [
+            "netif",
+            "addr",
+            "len"
+          ]
+        },
+        {
+          "name": "LwipDrvConfig",
+          "startLine": 192,
+          "endLine": 198,
+          "params": [
+            "netif",
+            "conFlags",
+            "bit"
+          ]
+        },
+        {
+          "name": "DestroyLwipNetIf",
+          "startLine": 233,
+          "endLine": 238,
+          "params": [
+            "lwipNf"
+          ]
+        },
+        {
+          "name": "IpV6SpecialProc",
+          "startLine": 240,
+          "endLine": 257,
+          "params": [
+            "lwipNd",
+            "lwipNf"
+          ]
+        },
+        {
+          "name": "LiteNetifLinkChangeCallback",
+          "startLine": 259,
+          "endLine": 269,
+          "params": [
+            "netif"
+          ]
+        },
+        {
+          "name": "AddP2pNetDev",
+          "startLine": 271,
+          "endLine": 284,
+          "params": [
+            "lwipNf",
+            "lwipNd"
+          ]
+        },
+        {
+          "name": "LiteNetDevAdd",
+          "startLine": 286,
+          "endLine": 344,
+          "params": [
+            "netDeviceImpl"
+          ]
+        },
+        {
+          "name": "LiteNetDevDelete",
+          "startLine": 356,
+          "endLine": 371,
+          "params": [
+            "netDeviceImpl"
+          ]
+        },
+        {
+          "name": "LiteNetDevSetStatus",
+          "startLine": 373,
+          "endLine": 394,
+          "params": [
+            "netDeviceImpl",
+            "status"
+          ]
+        },
+        {
+          "name": "LiteNetDevSetLinkStatus",
+          "startLine": 396,
+          "endLine": 404,
+          "params": [
+            "netDeviceImpl",
+            "status"
+          ]
+        },
+        {
+          "name": "LiteNetDevGetLinkStatus",
+          "startLine": 406,
+          "endLine": 423,
+          "params": [
+            "netDeviceImpl",
+            "status"
+          ]
+        },
+        {
+          "name": "LiteNetDevDataFilter",
+          "startLine": 425,
+          "endLine": 445,
+          "params": [
+            "netDeviceImpl",
+            "buff"
+          ]
+        },
+        {
+          "name": "LiteNetDevDataReceive",
+          "startLine": 447,
+          "endLine": 464,
+          "params": [
+            "netDeviceImpl",
+            "buff"
+          ]
+        },
+        {
+          "name": "LiteNetDevReceive",
+          "startLine": 466,
+          "endLine": 485,
+          "params": [
+            "netDeviceImpl",
+            "buff",
+            "flag"
+          ]
+        },
+        {
+          "name": "LiteNetSetIpAddr",
+          "startLine": 487,
+          "endLine": 497,
+          "params": [
+            "netDeviceImpl",
+            "ipAddr",
+            "netMask",
+            "gw"
+          ]
+        },
+        {
+          "name": "LiteNetDhcpsStart",
+          "startLine": 499,
+          "endLine": 513,
+          "params": [
+            "netDeviceImpl",
+            "ip",
+            "ipNum"
+          ]
+        },
+        {
+          "name": "LiteNetDhcpsStop",
+          "startLine": 515,
+          "endLine": 529,
+          "params": [
+            "netDeviceImpl"
+          ]
+        },
+        {
+          "name": "LiteNetDhcpStart",
+          "startLine": 531,
+          "endLine": 545,
+          "params": [
+            "netDeviceImpl"
+          ]
+        },
+        {
+          "name": "LiteNetDhcpStop",
+          "startLine": 547,
+          "endLine": 562,
+          "params": [
+            "netDeviceImpl"
+          ]
+        },
+        {
+          "name": "LiteNetDhcpIsBound",
+          "startLine": 564,
+          "endLine": 577,
+          "params": [
+            "netDeviceImpl"
+          ]
+        },
+        {
+          "name": "LiteNetChangeMacAddr",
+          "startLine": 579,
+          "endLine": 593,
+          "params": [
+            "netDeviceImpl"
+          ]
+        },
+        {
+          "name": "RegisterNetDeviceImpl",
+          "startLine": 613,
+          "endLine": 623,
+          "params": [
+            "ndImpl"
+          ]
+        },
+        {
+          "name": "UnRegisterNetDeviceImpl",
+          "startLine": 624,
+          "endLine": 634,
+          "params": [
+            "ndImpl"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "NetDeviceImplOp",
+          "startLine": 595,
+          "endLine": 595,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "NetDeviceImplOp",
+          "line": 595,
+          "isDefault": false
+        },
+        {
+          "name": "RegisterNetDeviceImpl",
+          "line": 613,
+          "isDefault": false
+        },
+        {
+          "name": "UnRegisterNetDeviceImpl",
+          "line": 624,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IsInSystemTaskContext",
+          "callee": "OsCurrTaskGet",
+          "lineNumber": 48
+        },
+        {
+          "caller": "SetNetIfLinkStatus",
+          "callee": "IsInSystemTaskContext",
+          "lineNumber": 60
+        },
+        {
+          "caller": "SetNetIfLinkStatus",
+          "callee": "netif_set_link_down",
+          "lineNumber": 61
+        },
+        {
+          "caller": "SetNetIfLinkStatus",
+          "callee": "netifapi_netif_set_link_down",
+          "lineNumber": 63
+        },
+        {
+          "caller": "SetNetIfLinkStatus",
+          "callee": "IsInSystemTaskContext",
+          "lineNumber": 66
+        },
+        {
+          "caller": "SetNetIfLinkStatus",
+          "callee": "netif_set_link_up",
+          "lineNumber": 67
+        },
+        {
+          "caller": "SetNetIfLinkStatus",
+          "callee": "netifapi_netif_set_link_up",
+          "lineNumber": 69
+        },
+        {
+          "caller": "SetNetIfLinkStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 72
+        },
+        {
+          "caller": "SetNetIfLinkStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 78
+        },
+        {
+          "caller": "LiteNetDevInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 86
+        },
+        {
+          "caller": "LiteNetDevInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 89
+        },
+        {
+          "caller": "LiteNetDevInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 91
+        },
+        {
+          "caller": "LiteNetDevInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 95
+        },
+        {
+          "caller": "LiteNetDevDeInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 101
+        },
+        {
+          "caller": "LiteNetDevDeInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 105
+        },
+        {
+          "caller": "LiteNetDevDeInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 108
+        },
+        {
+          "caller": "LwipSendCheck",
+          "callee": "HDF_LOGE",
+          "lineNumber": 132
+        },
+        {
+          "caller": "LwipSendCheck",
+          "callee": "HDF_LOGE",
+          "lineNumber": 137
+        },
+        {
+          "caller": "LwipSend",
+          "callee": "LwipSendCheck",
+          "lineNumber": 145
+        },
+        {
+          "caller": "LwipSend",
+          "callee": "ConverPbuffToNetBuf",
+          "lineNumber": 152
+        },
+        {
+          "caller": "LwipSend",
+          "callee": "xmit",
+          "lineNumber": 158
+        },
+        {
+          "caller": "LwipSend",
+          "callee": "HDF_LOGE",
+          "lineNumber": 160
+        },
+        {
+          "caller": "LwipSend",
+          "callee": "NetBufFree",
+          "lineNumber": 161
+        },
+        {
+          "caller": "LwipSetHwaddr",
+          "callee": "HDF_LOGE",
+          "lineNumber": 169
+        },
+        {
+          "caller": "LwipSetHwaddr",
+          "callee": "HDF_LOGE",
+          "lineNumber": 173
+        },
+        {
+          "caller": "LwipSetHwaddr",
+          "callee": "HDF_LOGE",
+          "lineNumber": 180
+        },
+        {
+          "caller": "LwipSetHwaddr",
+          "callee": "HDF_LOGE",
+          "lineNumber": 186
+        },
+        {
+          "caller": "LwipSetHwaddr",
+          "callee": "setMacAddr",
+          "lineNumber": 189
+        },
+        {
+          "caller": "DestroyLwipNetIf",
+          "callee": "OsalMemFree",
+          "lineNumber": 236
+        },
+        {
+          "caller": "IpV6SpecialProc",
+          "callee": "netifapi_set_ip6_autoconfig_disabled",
+          "lineNumber": 250
+        },
+        {
+          "caller": "IpV6SpecialProc",
+          "callee": "netifapi_set_accept_ra",
+          "lineNumber": 251
+        },
+        {
+          "caller": "IpV6SpecialProc",
+          "callee": "netifapi_set_ipv6_forwarding",
+          "lineNumber": 252
+        },
+        {
+          "caller": "IpV6SpecialProc",
+          "callee": "netifapi_set_ra_enable",
+          "lineNumber": 253
+        },
+        {
+          "caller": "LiteNetifLinkChangeCallback",
+          "callee": "linkStatusChanged",
+          "lineNumber": 267
+        },
+        {
+          "caller": "AddP2pNetDev",
+          "callee": "strncmp",
+          "lineNumber": 276
+        },
+        {
+          "caller": "AddP2pNetDev",
+          "callee": "strncpy_s",
+          "lineNumber": 277
+        },
+        {
+          "caller": "AddP2pNetDev",
+          "callee": "HDF_LOGE",
+          "lineNumber": 278
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 289
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "IP4_ADDR",
+          "lineNumber": 299
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "IP4_ADDR",
+          "lineNumber": 300
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "IP4_ADDR",
+          "lineNumber": 301
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "CreateLwipNetIf",
+          "lineNumber": 303
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 305
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "netifapi_netif_add",
+          "lineNumber": 308
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 309
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "DestroyLwipNetIf",
+          "lineNumber": 310
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "AddP2pNetDev",
+          "lineNumber": 313
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "DestroyLwipNetIf",
+          "lineNumber": 314
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "HDF_LOGI",
+          "lineNumber": 317
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "snprintf_s",
+          "lineNumber": 321
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "HDF_LOGI",
+          "lineNumber": 323
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "netifapi_netif_remove",
+          "lineNumber": 324
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "DestroyLwipNetIf",
+          "lineNumber": 325
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "memcpy_s",
+          "lineNumber": 330
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "HDF_LOGI",
+          "lineNumber": 331
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "netifapi_netif_remove",
+          "lineNumber": 332
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "DestroyLwipNetIf",
+          "lineNumber": 333
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "IpV6SpecialProc",
+          "lineNumber": 338
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "netifapi_netif_set_default",
+          "lineNumber": 340
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "netif_set_link_callback",
+          "lineNumber": 341
+        },
+        {
+          "caller": "LiteNetDevAdd",
+          "callee": "HDF_LOGI",
+          "lineNumber": 342
+        },
+        {
+          "caller": "LiteNetDevDelete",
+          "callee": "HDF_LOGE",
+          "lineNumber": 359
+        },
+        {
+          "caller": "LiteNetDevDelete",
+          "callee": "netifapi_netif_remove",
+          "lineNumber": 365
+        },
+        {
+          "caller": "LiteNetDevDelete",
+          "callee": "OsalMemFree",
+          "lineNumber": 366
+        },
+        {
+          "caller": "LiteNetDevDelete",
+          "callee": "HDF_LOGI",
+          "lineNumber": 369
+        },
+        {
+          "caller": "LiteNetDevSetStatus",
+          "callee": "GetNetIfFromDevImpl",
+          "lineNumber": 375
+        },
+        {
+          "caller": "LiteNetDevSetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 377
+        },
+        {
+          "caller": "LiteNetDevSetStatus",
+          "callee": "netifapi_netif_set_down",
+          "lineNumber": 382
+        },
+        {
+          "caller": "LiteNetDevSetStatus",
+          "callee": "netifapi_netif_set_up",
+          "lineNumber": 384
+        },
+        {
+          "caller": "LiteNetDevSetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 386
+        },
+        {
+          "caller": "LiteNetDevSetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 392
+        },
+        {
+          "caller": "LiteNetDevSetLinkStatus",
+          "callee": "GetNetIfFromDevImpl",
+          "lineNumber": 398
+        },
+        {
+          "caller": "LiteNetDevSetLinkStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 400
+        },
+        {
+          "caller": "LiteNetDevSetLinkStatus",
+          "callee": "SetNetIfLinkStatus",
+          "lineNumber": 403
+        },
+        {
+          "caller": "LiteNetDevGetLinkStatus",
+          "callee": "GetNetIfFromDevImpl",
+          "lineNumber": 408
+        },
+        {
+          "caller": "LiteNetDevGetLinkStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 410
+        },
+        {
+          "caller": "LiteNetDevGetLinkStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 414
+        },
+        {
+          "caller": "LiteNetDevGetLinkStatus",
+          "callee": "netif_is_link_up",
+          "lineNumber": 417
+        },
+        {
+          "caller": "LiteNetDevDataFilter",
+          "callee": "HDF_LOGE",
+          "lineNumber": 430
+        },
+        {
+          "caller": "LiteNetDevDataFilter",
+          "callee": "NetBufGetAddress",
+          "lineNumber": 435
+        },
+        {
+          "caller": "LiteNetDevDataFilter",
+          "callee": "ntohs",
+          "lineNumber": 436
+        },
+        {
+          "caller": "LiteNetDevDataFilter",
+          "callee": "NetBufFree",
+          "lineNumber": 442
+        },
+        {
+          "caller": "LiteNetDevDataReceive",
+          "callee": "GetNetIfFromDevImpl",
+          "lineNumber": 449
+        },
+        {
+          "caller": "LiteNetDevDataReceive",
+          "callee": "NetBufFree",
+          "lineNumber": 451
+        },
+        {
+          "caller": "LiteNetDevDataReceive",
+          "callee": "HDF_LOGE",
+          "lineNumber": 452
+        },
+        {
+          "caller": "LiteNetDevDataReceive",
+          "callee": "ConverNetBufToPBuf",
+          "lineNumber": 455
+        },
+        {
+          "caller": "LiteNetDevDataReceive",
+          "callee": "NetBufFree",
+          "lineNumber": 457
+        },
+        {
+          "caller": "LiteNetDevDataReceive",
+          "callee": "HDF_LOGE",
+          "lineNumber": 458
+        },
+        {
+          "caller": "LiteNetDevDataReceive",
+          "callee": "driverif_input",
+          "lineNumber": 461
+        },
+        {
+          "caller": "LiteNetDevDataReceive",
+          "callee": "NetBufFree",
+          "lineNumber": 462
+        },
+        {
+          "caller": "LiteNetDevReceive",
+          "callee": "HDF_LOGE",
+          "lineNumber": 469
+        },
+        {
+          "caller": "LiteNetDevReceive",
+          "callee": "GetNetIfFromDevImpl",
+          "lineNumber": 472
+        },
+        {
+          "caller": "LiteNetDevReceive",
+          "callee": "HDF_LOGE",
+          "lineNumber": 474
+        },
+        {
+          "caller": "LiteNetDevReceive",
+          "callee": "LiteNetDevDataFilter",
+          "lineNumber": 477
+        },
+        {
+          "caller": "LiteNetDevReceive",
+          "callee": "LiteNetDevDataReceive",
+          "lineNumber": 479
+        },
+        {
+          "caller": "LiteNetSetIpAddr",
+          "callee": "GetNetIfFromDevImpl",
+          "lineNumber": 490
+        },
+        {
+          "caller": "LiteNetSetIpAddr",
+          "callee": "HDF_LOGE",
+          "lineNumber": 492
+        },
+        {
+          "caller": "LiteNetSetIpAddr",
+          "callee": "netifapi_netif_set_addr",
+          "lineNumber": 495
+        },
+        {
+          "caller": "LiteNetDhcpsStart",
+          "callee": "GetNetIfFromDevImpl",
+          "lineNumber": 501
+        },
+        {
+          "caller": "LiteNetDhcpsStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 503
+        },
+        {
+          "caller": "LiteNetDhcpsStart",
+          "callee": "netifapi_dhcps_start",
+          "lineNumber": 507
+        },
+        {
+          "caller": "LiteNetDhcpsStart",
+          "callee": "HDF_LOGI",
+          "lineNumber": 508
+        },
+        {
+          "caller": "LiteNetDhcpsStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 511
+        },
+        {
+          "caller": "LiteNetDhcpsStop",
+          "callee": "GetNetIfFromDevImpl",
+          "lineNumber": 517
+        },
+        {
+          "caller": "LiteNetDhcpsStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 519
+        },
+        {
+          "caller": "LiteNetDhcpsStop",
+          "callee": "netifapi_dhcps_stop",
+          "lineNumber": 523
+        },
+        {
+          "caller": "LiteNetDhcpsStop",
+          "callee": "HDF_LOGI",
+          "lineNumber": 524
+        },
+        {
+          "caller": "LiteNetDhcpsStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 527
+        },
+        {
+          "caller": "LiteNetDhcpStart",
+          "callee": "GetNetIfFromDevImpl",
+          "lineNumber": 533
+        },
+        {
+          "caller": "LiteNetDhcpStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 535
+        },
+        {
+          "caller": "LiteNetDhcpStart",
+          "callee": "netifapi_dhcp_start",
+          "lineNumber": 539
+        },
+        {
+          "caller": "LiteNetDhcpStart",
+          "callee": "HDF_LOGI",
+          "lineNumber": 540
+        },
+        {
+          "caller": "LiteNetDhcpStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 543
+        },
+        {
+          "caller": "LiteNetDhcpStop",
+          "callee": "GetNetIfFromDevImpl",
+          "lineNumber": 549
+        },
+        {
+          "caller": "LiteNetDhcpStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 551
+        },
+        {
+          "caller": "LiteNetDhcpStop",
+          "callee": "netifapi_dhcp_stop",
+          "lineNumber": 555
+        },
+        {
+          "caller": "LiteNetDhcpStop",
+          "callee": "dhcp_cleanup",
+          "lineNumber": 556
+        },
+        {
+          "caller": "LiteNetDhcpStop",
+          "callee": "HDF_LOGI",
+          "lineNumber": 557
+        },
+        {
+          "caller": "LiteNetDhcpStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 560
+        },
+        {
+          "caller": "LiteNetDhcpIsBound",
+          "callee": "GetNetIfFromDevImpl",
+          "lineNumber": 566
+        },
+        {
+          "caller": "LiteNetDhcpIsBound",
+          "callee": "HDF_LOGE",
+          "lineNumber": 568
+        },
+        {
+          "caller": "LiteNetDhcpIsBound",
+          "callee": "dhcp_is_bound",
+          "lineNumber": 572
+        },
+        {
+          "caller": "LiteNetDhcpIsBound",
+          "callee": "HDF_LOGI",
+          "lineNumber": 573
+        },
+        {
+          "caller": "LiteNetChangeMacAddr",
+          "callee": "GetNetIfFromDevImpl",
+          "lineNumber": 582
+        },
+        {
+          "caller": "LiteNetChangeMacAddr",
+          "callee": "HDF_LOGE",
+          "lineNumber": 584
+        },
+        {
+          "caller": "LiteNetChangeMacAddr",
+          "callee": "memcpy_s",
+          "lineNumber": 588
+        },
+        {
+          "caller": "LiteNetChangeMacAddr",
+          "callee": "HDF_LOGE",
+          "lineNumber": 589
+        },
+        {
+          "caller": "RegisterNetDeviceImpl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 616
+        },
+        {
+          "caller": "RegisterNetDeviceImpl",
+          "callee": "HDF_LOGI",
+          "lineNumber": 621
+        },
+        {
+          "caller": "UnRegisterNetDeviceImpl",
+          "callee": "HDF_LOGI",
+          "lineNumber": 627
+        },
+        {
+          "caller": "UnRegisterNetDeviceImpl",
+          "callee": "HDF_LOGI",
+          "lineNumber": 632
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 29,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/network/src/netbuf_adapter.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 699,
+      "nonEmptyLines": 612,
+      "functions": [
+        {
+          "name": "NetBufQueueInit",
+          "startLine": 47,
+          "endLine": 56,
+          "params": [
+            "q"
+          ]
+        },
+        {
+          "name": "NetBufQueueSize",
+          "startLine": 67,
+          "endLine": 74,
+          "params": [
+            "q"
+          ]
+        },
+        {
+          "name": "NetBufQueueIsEmpty",
+          "startLine": 85,
+          "endLine": 92,
+          "params": [
+            "q"
+          ]
+        },
+        {
+          "name": "NetBufQueueEnqueue",
+          "startLine": 113,
+          "endLine": 124,
+          "params": [
+            "q",
+            "nb"
+          ]
+        },
+        {
+          "name": "NetBufQueueEnqueueHead",
+          "startLine": 133,
+          "endLine": 144,
+          "params": [
+            "q",
+            "nb"
+          ]
+        },
+        {
+          "name": "NetBufQueueClear",
+          "startLine": 242,
+          "endLine": 253,
+          "params": [
+            "q"
+          ]
+        },
+        {
+          "name": "NetBufQueueConcat",
+          "startLine": 262,
+          "endLine": 273,
+          "params": [
+            "q",
+            "add"
+          ]
+        },
+        {
+          "name": "NetBufFree",
+          "startLine": 329,
+          "endLine": 341,
+          "params": [
+            "nb"
+          ]
+        },
+        {
+          "name": "NetBufGetRoom",
+          "startLine": 502,
+          "endLine": 513,
+          "params": [
+            "nb",
+            "id"
+          ]
+        },
+        {
+          "name": "NetBufGetDataLen",
+          "startLine": 524,
+          "endLine": 531,
+          "params": [
+            "nb"
+          ]
+        },
+        {
+          "name": "NetBufResizeRoom",
+          "startLine": 541,
+          "endLine": 581,
+          "params": [
+            "nb",
+            "head",
+            "tail"
+          ]
+        },
+        {
+          "name": "NetBufConcat",
+          "startLine": 590,
+          "endLine": 617,
+          "params": [
+            "nb",
+            "cnb"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "NetBufQueueInit",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "NetBufQueueSize",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "NetBufQueueIsEmpty",
+          "line": 85,
+          "isDefault": false
+        },
+        {
+          "name": "NetBufQueueEnqueue",
+          "line": 113,
+          "isDefault": false
+        },
+        {
+          "name": "NetBufQueueEnqueueHead",
+          "line": 133,
+          "isDefault": false
+        },
+        {
+          "name": "NetBufQueueClear",
+          "line": 242,
+          "isDefault": false
+        },
+        {
+          "name": "NetBufQueueConcat",
+          "line": 262,
+          "isDefault": false
+        },
+        {
+          "name": "NetBufFree",
+          "line": 329,
+          "isDefault": false
+        },
+        {
+          "name": "NetBufGetRoom",
+          "line": 502,
+          "isDefault": false
+        },
+        {
+          "name": "NetBufGetDataLen",
+          "line": 524,
+          "isDefault": false
+        },
+        {
+          "name": "NetBufResizeRoom",
+          "line": 541,
+          "isDefault": false
+        },
+        {
+          "name": "NetBufConcat",
+          "line": 590,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "NetBufQueueInit",
+          "callee": "DListHeadInit",
+          "lineNumber": 53
+        },
+        {
+          "caller": "NetBufQueueInit",
+          "callee": "LOS_SpinInit",
+          "lineNumber": 54
+        },
+        {
+          "caller": "NetBufQueueIsEmpty",
+          "callee": "DListIsEmpty",
+          "lineNumber": 91
+        },
+        {
+          "caller": "NetBufQueueEnqueue",
+          "callee": "LOS_SpinLockSave",
+          "lineNumber": 120
+        },
+        {
+          "caller": "NetBufQueueEnqueue",
+          "callee": "DListInsertTail",
+          "lineNumber": 121
+        },
+        {
+          "caller": "NetBufQueueEnqueue",
+          "callee": "LOS_SpinUnlockRestore",
+          "lineNumber": 123
+        },
+        {
+          "caller": "NetBufQueueEnqueueHead",
+          "callee": "LOS_SpinLockSave",
+          "lineNumber": 140
+        },
+        {
+          "caller": "NetBufQueueEnqueueHead",
+          "callee": "DListInsertHead",
+          "lineNumber": 141
+        },
+        {
+          "caller": "NetBufQueueEnqueueHead",
+          "callee": "LOS_SpinUnlockRestore",
+          "lineNumber": 143
+        },
+        {
+          "caller": "NetBufQueueClear",
+          "callee": "NetBufQueueDequeue",
+          "lineNumber": 250
+        },
+        {
+          "caller": "NetBufQueueClear",
+          "callee": "NetBufFree",
+          "lineNumber": 251
+        },
+        {
+          "caller": "NetBufQueueConcat",
+          "callee": "NetBufQueueIsEmpty",
+          "lineNumber": 268
+        },
+        {
+          "caller": "NetBufQueueConcat",
+          "callee": "DListMerge",
+          "lineNumber": 269
+        },
+        {
+          "caller": "NetBufFree",
+          "callee": "LOS_MemFree",
+          "lineNumber": 336
+        },
+        {
+          "caller": "NetBufFree",
+          "callee": "LOS_MemFree",
+          "lineNumber": 340
+        },
+        {
+          "caller": "NetBufResizeRoom",
+          "callee": "LOS_MemAllocAlign",
+          "lineNumber": 553
+        },
+        {
+          "caller": "NetBufResizeRoom",
+          "callee": "LOS_MemAlloc",
+          "lineNumber": 555
+        },
+        {
+          "caller": "NetBufResizeRoom",
+          "callee": "HDF_LOGE",
+          "lineNumber": 558
+        },
+        {
+          "caller": "NetBufResizeRoom",
+          "callee": "memset_s",
+          "lineNumber": 562
+        },
+        {
+          "caller": "NetBufResizeRoom",
+          "callee": "memcpy_s",
+          "lineNumber": 563
+        },
+        {
+          "caller": "NetBufResizeRoom",
+          "callee": "HDF_LOGE",
+          "lineNumber": 564
+        },
+        {
+          "caller": "NetBufResizeRoom",
+          "callee": "LOS_MemFree",
+          "lineNumber": 570
+        },
+        {
+          "caller": "NetBufConcat",
+          "callee": "NetBufGetRoom",
+          "lineNumber": 598
+        },
+        {
+          "caller": "NetBufConcat",
+          "callee": "HDF_LOGE",
+          "lineNumber": 600
+        },
+        {
+          "caller": "NetBufConcat",
+          "callee": "memcpy_s",
+          "lineNumber": 608
+        },
+        {
+          "caller": "NetBufConcat",
+          "callee": "NetBufPush",
+          "lineNumber": 611
+        },
+        {
+          "caller": "NetBufConcat",
+          "callee": "NetBufFree",
+          "lineNumber": 614
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 12,
+        "functionCount": 12,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/osal/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 52,
+      "nonEmptyLines": 49,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/liteos/osal/include/hdf_log_adapter.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 77,
+      "nonEmptyLines": 60,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/osal/include/hdf_types.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 40,
+      "nonEmptyLines": 37,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/osal/include/osal_atomic_def.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 101,
+      "nonEmptyLines": 82,
+      "callGraph": [
+        {
+          "caller": "OsalTestBitWrapper",
+          "callee": "OSAL_BIT_WORD",
+          "lineNumber": 55
+        },
+        {
+          "caller": "OsalTestSetBitWrapper",
+          "callee": "LOS_IntLock",
+          "lineNumber": 60
+        },
+        {
+          "caller": "OsalTestSetBitWrapper",
+          "callee": "OSAL_BIT_MASK",
+          "lineNumber": 62
+        },
+        {
+          "caller": "OsalTestSetBitWrapper",
+          "callee": "OSAL_BIT_WORD",
+          "lineNumber": 63
+        },
+        {
+          "caller": "OsalTestSetBitWrapper",
+          "callee": "LOS_IntRestore",
+          "lineNumber": 67
+        },
+        {
+          "caller": "OsalTestClearBitWrapper",
+          "callee": "LOS_IntLock",
+          "lineNumber": 73
+        },
+        {
+          "caller": "OsalTestClearBitWrapper",
+          "callee": "OSAL_BIT_MASK",
+          "lineNumber": 75
+        },
+        {
+          "caller": "OsalTestClearBitWrapper",
+          "callee": "OSAL_BIT_WORD",
+          "lineNumber": 76
+        },
+        {
+          "caller": "OsalTestClearBitWrapper",
+          "callee": "LOS_IntRestore",
+          "lineNumber": 80
+        },
+        {
+          "caller": "OsalClearBitWrapper",
+          "callee": "LOS_IntLock",
+          "lineNumber": 86
+        },
+        {
+          "caller": "OsalClearBitWrapper",
+          "callee": "OSAL_BIT_MASK",
+          "lineNumber": 88
+        },
+        {
+          "caller": "OsalClearBitWrapper",
+          "callee": "OSAL_BIT_WORD",
+          "lineNumber": 89
+        },
+        {
+          "caller": "OsalClearBitWrapper",
+          "callee": "LOS_IntRestore",
+          "lineNumber": 92
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/liteos/osal/include/osal_cdev_adapter.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 40,
+      "nonEmptyLines": 36,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

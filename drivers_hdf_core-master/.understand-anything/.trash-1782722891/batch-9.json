@@ -1,0 +1,132 @@
+{
+  "nodes": [
+    {
+      "id": "file:adapter/khdf/linux/platform/mipi_dsi/mipi_dsi_define.h",
+      "type": "file",
+      "name": "mipi_dsi_define.h",
+      "filePath": "adapter/khdf/linux/platform/mipi_dsi/mipi_dsi_define.h",
+      "summary": "MIPI DSI协议宏定义头文件，定义DSI数据包类型、错误码、命令模式等协议常量和数据结构。",
+      "tags": [
+        "mipi-dsi",
+        "protocol",
+        "header",
+        "display"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/linux/platform/mipi_dsi/mipi_tx_dev.c",
+      "type": "file",
+      "name": "mipi_tx_dev.c",
+      "filePath": "adapter/khdf/linux/platform/mipi_dsi/mipi_tx_dev.c",
+      "summary": "MIPI DSI发送设备核心抽象层实现，提供设备注册、配置、命令发送等通用操作框架。",
+      "tags": [
+        "mipi-dsi",
+        "platform-driver",
+        "display",
+        "device-abstraction"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:adapter/khdf/linux/platform/mipi_dsi/mipi_tx_dev.h",
+      "type": "file",
+      "name": "mipi_tx_dev.h",
+      "filePath": "adapter/khdf/linux/platform/mipi_dsi/mipi_tx_dev.h",
+      "summary": "MIPI DSI发送设备头文件，定义通用的MIPI TX设备操作结构和回调接口。",
+      "tags": [
+        "mipi-dsi",
+        "header",
+        "display"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/linux/platform/mipi_dsi/mipi_tx_hi35xx.c",
+      "type": "file",
+      "name": "mipi_tx_hi35xx.c",
+      "filePath": "adapter/khdf/linux/platform/mipi_dsi/mipi_tx_hi35xx.c",
+      "summary": "海思Hi35xx平台MIPI DSI发送器驱动完整实现（超过1300行），包含PHY配置、时序计算、命令模式/视频模式切换等硬件控制逻辑。",
+      "tags": [
+        "mipi-dsi",
+        "platform-driver",
+        "hisilicon",
+        "display",
+        "hardware-control"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:adapter/khdf/linux/platform/mipi_dsi/mipi_tx_hi35xx.h",
+      "type": "file",
+      "name": "mipi_tx_hi35xx.h",
+      "filePath": "adapter/khdf/linux/platform/mipi_dsi/mipi_tx_hi35xx.h",
+      "summary": "海思Hi35xx MIPI TX驱动头文件，定义平台特定的寄存器偏移、PHY配置参数和私有数据结构。",
+      "tags": [
+        "mipi-dsi",
+        "header",
+        "hisilicon",
+        "display"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/linux/platform/mipi_dsi/mipi_tx_reg.h",
+      "type": "file",
+      "name": "mipi_tx_reg.h",
+      "filePath": "adapter/khdf/linux/platform/mipi_dsi/mipi_tx_reg.h",
+      "summary": "MIPI DSI发送器寄存器定义文件，详细列出所有硬件寄存器的偏移地址、位域定义和访问宏。",
+      "tags": [
+        "mipi-dsi",
+        "register-map",
+        "header",
+        "hardware"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/khdf/linux/platform/mipi_dsi/mipi_tx_dev.c",
+      "target": "file:adapter/khdf/linux/platform/mipi_dsi/mipi_tx_dev.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/mipi_dsi/mipi_tx_dev.c",
+      "target": "file:adapter/khdf/linux/platform/mipi_dsi/mipi_tx_reg.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/mipi_dsi/mipi_tx_hi35xx.c",
+      "target": "file:adapter/khdf/linux/platform/mipi_dsi/mipi_dsi_define.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/mipi_dsi/mipi_tx_hi35xx.c",
+      "target": "file:adapter/khdf/linux/platform/mipi_dsi/mipi_tx_dev.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/mipi_dsi/mipi_tx_hi35xx.c",
+      "target": "file:adapter/khdf/linux/platform/mipi_dsi/mipi_tx_hi35xx.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/linux/platform/mipi_dsi/mipi_tx_hi35xx.c",
+      "target": "file:adapter/khdf/linux/platform/mipi_dsi/mipi_tx_reg.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

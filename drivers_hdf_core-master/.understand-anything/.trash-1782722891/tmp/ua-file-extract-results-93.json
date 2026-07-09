@@ -1,0 +1,1523 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/support/posix/src/osal_sem.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 117,
+      "nonEmptyLines": 100,
+      "functions": [
+        {
+          "name": "OsalSemInit",
+          "startLine": 21,
+          "endLine": 46,
+          "params": [
+            "sem",
+            "value"
+          ]
+        },
+        {
+          "name": "OsalSemWait",
+          "startLine": 49,
+          "endLine": 83,
+          "params": [
+            "sem",
+            "ms"
+          ]
+        },
+        {
+          "name": "OsalSemPost",
+          "startLine": 85,
+          "endLine": 98,
+          "params": [
+            "sem"
+          ]
+        },
+        {
+          "name": "OsalSemDestroy",
+          "startLine": 100,
+          "endLine": 116,
+          "params": [
+            "sem"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "OsalSemInit",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "OsalSemWait",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "OsalSemPost",
+          "line": 85,
+          "isDefault": false
+        },
+        {
+          "name": "OsalSemDestroy",
+          "line": 100,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OsalSemInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 26
+        },
+        {
+          "caller": "OsalSemInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 32
+        },
+        {
+          "caller": "OsalSemInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 34
+        },
+        {
+          "caller": "OsalSemInit",
+          "callee": "sem_init",
+          "lineNumber": 38
+        },
+        {
+          "caller": "OsalSemInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 39
+        },
+        {
+          "caller": "OsalSemInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 40
+        },
+        {
+          "caller": "OsalSemWait",
+          "callee": "HDF_LOGE",
+          "lineNumber": 52
+        },
+        {
+          "caller": "OsalSemWait",
+          "callee": "sem_wait",
+          "lineNumber": 57
+        },
+        {
+          "caller": "OsalSemWait",
+          "callee": "HDF_LOGE",
+          "lineNumber": 58
+        },
+        {
+          "caller": "OsalSemWait",
+          "callee": "memset_s",
+          "lineNumber": 63
+        },
+        {
+          "caller": "OsalSemWait",
+          "callee": "clock_gettime",
+          "lineNumber": 64
+        },
+        {
+          "caller": "OsalSemWait",
+          "callee": "(time_t)",
+          "lineNumber": 66
+        },
+        {
+          "caller": "OsalSemWait",
+          "callee": "sem_timedwait",
+          "lineNumber": 71
+        },
+        {
+          "caller": "OsalSemWait",
+          "callee": "HDF_LOGE",
+          "lineNumber": 76
+        },
+        {
+          "caller": "OsalSemPost",
+          "callee": "HDF_LOGE",
+          "lineNumber": 88
+        },
+        {
+          "caller": "OsalSemPost",
+          "callee": "sem_post",
+          "lineNumber": 92
+        },
+        {
+          "caller": "OsalSemPost",
+          "callee": "HDF_LOGE",
+          "lineNumber": 93
+        },
+        {
+          "caller": "OsalSemDestroy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "OsalSemDestroy",
+          "callee": "sem_destroy",
+          "lineNumber": 107
+        },
+        {
+          "caller": "OsalSemDestroy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 109
+        },
+        {
+          "caller": "OsalSemDestroy",
+          "callee": "OsalMemFree",
+          "lineNumber": 112
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/posix/src/osal_spinlock.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 102,
+      "nonEmptyLines": 81,
+      "functions": [
+        {
+          "name": "OsalSpinInit",
+          "startLine": 17,
+          "endLine": 44,
+          "params": [
+            "spinlock"
+          ]
+        },
+        {
+          "name": "OsalSpinDestroy",
+          "startLine": 46,
+          "endLine": 65,
+          "params": [
+            "spinlock"
+          ]
+        },
+        {
+          "name": "OsalSpinLock",
+          "startLine": 67,
+          "endLine": 83,
+          "params": [
+            "spinlock"
+          ]
+        },
+        {
+          "name": "OsalSpinUnlock",
+          "startLine": 85,
+          "endLine": 101,
+          "params": [
+            "spinlock"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "OsalSpinInit",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "OsalSpinDestroy",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "OsalSpinLock",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "OsalSpinUnlock",
+          "line": 85,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OsalSpinInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 23
+        },
+        {
+          "caller": "OsalSpinInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 29
+        },
+        {
+          "caller": "OsalSpinInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 31
+        },
+        {
+          "caller": "OsalSpinInit",
+          "callee": "pthread_spin_init",
+          "lineNumber": 35
+        },
+        {
+          "caller": "OsalSpinInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "OsalSpinInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 38
+        },
+        {
+          "caller": "OsalSpinDestroy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 51
+        },
+        {
+          "caller": "OsalSpinDestroy",
+          "callee": "pthread_spin_destroy",
+          "lineNumber": 55
+        },
+        {
+          "caller": "OsalSpinDestroy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "OsalSpinDestroy",
+          "callee": "OsalMemFree",
+          "lineNumber": 61
+        },
+        {
+          "caller": "OsalSpinLock",
+          "callee": "HDF_LOGE",
+          "lineNumber": 72
+        },
+        {
+          "caller": "OsalSpinLock",
+          "callee": "pthread_spin_lock",
+          "lineNumber": 76
+        },
+        {
+          "caller": "OsalSpinLock",
+          "callee": "HDF_LOGE",
+          "lineNumber": 78
+        },
+        {
+          "caller": "OsalSpinUnlock",
+          "callee": "HDF_LOGE",
+          "lineNumber": 90
+        },
+        {
+          "caller": "OsalSpinUnlock",
+          "callee": "pthread_spin_unlock",
+          "lineNumber": 94
+        },
+        {
+          "caller": "OsalSpinUnlock",
+          "callee": "HDF_LOGE",
+          "lineNumber": 96
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/posix/src/osal_thread.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 196,
+      "nonEmptyLines": 172,
+      "functions": [
+        {
+          "name": "OsalThreadRemapSched",
+          "startLine": 49,
+          "endLine": 60,
+          "params": [
+            "priority",
+            "param"
+          ]
+        },
+        {
+          "name": "OsalThreadCreate",
+          "startLine": 62,
+          "endLine": 83,
+          "params": [
+            "thread",
+            "threadEntry",
+            "entryPara"
+          ]
+        },
+        {
+          "name": "OsalThreadDestroy",
+          "startLine": 85,
+          "endLine": 92,
+          "params": [
+            "thread"
+          ]
+        },
+        {
+          "name": "OsalCreatePthread",
+          "startLine": 94,
+          "endLine": 119,
+          "params": [
+            "threadId",
+            "attribute",
+            "para",
+            "name"
+          ]
+        },
+        {
+          "name": "OsalThreadSetSchedPolicy",
+          "startLine": 121,
+          "endLine": 142,
+          "params": [
+            "attribute",
+            "policy"
+          ]
+        },
+        {
+          "name": "OsalThreadStart",
+          "startLine": 144,
+          "endLine": 196,
+          "params": [
+            "thread",
+            "param"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ThreadWrapper",
+          "startLine": 28,
+          "endLine": 32,
+          "methods": [],
+          "properties": [
+            "threadEntry",
+            "entryPara",
+            "id"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ThreadWrapper",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "OsalThreadCreate",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "OsalThreadDestroy",
+          "line": 85,
+          "isDefault": false
+        },
+        {
+          "name": "OsalThreadStart",
+          "line": 144,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OsalThreadCreate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 67
+        },
+        {
+          "caller": "OsalThreadCreate",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 72
+        },
+        {
+          "caller": "OsalThreadCreate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 74
+        },
+        {
+          "caller": "OsalThreadDestroy",
+          "callee": "OsalMemFree",
+          "lineNumber": 88
+        },
+        {
+          "caller": "OsalCreatePthread",
+          "callee": "pthread_create",
+          "lineNumber": 96
+        },
+        {
+          "caller": "OsalCreatePthread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 98
+        },
+        {
+          "caller": "OsalCreatePthread",
+          "callee": "strncpy_s",
+          "lineNumber": 103
+        },
+        {
+          "caller": "OsalCreatePthread",
+          "callee": "pthread_setname_np",
+          "lineNumber": 105
+        },
+        {
+          "caller": "OsalCreatePthread",
+          "callee": "pthread_detach",
+          "lineNumber": 108
+        },
+        {
+          "caller": "OsalCreatePthread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 110
+        },
+        {
+          "caller": "OsalCreatePthread",
+          "callee": "pthread_attr_destroy",
+          "lineNumber": 113
+        },
+        {
+          "caller": "OsalCreatePthread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 115
+        },
+        {
+          "caller": "OsalThreadSetSchedPolicy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 127
+        },
+        {
+          "caller": "OsalThreadSetSchedPolicy",
+          "callee": "pthread_attr_setinheritsched",
+          "lineNumber": 130
+        },
+        {
+          "caller": "OsalThreadSetSchedPolicy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 132
+        },
+        {
+          "caller": "OsalThreadSetSchedPolicy",
+          "callee": "pthread_attr_setschedpolicy",
+          "lineNumber": 135
+        },
+        {
+          "caller": "OsalThreadSetSchedPolicy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 137
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 150
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "pthread_attr_init",
+          "lineNumber": 156
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 158
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "pthread_attr_setstacksize",
+          "lineNumber": 165
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 167
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "pthread_attr_getschedparam",
+          "lineNumber": 172
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 174
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "OsalThreadRemapSched",
+          "lineNumber": 178
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "pthread_attr_setschedparam",
+          "lineNumber": 180
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 182
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "OsalThreadSetSchedPolicy",
+          "lineNumber": 185
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "OsalCreatePthread",
+          "lineNumber": 186
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 188
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 194
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/support/posix/src/osal_time.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 117,
+      "nonEmptyLines": 96,
+      "functions": [
+        {
+          "name": "OsalGetTime",
+          "startLine": 20,
+          "endLine": 35,
+          "params": [
+            "time"
+          ]
+        },
+        {
+          "name": "OsalDiffTime",
+          "startLine": 37,
+          "endLine": 65,
+          "params": [
+            "start",
+            "end",
+            "diff"
+          ]
+        },
+        {
+          "name": "OsalSleep",
+          "startLine": 67,
+          "endLine": 70,
+          "params": [
+            "sec"
+          ]
+        },
+        {
+          "name": "OsalMSleep",
+          "startLine": 73,
+          "endLine": 84,
+          "params": [
+            "ms"
+          ]
+        },
+        {
+          "name": "OsalUSleep",
+          "startLine": 86,
+          "endLine": 97,
+          "params": [
+            "us"
+          ]
+        },
+        {
+          "name": "OsalUDelay",
+          "startLine": 99,
+          "endLine": 102,
+          "params": [
+            "us"
+          ]
+        },
+        {
+          "name": "OsalMDelay",
+          "startLine": 104,
+          "endLine": 107,
+          "params": [
+            "ms"
+          ]
+        },
+        {
+          "name": "OsalGetSysTimeMs",
+          "startLine": 109,
+          "endLine": 117,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "OsalGetTime",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "OsalDiffTime",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "OsalSleep",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "OsalMSleep",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "OsalUSleep",
+          "line": 86,
+          "isDefault": false
+        },
+        {
+          "name": "OsalUDelay",
+          "line": 99,
+          "isDefault": false
+        },
+        {
+          "name": "OsalMDelay",
+          "line": 104,
+          "isDefault": false
+        },
+        {
+          "name": "OsalGetSysTimeMs",
+          "line": 109,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OsalGetTime",
+          "callee": "HDF_LOGE",
+          "lineNumber": 25
+        },
+        {
+          "caller": "OsalGetTime",
+          "callee": "memset_s",
+          "lineNumber": 29
+        },
+        {
+          "caller": "OsalGetTime",
+          "callee": "clock_gettime",
+          "lineNumber": 30
+        },
+        {
+          "caller": "OsalDiffTime",
+          "callee": "HDF_LOGE",
+          "lineNumber": 42
+        },
+        {
+          "caller": "OsalDiffTime",
+          "callee": "HDF_LOGE",
+          "lineNumber": 47
+        },
+        {
+          "caller": "OsalDiffTime",
+          "callee": "HDF_LOGE",
+          "lineNumber": 58
+        },
+        {
+          "caller": "OsalSleep",
+          "callee": "sleep",
+          "lineNumber": 69
+        },
+        {
+          "caller": "OsalMSleep",
+          "callee": "nanosleep",
+          "lineNumber": 80
+        },
+        {
+          "caller": "OsalMSleep",
+          "callee": "HDF_LOGE",
+          "lineNumber": 82
+        },
+        {
+          "caller": "OsalUSleep",
+          "callee": "nanosleep",
+          "lineNumber": 93
+        },
+        {
+          "caller": "OsalUSleep",
+          "callee": "HDF_LOGE",
+          "lineNumber": 95
+        },
+        {
+          "caller": "OsalGetSysTimeMs",
+          "callee": "memset_s",
+          "lineNumber": 113
+        },
+        {
+          "caller": "OsalGetSysTimeMs",
+          "callee": "OsalGetTime",
+          "lineNumber": 114
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 8,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 584,
+      "nonEmptyLines": 548,
+      "functions": [
+        {
+          "name": "HdfOsalUserEntry",
+          "startLine": 34,
+          "endLine": 54,
+          "params": [
+            "cmd"
+          ]
+        },
+        {
+          "name": "SetUpTestCase",
+          "startLine": 61,
+          "endLine": 67,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 69,
+          "endLine": 71,
+          "params": []
+        },
+        {
+          "name": "SetUp",
+          "startLine": 73,
+          "endLine": 75,
+          "params": []
+        },
+        {
+          "name": "TearDown",
+          "startLine": 77,
+          "endLine": 79,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "OsalTestPosix",
+          "startLine": 22,
+          "endLine": 32,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "HdfOsalUserEntry",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": [
+            "OSAL_TEST_TIME",
+            "OSAL_WAIT_END_TIME"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetUpTestCase",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "HdfOsalUserEntry",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "OsalTestPosix",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "HdfOsalUserEntry",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "SetUpTestCase",
+          "line": 61,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 69,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 77,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfOsalUserEntry",
+          "callee": "OsaTestBegin",
+          "lineNumber": 39
+        },
+        {
+          "caller": "HdfOsalUserEntry",
+          "callee": "OsaTestEnd",
+          "lineNumber": 41
+        },
+        {
+          "caller": "HdfOsalUserEntry",
+          "callee": "OsaTestALLResult",
+          "lineNumber": 43
+        },
+        {
+          "caller": "HdfOsalUserEntry",
+          "callee": "OsalGetTestResult",
+          "lineNumber": 45
+        },
+        {
+          "caller": "HdfOsalUserEntry",
+          "callee": "printf",
+          "lineNumber": 51
+        },
+        {
+          "caller": "SetUpTestCase",
+          "callee": "OSAL_TEST_FUNC_DEFINE",
+          "lineNumber": 63
+        },
+        {
+          "caller": "SetUpTestCase",
+          "callee": "sleep",
+          "lineNumber": 64
+        },
+        {
+          "caller": "SetUpTestCase",
+          "callee": "OSAL_TEST_FUNC_DEFINE",
+          "lineNumber": 65
+        },
+        {
+          "caller": "SetUpTestCase",
+          "callee": "sleep",
+          "lineNumber": 66
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 11,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 1049,
+      "nonEmptyLines": 1008,
+      "functions": [
+        {
+          "name": "OsalCreateDir",
+          "startLine": 52,
+          "endLine": 65,
+          "params": [
+            "flag"
+          ]
+        },
+        {
+          "name": "SetUpTestCase",
+          "startLine": 66,
+          "endLine": 74,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 76,
+          "endLine": 79,
+          "params": []
+        },
+        {
+          "name": "SetUp",
+          "startLine": 81,
+          "endLine": 83,
+          "params": []
+        },
+        {
+          "name": "TearDown",
+          "startLine": 85,
+          "endLine": 87,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "OsalTest",
+          "startLine": 41,
+          "endLine": 50,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": [
+            "OSAL_TEST_TIME",
+            "OSAL_WAIT_END_TIME"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetUpTestCase",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "OsalTest",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "SetUpTestCase",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 76,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 81,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 85,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OsalCreateDir",
+          "callee": "mkdir",
+          "lineNumber": 59
+        },
+        {
+          "caller": "OsalCreateDir",
+          "callee": "rmdir",
+          "lineNumber": 61
+        },
+        {
+          "caller": "OsalCreateDir",
+          "callee": "printf",
+          "lineNumber": 63
+        },
+        {
+          "caller": "SetUpTestCase",
+          "callee": "HdfTestOpenService",
+          "lineNumber": 68
+        },
+        {
+          "caller": "SetUpTestCase",
+          "callee": "OsalCreateDir",
+          "lineNumber": 69
+        },
+        {
+          "caller": "SetUpTestCase",
+          "callee": "OSAL_TEST_FUNC_DEFINE",
+          "lineNumber": 70
+        },
+        {
+          "caller": "SetUpTestCase",
+          "callee": "sleep",
+          "lineNumber": 71
+        },
+        {
+          "caller": "SetUpTestCase",
+          "callee": "OSAL_TEST_FUNC_DEFINE",
+          "lineNumber": 72
+        },
+        {
+          "caller": "SetUpTestCase",
+          "callee": "sleep",
+          "lineNumber": 73
+        },
+        {
+          "caller": "TearDownTestCase",
+          "callee": "HdfTestCloseService",
+          "lineNumber": 78
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/test/coretest/hdf_core_test_for_huks",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 8,
+      "nonEmptyLines": 8,
+      "metrics": {}
+    },
+    {
+      "path": "framework/test/fuzztest/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 31,
+      "nonEmptyLines": 30,
+      "metrics": {}
+    },
+    {
+      "path": "framework/test/fuzztest/devicemanagerstart_fuzzer/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 90,
+      "nonEmptyLines": 80,
+      "metrics": {}
+    },
+    {
+      "path": "framework/test/fuzztest/devicemanagerstart_fuzzer/corpus/init",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 7,
+      "nonEmptyLines": 6,
+      "metrics": {}
+    },
+    {
+      "path": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 87,
+      "nonEmptyLines": 74,
+      "callGraph": [
+        {
+          "caller": "DeviceManagerStartServiceFuzzTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 32
+        },
+        {
+          "caller": "DeviceManagerStartServiceFuzzTest",
+          "callee": "DevmgrServiceGetInstance",
+          "lineNumber": 34
+        },
+        {
+          "caller": "DeviceManagerStartServiceFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 36
+        },
+        {
+          "caller": "DeviceManagerStartServiceFuzzTest",
+          "callee": "StartService",
+          "lineNumber": 41
+        },
+        {
+          "caller": "DeviceManagerStartServiceFuzzTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 42
+        },
+        {
+          "caller": "DeviceManagerStartServiceFuzzTest",
+          "callee": "StartService",
+          "lineNumber": 43
+        },
+        {
+          "caller": "DeviceManagerStartServiceFuzzTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 45
+        },
+        {
+          "caller": "DeviceManagerStartServiceFuzzTest",
+          "callee": "DevMgrUeventReceiveStart",
+          "lineNumber": 49
+        },
+        {
+          "caller": "DeviceManagerStartServiceFuzzTest",
+          "callee": "DevMgrRegisterDumpFunc",
+          "lineNumber": 50
+        },
+        {
+          "caller": "DeviceManagerStartServiceFuzzTest",
+          "callee": "reinterpret_cast<struct DevmgrServiceFull *>",
+          "lineNumber": 52
+        },
+        {
+          "caller": "DeviceManagerStartServiceFuzzTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 55
+        },
+        {
+          "caller": "DeviceManagerStartServiceFuzzTest",
+          "callee": "HdfSbufTypedObtain",
+          "lineNumber": 58
+        },
+        {
+          "caller": "DeviceManagerStartServiceFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 60
+        },
+        {
+          "caller": "DeviceManagerStartServiceFuzzTest",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 64
+        },
+        {
+          "caller": "DeviceManagerStartServiceFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 65
+        },
+        {
+          "caller": "DeviceManagerStartServiceFuzzTest",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 66
+        },
+        {
+          "caller": "DeviceManagerStartServiceFuzzTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 70
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "DeviceManagerStartServiceFuzzTest",
+          "lineNumber": 81
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "HDF_LOGE",
+          "lineNumber": 83
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 14,
+      "nonEmptyLines": 11,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/fuzztest/devicemanagerstart_fuzzer/project.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 17,
+      "nonEmptyLines": 16,
+      "metrics": {}
+    },
+    {
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 40,
+      "nonEmptyLines": 31,
+      "metrics": {}
+    },
+    {
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/corpus/init",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 7,
+      "nonEmptyLines": 6,
+      "metrics": {}
+    },
+    {
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/project.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 17,
+      "nonEmptyLines": 16,
+      "metrics": {}
+    },
+    {
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 58,
+      "nonEmptyLines": 50,
+      "functions": [
+        {
+          "name": "QueryUnusableDeviceInfoFuzzTest",
+          "startLine": 20,
+          "endLine": 45,
+          "params": [
+            "rawData",
+            "size"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "QueryUnusableDeviceInfoFuzzTest",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "QueryUnusableDeviceInfoFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 23
+        },
+        {
+          "caller": "QueryUnusableDeviceInfoFuzzTest",
+          "callee": "WriteBuffer",
+          "lineNumber": 29
+        },
+        {
+          "caller": "QueryUnusableDeviceInfoFuzzTest",
+          "callee": "ReadUint32",
+          "lineNumber": 31
+        },
+        {
+          "caller": "QueryUnusableDeviceInfoFuzzTest",
+          "callee": "HDIDeviceManagerGet",
+          "lineNumber": 32
+        },
+        {
+          "caller": "QueryUnusableDeviceInfoFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 34
+        },
+        {
+          "caller": "QueryUnusableDeviceInfoFuzzTest",
+          "callee": "QueryUnusableDeviceInfo",
+          "lineNumber": 38
+        },
+        {
+          "caller": "QueryUnusableDeviceInfoFuzzTest",
+          "callee": "HDIDeviceManagerRelease",
+          "lineNumber": 42
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "OHOS::QueryUnusableDeviceInfoFuzzTest",
+          "lineNumber": 56
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 14,
+      "nonEmptyLines": 11,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 40,
+      "nonEmptyLines": 31,
+      "metrics": {}
+    },
+    {
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/corpus/init",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 7,
+      "nonEmptyLines": 6,
+      "metrics": {}
+    },
+    {
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/project.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 17,
+      "nonEmptyLines": 16,
+      "metrics": {}
+    },
+    {
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 60,
+      "nonEmptyLines": 51,
+      "functions": [
+        {
+          "name": "UnloadDeviceFuzzTest",
+          "startLine": 20,
+          "endLine": 47,
+          "params": [
+            "rawData",
+            "size"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "UnloadDeviceFuzzTest",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "UnloadDeviceFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 23
+        },
+        {
+          "caller": "UnloadDeviceFuzzTest",
+          "callee": "WriteBuffer",
+          "lineNumber": 29
+        },
+        {
+          "caller": "UnloadDeviceFuzzTest",
+          "callee": "ReadCString",
+          "lineNumber": 30
+        },
+        {
+          "caller": "UnloadDeviceFuzzTest",
+          "callee": "HDIDeviceManagerGet",
+          "lineNumber": 31
+        },
+        {
+          "caller": "UnloadDeviceFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 33
+        },
+        {
+          "caller": "UnloadDeviceFuzzTest",
+          "callee": "LoadDevice",
+          "lineNumber": 37
+        },
+        {
+          "caller": "UnloadDeviceFuzzTest",
+          "callee": "UnloadDevice",
+          "lineNumber": 41
+        },
+        {
+          "caller": "UnloadDeviceFuzzTest",
+          "callee": "HDIDeviceManagerRelease",
+          "lineNumber": 44
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "OHOS::UnloadDeviceFuzzTest",
+          "lineNumber": 58
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 14,
+      "nonEmptyLines": 11,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 53,
+      "nonEmptyLines": 45,
+      "metrics": {}
+    },
+    {
+      "path": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/corpus/init",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 7,
+      "nonEmptyLines": 6,
+      "metrics": {}
+    }
+  ]
+}

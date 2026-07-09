@@ -1,0 +1,59 @@
+{
+  "nodes": [
+    {
+      "id": "file:interfaces/inner_api/utils/hdf_sref.h",
+      "type": "file",
+      "name": "hdf_sref.h",
+      "filePath": "interfaces/inner_api/utils/hdf_sref.h",
+      "summary": "定义HDF智能引用（Smart Reference）模板类，提供引用计数管理的智能指针，支持自动AddRef/Release以管理对象生命周期。",
+      "tags": ["utility", "smart-pointer", "reference-counting", "template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:interfaces/inner_api/utils/hdf_trace.h",
+      "type": "file",
+      "name": "hdf_trace.h",
+      "filePath": "interfaces/inner_api/utils/hdf_trace.h",
+      "summary": "定义HDF调用追踪（Trace）工具类HdfTrace，通过RAII机制在构造时开始追踪、析构时结束追踪，配合HiTrace实现分布式调用链跟踪。",
+      "tags": ["utility", "tracing", "debugging", "hitrace"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:interfaces/inner_api/utils/osal_sysevent.h",
+      "type": "file",
+      "name": "osal_sysevent.h",
+      "filePath": "interfaces/inner_api/utils/osal_sysevent.h",
+      "summary": "定义OSAL系统事件上报接口，封装系统事件（SysEvent）的创建、参数设置和上报功能，用于驱动异常和状态上报。",
+      "tags": ["utility", "event", "diagnostics", "osal"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:interfaces/inner_api/utils/shared_mem.h",
+      "type": "file",
+      "name": "shared_mem.h",
+      "filePath": "interfaces/inner_api/utils/shared_mem.h",
+      "summary": "定义HDF共享内存封装接口，提供共享内存的创建、映射和释放操作，用于用户态和内核态之间的内存共享。",
+      "tags": ["utility", "shared-memory", "ipc"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:interfaces/inner_api/utils/hdf_trace.h:HdfTrace",
+      "type": "class",
+      "name": "HdfTrace",
+      "filePath": "interfaces/inner_api/utils/hdf_trace.h",
+      "lineRange": [15, 34],
+      "summary": "调用追踪工具类，利用RAII模式在构造时调用StartTrace开始追踪跨度，析构时调用FinishTrace结束追踪，用于HiTrace分布式追踪。",
+      "tags": ["tracing", "debugging", "hitrace", "raii"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:interfaces/inner_api/utils/hdf_trace.h",
+      "target": "class:interfaces/inner_api/utils/hdf_trace.h:HdfTrace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    }
+  ]
+}

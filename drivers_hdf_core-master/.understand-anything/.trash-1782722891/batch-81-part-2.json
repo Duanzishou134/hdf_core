@@ -1,0 +1,1505 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/model/sensor/driver/gas/sensor_gas_driver.h",
+      "type": "file",
+      "name": "sensor_gas_driver.h",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.h",
+      "summary": "气体传感器驱动头文件，定义气体传感器驱动数据结构、操作接口和注册入口。",
+      "tags": [
+        "头文件",
+        "接口定义",
+        "传感器",
+        "设备驱动"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "type": "file",
+      "name": "sensor_gyro_driver.c",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "summary": "陀螺仪传感器驱动实现，提供使能/禁用、批处理、模式切换及定时采样上报功能。",
+      "tags": [
+        "驱动实现",
+        "c-source",
+        "传感器",
+        "设备驱动"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroRegisterChipOps",
+      "type": "function",
+      "name": "GyroRegisterChipOps",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "lineRange": [
+        32,
+        42
+      ],
+      "summary": "注册芯片厂商提供的底层操作函数集。",
+      "tags": [
+        "操作接口",
+        "注册"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroDataWorkEntry",
+      "type": "function",
+      "name": "GyroDataWorkEntry",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "lineRange": [
+        44,
+        58
+      ],
+      "summary": "数据采集工作队列回调入口，读取数据并上报事件。",
+      "tags": [
+        "数据处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroTimerEntry",
+      "type": "function",
+      "name": "GyroTimerEntry",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "lineRange": [
+        60,
+        77
+      ],
+      "summary": "定时器触发回调，启动下一次数据采集周期。",
+      "tags": [
+        "定时器"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:InitGyroData",
+      "type": "function",
+      "name": "InitGyroData",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "lineRange": [
+        79,
+        96
+      ],
+      "summary": "初始化传感器驱动的工作队列和定时器。",
+      "tags": [
+        "初始化",
+        "数据处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:SetGyroEnable",
+      "type": "function",
+      "name": "SetGyroEnable",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "lineRange": [
+        98,
+        131
+      ],
+      "summary": "使能传感器，下发寄存器配置并启动定时采样。",
+      "tags": [
+        "配置设置",
+        "使能"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:SetGyroDisable",
+      "type": "function",
+      "name": "SetGyroDisable",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "lineRange": [
+        133,
+        160
+      ],
+      "summary": "禁用传感器，停止定时采样并清理寄存器配置。",
+      "tags": [
+        "配置设置",
+        "禁用"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:SetGyroBatch",
+      "type": "function",
+      "name": "SetGyroBatch",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "lineRange": [
+        162,
+        174
+      ],
+      "summary": "设置传感器采样间隔参数。",
+      "tags": [
+        "配置设置",
+        "批量处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:DispatchGyro",
+      "type": "function",
+      "name": "DispatchGyro",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "lineRange": [
+        192,
+        201
+      ],
+      "summary": "传感器命令分发入口。",
+      "tags": [
+        "命令分发"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroBindDriver",
+      "type": "function",
+      "name": "GyroBindDriver",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "lineRange": [
+        203,
+        218
+      ],
+      "summary": "绑定传感器驱动设备。",
+      "tags": [
+        "绑定",
+        "驱动管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:InitGyroOps",
+      "type": "function",
+      "name": "InitGyroOps",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "lineRange": [
+        220,
+        237
+      ],
+      "summary": "初始化传感器操作接口（从芯片ops拷贝）。",
+      "tags": [
+        "初始化",
+        "操作接口"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:InitGyroAfterDetected",
+      "type": "function",
+      "name": "InitGyroAfterDetected",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "lineRange": [
+        239,
+        268
+      ],
+      "summary": "设备检测成功后初始化传感器配置和操作接口。",
+      "tags": [
+        "初始化",
+        "设备检测"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroReleaseCfgData",
+      "type": "function",
+      "name": "GyroReleaseCfgData",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "lineRange": [
+        317,
+        330
+      ],
+      "summary": "释放传感器配置数据和资源。",
+      "tags": [
+        "资源释放",
+        "数据处理",
+        "配置管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroInitDriver",
+      "type": "function",
+      "name": "GyroInitDriver",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "lineRange": [
+        332,
+        353
+      ],
+      "summary": "传感器驱动初始化入口。",
+      "tags": [
+        "初始化",
+        "驱动管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroReleaseDriver",
+      "type": "function",
+      "name": "GyroReleaseDriver",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "lineRange": [
+        355,
+        372
+      ],
+      "summary": "传感器驱动资源释放。",
+      "tags": [
+        "资源释放",
+        "驱动管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroDrvData",
+      "type": "class",
+      "name": "GyroDrvData",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "lineRange": [
+        23,
+        23
+      ],
+      "summary": "GyroDrvData数据结构，用于sensor_gyro_driver驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:SensorRegCfgGroupNode",
+      "type": "class",
+      "name": "SensorRegCfgGroupNode",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "lineRange": [
+        30,
+        30
+      ],
+      "summary": "SensorRegCfgGroupNode数据结构，用于sensor_gyro_driver驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:HdfDriverEntry",
+      "type": "class",
+      "name": "HdfDriverEntry",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "lineRange": [
+        374,
+        374
+      ],
+      "summary": "HdfDriverEntry数据结构，用于sensor_gyro_driver驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.h",
+      "type": "file",
+      "name": "sensor_gyro_driver.h",
+      "filePath": "framework/model/sensor/driver/gyro/sensor_gyro_driver.h",
+      "summary": "陀螺仪传感器驱动头文件，定义陀螺仪驱动数据结构和初始化接口。",
+      "tags": [
+        "头文件",
+        "接口定义",
+        "传感器",
+        "设备驱动"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "type": "file",
+      "name": "sensor_hall_driver.c",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "summary": "霍尔传感器驱动实现，支持霍尔效应传感器的中断和定时复合数据采集策略。",
+      "tags": [
+        "驱动实现",
+        "c-source",
+        "传感器",
+        "设备驱动"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallRegisterChipOps",
+      "type": "function",
+      "name": "HallRegisterChipOps",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        31,
+        41
+      ],
+      "summary": "注册芯片厂商提供的底层操作函数集。",
+      "tags": [
+        "操作接口",
+        "注册"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:ReadGpioData",
+      "type": "function",
+      "name": "ReadGpioData",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        43,
+        73
+      ],
+      "summary": "读取传感器数据。",
+      "tags": [
+        "数据读取",
+        "数据处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallDataWorkEntry",
+      "type": "function",
+      "name": "HallDataWorkEntry",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        75,
+        88
+      ],
+      "summary": "数据采集工作队列回调入口，读取数据并上报事件。",
+      "tags": [
+        "数据处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:ParserHallDelayedConfigData",
+      "type": "function",
+      "name": "ParserHallDelayedConfigData",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        90,
+        110
+      ],
+      "summary": "实现该文件中的ParserHallDelayedConfigData功能。",
+      "tags": [
+        "配置解析",
+        "数据处理",
+        "配置管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallNorthPolarityIrqFunc",
+      "type": "function",
+      "name": "HallNorthPolarityIrqFunc",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        112,
+        136
+      ],
+      "summary": "实现该文件中的HallNorthPolarityIrqFunc功能。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallSouthPolarityIrqFunc",
+      "type": "function",
+      "name": "HallSouthPolarityIrqFunc",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        138,
+        162
+      ],
+      "summary": "实现该文件中的HallSouthPolarityIrqFunc功能。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:InitHallData",
+      "type": "function",
+      "name": "InitHallData",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        164,
+        181
+      ],
+      "summary": "初始化传感器驱动的工作队列和定时器。",
+      "tags": [
+        "初始化",
+        "数据处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:SetHallEnable",
+      "type": "function",
+      "name": "SetHallEnable",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        183,
+        222
+      ],
+      "summary": "使能传感器，下发寄存器配置并启动定时采样。",
+      "tags": [
+        "配置设置",
+        "使能"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:SetHallDisable",
+      "type": "function",
+      "name": "SetHallDisable",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        224,
+        261
+      ],
+      "summary": "禁用传感器，停止定时采样并清理寄存器配置。",
+      "tags": [
+        "配置设置",
+        "禁用"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:DispatchHall",
+      "type": "function",
+      "name": "DispatchHall",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        287,
+        296
+      ],
+      "summary": "传感器命令分发入口。",
+      "tags": [
+        "命令分发"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallBindDriver",
+      "type": "function",
+      "name": "HallBindDriver",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        298,
+        313
+      ],
+      "summary": "绑定传感器驱动设备。",
+      "tags": [
+        "绑定",
+        "驱动管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:InitHallOps",
+      "type": "function",
+      "name": "InitHallOps",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        315,
+        332
+      ],
+      "summary": "初始化传感器操作接口（从芯片ops拷贝）。",
+      "tags": [
+        "初始化",
+        "操作接口"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:InitHallAfterDetected",
+      "type": "function",
+      "name": "InitHallAfterDetected",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        334,
+        357
+      ],
+      "summary": "设备检测成功后初始化传感器配置和操作接口。",
+      "tags": [
+        "初始化",
+        "设备检测"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:SetHallGpioPin",
+      "type": "function",
+      "name": "SetHallGpioPin",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        359,
+        378
+      ],
+      "summary": "实现该文件中的SetHallGpioPin功能。",
+      "tags": [
+        "配置设置"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallReleaseCfgData",
+      "type": "function",
+      "name": "HallReleaseCfgData",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        430,
+        439
+      ],
+      "summary": "释放传感器配置数据和资源。",
+      "tags": [
+        "资源释放",
+        "数据处理",
+        "配置管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallInitDriver",
+      "type": "function",
+      "name": "HallInitDriver",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        441,
+        461
+      ],
+      "summary": "传感器驱动初始化入口。",
+      "tags": [
+        "初始化",
+        "驱动管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallReleaseDriver",
+      "type": "function",
+      "name": "HallReleaseDriver",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        463,
+        481
+      ],
+      "summary": "传感器驱动资源释放。",
+      "tags": [
+        "资源释放",
+        "驱动管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallDrvData",
+      "type": "class",
+      "name": "HallDrvData",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        24,
+        24
+      ],
+      "summary": "HallDrvData数据结构，用于sensor_hall_driver驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/hall/sensor_hall_driver.c:HdfDriverEntry",
+      "type": "class",
+      "name": "HdfDriverEntry",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "lineRange": [
+        483,
+        483
+      ],
+      "summary": "HdfDriverEntry数据结构，用于sensor_hall_driver驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/hall/sensor_hall_driver.h",
+      "type": "file",
+      "name": "sensor_hall_driver.h",
+      "filePath": "framework/model/sensor/driver/hall/sensor_hall_driver.h",
+      "summary": "霍尔传感器驱动头文件，定义霍尔传感器驱动数据结构和入口。",
+      "tags": [
+        "头文件",
+        "接口定义",
+        "传感器",
+        "设备驱动"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "type": "file",
+      "name": "sensor_humidity_driver.c",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "summary": "湿度传感器驱动实现，提供湿度数据周期性采集、定时器驱动采样和事件上报功能。",
+      "tags": [
+        "驱动实现",
+        "c-source",
+        "传感器",
+        "设备驱动"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityRegisterChipOps",
+      "type": "function",
+      "name": "HumidityRegisterChipOps",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "lineRange": [
+        32,
+        42
+      ],
+      "summary": "注册芯片厂商提供的底层操作函数集。",
+      "tags": [
+        "操作接口",
+        "注册"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityDataWorkEntry",
+      "type": "function",
+      "name": "HumidityDataWorkEntry",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "lineRange": [
+        44,
+        58
+      ],
+      "summary": "数据采集工作队列回调入口，读取数据并上报事件。",
+      "tags": [
+        "数据处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityTimerEntry",
+      "type": "function",
+      "name": "HumidityTimerEntry",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "lineRange": [
+        60,
+        77
+      ],
+      "summary": "定时器触发回调，启动下一次数据采集周期。",
+      "tags": [
+        "定时器"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:InitHumidityData",
+      "type": "function",
+      "name": "InitHumidityData",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "lineRange": [
+        79,
+        96
+      ],
+      "summary": "初始化传感器驱动的工作队列和定时器。",
+      "tags": [
+        "初始化",
+        "数据处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:SetHumidityEnable",
+      "type": "function",
+      "name": "SetHumidityEnable",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "lineRange": [
+        98,
+        131
+      ],
+      "summary": "使能传感器，下发寄存器配置并启动定时采样。",
+      "tags": [
+        "配置设置",
+        "使能"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:SetHumidityDisable",
+      "type": "function",
+      "name": "SetHumidityDisable",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "lineRange": [
+        133,
+        160
+      ],
+      "summary": "禁用传感器，停止定时采样并清理寄存器配置。",
+      "tags": [
+        "配置设置",
+        "禁用"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:SetHumidityBatch",
+      "type": "function",
+      "name": "SetHumidityBatch",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "lineRange": [
+        162,
+        174
+      ],
+      "summary": "设置传感器采样间隔参数。",
+      "tags": [
+        "配置设置",
+        "批量处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:DispatchHumidity",
+      "type": "function",
+      "name": "DispatchHumidity",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "lineRange": [
+        193,
+        202
+      ],
+      "summary": "传感器命令分发入口。",
+      "tags": [
+        "命令分发"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityBindDriver",
+      "type": "function",
+      "name": "HumidityBindDriver",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "lineRange": [
+        204,
+        220
+      ],
+      "summary": "绑定传感器驱动设备。",
+      "tags": [
+        "绑定",
+        "驱动管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:InitHumidityOps",
+      "type": "function",
+      "name": "InitHumidityOps",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "lineRange": [
+        222,
+        239
+      ],
+      "summary": "初始化传感器操作接口（从芯片ops拷贝）。",
+      "tags": [
+        "初始化",
+        "操作接口"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:InitHumidityAfterDetected",
+      "type": "function",
+      "name": "InitHumidityAfterDetected",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "lineRange": [
+        241,
+        265
+      ],
+      "summary": "设备检测成功后初始化传感器配置和操作接口。",
+      "tags": [
+        "初始化",
+        "设备检测"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityReleaseCfgData",
+      "type": "function",
+      "name": "HumidityReleaseCfgData",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "lineRange": [
+        324,
+        337
+      ],
+      "summary": "释放传感器配置数据和资源。",
+      "tags": [
+        "资源释放",
+        "数据处理",
+        "配置管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityInitDriver",
+      "type": "function",
+      "name": "HumidityInitDriver",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "lineRange": [
+        339,
+        360
+      ],
+      "summary": "传感器驱动初始化入口。",
+      "tags": [
+        "初始化",
+        "驱动管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityReleaseDriver",
+      "type": "function",
+      "name": "HumidityReleaseDriver",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "lineRange": [
+        362,
+        379
+      ],
+      "summary": "传感器驱动资源释放。",
+      "tags": [
+        "资源释放",
+        "驱动管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityDrvData",
+      "type": "class",
+      "name": "HumidityDrvData",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "lineRange": [
+        23,
+        23
+      ],
+      "summary": "HumidityDrvData数据结构，用于sensor_humidity_driver驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:SensorRegCfgGroupNode",
+      "type": "class",
+      "name": "SensorRegCfgGroupNode",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "lineRange": [
+        30,
+        30
+      ],
+      "summary": "SensorRegCfgGroupNode数据结构，用于sensor_humidity_driver驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HdfDriverEntry",
+      "type": "class",
+      "name": "HdfDriverEntry",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "lineRange": [
+        381,
+        381
+      ],
+      "summary": "HdfDriverEntry数据结构，用于sensor_humidity_driver驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.h",
+      "type": "file",
+      "name": "sensor_humidity_driver.h",
+      "filePath": "framework/model/sensor/driver/humidity/sensor_humidity_driver.h",
+      "summary": "湿度传感器驱动头文件，定义湿度传感器驱动数据结构和初始化接口。",
+      "tags": [
+        "头文件",
+        "接口定义",
+        "传感器",
+        "设备驱动"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroRegisterChipOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroDataWorkEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroTimerEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:InitGyroData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:SetGyroEnable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:SetGyroDisable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:SetGyroBatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:DispatchGyro",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroBindDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:InitGyroOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:InitGyroAfterDetected",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroReleaseCfgData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroInitDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroReleaseDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "class:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroDrvData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "class:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:SensorRegCfgGroupNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "class:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:HdfDriverEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "class:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroDrvData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "class:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:SensorRegCfgGroupNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroRegisterChipOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroBindDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroReleaseCfgData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroInitDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "function:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:GyroReleaseDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "class:framework/model/sensor/driver/gyro/sensor_gyro_driver.c:HdfDriverEntry",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.c",
+      "target": "file:framework/model/sensor/driver/gyro/sensor_gyro_driver.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallRegisterChipOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:ReadGpioData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallDataWorkEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:ParserHallDelayedConfigData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallNorthPolarityIrqFunc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallSouthPolarityIrqFunc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:InitHallData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:SetHallEnable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:SetHallDisable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:DispatchHall",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallBindDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:InitHallOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:InitHallAfterDetected",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:SetHallGpioPin",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallReleaseCfgData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallInitDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallReleaseDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "class:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallDrvData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "class:framework/model/sensor/driver/hall/sensor_hall_driver.c:HdfDriverEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "class:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallDrvData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallRegisterChipOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:ReadGpioData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallBindDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallReleaseCfgData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallInitDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "function:framework/model/sensor/driver/hall/sensor_hall_driver.c:HallReleaseDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "class:framework/model/sensor/driver/hall/sensor_hall_driver.c:HdfDriverEntry",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/hall/sensor_hall_driver.c",
+      "target": "file:framework/model/sensor/driver/hall/sensor_hall_driver.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityRegisterChipOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityDataWorkEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityTimerEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:InitHumidityData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:SetHumidityEnable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:SetHumidityDisable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:SetHumidityBatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:DispatchHumidity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityBindDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:InitHumidityOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:InitHumidityAfterDetected",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityReleaseCfgData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityInitDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityReleaseDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "class:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityDrvData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "class:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:SensorRegCfgGroupNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "class:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HdfDriverEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "class:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityDrvData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "class:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:SensorRegCfgGroupNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityRegisterChipOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityBindDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityReleaseCfgData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityInitDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "function:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HumidityReleaseDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "class:framework/model/sensor/driver/humidity/sensor_humidity_driver.c:HdfDriverEntry",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.c",
+      "target": "file:framework/model/sensor/driver/humidity/sensor_humidity_driver.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

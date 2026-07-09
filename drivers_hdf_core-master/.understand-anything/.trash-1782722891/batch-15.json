@@ -1,0 +1,900 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "type": "file",
+      "name": "sensor_accel_driver.c",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "summary": "加速度传感器驱动实现，通过SPI/I2C总线读取加速度数据，实现传感器数据上报和校准功能。",
+      "tags": [
+        "sensor-driver",
+        "accelerometer",
+        "spi",
+        "data-reporting"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:SubscribeAccelDataCallbackFunc",
+      "type": "function",
+      "name": "SubscribeAccelDataCallbackFunc",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "lineRange": [
+        32,
+        43
+      ],
+      "summary": "驱动内部函数，属于传感器驱动模块的组成部分。",
+      "tags": [
+        "driver-internal",
+        "helper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelRegisterChipOps",
+      "type": "function",
+      "name": "AccelRegisterChipOps",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "lineRange": [
+        45,
+        55
+      ],
+      "summary": "设备注册函数，将输入/传感器等设备注册到HDF设备管理框架中并分配设备ID。",
+      "tags": [
+        "device-registration",
+        "hdf-device"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelDataWorkEntry",
+      "type": "function",
+      "name": "AccelDataWorkEntry",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "lineRange": [
+        57,
+        83
+      ],
+      "summary": "驱动内部函数，属于传感器驱动模块的组成部分。",
+      "tags": [
+        "driver-internal",
+        "helper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelTimerEntry",
+      "type": "function",
+      "name": "AccelTimerEntry",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "lineRange": [
+        85,
+        102
+      ],
+      "summary": "定时器相关函数，处理定时器回调或管理超时机制。",
+      "tags": [
+        "timer",
+        "timeout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:InitAccelData",
+      "type": "function",
+      "name": "InitAccelData",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "lineRange": [
+        104,
+        121
+      ],
+      "summary": "驱动初始化函数，负责设备资源配置、硬件初始化和驱动级数据结构的创建。",
+      "tags": [
+        "driver-init",
+        "initialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:SetAccelEnable",
+      "type": "function",
+      "name": "SetAccelEnable",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "lineRange": [
+        123,
+        156
+      ],
+      "summary": "属性配置函数，设置设备或驱动的指定参数/状态。",
+      "tags": [
+        "setter",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:SetAccelDisable",
+      "type": "function",
+      "name": "SetAccelDisable",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "lineRange": [
+        158,
+        185
+      ],
+      "summary": "属性配置函数，设置设备或驱动的指定参数/状态。",
+      "tags": [
+        "setter",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:SetAccelBatch",
+      "type": "function",
+      "name": "SetAccelBatch",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "lineRange": [
+        187,
+        199
+      ],
+      "summary": "属性配置函数，设置设备或驱动的指定参数/状态。",
+      "tags": [
+        "setter",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:DispatchAccel",
+      "type": "function",
+      "name": "DispatchAccel",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "lineRange": [
+        217,
+        226
+      ],
+      "summary": "驱动命令分发函数，根据客户端传入的命令码路由到对应的处理函数执行具体操作。",
+      "tags": [
+        "command-dispatch",
+        "ioctl-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelBindDriver",
+      "type": "function",
+      "name": "AccelBindDriver",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "lineRange": [
+        228,
+        243
+      ],
+      "summary": "驱动绑定函数，将驱动与HDF设备对象建立关联并注册设备服务接口。",
+      "tags": [
+        "driver-bind",
+        "service-registration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:InitAccelOps",
+      "type": "function",
+      "name": "InitAccelOps",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "lineRange": [
+        245,
+        262
+      ],
+      "summary": "驱动初始化函数，负责设备资源配置、硬件初始化和驱动级数据结构的创建。",
+      "tags": [
+        "driver-init",
+        "initialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:InitAccelAfterDetected",
+      "type": "function",
+      "name": "InitAccelAfterDetected",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "lineRange": [
+        264,
+        293
+      ],
+      "summary": "驱动初始化函数，负责设备资源配置、硬件初始化和驱动级数据结构的创建。",
+      "tags": [
+        "driver-init",
+        "initialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelReleaseCfgData",
+      "type": "function",
+      "name": "AccelReleaseCfgData",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "lineRange": [
+        342,
+        355
+      ],
+      "summary": "驱动资源释放函数，负责回收初始化阶段分配的内存、关闭硬件设备并清理状态。",
+      "tags": [
+        "driver-release",
+        "cleanup"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelInitDriver",
+      "type": "function",
+      "name": "AccelInitDriver",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "lineRange": [
+        357,
+        379
+      ],
+      "summary": "驱动初始化函数，负责设备资源配置、硬件初始化和驱动级数据结构的创建。",
+      "tags": [
+        "driver-init",
+        "initialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelReleaseDriver",
+      "type": "function",
+      "name": "AccelReleaseDriver",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "lineRange": [
+        381,
+        398
+      ],
+      "summary": "驱动资源释放函数，负责回收初始化阶段分配的内存、关闭硬件设备并清理状态。",
+      "tags": [
+        "driver-release",
+        "cleanup"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelDrvData",
+      "type": "class",
+      "name": "AccelDrvData",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "lineRange": [
+        23,
+        23
+      ],
+      "summary": "AccelDrvData数据结构定义。",
+      "tags": [
+        "data-model",
+        "struct"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/accel/sensor_accel_driver.c:SensorRegCfgGroupNode",
+      "type": "class",
+      "name": "SensorRegCfgGroupNode",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "lineRange": [
+        30,
+        30
+      ],
+      "summary": "SensorRegCfgGroupNode数据结构定义。",
+      "tags": [
+        "data-model",
+        "struct"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/accel/sensor_accel_driver.h",
+      "type": "file",
+      "name": "sensor_accel_driver.h",
+      "filePath": "framework/model/sensor/driver/accel/sensor_accel_driver.h",
+      "summary": "加速度传感器驱动头文件，定义加速度计私有数据结构、寄存器映射和配置参数。",
+      "tags": [
+        "sensor-driver",
+        "accelerometer",
+        "header"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "type": "file",
+      "name": "sensor_gravity_driver.c",
+      "filePath": "framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "summary": "重力传感器驱动实现，基于加速度计数据计算重力分量，提供重力向量数据上报。",
+      "tags": [
+        "sensor-driver",
+        "gravity",
+        "data-fusion"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravitySubscribeAccelData",
+      "type": "function",
+      "name": "GravitySubscribeAccelData",
+      "filePath": "framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "lineRange": [
+        32,
+        46
+      ],
+      "summary": "驱动内部函数，属于传感器驱动模块的组成部分。",
+      "tags": [
+        "driver-internal",
+        "helper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravityDataWorkEntry",
+      "type": "function",
+      "name": "GravityDataWorkEntry",
+      "filePath": "framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "lineRange": [
+        48,
+        78
+      ],
+      "summary": "驱动内部函数，属于传感器驱动模块的组成部分。",
+      "tags": [
+        "driver-internal",
+        "helper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravityTimerEntry",
+      "type": "function",
+      "name": "GravityTimerEntry",
+      "filePath": "framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "lineRange": [
+        80,
+        94
+      ],
+      "summary": "定时器相关函数，处理定时器回调或管理超时机制。",
+      "tags": [
+        "timer",
+        "timeout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:InitGravityData",
+      "type": "function",
+      "name": "InitGravityData",
+      "filePath": "framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "lineRange": [
+        96,
+        112
+      ],
+      "summary": "驱动初始化函数，负责设备资源配置、硬件初始化和驱动级数据结构的创建。",
+      "tags": [
+        "driver-init",
+        "initialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:SetGravityEnable",
+      "type": "function",
+      "name": "SetGravityEnable",
+      "filePath": "framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "lineRange": [
+        114,
+        141
+      ],
+      "summary": "属性配置函数，设置设备或驱动的指定参数/状态。",
+      "tags": [
+        "setter",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:SetGravityDisable",
+      "type": "function",
+      "name": "SetGravityDisable",
+      "filePath": "framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "lineRange": [
+        143,
+        164
+      ],
+      "summary": "属性配置函数，设置设备或驱动的指定参数/状态。",
+      "tags": [
+        "setter",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:SetGravityBatch",
+      "type": "function",
+      "name": "SetGravityBatch",
+      "filePath": "framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "lineRange": [
+        166,
+        181
+      ],
+      "summary": "属性配置函数，设置设备或驱动的指定参数/状态。",
+      "tags": [
+        "setter",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:DispatchGravity",
+      "type": "function",
+      "name": "DispatchGravity",
+      "filePath": "framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "lineRange": [
+        199,
+        208
+      ],
+      "summary": "驱动命令分发函数，根据客户端传入的命令码路由到对应的处理函数执行具体操作。",
+      "tags": [
+        "command-dispatch",
+        "ioctl-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravityBindDriver",
+      "type": "function",
+      "name": "GravityBindDriver",
+      "filePath": "framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "lineRange": [
+        210,
+        225
+      ],
+      "summary": "驱动绑定函数，将驱动与HDF设备对象建立关联并注册设备服务接口。",
+      "tags": [
+        "driver-bind",
+        "service-registration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:InitGravityOps",
+      "type": "function",
+      "name": "InitGravityOps",
+      "filePath": "framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "lineRange": [
+        227,
+        249
+      ],
+      "summary": "驱动初始化函数，负责设备资源配置、硬件初始化和驱动级数据结构的创建。",
+      "tags": [
+        "driver-init",
+        "initialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:InitGravityAfterBase",
+      "type": "function",
+      "name": "InitGravityAfterBase",
+      "filePath": "framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "lineRange": [
+        251,
+        266
+      ],
+      "summary": "驱动初始化函数，负责设备资源配置、硬件初始化和驱动级数据结构的创建。",
+      "tags": [
+        "driver-init",
+        "initialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravityCreateCfgData",
+      "type": "function",
+      "name": "GravityCreateCfgData",
+      "filePath": "framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "lineRange": [
+        268,
+        286
+      ],
+      "summary": "资源分配函数，动态分配设备所需的内存缓冲区或创建内核对象。",
+      "tags": [
+        "memory-allocation",
+        "resource-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravityInitDriver",
+      "type": "function",
+      "name": "GravityInitDriver",
+      "filePath": "framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "lineRange": [
+        288,
+        312
+      ],
+      "summary": "驱动初始化函数，负责设备资源配置、硬件初始化和驱动级数据结构的创建。",
+      "tags": [
+        "driver-init",
+        "initialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravityReleaseDriver",
+      "type": "function",
+      "name": "GravityReleaseDriver",
+      "filePath": "framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "lineRange": [
+        314,
+        330
+      ],
+      "summary": "驱动资源释放函数，负责回收初始化阶段分配的内存、关闭硬件设备并清理状态。",
+      "tags": [
+        "driver-release",
+        "cleanup"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravityDrvData",
+      "type": "class",
+      "name": "GravityDrvData",
+      "filePath": "framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "lineRange": [
+        24,
+        24
+      ],
+      "summary": "GravityDrvData数据结构定义。",
+      "tags": [
+        "data-model",
+        "struct"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.h",
+      "type": "file",
+      "name": "sensor_gravity_driver.h",
+      "filePath": "framework/model/sensor/driver/accel/sensor_gravity_driver.h",
+      "summary": "重力传感器驱动头文件，定义重力传感器私有数据结构和上报接口声明。",
+      "tags": [
+        "sensor-driver",
+        "gravity",
+        "header"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:SubscribeAccelDataCallbackFunc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:SubscribeAccelDataCallbackFunc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelRegisterChipOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelRegisterChipOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelDataWorkEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelTimerEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:InitAccelData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:SetAccelEnable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:SetAccelDisable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:SetAccelBatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:DispatchAccel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelBindDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelBindDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:InitAccelOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:InitAccelAfterDetected",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelReleaseCfgData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelReleaseCfgData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelInitDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelInitDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelReleaseDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelReleaseDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "class:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelDrvData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "class:framework/model/sensor/driver/accel/sensor_accel_driver.c:AccelDrvData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "class:framework/model/sensor/driver/accel/sensor_accel_driver.c:SensorRegCfgGroupNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "class:framework/model/sensor/driver/accel/sensor_accel_driver.c:SensorRegCfgGroupNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_accel_driver.c",
+      "target": "file:framework/model/sensor/driver/accel/sensor_accel_driver.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravitySubscribeAccelData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravityDataWorkEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravityTimerEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:InitGravityData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:SetGravityEnable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:SetGravityDisable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:SetGravityBatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:DispatchGravity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravityBindDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravityBindDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:InitGravityOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:InitGravityAfterBase",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravityCreateCfgData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravityInitDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravityInitDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravityReleaseDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "function:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravityReleaseDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "class:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravityDrvData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "class:framework/model/sensor/driver/accel/sensor_gravity_driver.c:GravityDrvData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "file:framework/model/sensor/driver/accel/sensor_accel_driver.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.c",
+      "target": "file:framework/model/sensor/driver/accel/sensor_gravity_driver.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

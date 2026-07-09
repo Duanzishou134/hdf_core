@@ -1,0 +1,641 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/model/network/wifi/core/components/sta/sta.h",
+      "type": "file",
+      "name": "sta.h",
+      "filePath": "framework/model/network/wifi/core/components/sta/sta.h",
+      "summary": "STA组件头文件，声明WiFi客户端模式接口。",
+      "tags": [
+        "wifi",
+        "sta",
+        "header-only",
+        "interface"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "type": "file",
+      "name": "hdf_wifi_core.c",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "summary": "HDF WiFi核心驱动，实现WiFi总线初始化、设备初始化/去初始化、接口管理、电源/复位流程及驱动框架生命周期接口。",
+      "tags": [
+        "wifi",
+        "core-driver",
+        "bus-init",
+        "device-lifecycle",
+        "power-management",
+        "hdf-entry"
+      ],
+      "complexity": "complex",
+      "languageNotes": "作为HDF WiFi子系统的主入口驱动，协调总线适配、芯片驱动加载、接口初始化和设备扫描等流程。"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWifiGetBusIdx",
+      "type": "function",
+      "name": "HdfWifiGetBusIdx",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "lineRange": [
+        27,
+        35
+      ],
+      "summary": "HdfWifiGetBusIdx——寄存器操作函数，位于hdf_wifi_core.c第27-35行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanBusInit",
+      "type": "function",
+      "name": "HdfWlanBusInit",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "lineRange": [
+        41,
+        80
+      ],
+      "summary": "HdfWlanBusInit——生命周期函数，位于hdf_wifi_core.c第41-80行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWifiDriverBind",
+      "type": "function",
+      "name": "HdfWifiDriverBind",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "lineRange": [
+        82,
+        110
+      ],
+      "summary": "HdfWifiDriverBind——生命周期函数，位于hdf_wifi_core.c第82-110行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanGetConfig",
+      "type": "function",
+      "name": "HdfWlanGetConfig",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "lineRange": [
+        124,
+        136
+      ],
+      "summary": "HdfWlanGetConfig——配置解析、寄存器操作函数，位于hdf_wifi_core.c第124-136行。",
+      "tags": [
+        "config-parsing",
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanPowerOnProcess",
+      "type": "function",
+      "name": "HdfWlanPowerOnProcess",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "lineRange": [
+        138,
+        151
+      ],
+      "summary": "HdfWlanPowerOnProcess——电源管理函数，位于hdf_wifi_core.c第138-151行。",
+      "tags": [
+        "power-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanResetProcess",
+      "type": "function",
+      "name": "HdfWlanResetProcess",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "lineRange": [
+        152,
+        164
+      ],
+      "summary": "HdfWlanResetProcess——工具函数函数，位于hdf_wifi_core.c第152-164行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanDeinitInterface",
+      "type": "function",
+      "name": "HdfWlanDeinitInterface",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "lineRange": [
+        182,
+        221
+      ],
+      "summary": "HdfWlanDeinitInterface——工具函数函数，位于hdf_wifi_core.c第182-221行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanInitInterface",
+      "type": "function",
+      "name": "HdfWlanInitInterface",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "lineRange": [
+        223,
+        277
+      ],
+      "summary": "HdfWlanInitInterface——生命周期函数，位于hdf_wifi_core.c第223-277行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanDeinitInterfaces",
+      "type": "function",
+      "name": "HdfWlanDeinitInterfaces",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "lineRange": [
+        279,
+        303
+      ],
+      "summary": "HdfWlanDeinitInterfaces——工具函数函数，位于hdf_wifi_core.c第279-303行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanInitInterfaces",
+      "type": "function",
+      "name": "HdfWlanInitInterfaces",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "lineRange": [
+        307,
+        320
+      ],
+      "summary": "HdfWlanInitInterfaces——生命周期函数，位于hdf_wifi_core.c第307-320行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/hdf_wifi_core.c:ReleaseWlanDevice",
+      "type": "function",
+      "name": "ReleaseWlanDevice",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "lineRange": [
+        322,
+        337
+      ],
+      "summary": "ReleaseWlanDevice——生命周期函数，位于hdf_wifi_core.c第322-337行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWifiDeinitDevice",
+      "type": "function",
+      "name": "HdfWifiDeinitDevice",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "lineRange": [
+        384,
+        407
+      ],
+      "summary": "HdfWifiDeinitDevice——工具函数函数，位于hdf_wifi_core.c第384-407行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWifiInitDevice",
+      "type": "function",
+      "name": "HdfWifiInitDevice",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "lineRange": [
+        409,
+        434
+      ],
+      "summary": "HdfWifiInitDevice——生命周期函数，位于hdf_wifi_core.c第409-434行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanInitThread",
+      "type": "function",
+      "name": "HdfWlanInitThread",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "lineRange": [
+        437,
+        486
+      ],
+      "summary": "HdfWlanInitThread——生命周期函数，位于hdf_wifi_core.c第437-486行。",
+      "tags": [
+        "lifecycle",
+        "async"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanScanAndInitThread",
+      "type": "function",
+      "name": "HdfWlanScanAndInitThread",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "lineRange": [
+        488,
+        510
+      ],
+      "summary": "HdfWlanScanAndInitThread——生命周期函数，位于hdf_wifi_core.c第488-510行。",
+      "tags": [
+        "lifecycle",
+        "async"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanMainInit",
+      "type": "function",
+      "name": "HdfWlanMainInit",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "lineRange": [
+        513,
+        544
+      ],
+      "summary": "HdfWlanMainInit——生命周期函数，位于hdf_wifi_core.c第513-544行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanDriverRelease",
+      "type": "function",
+      "name": "HdfWlanDriverRelease",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "lineRange": [
+        546,
+        557
+      ],
+      "summary": "HdfWlanDriverRelease——生命周期函数，位于hdf_wifi_core.c第546-557行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/network/wifi/core/hdf_wifi_core.h",
+      "type": "file",
+      "name": "hdf_wifi_core.h",
+      "filePath": "framework/model/network/wifi/core/hdf_wifi_core.h",
+      "summary": "HDF WiFi核心头文件，声明WiFi核心初始化和设备管理接口。",
+      "tags": [
+        "wifi",
+        "core-driver",
+        "header-only",
+        "interface"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/network/wifi/core/hdf_wlan_sdio.h",
+      "type": "file",
+      "name": "hdf_wlan_sdio.h",
+      "filePath": "framework/model/network/wifi/core/hdf_wlan_sdio.h",
+      "summary": "WiFi SDIO接口专用头文件，定义SDIO相关的WiFi操作宏和结构体。",
+      "tags": [
+        "wifi",
+        "sdio",
+        "header-only",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/network/wifi/core/module/wifi_feature.c",
+      "type": "file",
+      "name": "wifi_feature.c",
+      "filePath": "framework/model/network/wifi/core/module/wifi_feature.c",
+      "summary": "WiFi特性模块实现，提供WiFi功能特性的注册和管理框架。",
+      "tags": [
+        "wifi",
+        "feature-module",
+        "feature-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/network/wifi/include/hdf_wifi_cmd.h",
+      "type": "file",
+      "name": "hdf_wifi_cmd.h",
+      "filePath": "framework/model/network/wifi/include/hdf_wifi_cmd.h",
+      "summary": "WiFi命令定义头文件，定义WiFi控制命令码、命令结构体和事件类型枚举。",
+      "tags": [
+        "wifi",
+        "command-definition",
+        "header-only",
+        "type-definition"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "定义了大量WiFi控制面的命令码和数据结构，包括扫描、连接、断开、信号获取等操作的消息格式。"
+    },
+    {
+      "id": "file:framework/model/network/wifi/include/hdf_wifi_config.h",
+      "type": "file",
+      "name": "hdf_wifi_config.h",
+      "filePath": "framework/model/network/wifi/include/hdf_wifi_config.h",
+      "summary": "WiFi配置头文件，定义WiFi设备配置参数结构体和配置宏。",
+      "tags": [
+        "wifi",
+        "configuration",
+        "header-only",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/network/wifi/include/hdf_wlan_config.h",
+      "type": "file",
+      "name": "hdf_wlan_config.h",
+      "filePath": "framework/model/network/wifi/include/hdf_wlan_config.h",
+      "summary": "WLAN配置头文件，定义WLAN设备实例配置、STA/AP/P2P模块配置等顶层配置结构体。",
+      "tags": [
+        "wifi",
+        "wlan-config",
+        "header-only",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/network/wifi/platform/include/flow_control.h",
+      "type": "file",
+      "name": "flow_control.h",
+      "filePath": "framework/model/network/wifi/platform/include/flow_control.h",
+      "summary": "WiFi流量控制头文件，定义WiFi数据流的流控队列、流控参数和流控操作接口。",
+      "tags": [
+        "wifi",
+        "flow-control",
+        "header-only",
+        "type-definition"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "实现了WiFi数据路径的流量控制机制，支持优先级队列和反压控制。"
+    },
+    {
+      "id": "file:framework/model/network/wifi/platform/include/hdf_wlan_priority_queue.h",
+      "type": "file",
+      "name": "hdf_wlan_priority_queue.h",
+      "filePath": "framework/model/network/wifi/platform/include/hdf_wlan_priority_queue.h",
+      "summary": "WLAN优先级队列头文件，声明优先级队列的创建、销毁和操作接口。",
+      "tags": [
+        "wifi",
+        "priority-queue",
+        "header-only",
+        "interface"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/network/wifi/platform/include/hdf_wlan_queue.h",
+      "type": "file",
+      "name": "hdf_wlan_queue.h",
+      "filePath": "framework/model/network/wifi/platform/include/hdf_wlan_queue.h",
+      "summary": "WLAN通用队列头文件，声明WLAN平台使用的通用队列数据结构。",
+      "tags": [
+        "wifi",
+        "queue",
+        "header-only",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/network/wifi/platform/include/hdf_wlan_services.h",
+      "type": "file",
+      "name": "hdf_wlan_services.h",
+      "filePath": "framework/model/network/wifi/platform/include/hdf_wlan_services.h",
+      "summary": "WLAN服务定义头文件，声明WiFi平台服务的服务ID和消息格式定义。",
+      "tags": [
+        "wifi",
+        "service-definition",
+        "header-only",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWifiGetBusIdx",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWifiGetBusIdx",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanBusInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWifiDriverBind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanGetConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanPowerOnProcess",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanResetProcess",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanDeinitInterface",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanInitInterface",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanDeinitInterfaces",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanInitInterfaces",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:ReleaseWlanDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWifiDeinitDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWifiDeinitDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWifiInitDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWifiInitDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanInitThread",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanScanAndInitThread",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanMainInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanDriverRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/wifi/core/hdf_wifi_core.c",
+      "target": "file:framework/model/network/wifi/core/hdf_wifi_core.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanDeinitInterfaces",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanDeinitInterface",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanInitInterfaces",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanInitInterface",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWifiDeinitDevice",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanDeinitInterfaces",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWifiInitDevice",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanInitInterfaces",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanInitThread",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:ReleaseWlanDevice",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanInitThread",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWifiInitDevice",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanMainInit",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanGetConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanMainInit",
+      "target": "function:framework/model/network/wifi/core/hdf_wifi_core.c:HdfWlanScanAndInitThread",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

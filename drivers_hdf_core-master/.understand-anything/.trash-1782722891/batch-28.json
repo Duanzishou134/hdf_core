@@ -1,0 +1,490 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/test/unittest/platform/common/pcie_bus_driver_test.c",
+      "type": "file",
+      "name": "pcie_bus_driver_test.c",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_driver_test.c",
+      "summary": "PCIe总线驱动接口单元测试，验证PCIe总线驱动的入口和设备管理机制。",
+      "tags": [
+        "test",
+        "unit-test",
+        "pcie",
+        "bus",
+        "driver"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/pcie_bus_driver_test.c:PcieBusTestDispatch",
+      "type": "function",
+      "name": "PcieBusTestDispatch",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_driver_test.c",
+      "lineRange": [
+        18,
+        38
+      ],
+      "summary": "驱动命令分发函数，根据客户端传入的命令码路由到对应的处理函数执行具体操作。",
+      "tags": [
+        "command-dispatch",
+        "ioctl-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/pcie_bus_driver_test.c:PcieBusTestReadConfig",
+      "type": "function",
+      "name": "PcieBusTestReadConfig",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_driver_test.c",
+      "lineRange": [
+        40,
+        59
+      ],
+      "summary": "属性配置函数，设置设备或驱动的指定参数/状态。",
+      "tags": [
+        "setter",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/pcie_bus_driver_test.c:PcieBusTestBind",
+      "type": "function",
+      "name": "PcieBusTestBind",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_driver_test.c",
+      "lineRange": [
+        61,
+        74
+      ],
+      "summary": "驱动绑定函数，将驱动与HDF设备对象建立关联并注册设备服务接口。",
+      "tags": [
+        "driver-bind",
+        "service-registration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/pcie_bus_driver_test.c:PcieBusTestInit",
+      "type": "function",
+      "name": "PcieBusTestInit",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_driver_test.c",
+      "lineRange": [
+        76,
+        89
+      ],
+      "summary": "驱动初始化函数，负责设备资源配置、硬件初始化和驱动级数据结构的创建。",
+      "tags": [
+        "driver-init",
+        "initialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/test/unittest/platform/common/pcie_bus_driver_test.c:PcieBusTestConfig",
+      "type": "class",
+      "name": "PcieBusTestConfig",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_driver_test.c",
+      "lineRange": [
+        16,
+        16
+      ],
+      "summary": "PcieBusTestConfig数据结构定义。",
+      "tags": [
+        "data-model",
+        "struct"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/pcie_bus_test.c",
+      "type": "file",
+      "name": "pcie_bus_test.c",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_test.c",
+      "summary": "PCIe总线服务综合单元测试，验证PCIe总线枚举、设备发现、配置空间读写等功能。",
+      "tags": [
+        "test",
+        "unit-test",
+        "pcie",
+        "bus",
+        "enumeration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/pcie_bus_test.c:TestPcieBusGetInfo",
+      "type": "function",
+      "name": "TestPcieBusGetInfo",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_test.c",
+      "lineRange": [
+        28,
+        42
+      ],
+      "summary": "属性查询函数，从设备或驱动数据结构中获取指定属性的当前值。",
+      "tags": [
+        "getter",
+        "query"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/pcie_bus_test.c:TestPcieBusDataReadWrite",
+      "type": "function",
+      "name": "TestPcieBusDataReadWrite",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_test.c",
+      "lineRange": [
+        44,
+        94
+      ],
+      "summary": "数据读取函数，从硬件设备或总线接口读取数据。",
+      "tags": [
+        "data-read",
+        "io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/pcie_bus_test.c:TestPcieBusBulkReadWrite",
+      "type": "function",
+      "name": "TestPcieBusBulkReadWrite",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_test.c",
+      "lineRange": [
+        96,
+        117
+      ],
+      "summary": "数据读取函数，从硬件设备或总线接口读取数据。",
+      "tags": [
+        "data-read",
+        "io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/pcie_bus_test.c:TestPcieBusFunc0ReadWrite",
+      "type": "function",
+      "name": "TestPcieBusFunc0ReadWrite",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_test.c",
+      "lineRange": [
+        119,
+        138
+      ],
+      "summary": "数据读取函数，从硬件设备或总线接口读取数据。",
+      "tags": [
+        "data-read",
+        "io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/pcie_bus_test.c:TestPcieBusIrqClaimRelease",
+      "type": "function",
+      "name": "TestPcieBusIrqClaimRelease",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_test.c",
+      "lineRange": [
+        145,
+        164
+      ],
+      "summary": "驱动资源释放函数，负责回收初始化阶段分配的内存、关闭硬件设备并清理状态。",
+      "tags": [
+        "driver-release",
+        "cleanup"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/pcie_bus_test.c:TestPcieBusDisalbeReset",
+      "type": "function",
+      "name": "TestPcieBusDisalbeReset",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_test.c",
+      "lineRange": [
+        166,
+        184
+      ],
+      "summary": "属性配置函数，设置设备或驱动的指定参数/状态。",
+      "tags": [
+        "setter",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/pcie_bus_test.c:TestPcieBusHostClaimRelease",
+      "type": "function",
+      "name": "TestPcieBusHostClaimRelease",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_test.c",
+      "lineRange": [
+        186,
+        195
+      ],
+      "summary": "驱动资源释放函数，负责回收初始化阶段分配的内存、关闭硬件设备并清理状态。",
+      "tags": [
+        "driver-release",
+        "cleanup"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/pcie_bus_test.c:TestPcieBusIoReadWrite",
+      "type": "function",
+      "name": "TestPcieBusIoReadWrite",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_test.c",
+      "lineRange": [
+        197,
+        218
+      ],
+      "summary": "数据读取函数，从硬件设备或总线接口读取数据。",
+      "tags": [
+        "data-read",
+        "io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/pcie_bus_test.c:TestPcieBusDmaMapUnMap",
+      "type": "function",
+      "name": "TestPcieBusDmaMapUnMap",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_test.c",
+      "lineRange": [
+        226,
+        264
+      ],
+      "summary": "测试/检查函数，验证设备状态或数据有效性的条件判断逻辑。",
+      "tags": [
+        "validation",
+        "check"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/pcie_bus_test.c:PcieBusTesterGetConfig",
+      "type": "function",
+      "name": "PcieBusTesterGetConfig",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_test.c",
+      "lineRange": [
+        278,
+        331
+      ],
+      "summary": "属性查询函数，从设备或驱动数据结构中获取指定属性的当前值。",
+      "tags": [
+        "getter",
+        "query"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/common/pcie_bus_test.c:PcieBusTestExecute",
+      "type": "function",
+      "name": "PcieBusTestExecute",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_test.c",
+      "lineRange": [
+        358,
+        384
+      ],
+      "summary": "测试/检查函数，验证设备状态或数据有效性的条件判断逻辑。",
+      "tags": [
+        "validation",
+        "check"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/test/unittest/platform/common/pcie_bus_test.c:PcieBusTestFunc",
+      "type": "class",
+      "name": "PcieBusTestFunc",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_test.c",
+      "lineRange": [
+        23,
+        26
+      ],
+      "summary": "PcieBusTestFunc数据结构定义。",
+      "tags": [
+        "data-model",
+        "struct"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/common/pcie_bus_test.h",
+      "type": "file",
+      "name": "pcie_bus_test.h",
+      "filePath": "framework/test/unittest/platform/common/pcie_bus_test.h",
+      "summary": "PCIe总线测试头文件，定义总线测试用例函数声明。",
+      "tags": [
+        "test",
+        "unit-test",
+        "pcie",
+        "header"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_driver_test.c",
+      "target": "function:framework/test/unittest/platform/common/pcie_bus_driver_test.c:PcieBusTestDispatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_driver_test.c",
+      "target": "function:framework/test/unittest/platform/common/pcie_bus_driver_test.c:PcieBusTestReadConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_driver_test.c",
+      "target": "function:framework/test/unittest/platform/common/pcie_bus_driver_test.c:PcieBusTestBind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_driver_test.c",
+      "target": "function:framework/test/unittest/platform/common/pcie_bus_driver_test.c:PcieBusTestInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_driver_test.c",
+      "target": "class:framework/test/unittest/platform/common/pcie_bus_driver_test.c:PcieBusTestConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_driver_test.c",
+      "target": "class:framework/test/unittest/platform/common/pcie_bus_driver_test.c:PcieBusTestConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_driver_test.c",
+      "target": "file:framework/test/unittest/platform/common/pcie_bus_test.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_test.c",
+      "target": "function:framework/test/unittest/platform/common/pcie_bus_test.c:TestPcieBusGetInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_test.c",
+      "target": "function:framework/test/unittest/platform/common/pcie_bus_test.c:TestPcieBusDataReadWrite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_test.c",
+      "target": "function:framework/test/unittest/platform/common/pcie_bus_test.c:TestPcieBusBulkReadWrite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_test.c",
+      "target": "function:framework/test/unittest/platform/common/pcie_bus_test.c:TestPcieBusFunc0ReadWrite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_test.c",
+      "target": "function:framework/test/unittest/platform/common/pcie_bus_test.c:TestPcieBusIrqClaimRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_test.c",
+      "target": "function:framework/test/unittest/platform/common/pcie_bus_test.c:TestPcieBusDisalbeReset",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_test.c",
+      "target": "function:framework/test/unittest/platform/common/pcie_bus_test.c:TestPcieBusHostClaimRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_test.c",
+      "target": "function:framework/test/unittest/platform/common/pcie_bus_test.c:TestPcieBusIoReadWrite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_test.c",
+      "target": "function:framework/test/unittest/platform/common/pcie_bus_test.c:TestPcieBusDmaMapUnMap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_test.c",
+      "target": "function:framework/test/unittest/platform/common/pcie_bus_test.c:PcieBusTesterGetConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_test.c",
+      "target": "function:framework/test/unittest/platform/common/pcie_bus_test.c:PcieBusTestExecute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_test.c",
+      "target": "function:framework/test/unittest/platform/common/pcie_bus_test.c:PcieBusTestExecute",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_test.c",
+      "target": "class:framework/test/unittest/platform/common/pcie_bus_test.c:PcieBusTestFunc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_test.c",
+      "target": "class:framework/test/unittest/platform/common/pcie_bus_test.c:PcieBusTestFunc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_test.c",
+      "target": "class:framework/test/unittest/platform/common/pcie_bus_test.c:PcieBusTestFunc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_test.c",
+      "target": "class:framework/test/unittest/platform/common/pcie_bus_test.c:PcieBusTestFunc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/common/pcie_bus_test.c",
+      "target": "file:framework/test/unittest/platform/common/pcie_bus_test.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

@@ -1,0 +1,3845 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "adapter/khdf/uniproton/osal/src/osal_timer.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 176,
+      "nonEmptyLines": 152,
+      "functions": [
+        {
+          "name": "OsalTimerCreate",
+          "startLine": 46,
+          "endLine": 69,
+          "params": [
+            "timer",
+            "interval",
+            "func",
+            "arg"
+          ]
+        },
+        {
+          "name": "OsalStartTimer",
+          "startLine": 70,
+          "endLine": 108,
+          "params": [
+            "timer",
+            "mode"
+          ]
+        },
+        {
+          "name": "OsalTimerStartLoop",
+          "startLine": 110,
+          "endLine": 113,
+          "params": [
+            "timer"
+          ]
+        },
+        {
+          "name": "OsalTimerStartOnce",
+          "startLine": 115,
+          "endLine": 118,
+          "params": [
+            "timer"
+          ]
+        },
+        {
+          "name": "OsalTimerSetTimeout",
+          "startLine": 120,
+          "endLine": 148,
+          "params": [
+            "timer",
+            "interval"
+          ]
+        },
+        {
+          "name": "OsalTimerDelete",
+          "startLine": 150,
+          "endLine": 176,
+          "params": [
+            "timer"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "OsalLitetimer",
+          "startLine": 39,
+          "endLine": 44,
+          "methods": [],
+          "properties": [
+            "arg",
+            "timerID",
+            "func",
+            "interval"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "OsalLitetimer",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "OsalTimerCreate",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "OsalTimerStartLoop",
+          "line": 110,
+          "isDefault": false
+        },
+        {
+          "name": "OsalTimerStartOnce",
+          "line": 115,
+          "isDefault": false
+        },
+        {
+          "name": "OsalTimerSetTimeout",
+          "line": 120,
+          "isDefault": false
+        },
+        {
+          "name": "OsalTimerDelete",
+          "line": 150,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OsalTimerCreate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 51
+        },
+        {
+          "caller": "OsalTimerCreate",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 57
+        },
+        {
+          "caller": "OsalTimerCreate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 59
+        },
+        {
+          "caller": "OsalStartTimer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 78
+        },
+        {
+          "caller": "OsalStartTimer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "OsalStartTimer",
+          "callee": "PRT_TimerCreate",
+          "lineNumber": 93
+        },
+        {
+          "caller": "OsalStartTimer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 95
+        },
+        {
+          "caller": "OsalStartTimer",
+          "callee": "PRT_TimerStart",
+          "lineNumber": 99
+        },
+        {
+          "caller": "OsalStartTimer",
+          "callee": "PRT_TimerDelete",
+          "lineNumber": 101
+        },
+        {
+          "caller": "OsalStartTimer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 102
+        },
+        {
+          "caller": "OsalTimerStartLoop",
+          "callee": "OsalStartTimer",
+          "lineNumber": 112
+        },
+        {
+          "caller": "OsalTimerStartOnce",
+          "callee": "OsalStartTimer",
+          "lineNumber": 117
+        },
+        {
+          "caller": "OsalTimerSetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 126
+        },
+        {
+          "caller": "OsalTimerSetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 132
+        },
+        {
+          "caller": "OsalTimerSetTimeout",
+          "callee": "PRT_TimerDelete",
+          "lineNumber": 141
+        },
+        {
+          "caller": "OsalTimerSetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 143
+        },
+        {
+          "caller": "OsalTimerSetTimeout",
+          "callee": "OsalTimerStartLoop",
+          "lineNumber": 147
+        },
+        {
+          "caller": "OsalTimerDelete",
+          "callee": "HDF_LOGE",
+          "lineNumber": 156
+        },
+        {
+          "caller": "OsalTimerDelete",
+          "callee": "HDF_LOGE",
+          "lineNumber": 162
+        },
+        {
+          "caller": "OsalTimerDelete",
+          "callee": "OsalMemFree",
+          "lineNumber": 163
+        },
+        {
+          "caller": "OsalTimerDelete",
+          "callee": "PRT_TimerDelete",
+          "lineNumber": 167
+        },
+        {
+          "caller": "OsalTimerDelete",
+          "callee": "OsalMemFree",
+          "lineNumber": 169
+        },
+        {
+          "caller": "OsalTimerDelete",
+          "callee": "HDF_LOGE",
+          "lineNumber": 173
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/platform/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 160,
+      "nonEmptyLines": 145,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/uniproton/platform/Kconfig",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 170,
+      "nonEmptyLines": 148,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/uniproton/README_zh.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 26,
+      "nonEmptyLines": 17,
+      "sections": [
+        {
+          "heading": "khdf\\_uniproton",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "简介",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "目录",
+          "level": 2,
+          "line": 11
+        },
+        {
+          "heading": "相关仓",
+          "level": 2,
+          "line": 21
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 26,
+      "nonEmptyLines": 17,
+      "sections": [
+        {
+          "heading": "khdf\\_uniproton",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Introduction",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "Directory Structure",
+          "level": 2,
+          "line": 11
+        },
+        {
+          "heading": "Repositories Involved",
+          "level": 2,
+          "line": 21
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 31,
+      "nonEmptyLines": 30,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 52,
+      "nonEmptyLines": 50,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/include/file_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 38,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/include/gpio_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 56,
+      "nonEmptyLines": 49,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/include/hdf_main_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 111,
+      "nonEmptyLines": 103,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/include/hdf_platform_entry_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 37,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/include/hdf_test_suit.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 39,
+      "nonEmptyLines": 36,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/include/i2c_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 44,
+      "nonEmptyLines": 39,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/include/osal_all_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 38,
+      "nonEmptyLines": 35,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/include/osal_test_type.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 57,
+      "nonEmptyLines": 50,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/include/platform_assert.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 108,
+      "nonEmptyLines": 96,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/include/platform_device_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 56,
+      "nonEmptyLines": 51,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/include/platform_manager_test.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 51,
+      "nonEmptyLines": 46,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/src/file_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 151,
+      "nonEmptyLines": 127,
+      "functions": [
+        {
+          "name": "fs_test1",
+          "startLine": 39,
+          "endLine": 55,
+          "params": []
+        },
+        {
+          "name": "fs_test2",
+          "startLine": 57,
+          "endLine": 91,
+          "params": []
+        },
+        {
+          "name": "fs_test3",
+          "startLine": 98,
+          "endLine": 144,
+          "params": []
+        },
+        {
+          "name": "LfsTest",
+          "startLine": 146,
+          "endLine": 151,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "fs_test1",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "fs_test2",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "fs_test3",
+          "line": 98,
+          "isDefault": false
+        },
+        {
+          "name": "LfsTest",
+          "line": 146,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "fs_test1",
+          "callee": "open",
+          "lineNumber": 45
+        },
+        {
+          "caller": "fs_test1",
+          "callee": "printf",
+          "lineNumber": 46
+        },
+        {
+          "caller": "fs_test1",
+          "callee": "close",
+          "lineNumber": 48
+        },
+        {
+          "caller": "fs_test1",
+          "callee": "unlink",
+          "lineNumber": 50
+        },
+        {
+          "caller": "fs_test1",
+          "callee": "printf",
+          "lineNumber": 51
+        },
+        {
+          "caller": "fs_test1",
+          "callee": "mkdir",
+          "lineNumber": 53
+        },
+        {
+          "caller": "fs_test1",
+          "callee": "printf",
+          "lineNumber": 54
+        },
+        {
+          "caller": "fs_test2",
+          "callee": "opendir",
+          "lineNumber": 60
+        },
+        {
+          "caller": "fs_test2",
+          "callee": "readdir",
+          "lineNumber": 63
+        },
+        {
+          "caller": "fs_test2",
+          "callee": "printf",
+          "lineNumber": 65
+        },
+        {
+          "caller": "fs_test2",
+          "callee": "printf",
+          "lineNumber": 67
+        },
+        {
+          "caller": "fs_test2",
+          "callee": "readdir",
+          "lineNumber": 70
+        },
+        {
+          "caller": "fs_test2",
+          "callee": "printf",
+          "lineNumber": 72
+        },
+        {
+          "caller": "fs_test2",
+          "callee": "printf",
+          "lineNumber": 74
+        },
+        {
+          "caller": "fs_test2",
+          "callee": "readdir",
+          "lineNumber": 76
+        },
+        {
+          "caller": "fs_test2",
+          "callee": "printf",
+          "lineNumber": 78
+        },
+        {
+          "caller": "fs_test2",
+          "callee": "printf",
+          "lineNumber": 80
+        },
+        {
+          "caller": "fs_test2",
+          "callee": "readdir",
+          "lineNumber": 83
+        },
+        {
+          "caller": "fs_test2",
+          "callee": "printf",
+          "lineNumber": 85
+        },
+        {
+          "caller": "fs_test2",
+          "callee": "printf",
+          "lineNumber": 87
+        },
+        {
+          "caller": "fs_test2",
+          "callee": "closedir",
+          "lineNumber": 90
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "open",
+          "lineNumber": 106
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "printf",
+          "lineNumber": 108
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "write",
+          "lineNumber": 111
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "strlen",
+          "lineNumber": 111
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "printf",
+          "lineNumber": 112
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "strlen",
+          "lineNumber": 112
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "write",
+          "lineNumber": 114
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "strlen",
+          "lineNumber": 114
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "printf",
+          "lineNumber": 115
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "strlen",
+          "lineNumber": 115
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "write",
+          "lineNumber": 117
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "printf",
+          "lineNumber": 118
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "write",
+          "lineNumber": 121
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "printf",
+          "lineNumber": 122
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "close",
+          "lineNumber": 124
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "open",
+          "lineNumber": 126
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "printf",
+          "lineNumber": 128
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "read",
+          "lineNumber": 131
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "strlen",
+          "lineNumber": 131
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "printf",
+          "lineNumber": 132
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "read",
+          "lineNumber": 133
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "strlen",
+          "lineNumber": 133
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "printf",
+          "lineNumber": 134
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "read",
+          "lineNumber": 135
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "printf",
+          "lineNumber": 136
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "read",
+          "lineNumber": 139
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "printf",
+          "lineNumber": 140
+        },
+        {
+          "caller": "fs_test3",
+          "callee": "close",
+          "lineNumber": 143
+        },
+        {
+          "caller": "LfsTest",
+          "callee": "fs_test1",
+          "lineNumber": 148
+        },
+        {
+          "caller": "LfsTest",
+          "callee": "fs_test2",
+          "lineNumber": 149
+        },
+        {
+          "caller": "LfsTest",
+          "callee": "fs_test3",
+          "lineNumber": 150
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/src/gpio_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 258,
+      "nonEmptyLines": 245,
+      "functions": [
+        {
+          "name": "TestCaseGpioIrqHandler1",
+          "startLine": 44,
+          "endLine": 55,
+          "params": [
+            "gpio",
+            "data"
+          ]
+        },
+        {
+          "name": "TestCaseGpioIrqHandler2",
+          "startLine": 57,
+          "endLine": 68,
+          "params": [
+            "gpio",
+            "data"
+          ]
+        },
+        {
+          "name": "TestCaseGpioIrqHandler3",
+          "startLine": 70,
+          "endLine": 81,
+          "params": [
+            "gpio",
+            "data"
+          ]
+        },
+        {
+          "name": "TestCaseGpioIrqHandler4",
+          "startLine": 83,
+          "endLine": 91,
+          "params": [
+            "gpio",
+            "data"
+          ]
+        },
+        {
+          "name": "TestCaseGpioDir",
+          "startLine": 93,
+          "endLine": 121,
+          "params": []
+        },
+        {
+          "name": "TestCaseGpioSetIrq",
+          "startLine": 123,
+          "endLine": 147,
+          "params": []
+        },
+        {
+          "name": "TestCaseGpioEnableIrq",
+          "startLine": 149,
+          "endLine": 173,
+          "params": []
+        },
+        {
+          "name": "TestCaseGpioWriteRead",
+          "startLine": 175,
+          "endLine": 217,
+          "params": []
+        },
+        {
+          "name": "HdfGpioTestAllEntry",
+          "startLine": 219,
+          "endLine": 258,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfGpioTestAllEntry",
+          "line": 219,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "TestCaseGpioIrqHandler1",
+          "callee": "HDF_LOGE",
+          "lineNumber": 46
+        },
+        {
+          "caller": "TestCaseGpioIrqHandler1",
+          "callee": "GpioRead",
+          "lineNumber": 48
+        },
+        {
+          "caller": "TestCaseGpioIrqHandler1",
+          "callee": "GpioWrite",
+          "lineNumber": 50
+        },
+        {
+          "caller": "TestCaseGpioIrqHandler1",
+          "callee": "GpioWrite",
+          "lineNumber": 52
+        },
+        {
+          "caller": "TestCaseGpioIrqHandler2",
+          "callee": "HDF_LOGE",
+          "lineNumber": 59
+        },
+        {
+          "caller": "TestCaseGpioIrqHandler2",
+          "callee": "GpioRead",
+          "lineNumber": 61
+        },
+        {
+          "caller": "TestCaseGpioIrqHandler2",
+          "callee": "GpioWrite",
+          "lineNumber": 63
+        },
+        {
+          "caller": "TestCaseGpioIrqHandler2",
+          "callee": "GpioWrite",
+          "lineNumber": 65
+        },
+        {
+          "caller": "TestCaseGpioIrqHandler3",
+          "callee": "HDF_LOGE",
+          "lineNumber": 72
+        },
+        {
+          "caller": "TestCaseGpioIrqHandler3",
+          "callee": "GpioRead",
+          "lineNumber": 74
+        },
+        {
+          "caller": "TestCaseGpioIrqHandler3",
+          "callee": "GpioWrite",
+          "lineNumber": 76
+        },
+        {
+          "caller": "TestCaseGpioIrqHandler3",
+          "callee": "GpioWrite",
+          "lineNumber": 78
+        },
+        {
+          "caller": "TestCaseGpioIrqHandler4",
+          "callee": "EXTI_ClearITPendingBit",
+          "lineNumber": 85
+        },
+        {
+          "caller": "TestCaseGpioIrqHandler4",
+          "callee": "EXTI_ClearITPendingBit",
+          "lineNumber": 86
+        },
+        {
+          "caller": "TestCaseGpioIrqHandler4",
+          "callee": "EXTI_ClearITPendingBit",
+          "lineNumber": 87
+        },
+        {
+          "caller": "TestCaseGpioIrqHandler4",
+          "callee": "EXTI_ClearITPendingBit",
+          "lineNumber": 88
+        },
+        {
+          "caller": "TestCaseGpioIrqHandler4",
+          "callee": "EXTI_ClearITPendingBit",
+          "lineNumber": 89
+        },
+        {
+          "caller": "TestCaseGpioDir",
+          "callee": "GpioGetDir",
+          "lineNumber": 98
+        },
+        {
+          "caller": "TestCaseGpioDir",
+          "callee": "printf",
+          "lineNumber": 100
+        },
+        {
+          "caller": "TestCaseGpioDir",
+          "callee": "GpioSetDir",
+          "lineNumber": 101
+        },
+        {
+          "caller": "TestCaseGpioDir",
+          "callee": "printf",
+          "lineNumber": 103
+        },
+        {
+          "caller": "TestCaseGpioDir",
+          "callee": "printf",
+          "lineNumber": 108
+        },
+        {
+          "caller": "TestCaseGpioDir",
+          "callee": "GpioSetDir",
+          "lineNumber": 109
+        },
+        {
+          "caller": "TestCaseGpioDir",
+          "callee": "printf",
+          "lineNumber": 111
+        },
+        {
+          "caller": "TestCaseGpioDir",
+          "callee": "printf",
+          "lineNumber": 116
+        },
+        {
+          "caller": "TestCaseGpioSetIrq",
+          "callee": "GpioSetIrq",
+          "lineNumber": 126
+        },
+        {
+          "caller": "TestCaseGpioSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 128
+        },
+        {
+          "caller": "TestCaseGpioSetIrq",
+          "callee": "GpioSetIrq",
+          "lineNumber": 131
+        },
+        {
+          "caller": "TestCaseGpioSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 133
+        },
+        {
+          "caller": "TestCaseGpioSetIrq",
+          "callee": "GpioSetIrq",
+          "lineNumber": 136
+        },
+        {
+          "caller": "TestCaseGpioSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 138
+        },
+        {
+          "caller": "TestCaseGpioSetIrq",
+          "callee": "GpioSetIrq",
+          "lineNumber": 141
+        },
+        {
+          "caller": "TestCaseGpioSetIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 143
+        },
+        {
+          "caller": "TestCaseGpioEnableIrq",
+          "callee": "GpioEnableIrq",
+          "lineNumber": 152
+        },
+        {
+          "caller": "TestCaseGpioEnableIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 154
+        },
+        {
+          "caller": "TestCaseGpioEnableIrq",
+          "callee": "GpioEnableIrq",
+          "lineNumber": 157
+        },
+        {
+          "caller": "TestCaseGpioEnableIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 159
+        },
+        {
+          "caller": "TestCaseGpioEnableIrq",
+          "callee": "GpioEnableIrq",
+          "lineNumber": 162
+        },
+        {
+          "caller": "TestCaseGpioEnableIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 164
+        },
+        {
+          "caller": "TestCaseGpioEnableIrq",
+          "callee": "GpioEnableIrq",
+          "lineNumber": 167
+        },
+        {
+          "caller": "TestCaseGpioEnableIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 169
+        },
+        {
+          "caller": "TestCaseGpioWriteRead",
+          "callee": "printf",
+          "lineNumber": 181
+        },
+        {
+          "caller": "TestCaseGpioWriteRead",
+          "callee": "printf",
+          "lineNumber": 183
+        },
+        {
+          "caller": "TestCaseGpioWriteRead",
+          "callee": "GpioWrite",
+          "lineNumber": 184
+        },
+        {
+          "caller": "TestCaseGpioWriteRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 186
+        },
+        {
+          "caller": "TestCaseGpioWriteRead",
+          "callee": "GpioRead",
+          "lineNumber": 189
+        },
+        {
+          "caller": "TestCaseGpioWriteRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 191
+        },
+        {
+          "caller": "TestCaseGpioWriteRead",
+          "callee": "printf",
+          "lineNumber": 195
+        },
+        {
+          "caller": "TestCaseGpioWriteRead",
+          "callee": "GpioWrite",
+          "lineNumber": 196
+        },
+        {
+          "caller": "TestCaseGpioWriteRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 198
+        },
+        {
+          "caller": "TestCaseGpioWriteRead",
+          "callee": "GpioRead",
+          "lineNumber": 201
+        },
+        {
+          "caller": "TestCaseGpioWriteRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 203
+        },
+        {
+          "caller": "TestCaseGpioWriteRead",
+          "callee": "PRT_TaskDelay",
+          "lineNumber": 208
+        },
+        {
+          "caller": "TestCaseGpioWriteRead",
+          "callee": "GpioWrite",
+          "lineNumber": 209
+        },
+        {
+          "caller": "TestCaseGpioWriteRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 211
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "printf",
+          "lineNumber": 224
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "PRT_TaskDelay",
+          "lineNumber": 226
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "printf",
+          "lineNumber": 227
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "printf",
+          "lineNumber": 229
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "TestCaseGpioWriteRead",
+          "lineNumber": 231
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "printf",
+          "lineNumber": 233
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "TestCaseGpioDir",
+          "lineNumber": 236
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "printf",
+          "lineNumber": 238
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "TestCaseGpioSetIrq",
+          "lineNumber": 240
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "printf",
+          "lineNumber": 242
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "TestCaseGpioEnableIrq",
+          "lineNumber": 244
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "printf",
+          "lineNumber": 246
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "printf",
+          "lineNumber": 248
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "printf",
+          "lineNumber": 249
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "printf",
+          "lineNumber": 251
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "printf",
+          "lineNumber": 252
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "printf",
+          "lineNumber": 253
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "printf",
+          "lineNumber": 254
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "printf",
+          "lineNumber": 255
+        },
+        {
+          "caller": "HdfGpioTestAllEntry",
+          "callee": "PRT_TaskDelay",
+          "lineNumber": 256
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 9,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/src/hdf_platform_entry_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 49,
+      "nonEmptyLines": 46,
+      "functions": [
+        {
+          "name": "HdfPlatformDeviceTestEntry",
+          "startLine": 35,
+          "endLine": 41,
+          "params": [
+            "msg"
+          ]
+        },
+        {
+          "name": "HdfPlatformManagerTestEntry",
+          "startLine": 43,
+          "endLine": 49,
+          "params": [
+            "msg"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfPlatformDeviceTestEntry",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "HdfPlatformManagerTestEntry",
+          "line": 43,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfPlatformDeviceTestEntry",
+          "callee": "PlatformDeviceTestExecute",
+          "lineNumber": 38
+        },
+        {
+          "caller": "HdfPlatformManagerTestEntry",
+          "callee": "PlatformManagerTestExecute",
+          "lineNumber": 46
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/src/hdf_test_suit.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 65,
+      "nonEmptyLines": 60,
+      "functions": [
+        {
+          "name": "HdfPlatformEntryTest",
+          "startLine": 38,
+          "endLine": 46,
+          "params": []
+        },
+        {
+          "name": "HdfPlatformDeviceTest",
+          "startLine": 48,
+          "endLine": 53,
+          "params": []
+        },
+        {
+          "name": "HdfPlatformDriverTest",
+          "startLine": 55,
+          "endLine": 58,
+          "params": []
+        },
+        {
+          "name": "HdfPlatformManagerTest",
+          "startLine": 60,
+          "endLine": 65,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfPlatformEntryTest",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "HdfPlatformDeviceTest",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "HdfPlatformDriverTest",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "HdfPlatformManagerTest",
+          "line": 60,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfPlatformEntryTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 40
+        },
+        {
+          "caller": "HdfPlatformEntryTest",
+          "callee": "HdfPlatformDeviceTestEntry",
+          "lineNumber": 42
+        },
+        {
+          "caller": "HdfPlatformEntryTest",
+          "callee": "HdfPlatformManagerTestEntry",
+          "lineNumber": 44
+        },
+        {
+          "caller": "HdfPlatformEntryTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 45
+        },
+        {
+          "caller": "HdfPlatformDeviceTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 50
+        },
+        {
+          "caller": "HdfPlatformDeviceTest",
+          "callee": "PlatformDeviceTestExecuteAll",
+          "lineNumber": 51
+        },
+        {
+          "caller": "HdfPlatformDeviceTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 52
+        },
+        {
+          "caller": "HdfPlatformDriverTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 57
+        },
+        {
+          "caller": "HdfPlatformManagerTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 62
+        },
+        {
+          "caller": "HdfPlatformManagerTest",
+          "callee": "PlatformManagerTestExecuteAll",
+          "lineNumber": 63
+        },
+        {
+          "caller": "HdfPlatformManagerTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 64
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/src/i2c_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 145,
+      "nonEmptyLines": 123,
+      "functions": [
+        {
+          "name": "I2cReadData",
+          "startLine": 43,
+          "endLine": 63,
+          "params": [
+            "handle",
+            "writeBuf",
+            "writeLen",
+            "readBuf",
+            "readLen"
+          ]
+        },
+        {
+          "name": "I2cWriteData",
+          "startLine": 65,
+          "endLine": 80,
+          "params": [
+            "handle",
+            "writeBuf",
+            "writeLen"
+          ]
+        },
+        {
+          "name": "TestCaseI2cWriteRead",
+          "startLine": 82,
+          "endLine": 133,
+          "params": []
+        },
+        {
+          "name": "HdfI2cTestAllEntry",
+          "startLine": 135,
+          "endLine": 145,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfI2cTestAllEntry",
+          "line": 135,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "I2cReadData",
+          "callee": "memset_s",
+          "lineNumber": 46
+        },
+        {
+          "caller": "I2cReadData",
+          "callee": "I2cTransfer",
+          "lineNumber": 58
+        },
+        {
+          "caller": "I2cReadData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 59
+        },
+        {
+          "caller": "I2cWriteData",
+          "callee": "memset_s",
+          "lineNumber": 68
+        },
+        {
+          "caller": "I2cWriteData",
+          "callee": "I2cTransfer",
+          "lineNumber": 75
+        },
+        {
+          "caller": "I2cWriteData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 76
+        },
+        {
+          "caller": "TestCaseI2cWriteRead",
+          "callee": "I2cOpen",
+          "lineNumber": 87
+        },
+        {
+          "caller": "TestCaseI2cWriteRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 89
+        },
+        {
+          "caller": "TestCaseI2cWriteRead",
+          "callee": "printf",
+          "lineNumber": 95
+        },
+        {
+          "caller": "TestCaseI2cWriteRead",
+          "callee": "printf",
+          "lineNumber": 97
+        },
+        {
+          "caller": "TestCaseI2cWriteRead",
+          "callee": "I2cWriteData",
+          "lineNumber": 99
+        },
+        {
+          "caller": "TestCaseI2cWriteRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 101
+        },
+        {
+          "caller": "TestCaseI2cWriteRead",
+          "callee": "I2cClose",
+          "lineNumber": 102
+        },
+        {
+          "caller": "TestCaseI2cWriteRead",
+          "callee": "PRT_TaskDelay",
+          "lineNumber": 106
+        },
+        {
+          "caller": "TestCaseI2cWriteRead",
+          "callee": "I2cReadData",
+          "lineNumber": 111
+        },
+        {
+          "caller": "TestCaseI2cWriteRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 113
+        },
+        {
+          "caller": "TestCaseI2cWriteRead",
+          "callee": "I2cClose",
+          "lineNumber": 114
+        },
+        {
+          "caller": "TestCaseI2cWriteRead",
+          "callee": "printf",
+          "lineNumber": 119
+        },
+        {
+          "caller": "TestCaseI2cWriteRead",
+          "callee": "printf",
+          "lineNumber": 121
+        },
+        {
+          "caller": "TestCaseI2cWriteRead",
+          "callee": "I2cClose",
+          "lineNumber": 123
+        },
+        {
+          "caller": "TestCaseI2cWriteRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 127
+        },
+        {
+          "caller": "TestCaseI2cWriteRead",
+          "callee": "printf",
+          "lineNumber": 130
+        },
+        {
+          "caller": "HdfI2cTestAllEntry",
+          "callee": "printf",
+          "lineNumber": 138
+        },
+        {
+          "caller": "HdfI2cTestAllEntry",
+          "callee": "TestCaseI2cWriteRead",
+          "lineNumber": 139
+        },
+        {
+          "caller": "HdfI2cTestAllEntry",
+          "callee": "printf",
+          "lineNumber": 141
+        },
+        {
+          "caller": "HdfI2cTestAllEntry",
+          "callee": "printf",
+          "lineNumber": 143
+        },
+        {
+          "caller": "HdfI2cTestAllEntry",
+          "callee": "printf",
+          "lineNumber": 144
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/src/osal_all_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 737,
+      "nonEmptyLines": 646,
+      "functions": [
+        {
+          "name": "OsalCheckTime",
+          "startLine": 77,
+          "endLine": 86,
+          "params": [
+            "time",
+            "ms"
+          ]
+        },
+        {
+          "name": "ThreadTest1",
+          "startLine": 88,
+          "endLine": 129,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "ThreadTest2",
+          "startLine": 133,
+          "endLine": 184,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "ThreadTest",
+          "startLine": 402,
+          "endLine": 441,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "OsaThreadTest1",
+          "startLine": 444,
+          "endLine": 462,
+          "params": []
+        },
+        {
+          "name": "OsaThreadTest",
+          "startLine": 464,
+          "endLine": 501,
+          "params": []
+        },
+        {
+          "name": "OsaTimeTest",
+          "startLine": 510,
+          "endLine": 538,
+          "params": []
+        },
+        {
+          "name": "OsaMemoryTest",
+          "startLine": 551,
+          "endLine": 605,
+          "params": []
+        },
+        {
+          "name": "OsaMutexTest",
+          "startLine": 607,
+          "endLine": 634,
+          "params": []
+        },
+        {
+          "name": "OsaSpinTest",
+          "startLine": 636,
+          "endLine": 672,
+          "params": []
+        },
+        {
+          "name": "OsaCheckThreadRun",
+          "startLine": 674,
+          "endLine": 680,
+          "params": []
+        },
+        {
+          "name": "OsaTestBegin",
+          "startLine": 683,
+          "endLine": 705,
+          "params": []
+        },
+        {
+          "name": "OsaTestEnd",
+          "startLine": 707,
+          "endLine": 721,
+          "params": []
+        },
+        {
+          "name": "OsaTestALLResult",
+          "startLine": 723,
+          "endLine": 737,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "OsalMutex",
+          "startLine": 61,
+          "endLine": 61,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "OsalMutex",
+          "line": 61,
+          "isDefault": false
+        },
+        {
+          "name": "OsaTestBegin",
+          "line": 683,
+          "isDefault": false
+        },
+        {
+          "name": "OsaTestEnd",
+          "line": 707,
+          "isDefault": false
+        },
+        {
+          "name": "OsaTestALLResult",
+          "line": 723,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ThreadTest1",
+          "callee": "HDF_LOGI",
+          "lineNumber": 92
+        },
+        {
+          "caller": "ThreadTest1",
+          "callee": "OsalSleep",
+          "lineNumber": 98
+        },
+        {
+          "caller": "ThreadTest1",
+          "callee": "HDF_LOGI",
+          "lineNumber": 99
+        },
+        {
+          "caller": "ThreadTest1",
+          "callee": "OsalMutexTimedLock",
+          "lineNumber": 104
+        },
+        {
+          "caller": "ThreadTest1",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 105
+        },
+        {
+          "caller": "ThreadTest1",
+          "callee": "OsalMSleep",
+          "lineNumber": 107
+        },
+        {
+          "caller": "ThreadTest1",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 109
+        },
+        {
+          "caller": "ThreadTest1",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 110
+        },
+        {
+          "caller": "ThreadTest1",
+          "callee": "OsalMSleep",
+          "lineNumber": 112
+        },
+        {
+          "caller": "ThreadTest1",
+          "callee": "OsalSpinLock",
+          "lineNumber": 114
+        },
+        {
+          "caller": "ThreadTest1",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 115
+        },
+        {
+          "caller": "ThreadTest1",
+          "callee": "OsalSpinUnlock",
+          "lineNumber": 116
+        },
+        {
+          "caller": "ThreadTest1",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 117
+        },
+        {
+          "caller": "ThreadTest1",
+          "callee": "OsalMSleep",
+          "lineNumber": 119
+        },
+        {
+          "caller": "ThreadTest1",
+          "callee": "HDF_LOGI",
+          "lineNumber": 121
+        },
+        {
+          "caller": "ThreadTest1",
+          "callee": "HDF_LOGI",
+          "lineNumber": 127
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "HDF_LOGI",
+          "lineNumber": 140
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 143
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 145
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "OsalSleep",
+          "lineNumber": 151
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "OsalGetTime",
+          "lineNumber": 152
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "HDF_LOGI",
+          "lineNumber": 153
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "OsalMutexTimedLock",
+          "lineNumber": 156
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 157
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "OsalMSleep",
+          "lineNumber": 159
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 161
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 162
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "OsalMSleep",
+          "lineNumber": 165
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "OsalSpinLock",
+          "lineNumber": 167
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 168
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "OsalSpinUnlock",
+          "lineNumber": 169
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 170
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "OsalMSleep",
+          "lineNumber": 172
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "OsalGetTime",
+          "lineNumber": 173
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "OsalDiffTime",
+          "lineNumber": 174
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "HDF_LOGI",
+          "lineNumber": 176
+        },
+        {
+          "caller": "ThreadTest2",
+          "callee": "HDF_LOGI",
+          "lineNumber": 182
+        },
+        {
+          "caller": "TimerLoopTest1",
+          "callee": "OsalGetTime",
+          "lineNumber": 214
+        },
+        {
+          "caller": "TimerLoopTest1",
+          "callee": "OsalGetTime",
+          "lineNumber": 219
+        },
+        {
+          "caller": "TimerLoopTest1",
+          "callee": "OsalDiffTime",
+          "lineNumber": 220
+        },
+        {
+          "caller": "TimerLoopTest1",
+          "callee": "HDF_LOGI",
+          "lineNumber": 221
+        },
+        {
+          "caller": "TimerLoopTest1",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 228
+        },
+        {
+          "caller": "TimerLoopTest1",
+          "callee": "OsalCheckTime",
+          "lineNumber": 228
+        },
+        {
+          "caller": "TimerLoopTest1",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 229
+        },
+        {
+          "caller": "TimerLoopTest1",
+          "callee": "HDF_LOGI",
+          "lineNumber": 231
+        },
+        {
+          "caller": "TimerLoopTest1",
+          "callee": "HDF_LOGI",
+          "lineNumber": 235
+        },
+        {
+          "caller": "TimerLoopTest1",
+          "callee": "OsalTimerSetTimeout",
+          "lineNumber": 242
+        },
+        {
+          "caller": "TimerLoopTest1",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 243
+        },
+        {
+          "caller": "TimerLoopTest1",
+          "callee": "OsalGetTime",
+          "lineNumber": 247
+        },
+        {
+          "caller": "TimerLoopTest2",
+          "callee": "OsalGetTime",
+          "lineNumber": 264
+        },
+        {
+          "caller": "TimerLoopTest2",
+          "callee": "OsalGetTime",
+          "lineNumber": 269
+        },
+        {
+          "caller": "TimerLoopTest2",
+          "callee": "OsalDiffTime",
+          "lineNumber": 270
+        },
+        {
+          "caller": "TimerLoopTest2",
+          "callee": "HDF_LOGI",
+          "lineNumber": 271
+        },
+        {
+          "caller": "TimerLoopTest2",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 279
+        },
+        {
+          "caller": "TimerLoopTest2",
+          "callee": "OsalCheckTime",
+          "lineNumber": 279
+        },
+        {
+          "caller": "TimerLoopTest2",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 280
+        },
+        {
+          "caller": "TimerLoopTest2",
+          "callee": "HDF_LOGI",
+          "lineNumber": 282
+        },
+        {
+          "caller": "TimerLoopTest2",
+          "callee": "HDF_LOGI",
+          "lineNumber": 286
+        },
+        {
+          "caller": "TimerLoopTest2",
+          "callee": "HDF_LOGI",
+          "lineNumber": 293
+        },
+        {
+          "caller": "TimerLoopTest2",
+          "callee": "OsalTimerSetTimeout",
+          "lineNumber": 294
+        },
+        {
+          "caller": "TimerLoopTest2",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 295
+        },
+        {
+          "caller": "TimerLoopTest2",
+          "callee": "OsalGetTime",
+          "lineNumber": 298
+        },
+        {
+          "caller": "TimerOnceTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 309
+        },
+        {
+          "caller": "TimerOnceTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 310
+        },
+        {
+          "caller": "OsaTimerTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 316
+        },
+        {
+          "caller": "OsaTimerTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 320
+        },
+        {
+          "caller": "OsaTimerTest",
+          "callee": "OsalTimerCreate",
+          "lineNumber": 324
+        },
+        {
+          "caller": "OsaTimerTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 325
+        },
+        {
+          "caller": "OsaTimerTest",
+          "callee": "OsalTimerStartLoop",
+          "lineNumber": 326
+        },
+        {
+          "caller": "OsaTimerTest",
+          "callee": "OsalTimerCreate",
+          "lineNumber": 328
+        },
+        {
+          "caller": "OsaTimerTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 329
+        },
+        {
+          "caller": "OsaTimerTest",
+          "callee": "OsalTimerStartLoop",
+          "lineNumber": 330
+        },
+        {
+          "caller": "OsaTimerTest",
+          "callee": "OsalTimerCreate",
+          "lineNumber": 332
+        },
+        {
+          "caller": "OsaTimerTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 333
+        },
+        {
+          "caller": "OsaTimerTest",
+          "callee": "OsalTimerStartOnce",
+          "lineNumber": 334
+        },
+        {
+          "caller": "OsaTimerTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 337
+        },
+        {
+          "caller": "OsaTimerTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 338
+        },
+        {
+          "caller": "OsaTimerTestStop",
+          "callee": "HDF_LOGI",
+          "lineNumber": 346
+        },
+        {
+          "caller": "OsaTimerTestStop",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 347
+        },
+        {
+          "caller": "OsaTimerTestStop",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 348
+        },
+        {
+          "caller": "OsaTimerTestStop",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 351
+        },
+        {
+          "caller": "OsaTimerTestStop",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 352
+        },
+        {
+          "caller": "OsaTimerTestStop",
+          "callee": "OsalTimerCreate",
+          "lineNumber": 354
+        },
+        {
+          "caller": "OsaTimerTestStop",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 355
+        },
+        {
+          "caller": "OsaTimerTestStop",
+          "callee": "OsalTimerStartOnce",
+          "lineNumber": 357
+        },
+        {
+          "caller": "OsaTimerTestStop",
+          "callee": "HDF_LOGI",
+          "lineNumber": 358
+        },
+        {
+          "caller": "OsaTimerTestStop",
+          "callee": "OsalMSleep",
+          "lineNumber": 359
+        },
+        {
+          "caller": "OsaTimerTestStop",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 360
+        },
+        {
+          "caller": "OsaTimerTestStop",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 361
+        },
+        {
+          "caller": "OsaTimerTestStop",
+          "callee": "HDF_LOGI",
+          "lineNumber": 363
+        },
+        {
+          "caller": "OsaCheckRun",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 374
+        },
+        {
+          "caller": "OsaCheckRun",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 375
+        },
+        {
+          "caller": "OsaCheckRun",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 376
+        },
+        {
+          "caller": "OsaCheckRun",
+          "callee": "HDF_LOGI",
+          "lineNumber": 377
+        },
+        {
+          "caller": "OsaCheckRun",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 381
+        },
+        {
+          "caller": "OsaCheckRun",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 382
+        },
+        {
+          "caller": "OsaCheckRun",
+          "callee": "HDF_LOGI",
+          "lineNumber": 383
+        },
+        {
+          "caller": "OsaCheckRun",
+          "callee": "OsalGetTime",
+          "lineNumber": 386
+        },
+        {
+          "caller": "OsaCheckRun",
+          "callee": "OsalDiffTime",
+          "lineNumber": 387
+        },
+        {
+          "caller": "OsaCheckRun",
+          "callee": "HDF_LOGI",
+          "lineNumber": 388
+        },
+        {
+          "caller": "OsaCheckRun",
+          "callee": "HDF_LOGI",
+          "lineNumber": 389
+        },
+        {
+          "caller": "ThreadTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 406
+        },
+        {
+          "caller": "ThreadTest",
+          "callee": "OsalSleep",
+          "lineNumber": 412
+        },
+        {
+          "caller": "ThreadTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 415
+        },
+        {
+          "caller": "ThreadTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 420
+        },
+        {
+          "caller": "ThreadTest",
+          "callee": "OsalMutexTimedLock",
+          "lineNumber": 421
+        },
+        {
+          "caller": "ThreadTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 422
+        },
+        {
+          "caller": "ThreadTest",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 425
+        },
+        {
+          "caller": "ThreadTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 426
+        },
+        {
+          "caller": "ThreadTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 427
+        },
+        {
+          "caller": "ThreadTest",
+          "callee": "OsaTimerTestStop",
+          "lineNumber": 431
+        },
+        {
+          "caller": "ThreadTest",
+          "callee": "OsaCheckRun",
+          "lineNumber": 433
+        },
+        {
+          "caller": "ThreadTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 439
+        },
+        {
+          "caller": "OsaThreadTest1",
+          "callee": "HDF_LOGI",
+          "lineNumber": 446
+        },
+        {
+          "caller": "OsaThreadTest1",
+          "callee": "memset_s",
+          "lineNumber": 452
+        },
+        {
+          "caller": "OsaThreadTest1",
+          "callee": "OsalThreadCreate",
+          "lineNumber": 456
+        },
+        {
+          "caller": "OsaThreadTest1",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 457
+        },
+        {
+          "caller": "OsaThreadTest1",
+          "callee": "OsalThreadStart",
+          "lineNumber": 458
+        },
+        {
+          "caller": "OsaThreadTest1",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 459
+        },
+        {
+          "caller": "OsaThreadTest1",
+          "callee": "HDF_LOGI",
+          "lineNumber": 461
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 466
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 470
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "OsalMutexInit",
+          "lineNumber": 471
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 472
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "OsalSpinInit",
+          "lineNumber": 473
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 474
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "memset_s",
+          "lineNumber": 476
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "OsalThreadCreate",
+          "lineNumber": 480
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 481
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "OsalThreadStart",
+          "lineNumber": 482
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 483
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "OsalMSleep",
+          "lineNumber": 485
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "memset_s",
+          "lineNumber": 487
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "OsalThreadCreate",
+          "lineNumber": 491
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 492
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "OsalThreadStart",
+          "lineNumber": 493
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 494
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "OsaThreadTest1",
+          "lineNumber": 496
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 499
+        },
+        {
+          "caller": "OsaThreadTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 500
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 512
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "OsalGetTime",
+          "lineNumber": 519
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "OsalSleep",
+          "lineNumber": 520
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "OsalGetTime",
+          "lineNumber": 521
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 522
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "OsalDiffTime",
+          "lineNumber": 523
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 524
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 525
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 526
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "OsalCheckTime",
+          "lineNumber": 526
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "OsalGetTime",
+          "lineNumber": 528
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "OsalMSleep",
+          "lineNumber": 529
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "OsalGetTime",
+          "lineNumber": 530
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 531
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "OsalDiffTime",
+          "lineNumber": 532
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 533
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 534
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 535
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "OsalCheckTime",
+          "lineNumber": 535
+        },
+        {
+          "caller": "OsaTimeTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 537
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 556
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 557
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 558
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemFree",
+          "lineNumber": 559
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 561
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 562
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemFree",
+          "lineNumber": 563
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemAllocAlign",
+          "lineNumber": 565
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 566
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemFree",
+          "lineNumber": 567
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemAllocAlign",
+          "lineNumber": 568
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 569
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemFree",
+          "lineNumber": 570
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemAllocAlign",
+          "lineNumber": 571
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 572
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemFree",
+          "lineNumber": 573
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemAllocAlign",
+          "lineNumber": 574
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 576
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 577
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 579
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemFree",
+          "lineNumber": 581
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemAllocAlign",
+          "lineNumber": 582
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 583
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemFree",
+          "lineNumber": 584
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemAllocAlign",
+          "lineNumber": 585
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 586
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 587
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemFree",
+          "lineNumber": 588
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemAllocAlign",
+          "lineNumber": 589
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 590
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 591
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemFree",
+          "lineNumber": 592
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 595
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 596
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemFree",
+          "lineNumber": 597
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 599
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 600
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "OsalMemFree",
+          "lineNumber": 601
+        },
+        {
+          "caller": "OsaMemoryTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 604
+        },
+        {
+          "caller": "OsaMutexTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 609
+        },
+        {
+          "caller": "OsaMutexTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 614
+        },
+        {
+          "caller": "OsaMutexTest",
+          "callee": "memset_s",
+          "lineNumber": 616
+        },
+        {
+          "caller": "OsaMutexTest",
+          "callee": "OsalMutexInit",
+          "lineNumber": 617
+        },
+        {
+          "caller": "OsaMutexTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 618
+        },
+        {
+          "caller": "OsaMutexTest",
+          "callee": "OsalMutexTimedLock",
+          "lineNumber": 619
+        },
+        {
+          "caller": "OsaMutexTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 620
+        },
+        {
+          "caller": "OsaMutexTest",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 621
+        },
+        {
+          "caller": "OsaMutexTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 622
+        },
+        {
+          "caller": "OsaMutexTest",
+          "callee": "OsalMutexLock",
+          "lineNumber": 623
+        },
+        {
+          "caller": "OsaMutexTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 624
+        },
+        {
+          "caller": "OsaMutexTest",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 625
+        },
+        {
+          "caller": "OsaMutexTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 626
+        },
+        {
+          "caller": "OsaMutexTest",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 627
+        },
+        {
+          "caller": "OsaMutexTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 628
+        },
+        {
+          "caller": "OsaMutexTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 630
+        },
+        {
+          "caller": "OsaMutexTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 633
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 638
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "OSAL_DECLARE_SPINLOCK",
+          "lineNumber": 644
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 646
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "memset_s",
+          "lineNumber": 647
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "OsalSpinInit",
+          "lineNumber": 648
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 649
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "OsalSpinLock",
+          "lineNumber": 651
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 652
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "OsalSpinUnlock",
+          "lineNumber": 653
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 654
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "OsalSpinLockIrq",
+          "lineNumber": 656
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 657
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "OsalSpinUnlockIrq",
+          "lineNumber": 658
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 659
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "OsalSpinLockIrqSave",
+          "lineNumber": 661
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 662
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "OsalSpinUnlockIrqRestore",
+          "lineNumber": 663
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 664
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "OsalSpinDestroy",
+          "lineNumber": 666
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 667
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 670
+        },
+        {
+          "caller": "OsaSpinTest",
+          "callee": "HDF_LOGI",
+          "lineNumber": 671
+        },
+        {
+          "caller": "OsaCheckThreadRun",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 676
+        },
+        {
+          "caller": "OsaCheckThreadRun",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 677
+        },
+        {
+          "caller": "OsaCheckThreadRun",
+          "callee": "UT_TEST_CHECK_RET",
+          "lineNumber": 678
+        },
+        {
+          "caller": "OsaCheckThreadRun",
+          "callee": "HDF_LOGI",
+          "lineNumber": 679
+        },
+        {
+          "caller": "OsaTestBegin",
+          "callee": "memset_s",
+          "lineNumber": 685
+        },
+        {
+          "caller": "OsaTestBegin",
+          "callee": "OsalGetTime",
+          "lineNumber": 691
+        },
+        {
+          "caller": "OsaTestBegin",
+          "callee": "printf",
+          "lineNumber": 692
+        },
+        {
+          "caller": "OsaTestBegin",
+          "callee": "OsaTimeTest",
+          "lineNumber": 694
+        },
+        {
+          "caller": "OsaTestBegin",
+          "callee": "OsaMutexTest",
+          "lineNumber": 695
+        },
+        {
+          "caller": "OsaTestBegin",
+          "callee": "OsaSpinTest",
+          "lineNumber": 696
+        },
+        {
+          "caller": "OsaTestBegin",
+          "callee": "OsaTimerTest",
+          "lineNumber": 697
+        },
+        {
+          "caller": "OsaTestBegin",
+          "callee": "OsaThreadTest",
+          "lineNumber": 698
+        },
+        {
+          "caller": "OsaTestBegin",
+          "callee": "OsaMemoryTest",
+          "lineNumber": 699
+        },
+        {
+          "caller": "OsaTestBegin",
+          "callee": "HDF_LOGI",
+          "lineNumber": 700
+        },
+        {
+          "caller": "OsaTestBegin",
+          "callee": "OsalSleep",
+          "lineNumber": 701
+        },
+        {
+          "caller": "OsaTestBegin",
+          "callee": "HDF_LOGI",
+          "lineNumber": 702
+        },
+        {
+          "caller": "OsaTestBegin",
+          "callee": "OsaCheckThreadRun",
+          "lineNumber": 703
+        },
+        {
+          "caller": "OsaTestEnd",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 710
+        },
+        {
+          "caller": "OsaTestEnd",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 711
+        },
+        {
+          "caller": "OsaTestEnd",
+          "callee": "OsalTimerDelete",
+          "lineNumber": 712
+        },
+        {
+          "caller": "OsaTestEnd",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 715
+        },
+        {
+          "caller": "OsaTestEnd",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 716
+        },
+        {
+          "caller": "OsaTestEnd",
+          "callee": "OsalThreadDestroy",
+          "lineNumber": 717
+        },
+        {
+          "caller": "OsaTestEnd",
+          "callee": "HDF_LOGI",
+          "lineNumber": 718
+        },
+        {
+          "caller": "OsaTestALLResult",
+          "callee": "HDF_LOGE",
+          "lineNumber": 728
+        },
+        {
+          "caller": "OsaTestALLResult",
+          "callee": "HDF_LOGI",
+          "lineNumber": 732
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 14,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/khdf/uniproton/test/sample_driver/src/platform_device_test.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 350,
+      "nonEmptyLines": 282,
+      "functions": [
+        {
+          "name": "PlatformDeviceTestSetUpAll",
+          "startLine": 39,
+          "endLine": 40,
+          "params": []
+        },
+        {
+          "name": "PlatformDeviceTestTearDownAll",
+          "startLine": 42,
+          "endLine": 43,
+          "params": []
+        },
+        {
+          "name": "PlatformDeviceTestSetName",
+          "startLine": 45,
+          "endLine": 71,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PlatformDeviceTestGetDevice",
+          "startLine": 73,
+          "endLine": 110,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PlatformDeviceTestAddDevice",
+          "startLine": 112,
+          "endLine": 142,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "TestDispatch",
+          "startLine": 144,
+          "endLine": 151,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "PlatformDeviceTestCreateService",
+          "startLine": 153,
+          "endLine": 170,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PlatformDeviceTestBindDeviceBefore",
+          "startLine": 172,
+          "endLine": 184,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PlatformDeviceTestBindDeviceAfter",
+          "startLine": 186,
+          "endLine": 193,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PlatformDeviceTestBindDevice",
+          "startLine": 195,
+          "endLine": 217,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PlatformDeviceTestReliability",
+          "startLine": 219,
+          "endLine": 273,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "PlatformDeviceTestExecute",
+          "startLine": 289,
+          "endLine": 335,
+          "params": [
+            "cmd"
+          ]
+        },
+        {
+          "name": "PlatformDeviceTestExecuteAll",
+          "startLine": 337,
+          "endLine": 350,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "PlatformDeviceTestEntry",
+          "startLine": 275,
+          "endLine": 278,
+          "methods": [
+            "(*func)"
+          ],
+          "properties": [
+            "cmd"
+          ]
+        },
+        {
+          "name": "PlatformDeviceTestEntry",
+          "startLine": 280,
+          "endLine": 280,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "PlatformDeviceTestSetUpAll",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "PlatformDeviceTestTearDownAll",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "(*func)",
+          "line": 277,
+          "isDefault": false
+        },
+        {
+          "name": "PlatformDeviceTestEntry",
+          "line": 275,
+          "isDefault": false
+        },
+        {
+          "name": "PlatformDeviceTestEntry",
+          "line": 280,
+          "isDefault": false
+        },
+        {
+          "name": "PlatformDeviceTestExecute",
+          "line": 289,
+          "isDefault": false
+        },
+        {
+          "name": "PlatformDeviceTestExecuteAll",
+          "line": 337,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PlatformDeviceTestSetName",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 49
+        },
+        {
+          "caller": "PlatformDeviceTestSetName",
+          "callee": "PlatformDeviceSetName",
+          "lineNumber": 51
+        },
+        {
+          "caller": "PlatformDeviceTestSetName",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 52
+        },
+        {
+          "caller": "PlatformDeviceTestSetName",
+          "callee": "strcmp",
+          "lineNumber": 53
+        },
+        {
+          "caller": "PlatformDeviceTestSetName",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 54
+        },
+        {
+          "caller": "PlatformDeviceTestSetName",
+          "callee": "PlatformDeviceClearName",
+          "lineNumber": 57
+        },
+        {
+          "caller": "PlatformDeviceTestSetName",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 58
+        },
+        {
+          "caller": "PlatformDeviceTestSetName",
+          "callee": "PlatformDeviceSetName",
+          "lineNumber": 61
+        },
+        {
+          "caller": "PlatformDeviceTestSetName",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 62
+        },
+        {
+          "caller": "PlatformDeviceTestSetName",
+          "callee": "strcmp",
+          "lineNumber": 63
+        },
+        {
+          "caller": "PlatformDeviceTestSetName",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 64
+        },
+        {
+          "caller": "PlatformDeviceTestSetName",
+          "callee": "PlatformDeviceClearName",
+          "lineNumber": 67
+        },
+        {
+          "caller": "PlatformDeviceTestSetName",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 69
+        },
+        {
+          "caller": "PlatformDeviceTestGetDevice",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 80
+        },
+        {
+          "caller": "PlatformDeviceTestGetDevice",
+          "callee": "PlatformDeviceRefCount",
+          "lineNumber": 82
+        },
+        {
+          "caller": "PlatformDeviceTestGetDevice",
+          "callee": "PlatformDeviceGet",
+          "lineNumber": 83
+        },
+        {
+          "caller": "PlatformDeviceTestGetDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 85
+        },
+        {
+          "caller": "PlatformDeviceTestGetDevice",
+          "callee": "PlatformDeviceRefCount",
+          "lineNumber": 87
+        },
+        {
+          "caller": "PlatformDeviceTestGetDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 89
+        },
+        {
+          "caller": "PlatformDeviceTestGetDevice",
+          "callee": "PlatformDeviceGet",
+          "lineNumber": 91
+        },
+        {
+          "caller": "PlatformDeviceTestGetDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 93
+        },
+        {
+          "caller": "PlatformDeviceTestGetDevice",
+          "callee": "PlatformDeviceRefCount",
+          "lineNumber": 94
+        },
+        {
+          "caller": "PlatformDeviceTestGetDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 96
+        },
+        {
+          "caller": "PlatformDeviceTestGetDevice",
+          "callee": "PlatformDevicePut",
+          "lineNumber": 98
+        },
+        {
+          "caller": "PlatformDeviceTestGetDevice",
+          "callee": "PlatformDeviceRefCount",
+          "lineNumber": 99
+        },
+        {
+          "caller": "PlatformDeviceTestGetDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 101
+        },
+        {
+          "caller": "PlatformDeviceTestGetDevice",
+          "callee": "PlatformDevicePut",
+          "lineNumber": 103
+        },
+        {
+          "caller": "PlatformDeviceTestGetDevice",
+          "callee": "PlatformDeviceRefCount",
+          "lineNumber": 104
+        },
+        {
+          "caller": "PlatformDeviceTestGetDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 106
+        },
+        {
+          "caller": "PlatformDeviceTestGetDevice",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 108
+        },
+        {
+          "caller": "PlatformDeviceTestAddDevice",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 118
+        },
+        {
+          "caller": "PlatformDeviceTestAddDevice",
+          "callee": "PlatformManagerCreate",
+          "lineNumber": 121
+        },
+        {
+          "caller": "PlatformDeviceTestAddDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 122
+        },
+        {
+          "caller": "PlatformDeviceTestAddDevice",
+          "callee": "PlatformDeviceAdd",
+          "lineNumber": 127
+        },
+        {
+          "caller": "PlatformDeviceTestAddDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 128
+        },
+        {
+          "caller": "PlatformDeviceTestAddDevice",
+          "callee": "PlatformManagerGetDeviceByNumber",
+          "lineNumber": 131
+        },
+        {
+          "caller": "PlatformDeviceTestAddDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 132
+        },
+        {
+          "caller": "PlatformDeviceTestAddDevice",
+          "callee": "PlatformDevicePut",
+          "lineNumber": 133
+        },
+        {
+          "caller": "PlatformDeviceTestAddDevice",
+          "callee": "PlatformDeviceDel",
+          "lineNumber": 135
+        },
+        {
+          "caller": "PlatformDeviceTestAddDevice",
+          "callee": "PlatformManagerGetDeviceByNumber",
+          "lineNumber": 137
+        },
+        {
+          "caller": "PlatformDeviceTestAddDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 138
+        },
+        {
+          "caller": "PlatformDeviceTestAddDevice",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 140
+        },
+        {
+          "caller": "PlatformDeviceTestCreateService",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 157
+        },
+        {
+          "caller": "PlatformDeviceTestCreateService",
+          "callee": "PlatformDeviceCreateService",
+          "lineNumber": 159
+        },
+        {
+          "caller": "PlatformDeviceTestCreateService",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 160
+        },
+        {
+          "caller": "PlatformDeviceTestCreateService",
+          "callee": "CHECK_NE_RETURN",
+          "lineNumber": 162
+        },
+        {
+          "caller": "PlatformDeviceTestCreateService",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 163
+        },
+        {
+          "caller": "PlatformDeviceTestCreateService",
+          "callee": "PlatformDeviceDestroyService",
+          "lineNumber": 165
+        },
+        {
+          "caller": "PlatformDeviceTestCreateService",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 166
+        },
+        {
+          "caller": "PlatformDeviceTestCreateService",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 168
+        },
+        {
+          "caller": "PlatformDeviceTestBindDeviceBefore",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 176
+        },
+        {
+          "caller": "PlatformDeviceTestBindDeviceBefore",
+          "callee": "PlatformDeviceCreateService",
+          "lineNumber": 177
+        },
+        {
+          "caller": "PlatformDeviceTestBindDeviceBefore",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 178
+        },
+        {
+          "caller": "PlatformDeviceTestBindDeviceBefore",
+          "callee": "CHECK_NE_RETURN",
+          "lineNumber": 180
+        },
+        {
+          "caller": "PlatformDeviceTestBindDeviceBefore",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 181
+        },
+        {
+          "caller": "PlatformDeviceTestBindDeviceAfter",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 188
+        },
+        {
+          "caller": "PlatformDeviceTestBindDeviceAfter",
+          "callee": "PlatformDeviceDestroyService",
+          "lineNumber": 189
+        },
+        {
+          "caller": "PlatformDeviceTestBindDeviceAfter",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 190
+        },
+        {
+          "caller": "PlatformDeviceTestBindDevice",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 201
+        },
+        {
+          "caller": "PlatformDeviceTestBindDevice",
+          "callee": "PlatformDeviceBind",
+          "lineNumber": 203
+        },
+        {
+          "caller": "PlatformDeviceTestBindDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 204
+        },
+        {
+          "caller": "PlatformDeviceTestBindDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 205
+        },
+        {
+          "caller": "PlatformDeviceTestBindDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 206
+        },
+        {
+          "caller": "PlatformDeviceTestBindDevice",
+          "callee": "PlatformDeviceFromHdfDev",
+          "lineNumber": 208
+        },
+        {
+          "caller": "PlatformDeviceTestBindDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 209
+        },
+        {
+          "caller": "PlatformDeviceTestBindDevice",
+          "callee": "PlatformDeviceUnbind",
+          "lineNumber": 211
+        },
+        {
+          "caller": "PlatformDeviceTestBindDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 212
+        },
+        {
+          "caller": "PlatformDeviceTestBindDevice",
+          "callee": "CHECK_EQ_RETURN",
+          "lineNumber": 213
+        },
+        {
+          "caller": "PlatformDeviceTestBindDevice",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 215
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 226
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDeviceInit",
+          "lineNumber": 228
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "CHECK_NE_RETURN",
+          "lineNumber": 229
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDeviceUninit",
+          "lineNumber": 231
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDeviceSetName",
+          "lineNumber": 233
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "CHECK_NE_RETURN",
+          "lineNumber": 234
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDeviceSetName",
+          "lineNumber": 236
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "CHECK_NE_RETURN",
+          "lineNumber": 237
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDeviceClearName",
+          "lineNumber": 238
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDeviceGet",
+          "lineNumber": 240
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "CHECK_NE_RETURN",
+          "lineNumber": 241
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDevicePut",
+          "lineNumber": 242
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDeviceRefCount",
+          "lineNumber": 244
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "CHECK_LT_RETURN",
+          "lineNumber": 245
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDevicePostEvent",
+          "lineNumber": 247
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "CHECK_NE_RETURN",
+          "lineNumber": 248
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDeviceWaitEvent",
+          "lineNumber": 250
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "CHECK_NE_RETURN",
+          "lineNumber": 251
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDeviceAdd",
+          "lineNumber": 253
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "CHECK_NE_RETURN",
+          "lineNumber": 254
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDeviceDel",
+          "lineNumber": 255
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDeviceCreateService",
+          "lineNumber": 257
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "CHECK_NE_RETURN",
+          "lineNumber": 258
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDeviceDestroyService",
+          "lineNumber": 259
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDeviceBind",
+          "lineNumber": 261
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "CHECK_NE_RETURN",
+          "lineNumber": 262
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDeviceBind",
+          "lineNumber": 263
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "CHECK_NE_RETURN",
+          "lineNumber": 264
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDeviceUnbind",
+          "lineNumber": 265
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDeviceUnbind",
+          "lineNumber": 266
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PlatformDeviceFromHdfDev",
+          "lineNumber": 268
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "CHECK_NULL_RETURN",
+          "lineNumber": 269
+        },
+        {
+          "caller": "PlatformDeviceTestReliability",
+          "callee": "PLAT_LOGD",
+          "lineNumber": 271
+        },
+        {
+          "caller": "PlatformDeviceTestExecute",
+          "callee": "PLAT_LOGE",
+          "lineNumber": 297
+        },
+        {
+          "caller": "PlatformDeviceTestExecute",
+          "callee": "PLAT_LOGE",
+          "lineNumber": 299
+        },
+        {
+          "caller": "PlatformDeviceTestExecute",
+          "callee": "PLAT_LOGE",
+          "lineNumber": 312
+        },
+        {
+          "caller": "PlatformDeviceTestExecute",
+          "callee": "PlatformDeviceInit",
+          "lineNumber": 316
+        },
+        {
+          "caller": "PlatformDeviceTestExecute",
+          "callee": "PLAT_LOGE",
+          "lineNumber": 317
+        },
+        {
+          "caller": "PlatformDeviceTestExecute",
+          "callee": "PlatformDeviceTestBindDeviceBefore",
+          "lineNumber": 322
+        },
+        {
+          "caller": "PlatformDeviceTestExecute",
+          "callee": "func",
+          "lineNumber": 325
+        },
+        {
+          "caller": "PlatformDeviceTestExecute",
+          "callee": "PlatformDeviceTestBindDeviceAfter",
+          "lineNumber": 328
+        },
+        {
+          "caller": "PlatformDeviceTestExecute",
+          "callee": "PlatformDeviceUninit",
+          "lineNumber": 331
+        },
+        {
+          "caller": "PlatformDeviceTestExecute",
+          "callee": "PLAT_LOGE",
+          "lineNumber": 333
+        },
+        {
+          "caller": "PlatformDeviceTestExecuteAll",
+          "callee": "PlatformDeviceTestExecute",
+          "lineNumber": 343
+        },
+        {
+          "caller": "PlatformDeviceTestExecuteAll",
+          "callee": "PLAT_LOGE",
+          "lineNumber": 347
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 13,
+        "classCount": 2
+      }
+    }
+  ]
+}

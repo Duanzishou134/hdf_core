@@ -1,0 +1,578 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/support/platform/include/fwk/platform_manager.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 133,
+      "nonEmptyLines": 119,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/fwk/platform_queue.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 61,
+      "nonEmptyLines": 47,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/fwk/platform_trace.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 104,
+      "nonEmptyLines": 93,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/gpio/gpio_core.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 221,
+      "nonEmptyLines": 186,
+      "callGraph": [
+        {
+          "caller": "GpioInfoToGlobal",
+          "callee": "GpioInfoToLocal",
+          "lineNumber": 69
+        },
+        {
+          "caller": "GpioIrqRecordTrigger",
+          "callee": "irqFunc",
+          "lineNumber": 92
+        },
+        {
+          "caller": "GpioIrqRecordTrigger",
+          "callee": "OsalSemPost",
+          "lineNumber": 95
+        },
+        {
+          "caller": "GpioIrqRecordDestroy",
+          "callee": "OsalMemFree",
+          "lineNumber": 104
+        },
+        {
+          "caller": "GpioIrqRecordDestroy",
+          "callee": "OsalSpinLockIrqSave",
+          "lineNumber": 106
+        },
+        {
+          "caller": "GpioIrqRecordDestroy",
+          "callee": "OsalSemPost",
+          "lineNumber": 108
+        },
+        {
+          "caller": "GpioIrqRecordDestroy",
+          "callee": "OsalSpinUnlockIrqRestore",
+          "lineNumber": 109
+        },
+        {
+          "caller": "GpioCntlrPut",
+          "callee": "PlatformDevicePut",
+          "lineNumber": 206
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/gpio/gpio_service.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 36,
+      "nonEmptyLines": 31,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/hdmi/hdmi_cec.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 1827,
+      "nonEmptyLines": 1594,
+      "callGraph": [
+        {
+          "caller": "HdmiCecFillMsgHeader",
+          "callee": "HdmiCecGetMsgDestination",
+          "lineNumber": 1727
+        },
+        {
+          "caller": "HdmiCecFillMsgHeader",
+          "callee": "HdmiCecGetMsgInitiator",
+          "lineNumber": 1728
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/hdmi/hdmi_common.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 366,
+      "nonEmptyLines": 344,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/hdmi/hdmi_core.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 390,
+      "nonEmptyLines": 351,
+      "callGraph": [
+        {
+          "caller": "HdmiCntlrLock",
+          "callee": "OsalMutexLock",
+          "lineNumber": 225
+        },
+        {
+          "caller": "HdmiCntlrUnlock",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 232
+        },
+        {
+          "caller": "HdmiCntlrLowPowerSet",
+          "callee": "HdmiCntlrLock",
+          "lineNumber": 249
+        },
+        {
+          "caller": "HdmiCntlrLowPowerSet",
+          "callee": "lowPowerSet",
+          "lineNumber": 250
+        },
+        {
+          "caller": "HdmiCntlrLowPowerSet",
+          "callee": "HdmiCntlrUnlock",
+          "lineNumber": 251
+        },
+        {
+          "caller": "HdmiCntlrHardWareInit",
+          "callee": "HdmiCntlrLock",
+          "lineNumber": 258
+        },
+        {
+          "caller": "HdmiCntlrHardWareInit",
+          "callee": "hardWareInit",
+          "lineNumber": 259
+        },
+        {
+          "caller": "HdmiCntlrHardWareInit",
+          "callee": "HdmiCntlrUnlock",
+          "lineNumber": 260
+        },
+        {
+          "caller": "HdmiCntlrAudioPathEnable",
+          "callee": "HdmiCntlrLock",
+          "lineNumber": 267
+        },
+        {
+          "caller": "HdmiCntlrAudioPathEnable",
+          "callee": "audioPathEnable",
+          "lineNumber": 268
+        },
+        {
+          "caller": "HdmiCntlrAudioPathEnable",
+          "callee": "HdmiCntlrUnlock",
+          "lineNumber": 269
+        },
+        {
+          "caller": "HdmiCntlrAudioPathSet",
+          "callee": "HdmiCntlrLock",
+          "lineNumber": 276
+        },
+        {
+          "caller": "HdmiCntlrAudioPathSet",
+          "callee": "audioPathSet",
+          "lineNumber": 277
+        },
+        {
+          "caller": "HdmiCntlrAudioPathSet",
+          "callee": "HdmiCntlrUnlock",
+          "lineNumber": 278
+        },
+        {
+          "caller": "HdmiCntlrAudioMuteEnable",
+          "callee": "HdmiCntlrLock",
+          "lineNumber": 285
+        },
+        {
+          "caller": "HdmiCntlrAudioMuteEnable",
+          "callee": "audioMuteEnable",
+          "lineNumber": 286
+        },
+        {
+          "caller": "HdmiCntlrAudioMuteEnable",
+          "callee": "HdmiCntlrUnlock",
+          "lineNumber": 287
+        },
+        {
+          "caller": "HdmiCntlrVideoPathSet",
+          "callee": "HdmiCntlrLock",
+          "lineNumber": 294
+        },
+        {
+          "caller": "HdmiCntlrVideoPathSet",
+          "callee": "videoPathSet",
+          "lineNumber": 295
+        },
+        {
+          "caller": "HdmiCntlrVideoPathSet",
+          "callee": "HdmiCntlrUnlock",
+          "lineNumber": 296
+        },
+        {
+          "caller": "HdmiCntlrTmdsModeSet",
+          "callee": "HdmiCntlrLock",
+          "lineNumber": 303
+        },
+        {
+          "caller": "HdmiCntlrTmdsModeSet",
+          "callee": "tmdsModeSet",
+          "lineNumber": 304
+        },
+        {
+          "caller": "HdmiCntlrTmdsModeSet",
+          "callee": "HdmiCntlrUnlock",
+          "lineNumber": 305
+        },
+        {
+          "caller": "HdmiCntlrReset",
+          "callee": "HdmiCntlrLock",
+          "lineNumber": 312
+        },
+        {
+          "caller": "HdmiCntlrReset",
+          "callee": "controllerReset",
+          "lineNumber": 313
+        },
+        {
+          "caller": "HdmiCntlrReset",
+          "callee": "HdmiCntlrUnlock",
+          "lineNumber": 314
+        },
+        {
+          "caller": "HdmiCntlrBlackDataSet",
+          "callee": "HdmiCntlrLock",
+          "lineNumber": 321
+        },
+        {
+          "caller": "HdmiCntlrBlackDataSet",
+          "callee": "blackDataSet",
+          "lineNumber": 322
+        },
+        {
+          "caller": "HdmiCntlrBlackDataSet",
+          "callee": "HdmiCntlrUnlock",
+          "lineNumber": 323
+        },
+        {
+          "caller": "HdmiCntlrPhyOutputEnablet",
+          "callee": "HdmiCntlrLock",
+          "lineNumber": 330
+        },
+        {
+          "caller": "HdmiCntlrPhyOutputEnablet",
+          "callee": "phyOutputEnable",
+          "lineNumber": 331
+        },
+        {
+          "caller": "HdmiCntlrPhyOutputEnablet",
+          "callee": "HdmiCntlrUnlock",
+          "lineNumber": 332
+        },
+        {
+          "caller": "HdmiCntlrHdrTimerSet",
+          "callee": "HdmiCntlrLock",
+          "lineNumber": 339
+        },
+        {
+          "caller": "HdmiCntlrHdrTimerSet",
+          "callee": "hdrTimerSet",
+          "lineNumber": 340
+        },
+        {
+          "caller": "HdmiCntlrHdrTimerSet",
+          "callee": "HdmiCntlrUnlock",
+          "lineNumber": 341
+        },
+        {
+          "caller": "HdmiCntlrAvmuteSet",
+          "callee": "HdmiCntlrLock",
+          "lineNumber": 348
+        },
+        {
+          "caller": "HdmiCntlrAvmuteSet",
+          "callee": "avmuteSet",
+          "lineNumber": 349
+        },
+        {
+          "caller": "HdmiCntlrAvmuteSet",
+          "callee": "HdmiCntlrUnlock",
+          "lineNumber": 350
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/hdmi/hdmi_ddc.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 77,
+      "nonEmptyLines": 66,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/hdmi/hdmi_dfm.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 163,
+      "nonEmptyLines": 148,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/hdmi/hdmi_dispatch.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 38,
+      "nonEmptyLines": 30,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/hdmi/hdmi_edid.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 664,
+      "nonEmptyLines": 597,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/hdmi/hdmi_event.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 55,
+      "nonEmptyLines": 46,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/hdmi/hdmi_frl.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 214,
+      "nonEmptyLines": 188,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/hdmi/hdmi_hdcp.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 214,
+      "nonEmptyLines": 192,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/hdmi/hdmi_hdr.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 65,
+      "nonEmptyLines": 53,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/hdmi/hdmi_infoframe.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 493,
+      "nonEmptyLines": 442,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/hdmi/hdmi_ncts.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 41,
+      "nonEmptyLines": 33,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/hdmi/hdmi_scdc.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 326,
+      "nonEmptyLines": 299,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/i2c/i2c_core.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 132,
+      "nonEmptyLines": 117,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/i2c/i2c_msg.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 23,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/i2c/i2c_service.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 36,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/i2s/i2s_core.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 71,
+      "nonEmptyLines": 63,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/i3c/i3c_core.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 426,
+      "nonEmptyLines": 382,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/include/mipi/mipi_csi_core.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 625,
+      "nonEmptyLines": 578,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

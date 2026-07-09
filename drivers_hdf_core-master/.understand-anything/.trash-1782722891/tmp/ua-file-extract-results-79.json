@@ -1,0 +1,5099 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/model/network/ethernet/src/eth_device.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 297,
+      "nonEmptyLines": 270,
+      "functions": [
+        {
+          "name": "GetEthIfName",
+          "startLine": 24,
+          "endLine": 35,
+          "params": [
+            "configEthDevList",
+            "ifName",
+            "ifNameSize"
+          ]
+        },
+        {
+          "name": "ParseEthMacConfig",
+          "startLine": 79,
+          "endLine": 118,
+          "params": [
+            "node",
+            "ethMacConfig"
+          ]
+        },
+        {
+          "name": "ParseEthPhyConfig",
+          "startLine": 120,
+          "endLine": 140,
+          "params": [
+            "node",
+            "ethPhyConfig"
+          ]
+        },
+        {
+          "name": "ParseEthDevInstConfig",
+          "startLine": 142,
+          "endLine": 197,
+          "params": [
+            "node",
+            "devLstConfig"
+          ]
+        },
+        {
+          "name": "ParseEthDevListNode",
+          "startLine": 199,
+          "endLine": 218,
+          "params": [
+            "node",
+            "ethConfig"
+          ]
+        },
+        {
+          "name": "ParseConfigFromProperty",
+          "startLine": 220,
+          "endLine": 236,
+          "params": [
+            "node",
+            "config"
+          ]
+        },
+        {
+          "name": "ReleaseEthDevice",
+          "startLine": 269,
+          "endLine": 297,
+          "params": [
+            "ethDevice"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "GetEthIfName",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "ReleaseEthDevice",
+          "line": 269,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GetEthIfName",
+          "callee": "HDF_LOGE",
+          "lineNumber": 27
+        },
+        {
+          "caller": "GetEthIfName",
+          "callee": "snprintf_s",
+          "lineNumber": 30
+        },
+        {
+          "caller": "GetEthIfName",
+          "callee": "HDF_LOGE",
+          "lineNumber": 31
+        },
+        {
+          "caller": "ParseEthMacConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "ParseEthMacConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 88
+        },
+        {
+          "caller": "ParseEthMacConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 90
+        },
+        {
+          "caller": "ParseEthMacConfig",
+          "callee": "GetUint32",
+          "lineNumber": 93
+        },
+        {
+          "caller": "ParseEthMacConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 94
+        },
+        {
+          "caller": "ParseEthMacConfig",
+          "callee": "GetUint32",
+          "lineNumber": 97
+        },
+        {
+          "caller": "ParseEthMacConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 98
+        },
+        {
+          "caller": "ParseEthMacConfig",
+          "callee": "GetUint8",
+          "lineNumber": 101
+        },
+        {
+          "caller": "ParseEthMacConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 102
+        },
+        {
+          "caller": "ParseEthMacConfig",
+          "callee": "GetUint8",
+          "lineNumber": 105
+        },
+        {
+          "caller": "ParseEthMacConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "ParseEthMacConfig",
+          "callee": "GetUint32",
+          "lineNumber": 109
+        },
+        {
+          "caller": "ParseEthMacConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 110
+        },
+        {
+          "caller": "ParseEthMacConfig",
+          "callee": "GetUint32",
+          "lineNumber": 113
+        },
+        {
+          "caller": "ParseEthMacConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 114
+        },
+        {
+          "caller": "ParseEthPhyConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 125
+        },
+        {
+          "caller": "ParseEthPhyConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 129
+        },
+        {
+          "caller": "ParseEthPhyConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 131
+        },
+        {
+          "caller": "ParseEthPhyConfig",
+          "callee": "GetUint8",
+          "lineNumber": 135
+        },
+        {
+          "caller": "ParseEthPhyConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 136
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 150
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 152
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "GetUint8",
+          "lineNumber": 155
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 156
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "GetUint8",
+          "lineNumber": 159
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 160
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "GetString",
+          "lineNumber": 163
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 164
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "GetUint8",
+          "lineNumber": 167
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 168
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "GetUint8",
+          "lineNumber": 171
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 172
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "GetUint8",
+          "lineNumber": 175
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 176
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 180
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 182
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "ParseEthMacConfig",
+          "lineNumber": 185
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "GetChildNode",
+          "lineNumber": 188
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 190
+        },
+        {
+          "caller": "ParseEthDevInstConfig",
+          "callee": "ParseEthPhyConfig",
+          "lineNumber": 193
+        },
+        {
+          "caller": "ParseEthDevListNode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 205
+        },
+        {
+          "caller": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "callee": "ParseEthDevInstConfig",
+          "lineNumber": 210
+        },
+        {
+          "caller": "ParseEthDevListNode",
+          "callee": "HDF_LOGD",
+          "lineNumber": 216
+        },
+        {
+          "caller": "ParseConfigFromProperty",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 225
+        },
+        {
+          "caller": "ParseConfigFromProperty",
+          "callee": "HDF_LOGE",
+          "lineNumber": 227
+        },
+        {
+          "caller": "ParseConfigFromProperty",
+          "callee": "GetChildNode",
+          "lineNumber": 230
+        },
+        {
+          "caller": "ParseConfigFromProperty",
+          "callee": "HDF_LOGE",
+          "lineNumber": 232
+        },
+        {
+          "caller": "ParseConfigFromProperty",
+          "callee": "ParseEthDevListNode",
+          "lineNumber": 235
+        },
+        {
+          "caller": "ReleaseEthDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 275
+        },
+        {
+          "caller": "ReleaseEthDevice",
+          "callee": "GetEthNetDeviceData",
+          "lineNumber": 279
+        },
+        {
+          "caller": "ReleaseEthDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 281
+        },
+        {
+          "caller": "ReleaseEthDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 286
+        },
+        {
+          "caller": "ReleaseEthDevice",
+          "callee": "NetDeviceDeInit",
+          "lineNumber": 289
+        },
+        {
+          "caller": "ReleaseEthDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 294
+        },
+        {
+          "caller": "ReleaseEthDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 295
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 7,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/ethernet/src/hdf_eth_core.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 217,
+      "nonEmptyLines": 191,
+      "functions": [
+        {
+          "name": "DeinitEth",
+          "startLine": 31,
+          "endLine": 50,
+          "params": [
+            "ethDevice"
+          ]
+        },
+        {
+          "name": "InitMacInterface",
+          "startLine": 71,
+          "endLine": 105,
+          "params": [
+            "ethDevice",
+            "macChipDriver"
+          ]
+        },
+        {
+          "name": "InitEth",
+          "startLine": 107,
+          "endLine": 159,
+          "params": [
+            "ethDevice",
+            "isSetDefault",
+            "ethChipDriverFact"
+          ]
+        },
+        {
+          "name": "HdfEthDriverInit",
+          "startLine": 161,
+          "endLine": 196,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfEthDriverBind",
+          "startLine": 198,
+          "endLine": 202,
+          "params": [
+            "deviceObject"
+          ]
+        },
+        {
+          "name": "HdfEthDriverRelease",
+          "startLine": 204,
+          "endLine": 207,
+          "params": [
+            "deviceObject"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "EthConfig",
+          "startLine": 14,
+          "endLine": 14,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 209,
+          "endLine": 209,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "EthConfig",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 209,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DeinitEth",
+          "callee": "HDF_LOGD",
+          "lineNumber": 33
+        },
+        {
+          "caller": "DeinitEth",
+          "callee": "HDF_LOGE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "DeinitEth",
+          "callee": "HdfEthGetDriverFactory",
+          "lineNumber": 40
+        },
+        {
+          "caller": "DeinitEth",
+          "callee": "HDF_LOGE",
+          "lineNumber": 42
+        },
+        {
+          "caller": "DeinitEth",
+          "callee": "DeinitEthDriver",
+          "lineNumber": 47
+        },
+        {
+          "caller": "SetEthNetworkAddr",
+          "callee": "NetIfSetAddr",
+          "lineNumber": 63
+        },
+        {
+          "caller": "SetEthNetworkAddr",
+          "callee": "HDF_LOGE",
+          "lineNumber": 64
+        },
+        {
+          "caller": "InitMacInterface",
+          "callee": "HDF_LOGE",
+          "lineNumber": 76
+        },
+        {
+          "caller": "InitMacInterface",
+          "callee": "HDF_LOGE",
+          "lineNumber": 80
+        },
+        {
+          "caller": "InitMacInterface",
+          "callee": "MacInit",
+          "lineNumber": 83
+        },
+        {
+          "caller": "InitMacInterface",
+          "callee": "HDF_LOGE",
+          "lineNumber": 86
+        },
+        {
+          "caller": "InitMacInterface",
+          "callee": "PortReset",
+          "lineNumber": 89
+        },
+        {
+          "caller": "InitMacInterface",
+          "callee": "HDF_LOGE",
+          "lineNumber": 91
+        },
+        {
+          "caller": "InitMacInterface",
+          "callee": "HDF_LOGE",
+          "lineNumber": 96
+        },
+        {
+          "caller": "InitMacInterface",
+          "callee": "PortInit",
+          "lineNumber": 99
+        },
+        {
+          "caller": "InitMacInterface",
+          "callee": "HDF_LOGE",
+          "lineNumber": 101
+        },
+        {
+          "caller": "InitEth",
+          "callee": "BuildMacDriver",
+          "lineNumber": 115
+        },
+        {
+          "caller": "InitEth",
+          "callee": "HDF_LOGE",
+          "lineNumber": 117
+        },
+        {
+          "caller": "InitEth",
+          "callee": "GetEthNetDeviceData",
+          "lineNumber": 120
+        },
+        {
+          "caller": "InitEth",
+          "callee": "HDF_LOGE",
+          "lineNumber": 122
+        },
+        {
+          "caller": "InitEth",
+          "callee": "ReleaseMacDriver",
+          "lineNumber": 123
+        },
+        {
+          "caller": "InitEth",
+          "callee": "InitEthDriver",
+          "lineNumber": 128
+        },
+        {
+          "caller": "InitEth",
+          "callee": "HDF_LOGE",
+          "lineNumber": 130
+        },
+        {
+          "caller": "InitEth",
+          "callee": "DeinitEth",
+          "lineNumber": 131
+        },
+        {
+          "caller": "InitEth",
+          "callee": "ReleaseEthDevice",
+          "lineNumber": 132
+        },
+        {
+          "caller": "InitEth",
+          "callee": "InitMacInterface",
+          "lineNumber": 136
+        },
+        {
+          "caller": "InitEth",
+          "callee": "HDF_LOGE",
+          "lineNumber": 138
+        },
+        {
+          "caller": "InitEth",
+          "callee": "DeinitEth",
+          "lineNumber": 139
+        },
+        {
+          "caller": "InitEth",
+          "callee": "ReleaseEthDevice",
+          "lineNumber": 140
+        },
+        {
+          "caller": "InitEth",
+          "callee": "OsalMSleep",
+          "lineNumber": 143
+        },
+        {
+          "caller": "InitEth",
+          "callee": "GetMacAddr",
+          "lineNumber": 145
+        },
+        {
+          "caller": "InitEth",
+          "callee": "NetIfSetMacAddr",
+          "lineNumber": 146
+        },
+        {
+          "caller": "InitEth",
+          "callee": "SetEthNetworkAddr",
+          "lineNumber": 149
+        },
+        {
+          "caller": "InitEth",
+          "callee": "HDF_LOGE",
+          "lineNumber": 151
+        },
+        {
+          "caller": "InitEth",
+          "callee": "DeinitEth",
+          "lineNumber": 152
+        },
+        {
+          "caller": "InitEth",
+          "callee": "ReleaseEthDevice",
+          "lineNumber": 153
+        },
+        {
+          "caller": "InitEth",
+          "callee": "NetIfSetStatus",
+          "lineNumber": 157
+        },
+        {
+          "caller": "HdfEthDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 167
+        },
+        {
+          "caller": "HdfEthDriverInit",
+          "callee": "GetEthConfig",
+          "lineNumber": 170
+        },
+        {
+          "caller": "HdfEthDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 172
+        },
+        {
+          "caller": "HdfEthDriverInit",
+          "callee": "CreateEthDevice",
+          "lineNumber": 176
+        },
+        {
+          "caller": "HdfEthDriverInit",
+          "callee": "HdfEthGetDriverFactory",
+          "lineNumber": 182
+        },
+        {
+          "caller": "HdfEthDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 184
+        },
+        {
+          "caller": "HdfEthDriverInit",
+          "callee": "ReleaseEthDevice",
+          "lineNumber": 185
+        },
+        {
+          "caller": "HdfEthDriverInit",
+          "callee": "InitEth",
+          "lineNumber": 188
+        },
+        {
+          "caller": "HdfEthDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 190
+        },
+        {
+          "caller": "HdfEthDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 194
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 6,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/bus/hdf_ibus_intf.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 56,
+      "nonEmptyLines": 49,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/bus/hdf_pcie_intf.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 381,
+      "nonEmptyLines": 352,
+      "classes": [
+        {
+          "name": "PcieDeviceBase",
+          "startLine": 18,
+          "endLine": 22,
+          "methods": [],
+          "properties": [
+            "handle",
+            "irqHandler",
+            "mapHandler"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PcieDeviceBase",
+          "line": 18,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfPcieInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 60
+        },
+        {
+          "caller": "HdfPcieInit",
+          "callee": "HdfGetDevHandle",
+          "lineNumber": 63
+        },
+        {
+          "caller": "HdfPcieInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 65
+        },
+        {
+          "caller": "HdfPcieReleaseDev",
+          "callee": "HDF_LOGE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "HdfPcieReleaseDev",
+          "callee": "PcieClose",
+          "lineNumber": 80
+        },
+        {
+          "caller": "HdfPcieReleaseDev",
+          "callee": "release",
+          "lineNumber": 84
+        },
+        {
+          "caller": "HdfPcieReleaseDev",
+          "callee": "OsalMemFree",
+          "lineNumber": 87
+        },
+        {
+          "caller": "PcieIrqCallBack",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 99
+        },
+        {
+          "caller": "PcieIrqCallBack",
+          "callee": "HDF_LOGE",
+          "lineNumber": 101
+        },
+        {
+          "caller": "PcieIrqCallBack",
+          "callee": "irqHandler",
+          "lineNumber": 104
+        },
+        {
+          "caller": "HdfPcieCliamIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 114
+        },
+        {
+          "caller": "HdfPcieCliamIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "HdfPcieCliamIrq",
+          "callee": "PcieRegisterIrq",
+          "lineNumber": 127
+        },
+        {
+          "caller": "HdfPcieCliamIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 129
+        },
+        {
+          "caller": "HdfPcieReleaseIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 138
+        },
+        {
+          "caller": "HdfPcieReleaseIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 143
+        },
+        {
+          "caller": "HdfPcieReleaseIrq",
+          "callee": "PcieUnregisterIrq",
+          "lineNumber": 146
+        },
+        {
+          "caller": "HdfPcieReadN",
+          "callee": "HDF_LOGE",
+          "lineNumber": 173
+        },
+        {
+          "caller": "HdfPcieReadN",
+          "callee": "HDF_LOGE",
+          "lineNumber": 178
+        },
+        {
+          "caller": "HdfPcieReadN",
+          "callee": "PcieRead",
+          "lineNumber": 181
+        },
+        {
+          "caller": "HdfPcieReadN",
+          "callee": "HDF_LOGE",
+          "lineNumber": 183
+        },
+        {
+          "caller": "HdfPcieWriteN",
+          "callee": "HDF_LOGE",
+          "lineNumber": 213
+        },
+        {
+          "caller": "HdfPcieWriteN",
+          "callee": "HDF_LOGE",
+          "lineNumber": 218
+        },
+        {
+          "caller": "HdfPcieWriteN",
+          "callee": "PcieWrite",
+          "lineNumber": 221
+        },
+        {
+          "caller": "HdfPcieWriteN",
+          "callee": "HDF_LOGE",
+          "lineNumber": 223
+        },
+        {
+          "caller": "PcieMapCallbackFunc",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 249
+        },
+        {
+          "caller": "PcieMapCallbackFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 251
+        },
+        {
+          "caller": "PcieMapCallbackFunc",
+          "callee": "mapHandler",
+          "lineNumber": 254
+        },
+        {
+          "caller": "HdfPcieDmaMap",
+          "callee": "HDF_LOGE",
+          "lineNumber": 262
+        },
+        {
+          "caller": "HdfPcieDmaMap",
+          "callee": "HDF_LOGE",
+          "lineNumber": 267
+        },
+        {
+          "caller": "HdfPcieDmaMap",
+          "callee": "PcieDmaMap",
+          "lineNumber": 272
+        },
+        {
+          "caller": "HdfPcieDmaMap",
+          "callee": "HDF_LOGE",
+          "lineNumber": 274
+        },
+        {
+          "caller": "HdfPcieDmaUnmap",
+          "callee": "HDF_LOGE",
+          "lineNumber": 282
+        },
+        {
+          "caller": "HdfPcieDmaUnmap",
+          "callee": "HDF_LOGE",
+          "lineNumber": 287
+        },
+        {
+          "caller": "HdfPcieDmaUnmap",
+          "callee": "PcieDmaUnmap",
+          "lineNumber": 290
+        },
+        {
+          "caller": "HdfPcieIoRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 300
+        },
+        {
+          "caller": "HdfPcieIoRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 305
+        },
+        {
+          "caller": "HdfPcieIoRead",
+          "callee": "PcieRead",
+          "lineNumber": 308
+        },
+        {
+          "caller": "HdfPcieIoRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 310
+        },
+        {
+          "caller": "HdfPcieIoWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 319
+        },
+        {
+          "caller": "HdfPcieIoWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 324
+        },
+        {
+          "caller": "HdfPcieIoWrite",
+          "callee": "PcieWrite",
+          "lineNumber": 327
+        },
+        {
+          "caller": "HdfPcieIoWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 329
+        },
+        {
+          "caller": "HdfWlanBusAbsInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 364
+        },
+        {
+          "caller": "HdfWlanBusAbsInit",
+          "callee": "HdfSetBusOps",
+          "lineNumber": 367
+        },
+        {
+          "caller": "HdfWlanBusAbsInit",
+          "callee": "HdfPcieInit",
+          "lineNumber": 368
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/bus/hdf_sdio_intf.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 396,
+      "nonEmptyLines": 363,
+      "callGraph": [
+        {
+          "caller": "HdfGetSdioInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 32
+        },
+        {
+          "caller": "HdfGetSdioInfo",
+          "callee": "memset_s",
+          "lineNumber": 36
+        },
+        {
+          "caller": "HdfGetSdioInfo",
+          "callee": "SdioGetCommonInfo",
+          "lineNumber": 38
+        },
+        {
+          "caller": "HdfGetSdioInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 40
+        },
+        {
+          "caller": "HdfSdioReleaseDev",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "HdfSdioReleaseDev",
+          "callee": "release",
+          "lineNumber": 60
+        },
+        {
+          "caller": "HdfSdioReleaseDev",
+          "callee": "OsalMemFree",
+          "lineNumber": 63
+        },
+        {
+          "caller": "HdfSdioEnableFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 71
+        },
+        {
+          "caller": "HdfSdioEnableFunc",
+          "callee": "SdioEnableFunc",
+          "lineNumber": 75
+        },
+        {
+          "caller": "HdfSdioEnableFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 77
+        },
+        {
+          "caller": "HdfSdioDisableFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 87
+        },
+        {
+          "caller": "HdfSdioDisableFunc",
+          "callee": "SdioDisableFunc",
+          "lineNumber": 91
+        },
+        {
+          "caller": "HdfSdioDisableFunc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 93
+        },
+        {
+          "caller": "HdfSdioCliamIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "HdfSdioCliamIrq",
+          "callee": "SdioClaimIrq",
+          "lineNumber": 108
+        },
+        {
+          "caller": "HdfSdioCliamIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 110
+        },
+        {
+          "caller": "HdfSdioClaimHost",
+          "callee": "HDF_LOGE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "HdfSdioClaimHost",
+          "callee": "SdioClaimHost",
+          "lineNumber": 123
+        },
+        {
+          "caller": "HdfSdioReleaseHost",
+          "callee": "HDF_LOGE",
+          "lineNumber": 130
+        },
+        {
+          "caller": "HdfSdioReleaseHost",
+          "callee": "SdioReleaseHost",
+          "lineNumber": 134
+        },
+        {
+          "caller": "HdfSdioReleaseIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 143
+        },
+        {
+          "caller": "HdfSdioReleaseIrq",
+          "callee": "SdioReleaseIrq",
+          "lineNumber": 147
+        },
+        {
+          "caller": "HdfSdioReleaseIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 149
+        },
+        {
+          "caller": "HdfSdioReset",
+          "callee": "HDF_LOGE",
+          "lineNumber": 159
+        },
+        {
+          "caller": "HdfSdioReset",
+          "callee": "SdioFlushData",
+          "lineNumber": 163
+        },
+        {
+          "caller": "HdfSdioReset",
+          "callee": "HDF_LOGE",
+          "lineNumber": 165
+        },
+        {
+          "caller": "HdfSdioReadN",
+          "callee": "HDF_LOGE",
+          "lineNumber": 175
+        },
+        {
+          "caller": "HdfSdioReadN",
+          "callee": "SdioReadBytes",
+          "lineNumber": 179
+        },
+        {
+          "caller": "HdfSdioReadN",
+          "callee": "HDF_LOGE",
+          "lineNumber": 181
+        },
+        {
+          "caller": "HdfSdioReadFunc0",
+          "callee": "HDF_LOGE",
+          "lineNumber": 191
+        },
+        {
+          "caller": "HdfSdioReadFunc0",
+          "callee": "SdioReadBytesFromFunc0",
+          "lineNumber": 195
+        },
+        {
+          "caller": "HdfSdioReadFunc0",
+          "callee": "HDF_LOGE",
+          "lineNumber": 197
+        },
+        {
+          "caller": "HdfSdioReadSpcReg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 207
+        },
+        {
+          "caller": "HdfSdioReadSpcReg",
+          "callee": "SdioReadBytesFromFixedAddr",
+          "lineNumber": 211
+        },
+        {
+          "caller": "HdfSdioReadSpcReg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 213
+        },
+        {
+          "caller": "HdfSdioWriteN",
+          "callee": "HDF_LOGE",
+          "lineNumber": 223
+        },
+        {
+          "caller": "HdfSdioWriteN",
+          "callee": "SdioWriteBytes",
+          "lineNumber": 227
+        },
+        {
+          "caller": "HdfSdioWriteN",
+          "callee": "HDF_LOGE",
+          "lineNumber": 229
+        },
+        {
+          "caller": "HdfSdioWriteFunc0",
+          "callee": "HDF_LOGE",
+          "lineNumber": 239
+        },
+        {
+          "caller": "HdfSdioWriteFunc0",
+          "callee": "SdioWriteBytesToFunc0",
+          "lineNumber": 243
+        },
+        {
+          "caller": "HdfSdioWriteFunc0",
+          "callee": "HDF_LOGE",
+          "lineNumber": 245
+        },
+        {
+          "caller": "HdfSdioWriteSpcReg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 255
+        },
+        {
+          "caller": "HdfSdioWriteSpcReg",
+          "callee": "SdioWriteBytesToFixedAddr",
+          "lineNumber": 259
+        },
+        {
+          "caller": "HdfSdioWriteSpcReg",
+          "callee": "HDF_LOGI",
+          "lineNumber": 261
+        },
+        {
+          "caller": "HdfSdioSetBlk",
+          "callee": "HDF_LOGE",
+          "lineNumber": 271
+        },
+        {
+          "caller": "HdfSdioSetBlk",
+          "callee": "SdioSetBlockSize",
+          "lineNumber": 275
+        },
+        {
+          "caller": "HdfSdioSetBlk",
+          "callee": "HDF_LOGE",
+          "lineNumber": 277
+        },
+        {
+          "caller": "HdfSdioInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 324
+        },
+        {
+          "caller": "HdfSdioInit",
+          "callee": "HdfGetDevHandle",
+          "lineNumber": 327
+        },
+        {
+          "caller": "HdfSdioInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 329
+        },
+        {
+          "caller": "HdfSdioInit",
+          "callee": "SdioClaimHost",
+          "lineNumber": 332
+        },
+        {
+          "caller": "HdfSdioInit",
+          "callee": "memset_s",
+          "lineNumber": 333
+        },
+        {
+          "caller": "HdfSdioInit",
+          "callee": "SdioGetCommonInfo",
+          "lineNumber": 334
+        },
+        {
+          "caller": "HdfSdioInit",
+          "callee": "SdioSetCommonInfo",
+          "lineNumber": 336
+        },
+        {
+          "caller": "HdfSdioInit",
+          "callee": "HdfSdioEnableFunc",
+          "lineNumber": 337
+        },
+        {
+          "caller": "HdfSdioInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 339
+        },
+        {
+          "caller": "HdfSdioInit",
+          "callee": "HdfSdioSetBlk",
+          "lineNumber": 342
+        },
+        {
+          "caller": "HdfSdioInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 344
+        },
+        {
+          "caller": "HdfSdioInit",
+          "callee": "SdioReleaseHost",
+          "lineNumber": 347
+        },
+        {
+          "caller": "HdfSdioInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 348
+        },
+        {
+          "caller": "HdfSdioInit",
+          "callee": "SdioClose",
+          "lineNumber": 352
+        },
+        {
+          "caller": "HdfWlanBusAbsInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 380
+        },
+        {
+          "caller": "HdfWlanBusAbsInit",
+          "callee": "HdfSetBusOps",
+          "lineNumber": 383
+        },
+        {
+          "caller": "HdfWlanBusAbsInit",
+          "callee": "HdfSdioInit",
+          "lineNumber": 384
+        },
+        {
+          "caller": "HdfWlanConfigBusAbs",
+          "callee": "HdfWlanConfigSDIO",
+          "lineNumber": 389
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/bus/hdf_usb_intf.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 250,
+      "nonEmptyLines": 221,
+      "callGraph": [
+        {
+          "caller": "HdfGetUsbInfo",
+          "callee": "HDF_LOGI",
+          "lineNumber": 28
+        },
+        {
+          "caller": "HdfUsbReleaseDev",
+          "callee": "HDF_LOGE",
+          "lineNumber": 35
+        },
+        {
+          "caller": "HdfUsbReleaseDev",
+          "callee": "release",
+          "lineNumber": 39
+        },
+        {
+          "caller": "HdfUsbReleaseDev",
+          "callee": "OsalMemFree",
+          "lineNumber": 42
+        },
+        {
+          "caller": "HdfUsbEnableFunc",
+          "callee": "HDF_LOGI",
+          "lineNumber": 48
+        },
+        {
+          "caller": "HdfUsbDisableFunc",
+          "callee": "HDF_LOGI",
+          "lineNumber": 55
+        },
+        {
+          "caller": "HdfUsbCliamIrq",
+          "callee": "HDF_LOGI",
+          "lineNumber": 64
+        },
+        {
+          "caller": "HdfUsbClaimHost",
+          "callee": "HDF_LOGI",
+          "lineNumber": 71
+        },
+        {
+          "caller": "HdfUsbReleaseHost",
+          "callee": "HDF_LOGI",
+          "lineNumber": 77
+        },
+        {
+          "caller": "HdfUsbReleaseIrq",
+          "callee": "HDF_LOGI",
+          "lineNumber": 83
+        },
+        {
+          "caller": "HdfUsbReset",
+          "callee": "HDF_LOGI",
+          "lineNumber": 90
+        },
+        {
+          "caller": "HdfUsbReadN",
+          "callee": "HDF_LOGI",
+          "lineNumber": 100
+        },
+        {
+          "caller": "HdfUsbReadFunc0",
+          "callee": "HDF_LOGI",
+          "lineNumber": 110
+        },
+        {
+          "caller": "HdfUsbReadSpcReg",
+          "callee": "HDF_LOGI",
+          "lineNumber": 121
+        },
+        {
+          "caller": "HdfUsbWriteN",
+          "callee": "HDF_LOGI",
+          "lineNumber": 131
+        },
+        {
+          "caller": "HdfUsbWriteFunc0",
+          "callee": "HDF_LOGI",
+          "lineNumber": 141
+        },
+        {
+          "caller": "HdfUsbWriteSpcReg",
+          "callee": "HDF_LOGI",
+          "lineNumber": 152
+        },
+        {
+          "caller": "HdfUsbSetBlk",
+          "callee": "HDF_LOGI",
+          "lineNumber": 160
+        },
+        {
+          "caller": "HdfUsbInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 191
+        },
+        {
+          "caller": "HdfUsbInit",
+          "callee": "HdfGetDevHandle",
+          "lineNumber": 194
+        },
+        {
+          "caller": "HdfUsbInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 195
+        },
+        {
+          "caller": "HdfUsbInit",
+          "callee": "HdfUsbEnableFunc",
+          "lineNumber": 196
+        },
+        {
+          "caller": "HdfUsbInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 198
+        },
+        {
+          "caller": "HdfUsbInit",
+          "callee": "HdfUsbSetBlk",
+          "lineNumber": 201
+        },
+        {
+          "caller": "HdfUsbInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 203
+        },
+        {
+          "caller": "HdfWlanBusAbsInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 233
+        },
+        {
+          "caller": "HdfWlanBusAbsInit",
+          "callee": "HdfSetBusOps",
+          "lineNumber": 236
+        },
+        {
+          "caller": "HdfWlanBusAbsInit",
+          "callee": "HdfUsbInit",
+          "lineNumber": 237
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/core/components/eapol/eapol.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 251,
+      "nonEmptyLines": 225,
+      "functions": [
+        {
+          "name": "EnableEapol",
+          "startLine": 28,
+          "endLine": 38,
+          "params": [
+            "netDevice",
+            "buff"
+          ]
+        },
+        {
+          "name": "DisableEapol",
+          "startLine": 40,
+          "endLine": 53,
+          "params": [
+            "netDevice"
+          ]
+        },
+        {
+          "name": "GetEapol",
+          "startLine": 55,
+          "endLine": 93,
+          "params": [
+            "netDevice",
+            "buff"
+          ]
+        },
+        {
+          "name": "SendEapol",
+          "startLine": 95,
+          "endLine": 126,
+          "params": [
+            "netDevice",
+            "buff"
+          ]
+        },
+        {
+          "name": "HandleEapolQueue",
+          "startLine": 128,
+          "endLine": 173,
+          "params": [
+            "eapol"
+          ]
+        },
+        {
+          "name": "WriteEapolToQueue",
+          "startLine": 175,
+          "endLine": 194,
+          "params": [
+            "netDevice",
+            "buff"
+          ]
+        },
+        {
+          "name": "CreateEapolData",
+          "startLine": 208,
+          "endLine": 230,
+          "params": [
+            "netDevice"
+          ]
+        },
+        {
+          "name": "DestroyEapolData",
+          "startLine": 232,
+          "endLine": 246,
+          "params": [
+            "netDevice"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "EapolInterface",
+          "startLine": 196,
+          "endLine": 196,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "Eapol",
+          "startLine": 204,
+          "endLine": 204,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "EapolInterface",
+          "line": 196,
+          "isDefault": false
+        },
+        {
+          "name": "Eapol",
+          "line": 204,
+          "isDefault": false
+        },
+        {
+          "name": "CreateEapolData",
+          "line": 208,
+          "isDefault": false
+        },
+        {
+          "name": "DestroyEapolData",
+          "line": 232,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "EnableEapol",
+          "callee": "RETURN_IF_INPUT_VALID",
+          "lineNumber": 32
+        },
+        {
+          "caller": "DisableEapol",
+          "callee": "HDF_LOGE",
+          "lineNumber": 45
+        },
+        {
+          "caller": "GetEapol",
+          "callee": "RETURN_IF_INPUT_VALID",
+          "lineNumber": 63
+        },
+        {
+          "caller": "GetEapol",
+          "callee": "NetBufQueueIsEmpty",
+          "lineNumber": 65
+        },
+        {
+          "caller": "GetEapol",
+          "callee": "HDF_LOGE",
+          "lineNumber": 66
+        },
+        {
+          "caller": "GetEapol",
+          "callee": "NetBufQueueDequeue",
+          "lineNumber": 69
+        },
+        {
+          "caller": "GetEapol",
+          "callee": "HDF_LOGE",
+          "lineNumber": 71
+        },
+        {
+          "caller": "GetEapol",
+          "callee": "NetBufGetAddress",
+          "lineNumber": 75
+        },
+        {
+          "caller": "GetEapol",
+          "callee": "NetBufGetDataLen",
+          "lineNumber": 76
+        },
+        {
+          "caller": "GetEapol",
+          "callee": "HDF_LOGE",
+          "lineNumber": 78
+        },
+        {
+          "caller": "GetEapol",
+          "callee": "NetBufFree",
+          "lineNumber": 80
+        },
+        {
+          "caller": "GetEapol",
+          "callee": "memcpy_s",
+          "lineNumber": 84
+        },
+        {
+          "caller": "GetEapol",
+          "callee": "HDF_LOGE",
+          "lineNumber": 85
+        },
+        {
+          "caller": "GetEapol",
+          "callee": "NetBufFree",
+          "lineNumber": 86
+        },
+        {
+          "caller": "GetEapol",
+          "callee": "NetBufFree",
+          "lineNumber": 91
+        },
+        {
+          "caller": "SendEapol",
+          "callee": "HDF_LOGE",
+          "lineNumber": 101
+        },
+        {
+          "caller": "SendEapol",
+          "callee": "HDF_LOGE",
+          "lineNumber": 105
+        },
+        {
+          "caller": "SendEapol",
+          "callee": "HDF_LOGE",
+          "lineNumber": 110
+        },
+        {
+          "caller": "SendEapol",
+          "callee": "NetBufDevAlloc",
+          "lineNumber": 113
+        },
+        {
+          "caller": "SendEapol",
+          "callee": "HDF_LOGE",
+          "lineNumber": 115
+        },
+        {
+          "caller": "SendEapol",
+          "callee": "NetBufPush",
+          "lineNumber": 118
+        },
+        {
+          "caller": "SendEapol",
+          "callee": "memcpy_s",
+          "lineNumber": 119
+        },
+        {
+          "caller": "SendEapol",
+          "callee": "NetBufGetAddress",
+          "lineNumber": 119
+        },
+        {
+          "caller": "SendEapol",
+          "callee": "NetBufFree",
+          "lineNumber": 121
+        },
+        {
+          "caller": "SendEapol",
+          "callee": "HDF_LOGE",
+          "lineNumber": 122
+        },
+        {
+          "caller": "SendEapol",
+          "callee": "xmit",
+          "lineNumber": 125
+        },
+        {
+          "caller": "HandleEapolQueue",
+          "callee": "OsalGetTime",
+          "lineNumber": 140
+        },
+        {
+          "caller": "HandleEapolQueue",
+          "callee": "NetBufQueueIsEmpty",
+          "lineNumber": 145
+        },
+        {
+          "caller": "HandleEapolQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 158
+        },
+        {
+          "caller": "HandleEapolQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 161
+        },
+        {
+          "caller": "HandleEapolQueue",
+          "callee": "NetBufQueueDequeue",
+          "lineNumber": 165
+        },
+        {
+          "caller": "HandleEapolQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 167
+        },
+        {
+          "caller": "HandleEapolQueue",
+          "callee": "NetBufFree",
+          "lineNumber": 170
+        },
+        {
+          "caller": "WriteEapolToQueue",
+          "callee": "RETURN_IF_INPUT_VALID",
+          "lineNumber": 179
+        },
+        {
+          "caller": "WriteEapolToQueue",
+          "callee": "HandleEapolQueue",
+          "lineNumber": 182
+        },
+        {
+          "caller": "WriteEapolToQueue",
+          "callee": "NetBufQueueEnqueue",
+          "lineNumber": 185
+        },
+        {
+          "caller": "WriteEapolToQueue",
+          "callee": "notify",
+          "lineNumber": 186
+        },
+        {
+          "caller": "WriteEapolToQueue",
+          "callee": "NetBufFree",
+          "lineNumber": 190
+        },
+        {
+          "caller": "WriteEapolToQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 191
+        },
+        {
+          "caller": "CreateEapolData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 213
+        },
+        {
+          "caller": "CreateEapolData",
+          "callee": "HDF_LOGI",
+          "lineNumber": 217
+        },
+        {
+          "caller": "CreateEapolData",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 220
+        },
+        {
+          "caller": "CreateEapolData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 222
+        },
+        {
+          "caller": "CreateEapolData",
+          "callee": "memset_s",
+          "lineNumber": 225
+        },
+        {
+          "caller": "CreateEapolData",
+          "callee": "NetBufQueueInit",
+          "lineNumber": 226
+        },
+        {
+          "caller": "CreateEapolData",
+          "callee": "HDF_LOGI",
+          "lineNumber": 228
+        },
+        {
+          "caller": "DestroyEapolData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 237
+        },
+        {
+          "caller": "DestroyEapolData",
+          "callee": "NetBufQueueClear",
+          "lineNumber": 241
+        },
+        {
+          "caller": "DestroyEapolData",
+          "callee": "OsalMemFree",
+          "lineNumber": 242
+        },
+        {
+          "caller": "DestroyEapolData",
+          "callee": "HDF_LOGI",
+          "lineNumber": 244
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 8,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/core/components/eapol/eapol.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 60,
+      "nonEmptyLines": 49,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/core/components/p2p/p2p.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 420,
+      "nonEmptyLines": 375,
+      "callGraph": [
+        {
+          "caller": "RemainOnChannel",
+          "callee": "GetChipDriver",
+          "lineNumber": 24
+        },
+        {
+          "caller": "RemainOnChannel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 26
+        },
+        {
+          "caller": "RemainOnChannel",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 30
+        },
+        {
+          "caller": "RemainOnChannel",
+          "callee": "RemainOnChannel",
+          "lineNumber": 31
+        },
+        {
+          "caller": "WifiCmdRemainOnChannel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 43
+        },
+        {
+          "caller": "WifiCmdRemainOnChannel",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 46
+        },
+        {
+          "caller": "WifiCmdRemainOnChannel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 48
+        },
+        {
+          "caller": "WifiCmdRemainOnChannel",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 51
+        },
+        {
+          "caller": "WifiCmdRemainOnChannel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 53
+        },
+        {
+          "caller": "WifiCmdRemainOnChannel",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 56
+        },
+        {
+          "caller": "WifiCmdRemainOnChannel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "WifiCmdRemainOnChannel",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 60
+        },
+        {
+          "caller": "WifiCmdRemainOnChannel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 61
+        },
+        {
+          "caller": "WifiCmdRemainOnChannel",
+          "callee": "RemainOnChannel",
+          "lineNumber": 64
+        },
+        {
+          "caller": "WifiCmdRemainOnChannel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 66
+        },
+        {
+          "caller": "WifiCmdRemainOnChannel",
+          "callee": "HDF_LOGD",
+          "lineNumber": 68
+        },
+        {
+          "caller": "ProbeReqReport",
+          "callee": "GetChipDriver",
+          "lineNumber": 75
+        },
+        {
+          "caller": "ProbeReqReport",
+          "callee": "HDF_LOGE",
+          "lineNumber": 77
+        },
+        {
+          "caller": "ProbeReqReport",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 81
+        },
+        {
+          "caller": "ProbeReqReport",
+          "callee": "ProbeReqReport",
+          "lineNumber": 82
+        },
+        {
+          "caller": "WifiCmdProbeReqReport",
+          "callee": "HDF_LOGE",
+          "lineNumber": 94
+        },
+        {
+          "caller": "WifiCmdProbeReqReport",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 97
+        },
+        {
+          "caller": "WifiCmdProbeReqReport",
+          "callee": "HDF_LOGE",
+          "lineNumber": 99
+        },
+        {
+          "caller": "WifiCmdProbeReqReport",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 102
+        },
+        {
+          "caller": "WifiCmdProbeReqReport",
+          "callee": "HDF_LOGE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "WifiCmdProbeReqReport",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 107
+        },
+        {
+          "caller": "WifiCmdProbeReqReport",
+          "callee": "HDF_LOGE",
+          "lineNumber": 108
+        },
+        {
+          "caller": "WifiCmdProbeReqReport",
+          "callee": "ProbeReqReport",
+          "lineNumber": 112
+        },
+        {
+          "caller": "WifiCmdProbeReqReport",
+          "callee": "HDF_LOGE",
+          "lineNumber": 114
+        },
+        {
+          "caller": "CancelRemainOnChannel",
+          "callee": "GetChipDriver",
+          "lineNumber": 121
+        },
+        {
+          "caller": "CancelRemainOnChannel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 123
+        },
+        {
+          "caller": "CancelRemainOnChannel",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 127
+        },
+        {
+          "caller": "CancelRemainOnChannel",
+          "callee": "CancelRemainOnChannel",
+          "lineNumber": 128
+        },
+        {
+          "caller": "WifiCmdCancelRemainOnChannel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 140
+        },
+        {
+          "caller": "WifiCmdCancelRemainOnChannel",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 143
+        },
+        {
+          "caller": "WifiCmdCancelRemainOnChannel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 145
+        },
+        {
+          "caller": "WifiCmdCancelRemainOnChannel",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 148
+        },
+        {
+          "caller": "WifiCmdCancelRemainOnChannel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 150
+        },
+        {
+          "caller": "WifiCmdCancelRemainOnChannel",
+          "callee": "CancelRemainOnChannel",
+          "lineNumber": 154
+        },
+        {
+          "caller": "WifiCmdCancelRemainOnChannel",
+          "callee": "HDF_LOGE",
+          "lineNumber": 156
+        },
+        {
+          "caller": "WifiCmdCancelRemainOnChannel",
+          "callee": "HDF_LOGD",
+          "lineNumber": 158
+        },
+        {
+          "caller": "AddIf",
+          "callee": "GetChipDriver",
+          "lineNumber": 165
+        },
+        {
+          "caller": "AddIf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 167
+        },
+        {
+          "caller": "AddIf",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 171
+        },
+        {
+          "caller": "AddIf",
+          "callee": "AddIf",
+          "lineNumber": 172
+        },
+        {
+          "caller": "WifiCmdAddIf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 185
+        },
+        {
+          "caller": "WifiCmdAddIf",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 188
+        },
+        {
+          "caller": "WifiCmdAddIf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 190
+        },
+        {
+          "caller": "WifiCmdAddIf",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 193
+        },
+        {
+          "caller": "WifiCmdAddIf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 195
+        },
+        {
+          "caller": "WifiCmdAddIf",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 199
+        },
+        {
+          "caller": "WifiCmdAddIf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 200
+        },
+        {
+          "caller": "WifiCmdAddIf",
+          "callee": "AddIf",
+          "lineNumber": 204
+        },
+        {
+          "caller": "WifiCmdAddIf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 206
+        },
+        {
+          "caller": "WifiCmdAddIf",
+          "callee": "HDF_LOGI",
+          "lineNumber": 208
+        },
+        {
+          "caller": "RemoveIf",
+          "callee": "GetChipDriver",
+          "lineNumber": 215
+        },
+        {
+          "caller": "RemoveIf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 217
+        },
+        {
+          "caller": "RemoveIf",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 221
+        },
+        {
+          "caller": "RemoveIf",
+          "callee": "RemoveIf",
+          "lineNumber": 222
+        },
+        {
+          "caller": "WifiCmdRemoveIf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 234
+        },
+        {
+          "caller": "WifiCmdRemoveIf",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 237
+        },
+        {
+          "caller": "WifiCmdRemoveIf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 239
+        },
+        {
+          "caller": "WifiCmdRemoveIf",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 242
+        },
+        {
+          "caller": "WifiCmdRemoveIf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 244
+        },
+        {
+          "caller": "WifiCmdRemoveIf",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 249
+        },
+        {
+          "caller": "WifiCmdRemoveIf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 250
+        },
+        {
+          "caller": "WifiCmdRemoveIf",
+          "callee": "RemoveIf",
+          "lineNumber": 253
+        },
+        {
+          "caller": "WifiCmdRemoveIf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 255
+        },
+        {
+          "caller": "WifiCmdRemoveIf",
+          "callee": "HDF_LOGI",
+          "lineNumber": 257
+        },
+        {
+          "caller": "SetApWpsP2pIe",
+          "callee": "GetChipDriver",
+          "lineNumber": 264
+        },
+        {
+          "caller": "SetApWpsP2pIe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 266
+        },
+        {
+          "caller": "SetApWpsP2pIe",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 270
+        },
+        {
+          "caller": "SetApWpsP2pIe",
+          "callee": "SetApWpsP2pIe",
+          "lineNumber": 271
+        },
+        {
+          "caller": "WifiCmdSetApWpsP2pIe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 283
+        },
+        {
+          "caller": "WifiCmdSetApWpsP2pIe",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 286
+        },
+        {
+          "caller": "WifiCmdSetApWpsP2pIe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 288
+        },
+        {
+          "caller": "WifiCmdSetApWpsP2pIe",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 291
+        },
+        {
+          "caller": "WifiCmdSetApWpsP2pIe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 293
+        },
+        {
+          "caller": "WifiCmdSetApWpsP2pIe",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 297
+        },
+        {
+          "caller": "WifiCmdSetApWpsP2pIe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 298
+        },
+        {
+          "caller": "WifiCmdSetApWpsP2pIe",
+          "callee": "HdfSbufReadUint8",
+          "lineNumber": 301
+        },
+        {
+          "caller": "WifiCmdSetApWpsP2pIe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 302
+        },
+        {
+          "caller": "WifiCmdSetApWpsP2pIe",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 305
+        },
+        {
+          "caller": "WifiCmdSetApWpsP2pIe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 306
+        },
+        {
+          "caller": "WifiCmdSetApWpsP2pIe",
+          "callee": "SetApWpsP2pIe",
+          "lineNumber": 309
+        },
+        {
+          "caller": "WifiCmdSetApWpsP2pIe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 311
+        },
+        {
+          "caller": "WifiCmdSetApWpsP2pIe",
+          "callee": "HDF_LOGD",
+          "lineNumber": 313
+        },
+        {
+          "caller": "GetDriverFlag",
+          "callee": "GetChipDriver",
+          "lineNumber": 320
+        },
+        {
+          "caller": "GetDriverFlag",
+          "callee": "HDF_LOGE",
+          "lineNumber": 322
+        },
+        {
+          "caller": "GetDriverFlag",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 326
+        },
+        {
+          "caller": "GetDriverFlag",
+          "callee": "GetDriverFlag",
+          "lineNumber": 327
+        },
+        {
+          "caller": "WifiCmdGetDriverFlag",
+          "callee": "HDF_LOGE",
+          "lineNumber": 339
+        },
+        {
+          "caller": "WifiCmdGetDriverFlag",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 342
+        },
+        {
+          "caller": "WifiCmdGetDriverFlag",
+          "callee": "HDF_LOGE",
+          "lineNumber": 344
+        },
+        {
+          "caller": "WifiCmdGetDriverFlag",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 347
+        },
+        {
+          "caller": "WifiCmdGetDriverFlag",
+          "callee": "HDF_LOGE",
+          "lineNumber": 349
+        },
+        {
+          "caller": "WifiCmdGetDriverFlag",
+          "callee": "GetDriverFlag",
+          "lineNumber": 353
+        },
+        {
+          "caller": "WifiCmdGetDriverFlag",
+          "callee": "HDF_LOGE",
+          "lineNumber": 355
+        },
+        {
+          "caller": "WifiCmdGetDriverFlag",
+          "callee": "HdfSbufWriteUint64",
+          "lineNumber": 359
+        },
+        {
+          "caller": "WifiCmdGetDriverFlag",
+          "callee": "HDF_LOGE",
+          "lineNumber": 360
+        },
+        {
+          "caller": "WifiCmdGetDriverFlag",
+          "callee": "HDF_LOGI",
+          "lineNumber": 364
+        },
+        {
+          "caller": "WifiCmdGetDriverFlag",
+          "callee": "OsalMemFree",
+          "lineNumber": 365
+        },
+        {
+          "caller": "P2pInit",
+          "callee": "CreateService",
+          "lineNumber": 389
+        },
+        {
+          "caller": "P2pDeinit",
+          "callee": "Destroy",
+          "lineNumber": 401
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/core/components/p2p/p2p.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 23,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/core/components/softap/ap.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 573,
+      "nonEmptyLines": 539,
+      "callGraph": [
+        {
+          "caller": "ChangeBeacon",
+          "callee": "GetChipDriver",
+          "lineNumber": 27
+        },
+        {
+          "caller": "ChangeBeacon",
+          "callee": "HDF_LOGE",
+          "lineNumber": 29
+        },
+        {
+          "caller": "ChangeBeacon",
+          "callee": "HDF_LOGE",
+          "lineNumber": 33
+        },
+        {
+          "caller": "ChangeBeacon",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 43
+        },
+        {
+          "caller": "ChangeBeacon",
+          "callee": "HDF_LOGD",
+          "lineNumber": 44
+        },
+        {
+          "caller": "ChangeBeacon",
+          "callee": "ConfigBeacon",
+          "lineNumber": 45
+        },
+        {
+          "caller": "StartAp",
+          "callee": "HDF_LOGI",
+          "lineNumber": 54
+        },
+        {
+          "caller": "StartAp",
+          "callee": "GetChipDriver",
+          "lineNumber": 55
+        },
+        {
+          "caller": "StartAp",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "StartAp",
+          "callee": "memcpy_s",
+          "lineNumber": 60
+        },
+        {
+          "caller": "StartAp",
+          "callee": "HDF_LOGE",
+          "lineNumber": 62
+        },
+        {
+          "caller": "StartAp",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 70
+        },
+        {
+          "caller": "StartAp",
+          "callee": "ConfigAp",
+          "lineNumber": 71
+        },
+        {
+          "caller": "StartAp",
+          "callee": "HDF_LOGE",
+          "lineNumber": 73
+        },
+        {
+          "caller": "StartAp",
+          "callee": "ChangeBeacon",
+          "lineNumber": 76
+        },
+        {
+          "caller": "StartAp",
+          "callee": "HDF_LOGE",
+          "lineNumber": 78
+        },
+        {
+          "caller": "StartAp",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 81
+        },
+        {
+          "caller": "StartAp",
+          "callee": "StartAp",
+          "lineNumber": 82
+        },
+        {
+          "caller": "StartAp",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "StartAp",
+          "callee": "HDF_LOGI",
+          "lineNumber": 87
+        },
+        {
+          "caller": "StartAp",
+          "callee": "NetIfSetStatus",
+          "lineNumber": 88
+        },
+        {
+          "caller": "StopAp",
+          "callee": "GetChipDriver",
+          "lineNumber": 94
+        },
+        {
+          "caller": "StopAp",
+          "callee": "HDF_LOGE",
+          "lineNumber": 96
+        },
+        {
+          "caller": "StopAp",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 99
+        },
+        {
+          "caller": "StopAp",
+          "callee": "StopAp",
+          "lineNumber": 100
+        },
+        {
+          "caller": "StopAp",
+          "callee": "HDF_LOGE",
+          "lineNumber": 102
+        },
+        {
+          "caller": "StopAp",
+          "callee": "HDF_LOGI",
+          "lineNumber": 105
+        },
+        {
+          "caller": "StopAp",
+          "callee": "NetIfSetStatus",
+          "lineNumber": 106
+        },
+        {
+          "caller": "DelStation",
+          "callee": "GetChipDriver",
+          "lineNumber": 111
+        },
+        {
+          "caller": "DelStation",
+          "callee": "HDF_LOGE",
+          "lineNumber": 113
+        },
+        {
+          "caller": "DelStation",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 116
+        },
+        {
+          "caller": "DelStation",
+          "callee": "DelStation",
+          "lineNumber": 117
+        },
+        {
+          "caller": "SetCountryCode",
+          "callee": "GetChipDriver",
+          "lineNumber": 122
+        },
+        {
+          "caller": "SetCountryCode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 124
+        },
+        {
+          "caller": "SetCountryCode",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 127
+        },
+        {
+          "caller": "SetCountryCode",
+          "callee": "SetCountryCode",
+          "lineNumber": 128
+        },
+        {
+          "caller": "GetAssociatedStasCount",
+          "callee": "GetChipDriver",
+          "lineNumber": 133
+        },
+        {
+          "caller": "GetAssociatedStasCount",
+          "callee": "HDF_LOGE",
+          "lineNumber": 135
+        },
+        {
+          "caller": "GetAssociatedStasCount",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 138
+        },
+        {
+          "caller": "GetAssociatedStasCount",
+          "callee": "GetAssociatedStasCount",
+          "lineNumber": 139
+        },
+        {
+          "caller": "GetAssociatedStasInfo",
+          "callee": "GetChipDriver",
+          "lineNumber": 144
+        },
+        {
+          "caller": "GetAssociatedStasInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 146
+        },
+        {
+          "caller": "GetAssociatedStasInfo",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 149
+        },
+        {
+          "caller": "GetAssociatedStasInfo",
+          "callee": "GetAssociatedStasInfo",
+          "lineNumber": 150
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 155
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 156
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HDF_LOGI",
+          "lineNumber": 159
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 160
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 161
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 164
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 165
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 168
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 169
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 172
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 173
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 176
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 177
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 180
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 181
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 184
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 185
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 188
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 189
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HdfSbufReadUint8",
+          "lineNumber": 192
+        },
+        {
+          "caller": "WifiFillApSettingsParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 193
+        },
+        {
+          "caller": "WifiCmdSetApInner",
+          "callee": "WifiFillApSettingsParams",
+          "lineNumber": 201
+        },
+        {
+          "caller": "WifiCmdSetApInner",
+          "callee": "HDF_LOGE",
+          "lineNumber": 202
+        },
+        {
+          "caller": "WifiCmdSetApInner",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 205
+        },
+        {
+          "caller": "WifiCmdSetApInner",
+          "callee": "HDF_LOGE",
+          "lineNumber": 206
+        },
+        {
+          "caller": "WifiCmdSetApInner",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 209
+        },
+        {
+          "caller": "WifiCmdSetApInner",
+          "callee": "HDF_LOGE",
+          "lineNumber": 210
+        },
+        {
+          "caller": "WifiCmdSetApInner",
+          "callee": "HdfSbufReadUint8",
+          "lineNumber": 213
+        },
+        {
+          "caller": "WifiCmdSetApInner",
+          "callee": "HDF_LOGE",
+          "lineNumber": 214
+        },
+        {
+          "caller": "WifiCmdSetApInner",
+          "callee": "HdfSbufReadUint8",
+          "lineNumber": 217
+        },
+        {
+          "caller": "WifiCmdSetApInner",
+          "callee": "HDF_LOGE",
+          "lineNumber": 218
+        },
+        {
+          "caller": "WifiCmdSetApInner",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 221
+        },
+        {
+          "caller": "WifiCmdSetApInner",
+          "callee": "HDF_LOGE",
+          "lineNumber": 222
+        },
+        {
+          "caller": "WifiCmdSetApInner",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 225
+        },
+        {
+          "caller": "WifiCmdSetApInner",
+          "callee": "HDF_LOGE",
+          "lineNumber": 226
+        },
+        {
+          "caller": "WifiCmdSetApInner",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 229
+        },
+        {
+          "caller": "WifiCmdSetApInner",
+          "callee": "HDF_LOGE",
+          "lineNumber": 230
+        },
+        {
+          "caller": "WifiCmdSetApInner",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 233
+        },
+        {
+          "caller": "WifiCmdSetApInner",
+          "callee": "HDF_LOGE",
+          "lineNumber": 234
+        },
+        {
+          "caller": "WifiCmdSetAp",
+          "callee": "HDF_LOGE",
+          "lineNumber": 249
+        },
+        {
+          "caller": "WifiCmdSetAp",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 253
+        },
+        {
+          "caller": "WifiCmdSetAp",
+          "callee": "HDF_LOGE",
+          "lineNumber": 255
+        },
+        {
+          "caller": "WifiCmdSetAp",
+          "callee": "WifiCmdSetApInner",
+          "lineNumber": 259
+        },
+        {
+          "caller": "WifiCmdSetAp",
+          "callee": "HDF_LOGE",
+          "lineNumber": 260
+        },
+        {
+          "caller": "WifiCmdSetAp",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 264
+        },
+        {
+          "caller": "WifiCmdSetAp",
+          "callee": "HDF_LOGE",
+          "lineNumber": 266
+        },
+        {
+          "caller": "WifiCmdSetAp",
+          "callee": "StartAp",
+          "lineNumber": 269
+        },
+        {
+          "caller": "WifiCmdSetAp",
+          "callee": "HDF_LOGI",
+          "lineNumber": 270
+        },
+        {
+          "caller": "WifiCmdStopAp",
+          "callee": "HDF_LOGE",
+          "lineNumber": 281
+        },
+        {
+          "caller": "WifiCmdStopAp",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 284
+        },
+        {
+          "caller": "WifiCmdStopAp",
+          "callee": "HDF_LOGE",
+          "lineNumber": 286
+        },
+        {
+          "caller": "WifiCmdStopAp",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 289
+        },
+        {
+          "caller": "WifiCmdStopAp",
+          "callee": "HDF_LOGE",
+          "lineNumber": 291
+        },
+        {
+          "caller": "WifiCmdStopAp",
+          "callee": "HDF_LOGI",
+          "lineNumber": 294
+        },
+        {
+          "caller": "WifiCmdStopAp",
+          "callee": "StopAp",
+          "lineNumber": 295
+        },
+        {
+          "caller": "WifiCmdChangeBeacon",
+          "callee": "HDF_LOGE",
+          "lineNumber": 306
+        },
+        {
+          "caller": "WifiCmdChangeBeacon",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 309
+        },
+        {
+          "caller": "WifiCmdChangeBeacon",
+          "callee": "HDF_LOGE",
+          "lineNumber": 311
+        },
+        {
+          "caller": "WifiCmdChangeBeacon",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 314
+        },
+        {
+          "caller": "WifiCmdChangeBeacon",
+          "callee": "HDF_LOGE",
+          "lineNumber": 315
+        },
+        {
+          "caller": "WifiCmdChangeBeacon",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 318
+        },
+        {
+          "caller": "WifiCmdChangeBeacon",
+          "callee": "HDF_LOGE",
+          "lineNumber": 319
+        },
+        {
+          "caller": "WifiCmdChangeBeacon",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 322
+        },
+        {
+          "caller": "WifiCmdChangeBeacon",
+          "callee": "HDF_LOGE",
+          "lineNumber": 323
+        },
+        {
+          "caller": "WifiCmdChangeBeacon",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 326
+        },
+        {
+          "caller": "WifiCmdChangeBeacon",
+          "callee": "HDF_LOGE",
+          "lineNumber": 327
+        },
+        {
+          "caller": "WifiCmdChangeBeacon",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 330
+        },
+        {
+          "caller": "WifiCmdChangeBeacon",
+          "callee": "HDF_LOGE",
+          "lineNumber": 332
+        },
+        {
+          "caller": "WifiCmdChangeBeacon",
+          "callee": "HDF_LOGI",
+          "lineNumber": 335
+        },
+        {
+          "caller": "WifiCmdChangeBeacon",
+          "callee": "ChangeBeacon",
+          "lineNumber": 336
+        },
+        {
+          "caller": "WifiCmdStaRemove",
+          "callee": "HDF_LOGE",
+          "lineNumber": 349
+        },
+        {
+          "caller": "WifiCmdStaRemove",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 352
+        },
+        {
+          "caller": "WifiCmdStaRemove",
+          "callee": "HDF_LOGE",
+          "lineNumber": 354
+        },
+        {
+          "caller": "WifiCmdStaRemove",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 357
+        },
+        {
+          "caller": "WifiCmdStaRemove",
+          "callee": "HDF_LOGE",
+          "lineNumber": 359
+        },
+        {
+          "caller": "WifiCmdStaRemove",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 364
+        },
+        {
+          "caller": "WifiCmdStaRemove",
+          "callee": "HDF_LOGE",
+          "lineNumber": 365
+        },
+        {
+          "caller": "WifiCmdStaRemove",
+          "callee": "DelStation",
+          "lineNumber": 368
+        },
+        {
+          "caller": "WifiCmdStaRemove",
+          "callee": "HDF_LOGI",
+          "lineNumber": 369
+        },
+        {
+          "caller": "GetAssociatedStas",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 377
+        },
+        {
+          "caller": "GetAssociatedStas",
+          "callee": "HDF_LOGE",
+          "lineNumber": 379
+        },
+        {
+          "caller": "GetAssociatedStas",
+          "callee": "GetAssociatedStasInfo",
+          "lineNumber": 382
+        },
+        {
+          "caller": "GetAssociatedStas",
+          "callee": "HDF_LOGE",
+          "lineNumber": 384
+        },
+        {
+          "caller": "GetAssociatedStas",
+          "callee": "OsalMemFree",
+          "lineNumber": 385
+        },
+        {
+          "caller": "GetAssociatedStas",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 388
+        },
+        {
+          "caller": "GetAssociatedStas",
+          "callee": "HDF_LOGE",
+          "lineNumber": 389
+        },
+        {
+          "caller": "GetAssociatedStas",
+          "callee": "OsalMemFree",
+          "lineNumber": 390
+        },
+        {
+          "caller": "GetAssociatedStas",
+          "callee": "OsalMemFree",
+          "lineNumber": 393
+        },
+        {
+          "caller": "WifiCmdGetAssociatedStas",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 407
+        },
+        {
+          "caller": "WifiCmdGetAssociatedStas",
+          "callee": "HDF_LOGE",
+          "lineNumber": 409
+        },
+        {
+          "caller": "WifiCmdGetAssociatedStas",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 412
+        },
+        {
+          "caller": "WifiCmdGetAssociatedStas",
+          "callee": "HDF_LOGE",
+          "lineNumber": 414
+        },
+        {
+          "caller": "WifiCmdGetAssociatedStas",
+          "callee": "GetAssociatedStasCount",
+          "lineNumber": 417
+        },
+        {
+          "caller": "WifiCmdGetAssociatedStas",
+          "callee": "HDF_LOGE",
+          "lineNumber": 419
+        },
+        {
+          "caller": "WifiCmdGetAssociatedStas",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 422
+        },
+        {
+          "caller": "WifiCmdGetAssociatedStas",
+          "callee": "HDF_LOGE",
+          "lineNumber": 423
+        },
+        {
+          "caller": "WifiCmdGetAssociatedStas",
+          "callee": "GetAssociatedStas",
+          "lineNumber": 429
+        },
+        {
+          "caller": "WifiCmdGetAssociatedStas",
+          "callee": "HDF_LOGE",
+          "lineNumber": 431
+        },
+        {
+          "caller": "WifiCmdSetCountryCode",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 447
+        },
+        {
+          "caller": "WifiCmdSetCountryCode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 449
+        },
+        {
+          "caller": "WifiCmdSetCountryCode",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 452
+        },
+        {
+          "caller": "WifiCmdSetCountryCode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 454
+        },
+        {
+          "caller": "WifiCmdSetCountryCode",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 457
+        },
+        {
+          "caller": "WifiCmdSetCountryCode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 458
+        },
+        {
+          "caller": "WifiCmdSetCountryCode",
+          "callee": "SetCountryCode",
+          "lineNumber": 461
+        },
+        {
+          "caller": "WifiCmdSetCountryCode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 463
+        },
+        {
+          "caller": "OpsGetApBandwidth",
+          "callee": "HDF_LOGE",
+          "lineNumber": 473
+        },
+        {
+          "caller": "OpsGetApBandwidth",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 476
+        },
+        {
+          "caller": "OpsGetApBandwidth",
+          "callee": "HDF_LOGE",
+          "lineNumber": 478
+        },
+        {
+          "caller": "OpsGetApBandwidth",
+          "callee": "GetChipDriver",
+          "lineNumber": 481
+        },
+        {
+          "caller": "OpsGetApBandwidth",
+          "callee": "HDF_LOGE",
+          "lineNumber": 483
+        },
+        {
+          "caller": "WifiCmdGetApBandwidth",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 502
+        },
+        {
+          "caller": "WifiCmdGetApBandwidth",
+          "callee": "HDF_LOGE",
+          "lineNumber": 504
+        },
+        {
+          "caller": "WifiCmdGetApBandwidth",
+          "callee": "OpsGetApBandwidth",
+          "lineNumber": 507
+        },
+        {
+          "caller": "WifiCmdGetApBandwidth",
+          "callee": "HDF_LOGE",
+          "lineNumber": 509
+        },
+        {
+          "caller": "WifiCmdGetApBandwidth",
+          "callee": "HDF_LOGI",
+          "lineNumber": 512
+        },
+        {
+          "caller": "WifiCmdGetApBandwidth",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 513
+        },
+        {
+          "caller": "WifiCmdGetApBandwidth",
+          "callee": "HDF_LOGE",
+          "lineNumber": 514
+        },
+        {
+          "caller": "ApInit",
+          "callee": "CreateService",
+          "lineNumber": 542
+        },
+        {
+          "caller": "ApDeinit",
+          "callee": "Destroy",
+          "lineNumber": 554
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/core/components/softap/ap.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 23,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/core/components/sta/sta.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 675,
+      "nonEmptyLines": 633,
+      "callGraph": [
+        {
+          "caller": "Connect",
+          "callee": "GetChipDriver",
+          "lineNumber": 26
+        },
+        {
+          "caller": "Connect",
+          "callee": "HDF_LOGE",
+          "lineNumber": 28
+        },
+        {
+          "caller": "Connect",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 31
+        },
+        {
+          "caller": "Connect",
+          "callee": "Connect",
+          "lineNumber": 32
+        },
+        {
+          "caller": "Disconnect",
+          "callee": "GetChipDriver",
+          "lineNumber": 37
+        },
+        {
+          "caller": "Disconnect",
+          "callee": "HDF_LOGE",
+          "lineNumber": 39
+        },
+        {
+          "caller": "Disconnect",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 42
+        },
+        {
+          "caller": "Disconnect",
+          "callee": "Disconnect",
+          "lineNumber": 43
+        },
+        {
+          "caller": "ScanAll",
+          "callee": "GetChipDriver",
+          "lineNumber": 48
+        },
+        {
+          "caller": "ScanAll",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "ScanAll",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 53
+        },
+        {
+          "caller": "ScanAll",
+          "callee": "HDF_LOGI",
+          "lineNumber": 54
+        },
+        {
+          "caller": "ScanAll",
+          "callee": "StartScan",
+          "lineNumber": 55
+        },
+        {
+          "caller": "AbortScan",
+          "callee": "GetChipDriver",
+          "lineNumber": 60
+        },
+        {
+          "caller": "AbortScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 62
+        },
+        {
+          "caller": "AbortScan",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 65
+        },
+        {
+          "caller": "AbortScan",
+          "callee": "AbortScan",
+          "lineNumber": 66
+        },
+        {
+          "caller": "WifiFillScanParam",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 72
+        },
+        {
+          "caller": "WifiFillScanParam",
+          "callee": "HDF_LOGE",
+          "lineNumber": 73
+        },
+        {
+          "caller": "WifiFillScanParam",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 76
+        },
+        {
+          "caller": "WifiFillScanParam",
+          "callee": "HDF_LOGE",
+          "lineNumber": 77
+        },
+        {
+          "caller": "WifiFillScanParam",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 81
+        },
+        {
+          "caller": "WifiFillScanParam",
+          "callee": "HDF_LOGE",
+          "lineNumber": 82
+        },
+        {
+          "caller": "WifiFillScanParam",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 86
+        },
+        {
+          "caller": "WifiFillScanParam",
+          "callee": "HDF_LOGE",
+          "lineNumber": 87
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 120
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 121
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 124
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 125
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 128
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 129
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 132
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 133
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HdfSbufReadUint8",
+          "lineNumber": 136
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 137
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HdfSbufReadUint8",
+          "lineNumber": 140
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 141
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HdfSbufReadUint8",
+          "lineNumber": 144
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 145
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HdfSbufReadUint8",
+          "lineNumber": 148
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 149
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 152
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 153
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 156
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 157
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 161
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "WifiValidIeAttr",
+          "lineNumber": 164
+        },
+        {
+          "caller": "WifiFillAssocParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 165
+        },
+        {
+          "caller": "WifiSetAssocParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 180
+        },
+        {
+          "caller": "WifiSetAssocParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 187
+        },
+        {
+          "caller": "WifiSetAssocParams",
+          "callee": "memcpy_s",
+          "lineNumber": 196
+        },
+        {
+          "caller": "WifiSetAssocParams",
+          "callee": "HDF_LOGE",
+          "lineNumber": 197
+        },
+        {
+          "caller": "WifiCmdAssoc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 214
+        },
+        {
+          "caller": "WifiCmdAssoc",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 217
+        },
+        {
+          "caller": "WifiCmdAssoc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 219
+        },
+        {
+          "caller": "WifiCmdAssoc",
+          "callee": "WifiFillAssocParams",
+          "lineNumber": 222
+        },
+        {
+          "caller": "WifiCmdAssoc",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 225
+        },
+        {
+          "caller": "WifiCmdAssoc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 226
+        },
+        {
+          "caller": "WifiCmdAssoc",
+          "callee": "WifiSetAssocParams",
+          "lineNumber": 229
+        },
+        {
+          "caller": "WifiCmdAssoc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 230
+        },
+        {
+          "caller": "WifiCmdAssoc",
+          "callee": "GetHwCapability",
+          "lineNumber": 233
+        },
+        {
+          "caller": "WifiCmdAssoc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 235
+        },
+        {
+          "caller": "WifiCmdAssoc",
+          "callee": "HDF_LOGI",
+          "lineNumber": 240
+        },
+        {
+          "caller": "WifiCmdAssoc",
+          "callee": "Connect",
+          "lineNumber": 241
+        },
+        {
+          "caller": "WifiCmdAssoc",
+          "callee": "HDF_LOGE",
+          "lineNumber": 243
+        },
+        {
+          "caller": "WifiCmdAssoc",
+          "callee": "Release",
+          "lineNumber": 248
+        },
+        {
+          "caller": "WifiCmdAssoc",
+          "callee": "HDF_LOGI",
+          "lineNumber": 251
+        },
+        {
+          "caller": "WifiCmdDisconnect",
+          "callee": "HDF_LOGE",
+          "lineNumber": 264
+        },
+        {
+          "caller": "WifiCmdDisconnect",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 267
+        },
+        {
+          "caller": "WifiCmdDisconnect",
+          "callee": "HDF_LOGE",
+          "lineNumber": 269
+        },
+        {
+          "caller": "WifiCmdDisconnect",
+          "callee": "HdfSbufReadUint16",
+          "lineNumber": 272
+        },
+        {
+          "caller": "WifiCmdDisconnect",
+          "callee": "HDF_LOGE",
+          "lineNumber": 273
+        },
+        {
+          "caller": "WifiCmdDisconnect",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 276
+        },
+        {
+          "caller": "WifiCmdDisconnect",
+          "callee": "HDF_LOGE",
+          "lineNumber": 278
+        },
+        {
+          "caller": "WifiCmdDisconnect",
+          "callee": "HDF_LOGW",
+          "lineNumber": 281
+        },
+        {
+          "caller": "WifiCmdDisconnect",
+          "callee": "Disconnect",
+          "lineNumber": 282
+        },
+        {
+          "caller": "WifiCmdDisconnect",
+          "callee": "HDF_LOGE",
+          "lineNumber": 284
+        },
+        {
+          "caller": "WifiCmdDisconnect",
+          "callee": "HDF_LOGI",
+          "lineNumber": 286
+        },
+        {
+          "caller": "WifiCmdScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 299
+        },
+        {
+          "caller": "WifiCmdScan",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 302
+        },
+        {
+          "caller": "WifiCmdScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 304
+        },
+        {
+          "caller": "WifiCmdScan",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 307
+        },
+        {
+          "caller": "WifiCmdScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 309
+        },
+        {
+          "caller": "WifiCmdScan",
+          "callee": "WifiFillScanParam",
+          "lineNumber": 312
+        },
+        {
+          "caller": "WifiCmdScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 314
+        },
+        {
+          "caller": "WifiCmdScan",
+          "callee": "ScanAll",
+          "lineNumber": 317
+        },
+        {
+          "caller": "WifiCmdScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 319
+        },
+        {
+          "caller": "WifiCmdScan",
+          "callee": "HDF_LOGI",
+          "lineNumber": 321
+        },
+        {
+          "caller": "WifiCmdAbortScan",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 329
+        },
+        {
+          "caller": "WifiCmdAbortScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 333
+        },
+        {
+          "caller": "WifiCmdAbortScan",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 336
+        },
+        {
+          "caller": "WifiCmdAbortScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 338
+        },
+        {
+          "caller": "WifiCmdAbortScan",
+          "callee": "AbortScan",
+          "lineNumber": 341
+        },
+        {
+          "caller": "WifiCmdAbortScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 343
+        },
+        {
+          "caller": "WifiCmdSetScanningMacAddress",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 363
+        },
+        {
+          "caller": "WifiCmdSetScanningMacAddress",
+          "callee": "HDF_LOGE",
+          "lineNumber": 365
+        },
+        {
+          "caller": "WifiCmdSetScanningMacAddress",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 368
+        },
+        {
+          "caller": "WifiCmdSetScanningMacAddress",
+          "callee": "HDF_LOGE",
+          "lineNumber": 370
+        },
+        {
+          "caller": "WifiCmdSetScanningMacAddress",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 373
+        },
+        {
+          "caller": "WifiCmdSetScanningMacAddress",
+          "callee": "HDF_LOGE",
+          "lineNumber": 375
+        },
+        {
+          "caller": "WifiCmdSetScanningMacAddress",
+          "callee": "GetChipDriver",
+          "lineNumber": 378
+        },
+        {
+          "caller": "WifiCmdSetScanningMacAddress",
+          "callee": "HDF_LOGE",
+          "lineNumber": 380
+        },
+        {
+          "caller": "WifiCmdSetScanningMacAddress",
+          "callee": "RETURN_IF_CHIPOPS_NOT_IMPLEMENT",
+          "lineNumber": 383
+        },
+        {
+          "caller": "WifiCmdSetScanningMacAddress",
+          "callee": "SetScanningMacAddress",
+          "lineNumber": 384
+        },
+        {
+          "caller": "WifiCmdSetScanningMacAddress",
+          "callee": "HDF_LOGE",
+          "lineNumber": 386
+        },
+        {
+          "caller": "WifiCmdSetScanningMacAddress",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 390
+        },
+        {
+          "caller": "WifiCmdSetScanningMacAddress",
+          "callee": "HDF_LOGE",
+          "lineNumber": 391
+        },
+        {
+          "caller": "HdfCmdfillPnoSettings",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 401
+        },
+        {
+          "caller": "HdfCmdfillPnoSettings",
+          "callee": "HDF_LOGE",
+          "lineNumber": 402
+        },
+        {
+          "caller": "HdfCmdfillPnoSettings",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 405
+        },
+        {
+          "caller": "HdfCmdfillPnoSettings",
+          "callee": "HDF_LOGE",
+          "lineNumber": 406
+        },
+        {
+          "caller": "HdfCmdfillPnoSettings",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 409
+        },
+        {
+          "caller": "HdfCmdfillPnoSettings",
+          "callee": "HDF_LOGE",
+          "lineNumber": 410
+        },
+        {
+          "caller": "HdfCmdfillPnoSettings",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 413
+        },
+        {
+          "caller": "HdfCmdfillPnoSettings",
+          "callee": "HDF_LOGE",
+          "lineNumber": 414
+        },
+        {
+          "caller": "HdfCmdfillPnoSettings",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 417
+        },
+        {
+          "caller": "HdfCmdfillPnoSettings",
+          "callee": "HDF_LOGE",
+          "lineNumber": 418
+        },
+        {
+          "caller": "HdfCmdfillPnoSettings",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 422
+        },
+        {
+          "caller": "HdfCmdfillPnoSettings",
+          "callee": "HDF_LOGE",
+          "lineNumber": 424
+        },
+        {
+          "caller": "HdfCmdfillPnoSettings",
+          "callee": "HdfSbufReadUint8",
+          "lineNumber": 428
+        },
+        {
+          "caller": "HdfCmdfillPnoSettings",
+          "callee": "HDF_LOGE",
+          "lineNumber": 429
+        },
+        {
+          "caller": "HdfCmdfillPnoSettings",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 432
+        },
+        {
+          "caller": "HdfCmdfillPnoSettings",
+          "callee": "HDF_LOGE",
+          "lineNumber": 433
+        },
+        {
+          "caller": "HdfCmdfillPnoSettings",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 437
+        },
+        {
+          "caller": "HdfCmdfillPnoSettings",
+          "callee": "HDF_LOGE",
+          "lineNumber": 439
+        },
+        {
+          "caller": "HdfWlanStartPnoScan",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 452
+        },
+        {
+          "caller": "HdfWlanStartPnoScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 454
+        },
+        {
+          "caller": "HdfWlanStartPnoScan",
+          "callee": "GetChipDriver",
+          "lineNumber": 457
+        },
+        {
+          "caller": "HdfWlanStartPnoScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 459
+        },
+        {
+          "caller": "HdfWlanStartPnoScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 463
+        },
+        {
+          "caller": "HdfWlanStartPnoScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 467
+        },
+        {
+          "caller": "HdfWlanStartPnoScan",
+          "callee": "StartPnoScan",
+          "lineNumber": 470
+        },
+        {
+          "caller": "HdfPnosettingsFree",
+          "callee": "HDF_LOGE",
+          "lineNumber": 476
+        },
+        {
+          "caller": "HdfPnosettingsFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 480
+        },
+        {
+          "caller": "HdfPnosettingsFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 483
+        },
+        {
+          "caller": "WifiCmdStartPnoScan",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 496
+        },
+        {
+          "caller": "WifiCmdStartPnoScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 498
+        },
+        {
+          "caller": "WifiCmdStartPnoScan",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 501
+        },
+        {
+          "caller": "WifiCmdStartPnoScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 503
+        },
+        {
+          "caller": "WifiCmdStartPnoScan",
+          "callee": "HdfCmdfillPnoSettings",
+          "lineNumber": 506
+        },
+        {
+          "caller": "WifiCmdStartPnoScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 508
+        },
+        {
+          "caller": "WifiCmdStartPnoScan",
+          "callee": "HdfPnosettingsFree",
+          "lineNumber": 509
+        },
+        {
+          "caller": "WifiCmdStartPnoScan",
+          "callee": "HdfWlanStartPnoScan",
+          "lineNumber": 512
+        },
+        {
+          "caller": "WifiCmdStartPnoScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 514
+        },
+        {
+          "caller": "WifiCmdStartPnoScan",
+          "callee": "HdfPnosettingsFree",
+          "lineNumber": 516
+        },
+        {
+          "caller": "HdfWlanStopPnoScan",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 525
+        },
+        {
+          "caller": "HdfWlanStopPnoScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 527
+        },
+        {
+          "caller": "HdfWlanStopPnoScan",
+          "callee": "GetChipDriver",
+          "lineNumber": 530
+        },
+        {
+          "caller": "HdfWlanStopPnoScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 532
+        },
+        {
+          "caller": "HdfWlanStopPnoScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 536
+        },
+        {
+          "caller": "HdfWlanStopPnoScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 541
+        },
+        {
+          "caller": "HdfWlanStopPnoScan",
+          "callee": "StopPnoScan",
+          "lineNumber": 544
+        },
+        {
+          "caller": "WifiCmdStopPnoScan",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 557
+        },
+        {
+          "caller": "WifiCmdStopPnoScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 559
+        },
+        {
+          "caller": "WifiCmdStopPnoScan",
+          "callee": "HdfWlanStopPnoScan",
+          "lineNumber": 562
+        },
+        {
+          "caller": "WifiCmdStopPnoScan",
+          "callee": "HDF_LOGE",
+          "lineNumber": 564
+        },
+        {
+          "caller": "HdfWlanGetSignalPollInfo",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 574
+        },
+        {
+          "caller": "HdfWlanGetSignalPollInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 576
+        },
+        {
+          "caller": "HdfWlanGetSignalPollInfo",
+          "callee": "GetChipDriver",
+          "lineNumber": 579
+        },
+        {
+          "caller": "HdfWlanGetSignalPollInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 581
+        },
+        {
+          "caller": "HdfWlanGetSignalPollInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 585
+        },
+        {
+          "caller": "HdfWlanGetSignalPollInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 589
+        },
+        {
+          "caller": "HdfWlanGetSignalPollInfo",
+          "callee": "GetSignalPollInfo",
+          "lineNumber": 592
+        },
+        {
+          "caller": "WifiCmdGetSignalPollInfo",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 605
+        },
+        {
+          "caller": "WifiCmdGetSignalPollInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 607
+        },
+        {
+          "caller": "WifiCmdGetSignalPollInfo",
+          "callee": "HdfWlanGetSignalPollInfo",
+          "lineNumber": 610
+        },
+        {
+          "caller": "WifiCmdGetSignalPollInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 612
+        },
+        {
+          "caller": "WifiCmdGetSignalPollInfo",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 615
+        },
+        {
+          "caller": "WifiCmdGetSignalPollInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 616
+        },
+        {
+          "caller": "StaInit",
+          "callee": "CreateService",
+          "lineNumber": 643
+        },
+        {
+          "caller": "StaInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 645
+        },
+        {
+          "caller": "StaDeinit",
+          "callee": "Destroy",
+          "lineNumber": 656
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/core/components/sta/sta.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 24,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/core/hdf_wifi_core.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 568,
+      "nonEmptyLines": 512,
+      "functions": [
+        {
+          "name": "HdfWifiGetBusIdx",
+          "startLine": 27,
+          "endLine": 35,
+          "params": []
+        },
+        {
+          "name": "HdfWlanBusInit",
+          "startLine": 41,
+          "endLine": 80,
+          "params": [
+            "data",
+            "busConfig"
+          ]
+        },
+        {
+          "name": "HdfWifiDriverBind",
+          "startLine": 82,
+          "endLine": 110,
+          "params": [
+            "dev"
+          ]
+        },
+        {
+          "name": "HdfWlanGetConfig",
+          "startLine": 124,
+          "endLine": 136,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HdfWlanPowerOnProcess",
+          "startLine": 138,
+          "endLine": 151,
+          "params": [
+            "powerMgr"
+          ]
+        },
+        {
+          "name": "HdfWlanResetProcess",
+          "startLine": 152,
+          "endLine": 164,
+          "params": [
+            "resetMgr"
+          ]
+        },
+        {
+          "name": "HdfWlanDeinitInterface",
+          "startLine": 182,
+          "endLine": 221,
+          "params": [
+            "device",
+            "ifName",
+            "factory"
+          ]
+        },
+        {
+          "name": "HdfWlanInitInterface",
+          "startLine": 223,
+          "endLine": 277,
+          "params": [
+            "device",
+            "factory",
+            "index"
+          ]
+        },
+        {
+          "name": "HdfWlanDeinitInterfaces",
+          "startLine": 279,
+          "endLine": 303,
+          "params": [
+            "device",
+            "chipDriverFact"
+          ]
+        },
+        {
+          "name": "HdfWlanInitInterfaces",
+          "startLine": 307,
+          "endLine": 320,
+          "params": [
+            "device",
+            "chipDriverFact"
+          ]
+        },
+        {
+          "name": "ReleaseWlanDevice",
+          "startLine": 322,
+          "endLine": 337,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HdfWifiDeinitDevice",
+          "startLine": 384,
+          "endLine": 407,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HdfWifiInitDevice",
+          "startLine": 409,
+          "endLine": 434,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HdfWlanInitThread",
+          "startLine": 437,
+          "endLine": 486,
+          "params": [
+            "para"
+          ]
+        },
+        {
+          "name": "HdfWlanScanAndInitThread",
+          "startLine": 488,
+          "endLine": 510,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HdfWlanMainInit",
+          "startLine": 513,
+          "endLine": 544,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HdfWlanDriverRelease",
+          "startLine": 546,
+          "endLine": 557,
+          "params": [
+            "object"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 559,
+          "endLine": 559,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfWifiGetBusIdx",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "HdfWifiDeinitDevice",
+          "line": 384,
+          "isDefault": false
+        },
+        {
+          "name": "HdfWifiInitDevice",
+          "line": 409,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 559,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfWifiGetBusIdx",
+          "callee": "HdfWlanGetModuleConfigRoot",
+          "lineNumber": 30
+        },
+        {
+          "caller": "HdfWlanBusInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 47
+        },
+        {
+          "caller": "HdfWlanBusInit",
+          "callee": "HDF_LOGW",
+          "lineNumber": 53
+        },
+        {
+          "caller": "HdfWlanBusInit",
+          "callee": "HdfWlanCreateBusManager",
+          "lineNumber": 55
+        },
+        {
+          "caller": "HdfWlanBusInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "HdfWlanBusInit",
+          "callee": "HdfWlanGetModuleConfigRoot",
+          "lineNumber": 65
+        },
+        {
+          "caller": "HdfWlanBusInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 67
+        },
+        {
+          "caller": "HdfWlanBusInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 73
+        },
+        {
+          "caller": "HdfWifiDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 91
+        },
+        {
+          "caller": "HdfWifiDriverBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 94
+        },
+        {
+          "caller": "HdfWifiDriverBind",
+          "callee": "StartMessageRouter",
+          "lineNumber": 95
+        },
+        {
+          "caller": "HdfWifiDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 97
+        },
+        {
+          "caller": "HdfWifiDriverBind",
+          "callee": "EnableDefaultDispatcher",
+          "lineNumber": 101
+        },
+        {
+          "caller": "HdfWifiDriverBind",
+          "callee": "ShutdownMessageRouter",
+          "lineNumber": 103
+        },
+        {
+          "caller": "HdfWifiDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 104
+        },
+        {
+          "caller": "HdfWifiDriverBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 108
+        },
+        {
+          "caller": "HdfWlanGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 127
+        },
+        {
+          "caller": "HdfWlanGetConfig",
+          "callee": "HdfParseWlanConfig",
+          "lineNumber": 130
+        },
+        {
+          "caller": "HdfWlanGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 131
+        },
+        {
+          "caller": "HdfWlanGetConfig",
+          "callee": "HDF_LOGI",
+          "lineNumber": 134
+        },
+        {
+          "caller": "HdfWlanPowerOnProcess",
+          "callee": "HDF_LOGE",
+          "lineNumber": 141
+        },
+        {
+          "caller": "HdfWlanPowerOnProcess",
+          "callee": "On",
+          "lineNumber": 145
+        },
+        {
+          "caller": "HdfWlanPowerOnProcess",
+          "callee": "HDF_LOGE",
+          "lineNumber": 146
+        },
+        {
+          "caller": "HdfWlanPowerOnProcess",
+          "callee": "HDF_LOGI",
+          "lineNumber": 149
+        },
+        {
+          "caller": "HdfWlanResetProcess",
+          "callee": "HDF_LOGE",
+          "lineNumber": 155
+        },
+        {
+          "caller": "HdfWlanResetProcess",
+          "callee": "Reset",
+          "lineNumber": 158
+        },
+        {
+          "caller": "HdfWlanResetProcess",
+          "callee": "HDF_LOGE",
+          "lineNumber": 159
+        },
+        {
+          "caller": "HdfWlanResetProcess",
+          "callee": "HDF_LOGI",
+          "lineNumber": 162
+        },
+        {
+          "caller": "HdfWlanDeinitInterface",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 189
+        },
+        {
+          "caller": "HdfWlanDeinitInterface",
+          "callee": "HDF_LOGW",
+          "lineNumber": 191
+        },
+        {
+          "caller": "HdfWlanDeinitInterface",
+          "callee": "GetChipDriver",
+          "lineNumber": 194
+        },
+        {
+          "caller": "HdfWlanDeinitInterface",
+          "callee": "HDF_LOGE",
+          "lineNumber": 196
+        },
+        {
+          "caller": "HdfWlanDeinitInterface",
+          "callee": "deinit",
+          "lineNumber": 199
+        },
+        {
+          "caller": "HdfWlanDeinitInterface",
+          "callee": "HDF_LOGE",
+          "lineNumber": 201
+        },
+        {
+          "caller": "HdfWlanDeinitInterface",
+          "callee": "NetDeviceGetInstByName",
+          "lineNumber": 205
+        },
+        {
+          "caller": "HdfWlanDeinitInterface",
+          "callee": "ReleasePlatformNetDevice",
+          "lineNumber": 206
+        },
+        {
+          "caller": "HdfWlanDeinitInterface",
+          "callee": "HDF_LOGE",
+          "lineNumber": 208
+        },
+        {
+          "caller": "HdfWlanDeinitInterface",
+          "callee": "HDF_LOGW",
+          "lineNumber": 212
+        },
+        {
+          "caller": "HdfWlanDeinitInterface",
+          "callee": "Release",
+          "lineNumber": 216
+        },
+        {
+          "caller": "HdfWlanDeinitInterface",
+          "callee": "HDF_LOGI",
+          "lineNumber": 219
+        },
+        {
+          "caller": "HdfWlanInitInterface",
+          "callee": "HDF_LOGI",
+          "lineNumber": 229
+        },
+        {
+          "caller": "HdfWlanInitInterface",
+          "callee": "Build",
+          "lineNumber": 231
+        },
+        {
+          "caller": "HdfWlanInitInterface",
+          "callee": "HDF_LOGE",
+          "lineNumber": 233
+        },
+        {
+          "caller": "HdfWlanInitInterface",
+          "callee": "HDF_LOGI",
+          "lineNumber": 239
+        },
+        {
+          "caller": "HdfWlanInitInterface",
+          "callee": "AllocPlatformNetDevice",
+          "lineNumber": 244
+        },
+        {
+          "caller": "HdfWlanInitInterface",
+          "callee": "HDF_LOGE",
+          "lineNumber": 246
+        },
+        {
+          "caller": "HdfWlanInitInterface",
+          "callee": "GetPlatformData",
+          "lineNumber": 250
+        },
+        {
+          "caller": "HdfWlanInitInterface",
+          "callee": "HDF_LOGE",
+          "lineNumber": 252
+        },
+        {
+          "caller": "HdfWlanInitInterface",
+          "callee": "init",
+          "lineNumber": 258
+        },
+        {
+          "caller": "HdfWlanInitInterface",
+          "callee": "HDF_LOGE",
+          "lineNumber": 260
+        },
+        {
+          "caller": "HdfWlanInitInterface",
+          "callee": "Release",
+          "lineNumber": 270
+        },
+        {
+          "caller": "HdfWlanInitInterface",
+          "callee": "ReleasePlatformNetDevice",
+          "lineNumber": 273
+        },
+        {
+          "caller": "HdfWlanDeinitInterfaces",
+          "callee": "HdfWlanGetIfNames",
+          "lineNumber": 286
+        },
+        {
+          "caller": "HdfWlanDeinitInterfaces",
+          "callee": "HDF_LOGE",
+          "lineNumber": 288
+        },
+        {
+          "caller": "HdfWlanDeinitInterfaces",
+          "callee": "HdfWlanDeinitInterface",
+          "lineNumber": 293
+        },
+        {
+          "caller": "HdfWlanDeinitInterfaces",
+          "callee": "HDF_LOGE",
+          "lineNumber": 295
+        },
+        {
+          "caller": "HdfWlanDeinitInterfaces",
+          "callee": "OsalMemFree",
+          "lineNumber": 299
+        },
+        {
+          "caller": "HdfWlanDeinitInterfaces",
+          "callee": "HDF_LOGI",
+          "lineNumber": 301
+        },
+        {
+          "caller": "HdfWlanInitInterfaces",
+          "callee": "GetMaxIFCount",
+          "lineNumber": 311
+        },
+        {
+          "caller": "HdfWlanInitInterfaces",
+          "callee": "HdfWlanInitInterface",
+          "lineNumber": 313
+        },
+        {
+          "caller": "HdfWlanInitInterfaces",
+          "callee": "HDF_LOGE",
+          "lineNumber": 315
+        },
+        {
+          "caller": "HdfWlanInitInterfaces",
+          "callee": "HDF_LOGI",
+          "lineNumber": 318
+        },
+        {
+          "caller": "ReleaseWlanDevice",
+          "callee": "Release",
+          "lineNumber": 325
+        },
+        {
+          "caller": "ReleaseWlanDevice",
+          "callee": "Release",
+          "lineNumber": 329
+        },
+        {
+          "caller": "ReleaseWlanDevice",
+          "callee": "deInit",
+          "lineNumber": 333
+        },
+        {
+          "caller": "ReleaseWlanDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 336
+        },
+        {
+          "caller": "HdfWifiDeinitDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 389
+        },
+        {
+          "caller": "HdfWifiDeinitDevice",
+          "callee": "HdfWlanGetDriverFactory",
+          "lineNumber": 392
+        },
+        {
+          "caller": "HdfWifiDeinitDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 394
+        },
+        {
+          "caller": "HdfWifiDeinitDevice",
+          "callee": "HdfWlanDeinitInterfaces",
+          "lineNumber": 397
+        },
+        {
+          "caller": "HdfWifiDeinitDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 399
+        },
+        {
+          "caller": "HdfWifiDeinitDevice",
+          "callee": "DeinitChip",
+          "lineNumber": 404
+        },
+        {
+          "caller": "HdfWifiInitDevice",
+          "callee": "HdfWlanGetDriverFactory",
+          "lineNumber": 414
+        },
+        {
+          "caller": "HdfWifiInitDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 416
+        },
+        {
+          "caller": "HdfWifiInitDevice",
+          "callee": "InitChip",
+          "lineNumber": 420
+        },
+        {
+          "caller": "HdfWifiInitDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 422
+        },
+        {
+          "caller": "HdfWifiInitDevice",
+          "callee": "HdfWlanInitInterfaces",
+          "lineNumber": 427
+        },
+        {
+          "caller": "HdfWifiInitDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 429
+        },
+        {
+          "caller": "HdfWifiInitDevice",
+          "callee": "HDF_LOGD",
+          "lineNumber": 431
+        },
+        {
+          "caller": "HdfWlanInitThread",
+          "callee": "OsalSleep",
+          "lineNumber": 447
+        },
+        {
+          "caller": "HdfWlanInitThread",
+          "callee": "HDF_LOGI",
+          "lineNumber": 448
+        },
+        {
+          "caller": "HdfWlanInitThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 450
+        },
+        {
+          "caller": "HdfWlanInitThread",
+          "callee": "HdfWlanGetDeviceList",
+          "lineNumber": 454
+        },
+        {
+          "caller": "HdfWlanInitThread",
+          "callee": "HDF_LOGW",
+          "lineNumber": 456
+        },
+        {
+          "caller": "HdfWlanInitThread",
+          "callee": "HdfWlanConfigBusAbs",
+          "lineNumber": 460
+        },
+        {
+          "caller": "HdfWlanInitThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 462
+        },
+        {
+          "caller": "HdfWlanInitThread",
+          "callee": "ProbeDevice",
+          "lineNumber": 466
+        },
+        {
+          "caller": "HdfWlanInitThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 468
+        },
+        {
+          "caller": "HdfWlanInitThread",
+          "callee": "HdfWlanAddDevice",
+          "lineNumber": 472
+        },
+        {
+          "caller": "HdfWlanInitThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 474
+        },
+        {
+          "caller": "HdfWlanInitThread",
+          "callee": "ReleaseWlanDevice",
+          "lineNumber": 475
+        },
+        {
+          "caller": "HdfWlanInitThread",
+          "callee": "DevSvcManagerClntSubscribeService",
+          "lineNumber": 480
+        },
+        {
+          "caller": "HdfWlanInitThread",
+          "callee": "HdfWifiInitDevice",
+          "lineNumber": 481
+        },
+        {
+          "caller": "HdfWlanInitThread",
+          "callee": "HDF_LOGI",
+          "lineNumber": 484
+        },
+        {
+          "caller": "HdfWlanScanAndInitThread",
+          "callee": "memset_s",
+          "lineNumber": 492
+        },
+        {
+          "caller": "HdfWlanScanAndInitThread",
+          "callee": "OsalThreadCreate",
+          "lineNumber": 497
+        },
+        {
+          "caller": "HdfWlanScanAndInitThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 499
+        },
+        {
+          "caller": "HdfWlanScanAndInitThread",
+          "callee": "OsalThreadStart",
+          "lineNumber": 502
+        },
+        {
+          "caller": "HdfWlanScanAndInitThread",
+          "callee": "HDF_LOGE",
+          "lineNumber": 505
+        },
+        {
+          "caller": "HdfWlanScanAndInitThread",
+          "callee": "HDF_LOGI",
+          "lineNumber": 508
+        },
+        {
+          "caller": "HdfWlanMainInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 518
+        },
+        {
+          "caller": "HdfWlanMainInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 520
+        },
+        {
+          "caller": "HdfWlanMainInit",
+          "callee": "HdfWlanGetConfig",
+          "lineNumber": 523
+        },
+        {
+          "caller": "HdfWlanMainInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 524
+        },
+        {
+          "caller": "HdfWlanMainInit",
+          "callee": "HdfWlanGetModuleConfigRoot",
+          "lineNumber": 528
+        },
+        {
+          "caller": "HdfWlanMainInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 530
+        },
+        {
+          "caller": "HdfWlanMainInit",
+          "callee": "HdfWlanInitProduct",
+          "lineNumber": 534
+        },
+        {
+          "caller": "HdfWlanMainInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 535
+        },
+        {
+          "caller": "HdfWlanMainInit",
+          "callee": "HdfWlanScanAndInitThread",
+          "lineNumber": 538
+        },
+        {
+          "caller": "HdfWlanMainInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 539
+        },
+        {
+          "caller": "HdfWlanMainInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 542
+        },
+        {
+          "caller": "HdfWlanDriverRelease",
+          "callee": "HDF_LOGW",
+          "lineNumber": 549
+        },
+        {
+          "caller": "HdfWlanDriverRelease",
+          "callee": "ShutdownMessageRouter",
+          "lineNumber": 552
+        },
+        {
+          "caller": "HdfWlanDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 554
+        },
+        {
+          "caller": "HdfWlanDriverRelease",
+          "callee": "HDF_LOGW",
+          "lineNumber": 556
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 17,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/core/hdf_wifi_core.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 28,
+      "nonEmptyLines": 21,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/core/hdf_wlan_sdio.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 31,
+      "nonEmptyLines": 23,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/core/module/wifi_feature.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 54,
+      "nonEmptyLines": 46,
+      "callGraph": [
+        {
+          "caller": "AddFeature",
+          "callee": "HDF_LOGE",
+          "lineNumber": 20
+        },
+        {
+          "caller": "AddFeature",
+          "callee": "HDF_LOGD",
+          "lineNumber": 25
+        },
+        {
+          "caller": "AddFeature",
+          "callee": "init",
+          "lineNumber": 26
+        },
+        {
+          "caller": "AddFeature",
+          "callee": "HDF_LOGE",
+          "lineNumber": 29
+        },
+        {
+          "caller": "DelFeature",
+          "callee": "HDF_LOGE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "DelFeature",
+          "callee": "deInit",
+          "lineNumber": 43
+        },
+        {
+          "caller": "DelFeature",
+          "callee": "HDF_LOGD",
+          "lineNumber": 45
+        },
+        {
+          "caller": "DelFeature",
+          "callee": "HDF_LOGE",
+          "lineNumber": 48
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/include/hdf_wifi_cmd.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 499,
+      "nonEmptyLines": 429,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/include/hdf_wifi_config.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 112,
+      "nonEmptyLines": 94,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/include/hdf_wlan_config.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 127,
+      "nonEmptyLines": 110,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/platform/include/flow_control.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 364,
+      "nonEmptyLines": 335,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/platform/include/hdf_wlan_priority_queue.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 33,
+      "nonEmptyLines": 25,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/platform/include/hdf_wlan_queue.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 17,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/network/wifi/platform/include/hdf_wlan_services.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 87,
+      "nonEmptyLines": 80,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

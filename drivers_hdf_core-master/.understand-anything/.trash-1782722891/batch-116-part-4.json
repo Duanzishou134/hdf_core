@@ -1,0 +1,2308 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hdi-gen/ast/ast_ushort_type.h",
+      "type": "file",
+      "name": "ast_ushort_type.h",
+      "filePath": "framework/tools/hdi-gen/ast/ast_ushort_type.h",
+      "summary": "无符号短整型的 AST 节点头文件声明。",
+      "tags": [
+        "ast",
+        "ushort-type",
+        "header",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "type": "file",
+      "name": "build_hdi_files_info.py",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "summary": "HDI 文件信息构建脚本，实现了完整的 IDL 词法/语法分析器、多语言代码生成器工厂类，是 HDI 工具链的核心构建入口。",
+      "tags": [
+        "build-system",
+        "idl-parser",
+        "code-generation",
+        "factory",
+        "entry-point"
+      ],
+      "complexity": "complex",
+      "languageNotes": "使用 Python 实现，包含手写词法分析器（Lexer）和递归下降解析器（IdlParser），通过策略模式实现多语言代码生成工厂。"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/build_hdi_files_info.py:check_python_version",
+      "type": "function",
+      "name": "check_python_version",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        944,
+        946
+      ],
+      "summary": "check_python_version 方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdi-gen/build_hdi_files_info.py:TokenType",
+      "type": "class",
+      "name": "TokenType",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        17,
+        25
+      ],
+      "summary": "IDL 词法分析器的 Token 类型枚举。",
+      "tags": [
+        "enum",
+        "definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdi-gen/build_hdi_files_info.py:Token",
+      "type": "class",
+      "name": "Token",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        28,
+        47
+      ],
+      "summary": "IDL 词法分析中的 Token 数据结构，记录类型、值及位置信息。",
+      "tags": [
+        "token",
+        "lexer",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdi-gen/build_hdi_files_info.py:Char",
+      "type": "class",
+      "name": "Char",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        50,
+        56
+      ],
+      "summary": "词法分析中的字符封装类，记录字符值及其行列位置。",
+      "tags": [
+        "token",
+        "lexer",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdi-gen/build_hdi_files_info.py:Lexer",
+      "type": "class",
+      "name": "Lexer",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        59,
+        186
+      ],
+      "summary": "IDL 词法分析器，将 IDL 源文件文本流转换为 Token 序列。",
+      "tags": [
+        "lexer",
+        "parser",
+        "idl"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:framework/tools/hdi-gen/build_hdi_files_info.py:ModuleInfo",
+      "type": "class",
+      "name": "ModuleInfo",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        190,
+        221
+      ],
+      "summary": "模块信息数据结构，封装模块的源文件、头文件及外部依赖列表。",
+      "tags": [
+        "data-model",
+        "module"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/tools/hdi-gen/build_hdi_files_info.py:Option",
+      "type": "class",
+      "name": "Option",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        224,
+        276
+      ],
+      "summary": "命令行选项解析类，管理 hdi-gen 的所有配置参数。",
+      "tags": [
+        "config",
+        "options",
+        "cli"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/tools/hdi-gen/build_hdi_files_info.py:IdlType",
+      "type": "class",
+      "name": "IdlType",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        279,
+        283
+      ],
+      "summary": "IDL 类型枚举，标识接口类型（直通/客户端/服务端等）。",
+      "tags": [
+        "enum",
+        "definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdi-gen/build_hdi_files_info.py:IdlDetail",
+      "type": "class",
+      "name": "IdlDetail",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        287,
+        308
+      ],
+      "summary": "IDL 详情数据类，封装单个 IDL 文件的解析结果（包名、接口名、导入等）。",
+      "tags": [
+        "data-model",
+        "idl"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdi-gen/build_hdi_files_info.py:IdlParser",
+      "type": "class",
+      "name": "IdlParser",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        311,
+        486
+      ],
+      "summary": "IDL 解析器，协调词法分析、语法解析、依赖分析及模块信息生成。",
+      "tags": [
+        "parser",
+        "idl",
+        "entry-point"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:framework/tools/hdi-gen/build_hdi_files_info.py:CodeGen",
+      "type": "class",
+      "name": "CodeGen",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        490,
+        656
+      ],
+      "summary": "代码生成器基类，提供文件命名转换、路径解析、依赖分析等通用功能。",
+      "tags": [
+        "code-generation",
+        "base-class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:framework/tools/hdi-gen/build_hdi_files_info.py:LowCCodeGen",
+      "type": "class",
+      "name": "LowCCodeGen",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        659,
+        673
+      ],
+      "summary": "低阶 C 语言代码生成器，生成 C 语言的接口文件列表。",
+      "tags": [
+        "code-generation",
+        "low-level"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdi-gen/build_hdi_files_info.py:LowCppCodeGen",
+      "type": "class",
+      "name": "LowCppCodeGen",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        676,
+        690
+      ],
+      "summary": "低阶 C++ 语言代码生成器，生成 C++ 语言的接口文件列表。",
+      "tags": [
+        "code-generation",
+        "low-level"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdi-gen/build_hdi_files_info.py:KernelCodeGen",
+      "type": "class",
+      "name": "KernelCodeGen",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        694,
+        725
+      ],
+      "summary": "内核模式代码生成器，生成内核驱动接口的源文件列表。",
+      "tags": [
+        "code-generation",
+        "kernel"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/tools/hdi-gen/build_hdi_files_info.py:PassthroughCCodeGen",
+      "type": "class",
+      "name": "PassthroughCCodeGen",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        729,
+        757
+      ],
+      "summary": "直通模式 C 代码生成器，生成直通型接口的 C 源文件列表。",
+      "tags": [
+        "code-generation",
+        "passthrough"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hdi-gen/build_hdi_files_info.py:PassthroughCppCodeGen",
+      "type": "class",
+      "name": "PassthroughCppCodeGen",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        761,
+        790
+      ],
+      "summary": "直通模式 C++ 代码生成器，生成直通型接口的 C++ 源文件列表。",
+      "tags": [
+        "code-generation",
+        "passthrough"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/tools/hdi-gen/build_hdi_files_info.py:IpcCCodeGen",
+      "type": "class",
+      "name": "IpcCCodeGen",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        794,
+        838
+      ],
+      "summary": "IPC 模式 C 代码生成器，生成基于 IPC 通信的 C 接口文件列表。",
+      "tags": [
+        "code-generation",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/tools/hdi-gen/build_hdi_files_info.py:IpcCppCodeGen",
+      "type": "class",
+      "name": "IpcCppCodeGen",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        842,
+        890
+      ],
+      "summary": "IPC 模式 C++ 代码生成器，生成基于 IPC 通信的 C++ 接口文件列表。",
+      "tags": [
+        "code-generation",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/tools/hdi-gen/build_hdi_files_info.py:CodeGenFactory",
+      "type": "class",
+      "name": "CodeGenFactory",
+      "filePath": "framework/tools/hdi-gen/build_hdi_files_info.py",
+      "lineRange": [
+        893,
+        941
+      ],
+      "summary": "代码生成器工厂类，根据系统类型、模式和语言动态创建对应的代码生成器。",
+      "tags": [
+        "code-generation",
+        "factory"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "type": "file",
+      "name": "c_client_proxy_code_emitter.cpp",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "summary": "C 语言客户端代理代码发射器实现，生成客户端代理的初始化、IPC 调用、参数序列化及服务发现等代码。",
+      "tags": [
+        "code-generation",
+        "c-client",
+        "proxy",
+        "ipc",
+        "emitter"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:ResolveDirectory",
+      "type": "function",
+      "name": "ResolveDirectory",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        15,
+        29
+      ],
+      "summary": "解析并创建代码输出的目标目录。",
+      "tags": [
+        "utility",
+        "filesystem"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitCode",
+      "type": "function",
+      "name": "EmitCode",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        31,
+        48
+      ],
+      "summary": "代码发射的主入口函数，根据模式选择不同的代码生成路径。",
+      "tags": [
+        "code-generation",
+        "entry-point"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitPassthroughProxySourceFile",
+      "type": "function",
+      "name": "EmitPassthroughProxySourceFile",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        50,
+        73
+      ],
+      "summary": "生成直通代理的 C 源文件。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitPassthroughProxyInclusions",
+      "type": "function",
+      "name": "EmitPassthroughProxyInclusions",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        75,
+        84
+      ],
+      "summary": "生成直通代理的 Include 头文件列表。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitPassthroughGetInstanceMethod",
+      "type": "function",
+      "name": "EmitPassthroughGetInstanceMethod",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        86,
+        94
+      ],
+      "summary": "生成直通代理的 GetInstance 方法实现。",
+      "tags": [
+        "code-generation",
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitPassthroughReleaseInstanceMethod",
+      "type": "function",
+      "name": "EmitPassthroughReleaseInstanceMethod",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        96,
+        106
+      ],
+      "summary": "生成直通代理的 ReleaseInstance 方法实现。",
+      "tags": [
+        "code-generation",
+        "release",
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxySourceFile",
+      "type": "function",
+      "name": "EmitProxySourceFile",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        108,
+        144
+      ],
+      "summary": "生成客户端代理的完整 C 源文件。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyInclusions",
+      "type": "function",
+      "name": "EmitProxyInclusions",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        146,
+        156
+      ],
+      "summary": "生成代理端的 Include 头文件列表。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:GetHeaderOtherLibInclusions",
+      "type": "function",
+      "name": "GetHeaderOtherLibInclusions",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        158,
+        187
+      ],
+      "summary": "获取其他库的头文件依赖列表。",
+      "tags": [
+        "code-generation",
+        "include"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyDefinition",
+      "type": "function",
+      "name": "EmitProxyDefinition",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        189,
+        200
+      ],
+      "summary": "生成代理结构体的定义代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyCallMethodImpl",
+      "type": "function",
+      "name": "EmitProxyCallMethodImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        202,
+        227
+      ],
+      "summary": "生成代理调用方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyKernelCallMethodImpl",
+      "type": "function",
+      "name": "EmitProxyKernelCallMethodImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        229,
+        251
+      ],
+      "summary": "生成内核模式代理调用方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyMethodImpls",
+      "type": "function",
+      "name": "EmitProxyMethodImpls",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        253,
+        266
+      ],
+      "summary": "生成所有代理方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyMethodImpl",
+      "type": "function",
+      "name": "EmitProxyMethodImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        268,
+        290
+      ],
+      "summary": "生成单个代理方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyMethodBody",
+      "type": "function",
+      "name": "EmitProxyMethodBody",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        292,
+        341
+      ],
+      "summary": "生成代理方法体的详细实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitCreateBuf",
+      "type": "function",
+      "name": "EmitCreateBuf",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        343,
+        360
+      ],
+      "summary": "生成创建数据缓冲区和回复缓冲区的代码。",
+      "tags": [
+        "code-generation",
+        "create"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitCheckThisPointer",
+      "type": "function",
+      "name": "EmitCheckThisPointer",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        362,
+        369
+      ],
+      "summary": "生成检查 this 指针有效性的代码。",
+      "tags": [
+        "type-check",
+        "predicate"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitWriteInterfaceToken",
+      "type": "function",
+      "name": "EmitWriteInterfaceToken",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        371,
+        380
+      ],
+      "summary": "生成写入接口令牌的代码。",
+      "tags": [
+        "code-generation",
+        "serialization",
+        "write"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitWriteFlagOfNeedSetMem",
+      "type": "function",
+      "name": "EmitWriteFlagOfNeedSetMem",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        382,
+        392
+      ],
+      "summary": "生成写入内存设置标志的代码。",
+      "tags": [
+        "code-generation",
+        "serialization",
+        "write"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitReleaseBuf",
+      "type": "function",
+      "name": "EmitReleaseBuf",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        394,
+        403
+      ],
+      "summary": "生成释放数据缓冲区的代码。",
+      "tags": [
+        "code-generation",
+        "release",
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitReadProxyMethodParameter",
+      "type": "function",
+      "name": "EmitReadProxyMethodParameter",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        405,
+        433
+      ],
+      "summary": "生成代理端读取方法参数的代码。",
+      "tags": [
+        "code-generation",
+        "serialization",
+        "read"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitStubCallMethod",
+      "type": "function",
+      "name": "EmitStubCallMethod",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        435,
+        451
+      ],
+      "summary": "生成调用存根方法的代码。",
+      "tags": [
+        "code-generation",
+        "stub",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyAsObjectMethodImpl",
+      "type": "function",
+      "name": "EmitProxyAsObjectMethodImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        453,
+        465
+      ],
+      "summary": "生成代理转对象方法的实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyConstruction",
+      "type": "function",
+      "name": "EmitProxyConstruction",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        467,
+        488
+      ],
+      "summary": "生成代理构造函数实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyExternalMethodImpl",
+      "type": "function",
+      "name": "EmitProxyExternalMethodImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        490,
+        523
+      ],
+      "summary": "生成代理外部方法实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitKernelProxyGetMethodImpl",
+      "type": "function",
+      "name": "EmitKernelProxyGetMethodImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        525,
+        532
+      ],
+      "summary": "生成内核代理 Get 方法实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitKernelProxyGetInstanceMethodImpl",
+      "type": "function",
+      "name": "EmitKernelProxyGetInstanceMethodImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        534,
+        549
+      ],
+      "summary": "生成内核代理 GetInstance 方法实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitKernelProxyReleaseMethodImpl",
+      "type": "function",
+      "name": "EmitKernelProxyReleaseMethodImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        551,
+        564
+      ],
+      "summary": "生成内核代理 Release 方法实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitIfaceProxyGetMethodImpl",
+      "type": "function",
+      "name": "EmitIfaceProxyGetMethodImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        566,
+        584
+      ],
+      "summary": "生成接口代理 Get 方法实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitIfaceProxyReleaseMethodImpl",
+      "type": "function",
+      "name": "EmitIfaceProxyReleaseMethodImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        586,
+        611
+      ],
+      "summary": "生成接口代理 Release 方法实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitCbProxyReleaseMethodImpl",
+      "type": "function",
+      "name": "EmitCbProxyReleaseMethodImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        613,
+        626
+      ],
+      "summary": "生成回调代理 Release 方法实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyGetMethodImpl",
+      "type": "function",
+      "name": "EmitProxyGetMethodImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        628,
+        635
+      ],
+      "summary": "生成代理 Get 方法实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyGetInstanceMethodImpl",
+      "type": "function",
+      "name": "EmitProxyGetInstanceMethodImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        637,
+        656
+      ],
+      "summary": "生成代理 GetInstance 方法实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyGetRemoteService",
+      "type": "function",
+      "name": "EmitProxyGetRemoteService",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        658,
+        682
+      ],
+      "summary": "生成获取远程服务的代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxySetInterfaceDesc",
+      "type": "function",
+      "name": "EmitProxySetInterfaceDesc",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        684,
+        693
+      ],
+      "summary": "生成设置接口描述的代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyCreateProxyObject",
+      "type": "function",
+      "name": "EmitProxyCreateProxyObject",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        695,
+        713
+      ],
+      "summary": "生成创建代理对象的代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyCheckVersion",
+      "type": "function",
+      "name": "EmitProxyCheckVersion",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        715,
+        748
+      ],
+      "summary": "生成检查服务版本兼容性的代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyReleaseMethodImpl",
+      "type": "function",
+      "name": "EmitProxyReleaseMethodImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        750,
+        758
+      ],
+      "summary": "生成代理 Release 方法实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyReleaseInstanceMethodImpl",
+      "type": "function",
+      "name": "EmitProxyReleaseInstanceMethodImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        760,
+        776
+      ],
+      "summary": "生成代理 ReleaseInstance 方法实现代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyLoadOrUnLoadHdiImpl",
+      "type": "function",
+      "name": "EmitProxyLoadOrUnLoadHdiImpl",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        778,
+        797
+      ],
+      "summary": "生成加载或卸载 HDI 服务的代码。",
+      "tags": [
+        "code-generation",
+        "proxy",
+        "ipc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:GetUtilMethods",
+      "type": "function",
+      "name": "GetUtilMethods",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "lineRange": [
+        799,
+        813
+      ],
+      "summary": "获取工具方法列表。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.h",
+      "type": "file",
+      "name": "c_client_proxy_code_emitter.h",
+      "filePath": "framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.h",
+      "summary": "C 语言客户端代理代码发射器的头文件声明。",
+      "tags": [
+        "code-generation",
+        "c-client",
+        "proxy",
+        "header"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "type": "file",
+      "name": "c_code_emitter.cpp",
+      "filePath": "framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "summary": "C 语言代码发射器基类的实现，提供头文件包含、参数规范、错误处理、许可声明等通用代码生成辅助方法。",
+      "tags": [
+        "code-generation",
+        "c",
+        "emitter",
+        "base-class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:GetStdlibInclusions",
+      "type": "function",
+      "name": "GetStdlibInclusions",
+      "filePath": "framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "lineRange": [
+        14,
+        23
+      ],
+      "summary": "获取标准库头文件包含列表。",
+      "tags": [
+        "code-generation",
+        "include"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:GetImportInclusions",
+      "type": "function",
+      "name": "GetImportInclusions",
+      "filePath": "framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "lineRange": [
+        25,
+        32
+      ],
+      "summary": "获取导入模块的头文件包含列表。",
+      "tags": [
+        "code-generation",
+        "include"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitInterfaceMethodParameter",
+      "type": "function",
+      "name": "EmitInterfaceMethodParameter",
+      "filePath": "framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "lineRange": [
+        34,
+        38
+      ],
+      "summary": "发射接口方法参数的 C 声明代码。",
+      "tags": [
+        "code-generation",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitMethodNeedLoopVar",
+      "type": "function",
+      "name": "EmitMethodNeedLoopVar",
+      "filePath": "framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "lineRange": [
+        40,
+        54
+      ],
+      "summary": "判断并生成接口方法所需的循环变量代码。",
+      "tags": [
+        "code-generation",
+        "loop"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitNeedLoopVar",
+      "type": "function",
+      "name": "EmitNeedLoopVar",
+      "filePath": "framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "lineRange": [
+        56,
+        94
+      ],
+      "summary": "递归判断类型是否需要读写或释放的循环变量。",
+      "tags": [
+        "code-generation",
+        "loop"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitErrorHandle",
+      "type": "function",
+      "name": "EmitErrorHandle",
+      "filePath": "framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "lineRange": [
+        96,
+        108
+      ],
+      "summary": "发射错误处理和内存清理的代码。",
+      "tags": [
+        "code-generation",
+        "validation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitLicense",
+      "type": "function",
+      "name": "EmitLicense",
+      "filePath": "framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "lineRange": [
+        110,
+        116
+      ],
+      "summary": "发射源代码许可声明注释。",
+      "tags": [
+        "utility",
+        "license"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitHeadMacro",
+      "type": "function",
+      "name": "EmitHeadMacro",
+      "filePath": "framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "lineRange": [
+        118,
+        123
+      ],
+      "summary": "发射头文件保护宏的起始部分。",
+      "tags": [
+        "utility",
+        "macro"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitTailMacro",
+      "type": "function",
+      "name": "EmitTailMacro",
+      "filePath": "framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "lineRange": [
+        125,
+        129
+      ],
+      "summary": "发射头文件保护宏的结束部分。",
+      "tags": [
+        "utility",
+        "macro"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitHeadExternC",
+      "type": "function",
+      "name": "EmitHeadExternC",
+      "filePath": "framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "lineRange": [
+        131,
+        136
+      ],
+      "summary": "发射 extern \"C\" 块的起始部分。",
+      "tags": [
+        "utility",
+        "extern-c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitTailExternC",
+      "type": "function",
+      "name": "EmitTailExternC",
+      "filePath": "framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "lineRange": [
+        138,
+        143
+      ],
+      "summary": "发射 extern \"C\" 块的结束部分。",
+      "tags": [
+        "utility",
+        "extern-c"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:MacroName",
+      "type": "function",
+      "name": "MacroName",
+      "filePath": "framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "lineRange": [
+        145,
+        153
+      ],
+      "summary": "根据名称生成头文件保护宏名。",
+      "tags": [
+        "utility",
+        "macro"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:SpecificationParam",
+      "type": "function",
+      "name": "SpecificationParam",
+      "filePath": "framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "lineRange": [
+        155,
+        175
+      ],
+      "summary": "生成规范格式化的函数参数声明代码。",
+      "tags": [
+        "code-generation",
+        "specification",
+        "param"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "function:framework/tools/hdi-gen/build_hdi_files_info.py:check_python_version",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "function:framework/tools/hdi-gen/build_hdi_files_info.py:check_python_version",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:TokenType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:TokenType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:Token",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:Token",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:Char",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:Char",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:Lexer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:Lexer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:ModuleInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:ModuleInfo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:Option",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:Option",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:IdlType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:IdlType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:IdlDetail",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:IdlDetail",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:IdlParser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:IdlParser",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:CodeGen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:CodeGen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:LowCCodeGen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:LowCCodeGen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:LowCppCodeGen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:LowCppCodeGen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:KernelCodeGen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:KernelCodeGen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:PassthroughCCodeGen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:PassthroughCCodeGen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:PassthroughCppCodeGen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:PassthroughCppCodeGen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:IpcCCodeGen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:IpcCCodeGen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:IpcCppCodeGen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:IpcCppCodeGen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:CodeGenFactory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/build_hdi_files_info.py",
+      "target": "class:framework/tools/hdi-gen/build_hdi_files_info.py:CodeGenFactory",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:ResolveDirectory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:ResolveDirectory",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitCode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitCode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitPassthroughProxySourceFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitPassthroughProxySourceFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitPassthroughProxyInclusions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitPassthroughProxyInclusions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitPassthroughGetInstanceMethod",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitPassthroughGetInstanceMethod",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitPassthroughReleaseInstanceMethod",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitPassthroughReleaseInstanceMethod",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxySourceFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxySourceFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyInclusions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyInclusions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:GetHeaderOtherLibInclusions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:GetHeaderOtherLibInclusions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyDefinition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyDefinition",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyCallMethodImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyCallMethodImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyKernelCallMethodImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyKernelCallMethodImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyMethodImpls",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyMethodImpls",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyMethodImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyMethodImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyMethodBody",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyMethodBody",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitCreateBuf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitCreateBuf",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitCheckThisPointer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitCheckThisPointer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitWriteInterfaceToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitWriteInterfaceToken",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitWriteFlagOfNeedSetMem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitWriteFlagOfNeedSetMem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitReleaseBuf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitReleaseBuf",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitReadProxyMethodParameter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitReadProxyMethodParameter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitStubCallMethod",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitStubCallMethod",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyAsObjectMethodImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyAsObjectMethodImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyConstruction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyConstruction",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyExternalMethodImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyExternalMethodImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitKernelProxyGetMethodImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitKernelProxyGetMethodImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitKernelProxyGetInstanceMethodImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitKernelProxyGetInstanceMethodImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitKernelProxyReleaseMethodImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitKernelProxyReleaseMethodImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitIfaceProxyGetMethodImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitIfaceProxyGetMethodImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitIfaceProxyReleaseMethodImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitIfaceProxyReleaseMethodImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitCbProxyReleaseMethodImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitCbProxyReleaseMethodImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyGetMethodImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyGetMethodImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyGetInstanceMethodImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyGetInstanceMethodImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyGetRemoteService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyGetRemoteService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxySetInterfaceDesc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxySetInterfaceDesc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyCreateProxyObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyCreateProxyObject",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyCheckVersion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyCheckVersion",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyReleaseMethodImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyReleaseMethodImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyReleaseInstanceMethodImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyReleaseInstanceMethodImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyLoadOrUnLoadHdiImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:EmitProxyLoadOrUnLoadHdiImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:GetUtilMethods",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_client_proxy_code_emitter.cpp:GetUtilMethods",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:GetStdlibInclusions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:GetStdlibInclusions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:GetImportInclusions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:GetImportInclusions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitInterfaceMethodParameter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitInterfaceMethodParameter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitMethodNeedLoopVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitMethodNeedLoopVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitNeedLoopVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitNeedLoopVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitErrorHandle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitErrorHandle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitLicense",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitLicense",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitHeadMacro",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitHeadMacro",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitTailMacro",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitTailMacro",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitHeadExternC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitHeadExternC",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitTailExternC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:EmitTailExternC",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:MacroName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:MacroName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:SpecificationParam",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hdi-gen/codegen/c_code_emitter.cpp",
+      "target": "function:framework/tools/hdi-gen/codegen/c_code_emitter.cpp:SpecificationParam",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

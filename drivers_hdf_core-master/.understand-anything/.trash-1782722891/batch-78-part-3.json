@@ -1,0 +1,1670 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "type": "file",
+      "name": "vibrator_driver.c",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "summary": "振动器驱动核心实现，提供振动器操作注册、单次/效果振动控制、状态查询、调制参数使能及HDF驱动框架接口。",
+      "tags": [
+        "misc",
+        "vibrator",
+        "effect-control",
+        "modulation",
+        "hdf-entry"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "支持启动调制参数（强度/频率可调），实现了完整的振动器生命周期和多种振动模式调度。"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:RegisterVibratorOps",
+      "type": "function",
+      "name": "RegisterVibratorOps",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "lineRange": [
+        28,
+        44
+      ],
+      "summary": "RegisterVibratorOps——工具函数函数，位于vibrator_driver.c第28-44行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:RegisterVibratorInfo",
+      "type": "function",
+      "name": "RegisterVibratorInfo",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "lineRange": [
+        46,
+        63
+      ],
+      "summary": "RegisterVibratorInfo——工具函数函数，位于vibrator_driver.c第46-63行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:StartVibrator",
+      "type": "function",
+      "name": "StartVibrator",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "lineRange": [
+        65,
+        74
+      ],
+      "summary": "StartVibrator——设备控制函数，位于vibrator_driver.c第65-74行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:StopVibrator",
+      "type": "function",
+      "name": "StopVibrator",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "lineRange": [
+        76,
+        84
+      ],
+      "summary": "StopVibrator——设备控制函数，位于vibrator_driver.c第76-84行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:SetEffectVibrator",
+      "type": "function",
+      "name": "SetEffectVibrator",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "lineRange": [
+        86,
+        102
+      ],
+      "summary": "SetEffectVibrator——寄存器操作函数，位于vibrator_driver.c第86-102行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:VibratorWorkEntry",
+      "type": "function",
+      "name": "VibratorWorkEntry",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "lineRange": [
+        104,
+        127
+      ],
+      "summary": "VibratorWorkEntry——工具函数函数，位于vibrator_driver.c第104-127行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:StartOnce",
+      "type": "function",
+      "name": "StartOnce",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "lineRange": [
+        129,
+        171
+      ],
+      "summary": "StartOnce——设备控制函数，位于vibrator_driver.c第129-171行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:IsVibratorRunning",
+      "type": "function",
+      "name": "IsVibratorRunning",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "lineRange": [
+        173,
+        190
+      ],
+      "summary": "IsVibratorRunning——工具函数函数，位于vibrator_driver.c第173-190行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:StartEffect",
+      "type": "function",
+      "name": "StartEffect",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "lineRange": [
+        192,
+        232
+      ],
+      "summary": "StartEffect——设备控制函数，位于vibrator_driver.c第192-232行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:Stop",
+      "type": "function",
+      "name": "Stop",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "lineRange": [
+        234,
+        271
+      ],
+      "summary": "Stop——设备控制函数，位于vibrator_driver.c第234-271行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:GetVibratorInfo",
+      "type": "function",
+      "name": "GetVibratorInfo",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "lineRange": [
+        273,
+        289
+      ],
+      "summary": "GetVibratorInfo——寄存器操作函数，位于vibrator_driver.c第273-289行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:EnableModulationParameter",
+      "type": "function",
+      "name": "EnableModulationParameter",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "lineRange": [
+        291,
+        348
+      ],
+      "summary": "EnableModulationParameter——设备控制函数，位于vibrator_driver.c第291-348行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:DispatchVibrator",
+      "type": "function",
+      "name": "DispatchVibrator",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "lineRange": [
+        358,
+        372
+      ],
+      "summary": "DispatchVibrator——命令处理函数，位于vibrator_driver.c第358-372行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:BindVibratorDriver",
+      "type": "function",
+      "name": "BindVibratorDriver",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "lineRange": [
+        374,
+        389
+      ],
+      "summary": "BindVibratorDriver——生命周期函数，位于vibrator_driver.c第374-389行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:InitVibratorDriver",
+      "type": "function",
+      "name": "InitVibratorDriver",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "lineRange": [
+        391,
+        424
+      ],
+      "summary": "InitVibratorDriver——生命周期函数，位于vibrator_driver.c第391-424行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:ReleaseVibratorDriver",
+      "type": "function",
+      "name": "ReleaseVibratorDriver",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "lineRange": [
+        426,
+        446
+      ],
+      "summary": "ReleaseVibratorDriver——生命周期函数，位于vibrator_driver.c第426-446行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "type": "file",
+      "name": "vibrator_haptic.c",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "summary": "振动器触觉反馈实现，解析触觉效果配置、处理触觉时序、启动/停止触觉播放及触觉数据生命周期管理。",
+      "tags": [
+        "misc",
+        "vibrator",
+        "haptic",
+        "effect-parsing",
+        "timer-driven"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "实现了基于时序数组的触觉效果播放引擎，支持多段触觉序列的定时器驱动执行。"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:ParserHapticEffect",
+      "type": "function",
+      "name": "ParserHapticEffect",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "lineRange": [
+        60,
+        118
+      ],
+      "summary": "ParserHapticEffect——配置解析函数，位于vibrator_haptic.c第60-118行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:ParserVibratorHapticConfig",
+      "type": "function",
+      "name": "ParserVibratorHapticConfig",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "lineRange": [
+        120,
+        159
+      ],
+      "summary": "ParserVibratorHapticConfig——配置解析函数，位于vibrator_haptic.c第120-159行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:ProcessHapticTime",
+      "type": "function",
+      "name": "ProcessHapticTime",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "lineRange": [
+        161,
+        186
+      ],
+      "summary": "ProcessHapticTime——工具函数函数，位于vibrator_haptic.c第161-186行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:ProcessHapticEffect",
+      "type": "function",
+      "name": "ProcessHapticEffect",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "lineRange": [
+        188,
+        214
+      ],
+      "summary": "ProcessHapticEffect——工具函数函数，位于vibrator_haptic.c第188-214行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:HapticTimerEntry",
+      "type": "function",
+      "name": "HapticTimerEntry",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "lineRange": [
+        216,
+        248
+      ],
+      "summary": "HapticTimerEntry——工具函数函数，位于vibrator_haptic.c第216-248行。",
+      "tags": [
+        "async"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:GetHapticSeqByEffect",
+      "type": "function",
+      "name": "GetHapticSeqByEffect",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "lineRange": [
+        250,
+        297
+      ],
+      "summary": "GetHapticSeqByEffect——寄存器操作函数，位于vibrator_haptic.c第250-297行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:StartHaptic",
+      "type": "function",
+      "name": "StartHaptic",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "lineRange": [
+        299,
+        334
+      ],
+      "summary": "StartHaptic——设备控制函数，位于vibrator_haptic.c第299-334行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:StopHaptic",
+      "type": "function",
+      "name": "StopHaptic",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "lineRange": [
+        336,
+        357
+      ],
+      "summary": "StopHaptic——设备控制函数，位于vibrator_haptic.c第336-357行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:CreateVibratorHaptic",
+      "type": "function",
+      "name": "CreateVibratorHaptic",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "lineRange": [
+        359,
+        387
+      ],
+      "summary": "CreateVibratorHaptic——工具函数函数，位于vibrator_haptic.c第359-387行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:FreeHapticConfig",
+      "type": "function",
+      "name": "FreeHapticConfig",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "lineRange": [
+        389,
+        411
+      ],
+      "summary": "FreeHapticConfig——配置解析函数，位于vibrator_haptic.c第389-411行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:DestroyVibratorHaptic",
+      "type": "function",
+      "name": "DestroyVibratorHaptic",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "lineRange": [
+        413,
+        426
+      ],
+      "summary": "DestroyVibratorHaptic——工具函数函数，位于vibrator_haptic.c第413-426行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/misc/vibrator/driver/src/vibrator_parser.c",
+      "type": "file",
+      "name": "vibrator_parser.c",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_parser.c",
+      "summary": "振动器配置解析器实现，解析HCS配置中的振动器属性、设备信息和总线配置。",
+      "tags": [
+        "misc",
+        "vibrator",
+        "config-parser",
+        "hcs-config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_parser.c:ParseVibratorAttr",
+      "type": "function",
+      "name": "ParseVibratorAttr",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_parser.c",
+      "lineRange": [
+        15,
+        33
+      ],
+      "summary": "ParseVibratorAttr——配置解析函数，位于vibrator_parser.c第15-33行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_parser.c:ParseVibratorInfo",
+      "type": "function",
+      "name": "ParseVibratorInfo",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_parser.c",
+      "lineRange": [
+        35,
+        57
+      ],
+      "summary": "ParseVibratorInfo——配置解析函数，位于vibrator_parser.c第35-57行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_parser.c:ParseVibratorBus",
+      "type": "function",
+      "name": "ParseVibratorBus",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_parser.c",
+      "lineRange": [
+        60,
+        84
+      ],
+      "summary": "ParseVibratorBus——配置解析函数，位于vibrator_parser.c第60-84行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/misc/vibrator/driver/src/vibrator_parser.c:GetVibratorBaseConfigData",
+      "type": "function",
+      "name": "GetVibratorBaseConfigData",
+      "filePath": "framework/model/misc/vibrator/driver/src/vibrator_parser.c",
+      "lineRange": [
+        86,
+        121
+      ],
+      "summary": "GetVibratorBaseConfigData——配置解析、寄存器操作函数，位于vibrator_parser.c第86-121行。",
+      "tags": [
+        "config-parsing",
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/network/common/netdevice/net_device_impl.h",
+      "type": "file",
+      "name": "net_device_impl.h",
+      "filePath": "framework/model/network/common/netdevice/net_device_impl.h",
+      "summary": "网络设备实现头文件，定义网络设备接口操作集和网络设备实现结构体。",
+      "tags": [
+        "network",
+        "net-device",
+        "header-only",
+        "type-definition",
+        "interface"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/network/common/netdevice/net_device.c",
+      "type": "file",
+      "name": "net_device.c",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "summary": "网络设备核心实现，提供网络设备添加/删除/去初始化、接口地址/MAC设置、收发数据及DHCP控制功能。",
+      "tags": [
+        "network",
+        "net-device",
+        "interface-management",
+        "dhcp",
+        "mac-address"
+      ],
+      "complexity": "complex",
+      "languageNotes": "实现了完整的Linux网络设备接口管理框架，支持多网卡实例注册和网络接口状态管理。"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:FindAvailableTable",
+      "type": "function",
+      "name": "FindAvailableTable",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        20,
+        35
+      ],
+      "summary": "FindAvailableTable——工具函数函数，位于net_device.c第20-35行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:DeleteNetDeviceImplFromTable",
+      "type": "function",
+      "name": "DeleteNetDeviceImplFromTable",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        47,
+        58
+      ],
+      "summary": "DeleteNetDeviceImplFromTable——工具函数函数，位于net_device.c第47-58行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:DeInitNetDeviceImpl",
+      "type": "function",
+      "name": "DeInitNetDeviceImpl",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        81,
+        104
+      ],
+      "summary": "DeInitNetDeviceImpl——生命周期函数，位于net_device.c第81-104行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceDeInit",
+      "type": "function",
+      "name": "NetDeviceDeInit",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        198,
+        215
+      ],
+      "summary": "NetDeviceDeInit——生命周期函数，位于net_device.c第198-215行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceAdd",
+      "type": "function",
+      "name": "NetDeviceAdd",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        217,
+        232
+      ],
+      "summary": "NetDeviceAdd——工具函数函数，位于net_device.c第217-232行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceDelete",
+      "type": "function",
+      "name": "NetDeviceDelete",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        234,
+        249
+      ],
+      "summary": "NetDeviceDelete——工具函数函数，位于net_device.c第234-249行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceIsAnyInstRunning",
+      "type": "function",
+      "name": "NetDeviceIsAnyInstRunning",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        270,
+        284
+      ],
+      "summary": "NetDeviceIsAnyInstRunning——工具函数函数，位于net_device.c第270-284行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceIsInstRunning",
+      "type": "function",
+      "name": "NetDeviceIsInstRunning",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        286,
+        295
+      ],
+      "summary": "NetDeviceIsInstRunning——工具函数函数，位于net_device.c第286-295行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetDevGetRegisterCount",
+      "type": "function",
+      "name": "NetDevGetRegisterCount",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        297,
+        308
+      ],
+      "summary": "NetDevGetRegisterCount——寄存器操作函数，位于net_device.c第297-308行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceGetCap",
+      "type": "function",
+      "name": "NetDeviceGetCap",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        310,
+        313
+      ],
+      "summary": "NetDeviceGetCap——寄存器操作函数，位于net_device.c第310-313行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetIfSetAddr",
+      "type": "function",
+      "name": "NetIfSetAddr",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        327,
+        336
+      ],
+      "summary": "NetIfSetAddr——寄存器操作函数，位于net_device.c第327-336行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetIfRxImpl",
+      "type": "function",
+      "name": "NetIfRxImpl",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        338,
+        362
+      ],
+      "summary": "NetIfRxImpl——工具函数函数，位于net_device.c第338-362行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetIfSetMacAddr",
+      "type": "function",
+      "name": "NetIfSetMacAddr",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        364,
+        389
+      ],
+      "summary": "NetIfSetMacAddr——寄存器操作函数，位于net_device.c第364-389行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetIfRx",
+      "type": "function",
+      "name": "NetIfRx",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        391,
+        394
+      ],
+      "summary": "NetIfRx——工具函数函数，位于net_device.c第391-394行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetIfRxNi",
+      "type": "function",
+      "name": "NetIfRxNi",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        396,
+        399
+      ],
+      "summary": "NetIfRxNi——工具函数函数，位于net_device.c第396-399行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetIfSetStatus",
+      "type": "function",
+      "name": "NetIfSetStatus",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        401,
+        409
+      ],
+      "summary": "NetIfSetStatus——寄存器操作函数，位于net_device.c第401-409行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetIfSetLinkStatus",
+      "type": "function",
+      "name": "NetIfSetLinkStatus",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        513,
+        521
+      ],
+      "summary": "NetIfSetLinkStatus——寄存器操作函数，位于net_device.c第513-521行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetIfGetLinkStatus",
+      "type": "function",
+      "name": "NetIfGetLinkStatus",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        523,
+        531
+      ],
+      "summary": "NetIfGetLinkStatus——寄存器操作函数，位于net_device.c第523-531行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetIfDhcpsStart",
+      "type": "function",
+      "name": "NetIfDhcpsStart",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        533,
+        541
+      ],
+      "summary": "NetIfDhcpsStart——设备控制函数，位于net_device.c第533-541行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetIfDhcpsStop",
+      "type": "function",
+      "name": "NetIfDhcpsStop",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        543,
+        551
+      ],
+      "summary": "NetIfDhcpsStop——设备控制函数，位于net_device.c第543-551行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetIfDhcpStart",
+      "type": "function",
+      "name": "NetIfDhcpStart",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        553,
+        561
+      ],
+      "summary": "NetIfDhcpStart——设备控制函数，位于net_device.c第553-561行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetIfDhcpStop",
+      "type": "function",
+      "name": "NetIfDhcpStop",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        563,
+        571
+      ],
+      "summary": "NetIfDhcpStop——设备控制函数，位于net_device.c第563-571行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/common/netdevice/net_device.c:NetIfDhcpIsBound",
+      "type": "function",
+      "name": "NetIfDhcpIsBound",
+      "filePath": "framework/model/network/common/netdevice/net_device.c",
+      "lineRange": [
+        573,
+        581
+      ],
+      "summary": "NetIfDhcpIsBound——工具函数函数，位于net_device.c第573-581行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/network/ethernet/include/eth_device.h",
+      "type": "file",
+      "name": "eth_device.h",
+      "filePath": "framework/model/network/ethernet/include/eth_device.h",
+      "summary": "以太网设备头文件，定义以太网设备结构体、MAC/PHY配置参数和以太网操作接口。",
+      "tags": [
+        "network",
+        "ethernet",
+        "header-only",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/network/ethernet/src/eth_chip_driver.c",
+      "type": "file",
+      "name": "eth_chip_driver.c",
+      "filePath": "framework/model/network/ethernet/src/eth_chip_driver.c",
+      "summary": "以太网芯片驱动注册实现，提供以太网芯片驱动工厂注册到全局芯片驱动管理器的功能。",
+      "tags": [
+        "network",
+        "ethernet",
+        "chip-driver",
+        "driver-registration",
+        "factory-pattern"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/network/ethernet/src/eth_chip_driver.c:HdfEthRegChipDriver",
+      "type": "function",
+      "name": "HdfEthRegChipDriver",
+      "filePath": "framework/model/network/ethernet/src/eth_chip_driver.c",
+      "lineRange": [
+        39,
+        62
+      ],
+      "summary": "HdfEthRegChipDriver——工具函数函数，位于eth_chip_driver.c第39-62行。",
+      "tags": [
+        "driver",
+        "device-probe"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:RegisterVibratorOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:RegisterVibratorOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:RegisterVibratorInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:RegisterVibratorInfo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:StartVibrator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:StartVibrator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:StopVibrator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:StopVibrator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:SetEffectVibrator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:SetEffectVibrator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:VibratorWorkEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:StartOnce",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:IsVibratorRunning",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:StartEffect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:Stop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:GetVibratorInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:EnableModulationParameter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:DispatchVibrator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:BindVibratorDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:BindVibratorDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:InitVibratorDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:InitVibratorDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:ReleaseVibratorDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_driver.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:ReleaseVibratorDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:SetEffectVibrator",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:StartEffect",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:VibratorWorkEntry",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_driver.c:Stop",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:ParserHapticEffect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:ParserVibratorHapticConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:ProcessHapticTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:ProcessHapticEffect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:HapticTimerEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:HapticTimerEntry",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:GetHapticSeqByEffect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:StartHaptic",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:StartHaptic",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:StopHaptic",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:StopHaptic",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:CreateVibratorHaptic",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:CreateVibratorHaptic",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:FreeHapticConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:DestroyVibratorHaptic",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_haptic.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:DestroyVibratorHaptic",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:ParserVibratorHapticConfig",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:ParserHapticEffect",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:HapticTimerEntry",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:ProcessHapticTime",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:HapticTimerEntry",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:ProcessHapticEffect",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:StartHaptic",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:GetHapticSeqByEffect",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:CreateVibratorHaptic",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:ParserVibratorHapticConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:DestroyVibratorHaptic",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_haptic.c:FreeHapticConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_parser.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_parser.c:ParseVibratorAttr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_parser.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_parser.c:ParseVibratorInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_parser.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_parser.c:ParseVibratorBus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_parser.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_parser.c:GetVibratorBaseConfigData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/misc/vibrator/driver/src/vibrator_parser.c",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_parser.c:GetVibratorBaseConfigData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/misc/vibrator/driver/src/vibrator_parser.c:GetVibratorBaseConfigData",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_parser.c:ParseVibratorBus",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/misc/vibrator/driver/src/vibrator_parser.c:GetVibratorBaseConfigData",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_parser.c:ParseVibratorAttr",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/misc/vibrator/driver/src/vibrator_parser.c:GetVibratorBaseConfigData",
+      "target": "function:framework/model/misc/vibrator/driver/src/vibrator_parser.c:ParseVibratorInfo",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:FindAvailableTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:DeleteNetDeviceImplFromTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:DeInitNetDeviceImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceDeInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceDeInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceAdd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceAdd",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceDelete",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceDelete",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceIsAnyInstRunning",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceIsAnyInstRunning",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceIsInstRunning",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceIsInstRunning",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetDevGetRegisterCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetDevGetRegisterCount",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceGetCap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceGetCap",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfSetAddr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfSetAddr",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfRxImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfSetMacAddr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfSetMacAddr",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfRx",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfRx",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfRxNi",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfRxNi",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfSetStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfSetStatus",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfSetLinkStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfSetLinkStatus",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfGetLinkStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfGetLinkStatus",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfDhcpsStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfDhcpsStart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfDhcpsStop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfDhcpsStop",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfDhcpStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfDhcpStart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfDhcpStop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfDhcpStop",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfDhcpIsBound",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfDhcpIsBound",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/common/netdevice/net_device.c",
+      "target": "file:framework/model/network/common/netdevice/net_device_impl.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceDeInit",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:DeleteNetDeviceImplFromTable",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/common/netdevice/net_device.c:NetDeviceDeInit",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:DeInitNetDeviceImpl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/common/netdevice/net_device.c:NetIfRx",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfRxImpl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/network/common/netdevice/net_device.c:NetIfRxNi",
+      "target": "function:framework/model/network/common/netdevice/net_device.c:NetIfRxImpl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/network/ethernet/src/eth_chip_driver.c",
+      "target": "function:framework/model/network/ethernet/src/eth_chip_driver.c:HdfEthRegChipDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

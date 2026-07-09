@@ -1,0 +1,2406 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/model/camera/event/include/camera_event.h",
+      "type": "file",
+      "name": "camera_event.h",
+      "filePath": "framework/model/camera/event/include/camera_event.h",
+      "summary": "相机事件模块头文件，声明相机设备添加/删除及事件发送函数。",
+      "tags": [
+        "camera",
+        "event",
+        "header-only",
+        "interface"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/camera/event/src/camera_event.c",
+      "type": "file",
+      "name": "camera_event.c",
+      "filePath": "framework/model/camera/event/src/camera_event.c",
+      "summary": "相机事件模块实现，提供相机设备热插拔事件的添加、删除和发送功能。",
+      "tags": [
+        "camera",
+        "event",
+        "hotplug",
+        "device-event"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/event/src/camera_event.c:HdfCameraAddDevice",
+      "type": "function",
+      "name": "HdfCameraAddDevice",
+      "filePath": "framework/model/camera/event/src/camera_event.c",
+      "lineRange": [
+        19,
+        27
+      ],
+      "summary": "HdfCameraAddDevice——工具函数函数，位于camera_event.c第19-27行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/event/src/camera_event.c:HdfCameraDelDevice",
+      "type": "function",
+      "name": "HdfCameraDelDevice",
+      "filePath": "framework/model/camera/event/src/camera_event.c",
+      "lineRange": [
+        29,
+        37
+      ],
+      "summary": "HdfCameraDelDevice——工具函数函数，位于camera_event.c第29-37行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/event/src/camera_event.c:HdfCameraSendEvent",
+      "type": "function",
+      "name": "HdfCameraSendEvent",
+      "filePath": "framework/model/camera/event/src/camera_event.c",
+      "lineRange": [
+        39,
+        52
+      ],
+      "summary": "HdfCameraSendEvent——工具函数函数，位于camera_event.c第39-52行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/camera/parser/include/camera_config_parser.h",
+      "type": "file",
+      "name": "camera_config_parser.h",
+      "filePath": "framework/model/camera/parser/include/camera_config_parser.h",
+      "summary": "相机配置解析器头文件，定义相机配置根结构体及各类设备配置解析函数原型。",
+      "tags": [
+        "camera",
+        "config-parser",
+        "header-only",
+        "type-definition"
+      ],
+      "complexity": "simple",
+      "languageNotes": "定义了完整的相机配置数据模型，涵盖Sensor、ISP、VCM、Lens、Flash、Stream等所有子设备配置结构。"
+    },
+    {
+      "id": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "type": "file",
+      "name": "camera_config_parser.c",
+      "filePath": "framework/model/camera/parser/src/camera_config_parser.c",
+      "summary": "相机配置解析器实现，解析HCS配置树中的相机设备配置，包括各子设备配置和设备列表配置。",
+      "tags": [
+        "camera",
+        "config-parser",
+        "hcs-config",
+        "device-config"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "基于HDF配置子系统(HCS)解析相机设备树配置，支持多设备实例配置的层次化解析。"
+    },
+    {
+      "id": "function:framework/model/camera/parser/src/camera_config_parser.c:SetCtrlCapInfo",
+      "type": "function",
+      "name": "SetCtrlCapInfo",
+      "filePath": "framework/model/camera/parser/src/camera_config_parser.c",
+      "lineRange": [
+        23,
+        38
+      ],
+      "summary": "SetCtrlCapInfo——寄存器操作函数，位于camera_config_parser.c第23-38行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraSensorDeviceConfig",
+      "type": "function",
+      "name": "ParseCameraSensorDeviceConfig",
+      "filePath": "framework/model/camera/parser/src/camera_config_parser.c",
+      "lineRange": [
+        40,
+        69
+      ],
+      "summary": "ParseCameraSensorDeviceConfig——配置解析函数，位于camera_config_parser.c第40-69行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraIspDeviceConfig",
+      "type": "function",
+      "name": "ParseCameraIspDeviceConfig",
+      "filePath": "framework/model/camera/parser/src/camera_config_parser.c",
+      "lineRange": [
+        71,
+        110
+      ],
+      "summary": "ParseCameraIspDeviceConfig——配置解析函数，位于camera_config_parser.c第71-110行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraVcmDeviceConfig",
+      "type": "function",
+      "name": "ParseCameraVcmDeviceConfig",
+      "filePath": "framework/model/camera/parser/src/camera_config_parser.c",
+      "lineRange": [
+        112,
+        143
+      ],
+      "summary": "ParseCameraVcmDeviceConfig——配置解析函数，位于camera_config_parser.c第112-143行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraLensDeviceConfig",
+      "type": "function",
+      "name": "ParseCameraLensDeviceConfig",
+      "filePath": "framework/model/camera/parser/src/camera_config_parser.c",
+      "lineRange": [
+        145,
+        168
+      ],
+      "summary": "ParseCameraLensDeviceConfig——配置解析函数，位于camera_config_parser.c第145-168行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraFlashDeviceConfig",
+      "type": "function",
+      "name": "ParseCameraFlashDeviceConfig",
+      "filePath": "framework/model/camera/parser/src/camera_config_parser.c",
+      "lineRange": [
+        170,
+        195
+      ],
+      "summary": "ParseCameraFlashDeviceConfig——配置解析函数，位于camera_config_parser.c第170-195行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraStreamDeviceConfigs",
+      "type": "function",
+      "name": "ParseCameraStreamDeviceConfigs",
+      "filePath": "framework/model/camera/parser/src/camera_config_parser.c",
+      "lineRange": [
+        197,
+        216
+      ],
+      "summary": "ParseCameraStreamDeviceConfigs——配置解析函数，位于camera_config_parser.c第197-216行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraStreamDeviceConfig",
+      "type": "function",
+      "name": "ParseCameraStreamDeviceConfig",
+      "filePath": "framework/model/camera/parser/src/camera_config_parser.c",
+      "lineRange": [
+        218,
+        255
+      ],
+      "summary": "ParseCameraStreamDeviceConfig——配置解析函数，位于camera_config_parser.c第218-255行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraSensorConfig",
+      "type": "function",
+      "name": "ParseCameraSensorConfig",
+      "filePath": "framework/model/camera/parser/src/camera_config_parser.c",
+      "lineRange": [
+        257,
+        284
+      ],
+      "summary": "ParseCameraSensorConfig——配置解析函数，位于camera_config_parser.c第257-284行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraIspConfig",
+      "type": "function",
+      "name": "ParseCameraIspConfig",
+      "filePath": "framework/model/camera/parser/src/camera_config_parser.c",
+      "lineRange": [
+        286,
+        313
+      ],
+      "summary": "ParseCameraIspConfig——配置解析函数，位于camera_config_parser.c第286-313行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraLensConfig",
+      "type": "function",
+      "name": "ParseCameraLensConfig",
+      "filePath": "framework/model/camera/parser/src/camera_config_parser.c",
+      "lineRange": [
+        315,
+        342
+      ],
+      "summary": "ParseCameraLensConfig——配置解析函数，位于camera_config_parser.c第315-342行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraVcmConfig",
+      "type": "function",
+      "name": "ParseCameraVcmConfig",
+      "filePath": "framework/model/camera/parser/src/camera_config_parser.c",
+      "lineRange": [
+        344,
+        371
+      ],
+      "summary": "ParseCameraVcmConfig——配置解析函数，位于camera_config_parser.c第344-371行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraFlashConfig",
+      "type": "function",
+      "name": "ParseCameraFlashConfig",
+      "filePath": "framework/model/camera/parser/src/camera_config_parser.c",
+      "lineRange": [
+        373,
+        400
+      ],
+      "summary": "ParseCameraFlashConfig——配置解析函数，位于camera_config_parser.c第373-400行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraStreamConfig",
+      "type": "function",
+      "name": "ParseCameraStreamConfig",
+      "filePath": "framework/model/camera/parser/src/camera_config_parser.c",
+      "lineRange": [
+        402,
+        429
+      ],
+      "summary": "ParseCameraStreamConfig——配置解析函数，位于camera_config_parser.c第402-429行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraDeviceConfig",
+      "type": "function",
+      "name": "ParseCameraDeviceConfig",
+      "filePath": "framework/model/camera/parser/src/camera_config_parser.c",
+      "lineRange": [
+        431,
+        464
+      ],
+      "summary": "ParseCameraDeviceConfig——配置解析函数，位于camera_config_parser.c第431-464行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraConfig",
+      "type": "function",
+      "name": "ParseCameraConfig",
+      "filePath": "framework/model/camera/parser/src/camera_config_parser.c",
+      "lineRange": [
+        466,
+        492
+      ],
+      "summary": "ParseCameraConfig——配置解析函数，位于camera_config_parser.c第466-492行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/parser/src/camera_config_parser.c:HdfParseCameraConfig",
+      "type": "function",
+      "name": "HdfParseCameraConfig",
+      "filePath": "framework/model/camera/parser/src/camera_config_parser.c",
+      "lineRange": [
+        494,
+        522
+      ],
+      "summary": "HdfParseCameraConfig——配置解析函数，位于camera_config_parser.c第494-522行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/camera/utils/include/camera_utils.h",
+      "type": "file",
+      "name": "camera_utils.h",
+      "filePath": "framework/model/camera/utils/include/camera_utils.h",
+      "summary": "相机工具函数头文件，声明相机ID管理、权限检查、设备信息获取等辅助函数。",
+      "tags": [
+        "camera",
+        "utility",
+        "header-only",
+        "interface"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/camera/utils/src/camera_utils.c",
+      "type": "file",
+      "name": "camera_utils.c",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "summary": "相机工具函数实现，提供相机ID分配/回收、权限验证、设备数量统计、帧率校验、设备信息查询等辅助功能。",
+      "tags": [
+        "camera",
+        "utility",
+        "id-management",
+        "permission-check",
+        "device-info"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:FindAvailableId",
+      "type": "function",
+      "name": "FindAvailableId",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        25,
+        39
+      ],
+      "summary": "FindAvailableId——工具函数函数，位于camera_utils.c第25-39行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:AddPermissionId",
+      "type": "function",
+      "name": "AddPermissionId",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        41,
+        53
+      ],
+      "summary": "AddPermissionId——工具函数函数，位于camera_utils.c第41-53行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:RemovePermissionId",
+      "type": "function",
+      "name": "RemovePermissionId",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        55,
+        67
+      ],
+      "summary": "RemovePermissionId——工具函数函数，位于camera_utils.c第55-67行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:GetCameraId",
+      "type": "function",
+      "name": "GetCameraId",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        69,
+        100
+      ],
+      "summary": "GetCameraId——寄存器操作函数，位于camera_utils.c第69-100行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:CheckPermission",
+      "type": "function",
+      "name": "CheckPermission",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        111,
+        118
+      ],
+      "summary": "CheckPermission——工具函数函数，位于camera_utils.c第111-118行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:CheckSwitchType",
+      "type": "function",
+      "name": "CheckSwitchType",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        120,
+        166
+      ],
+      "summary": "CheckSwitchType——工具函数函数，位于camera_utils.c第120-166行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:CheckCameraDevice",
+      "type": "function",
+      "name": "CheckCameraDevice",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        168,
+        188
+      ],
+      "summary": "CheckCameraDevice——工具函数函数，位于camera_utils.c第168-188行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:GetSensorNum",
+      "type": "function",
+      "name": "GetSensorNum",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        292,
+        303
+      ],
+      "summary": "GetSensorNum——寄存器操作函数，位于camera_utils.c第292-303行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:GetIspNum",
+      "type": "function",
+      "name": "GetIspNum",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        305,
+        316
+      ],
+      "summary": "GetIspNum——寄存器操作函数，位于camera_utils.c第305-316行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:GetVcmNum",
+      "type": "function",
+      "name": "GetVcmNum",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        318,
+        329
+      ],
+      "summary": "GetVcmNum——寄存器操作函数，位于camera_utils.c第318-329行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:GetLensNum",
+      "type": "function",
+      "name": "GetLensNum",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        331,
+        342
+      ],
+      "summary": "GetLensNum——寄存器操作函数，位于camera_utils.c第331-342行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:GetFlashNum",
+      "type": "function",
+      "name": "GetFlashNum",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        344,
+        355
+      ],
+      "summary": "GetFlashNum——寄存器操作函数，位于camera_utils.c第344-355行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:GetStreamNum",
+      "type": "function",
+      "name": "GetStreamNum",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        357,
+        369
+      ],
+      "summary": "GetStreamNum——寄存器操作函数，位于camera_utils.c第357-369行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:GetUvcNum",
+      "type": "function",
+      "name": "GetUvcNum",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        371,
+        383
+      ],
+      "summary": "GetUvcNum——寄存器操作函数，位于camera_utils.c第371-383行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:GetDeviceNum",
+      "type": "function",
+      "name": "GetDeviceNum",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        385,
+        419
+      ],
+      "summary": "GetDeviceNum——寄存器操作函数，位于camera_utils.c第385-419行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:CheckFrameRate",
+      "type": "function",
+      "name": "CheckFrameRate",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        421,
+        459
+      ],
+      "summary": "CheckFrameRate——工具函数函数，位于camera_utils.c第421-459行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:CameraGetDeviceInfo",
+      "type": "function",
+      "name": "CameraGetDeviceInfo",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        461,
+        495
+      ],
+      "summary": "CameraGetDeviceInfo——寄存器操作函数，位于camera_utils.c第461-495行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:CameraGetNames",
+      "type": "function",
+      "name": "CameraGetNames",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        497,
+        514
+      ],
+      "summary": "CameraGetNames——寄存器操作函数，位于camera_utils.c第497-514行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:GetDeviceOps",
+      "type": "function",
+      "name": "GetDeviceOps",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        516,
+        550
+      ],
+      "summary": "GetDeviceOps——寄存器操作函数，位于camera_utils.c第516-550行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:CameraDeviceGetCtrlConfig",
+      "type": "function",
+      "name": "CameraDeviceGetCtrlConfig",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        552,
+        574
+      ],
+      "summary": "CameraDeviceGetCtrlConfig——配置解析、寄存器操作函数，位于camera_utils.c第552-574行。",
+      "tags": [
+        "config-parsing",
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:CameraGetDevice",
+      "type": "function",
+      "name": "CameraGetDevice",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        576,
+        593
+      ],
+      "summary": "CameraGetDevice——寄存器操作函数，位于camera_utils.c第576-593行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/utils/src/camera_utils.c:CameraDispatchCommonInfo",
+      "type": "function",
+      "name": "CameraDispatchCommonInfo",
+      "filePath": "framework/model/camera/utils/src/camera_utils.c",
+      "lineRange": [
+        595,
+        608
+      ],
+      "summary": "CameraDispatchCommonInfo——命令处理函数，位于camera_utils.c第595-608行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "type": "file",
+      "name": "hi35xx_disp.c",
+      "filePath": "framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "summary": "海思Hi35xx平台显示驱动适配层，实现MIPI DSI初始化、LCD引脚复用配置、像素时钟/数据速率计算及硬件初始化。",
+      "tags": [
+        "display-driver",
+        "hi35xx",
+        "mipi-dsi",
+        "lcd-config",
+        "soc-adapter",
+        "hdf-entry"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "针对海思Hi35xx SoC平台的显示子系统适配，包含MIPI DSI接口初始化和多种LCD位宽（6/8/24bit）的引脚复用配置。"
+    },
+    {
+      "id": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:MipiMuxCfg",
+      "type": "function",
+      "name": "MipiMuxCfg",
+      "filePath": "framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "lineRange": [
+        21,
+        38
+      ],
+      "summary": "MipiMuxCfg——工具函数函数，位于hi35xx_disp.c第21-38行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:Lcd6BitMuxCfg",
+      "type": "function",
+      "name": "Lcd6BitMuxCfg",
+      "filePath": "framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "lineRange": [
+        40,
+        52
+      ],
+      "summary": "Lcd6BitMuxCfg——工具函数函数，位于hi35xx_disp.c第40-52行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:Lcd8BitMuxCfg",
+      "type": "function",
+      "name": "Lcd8BitMuxCfg",
+      "filePath": "framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "lineRange": [
+        54,
+        68
+      ],
+      "summary": "Lcd8BitMuxCfg——工具函数函数，位于hi35xx_disp.c第54-68行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:Lcd24BitMuxCfg",
+      "type": "function",
+      "name": "Lcd24BitMuxCfg",
+      "filePath": "framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "lineRange": [
+        70,
+        100
+      ],
+      "summary": "Lcd24BitMuxCfg——工具函数函数，位于hi35xx_disp.c第70-100行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:LcdPinMuxCfg",
+      "type": "function",
+      "name": "LcdPinMuxCfg",
+      "filePath": "framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "lineRange": [
+        102,
+        118
+      ],
+      "summary": "LcdPinMuxCfg——工具函数函数，位于hi35xx_disp.c第102-118行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:PwmPinMuxCfg",
+      "type": "function",
+      "name": "PwmPinMuxCfg",
+      "filePath": "framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "lineRange": [
+        120,
+        136
+      ],
+      "summary": "PwmPinMuxCfg——工具函数函数，位于hi35xx_disp.c第120-136行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:GetBitsPerPixel",
+      "type": "function",
+      "name": "GetBitsPerPixel",
+      "filePath": "framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "lineRange": [
+        138,
+        157
+      ],
+      "summary": "GetBitsPerPixel——寄存器操作函数，位于hi35xx_disp.c第138-157行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:CalcPixelClk",
+      "type": "function",
+      "name": "CalcPixelClk",
+      "filePath": "framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "lineRange": [
+        159,
+        171
+      ],
+      "summary": "CalcPixelClk——工具函数函数，位于hi35xx_disp.c第159-171行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:CalcDataRate",
+      "type": "function",
+      "name": "CalcDataRate",
+      "filePath": "framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "lineRange": [
+        173,
+        195
+      ],
+      "summary": "CalcDataRate——工具函数函数，位于hi35xx_disp.c第173-195行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:MipiDsiInit",
+      "type": "function",
+      "name": "MipiDsiInit",
+      "filePath": "framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "lineRange": [
+        197,
+        232
+      ],
+      "summary": "MipiDsiInit——生命周期函数，位于hi35xx_disp.c第197-232行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:GetLcdIntfType",
+      "type": "function",
+      "name": "GetLcdIntfType",
+      "filePath": "framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "lineRange": [
+        234,
+        263
+      ],
+      "summary": "GetLcdIntfType——寄存器操作函数，位于hi35xx_disp.c第234-263行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:Hi35xxHardWareInit",
+      "type": "function",
+      "name": "Hi35xxHardWareInit",
+      "filePath": "framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "lineRange": [
+        265,
+        310
+      ],
+      "summary": "Hi35xxHardWareInit——生命周期函数，位于hi35xx_disp.c第265-310行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/display/driver/adapter_soc/hi35xx_disp.h",
+      "type": "file",
+      "name": "hi35xx_disp.h",
+      "filePath": "framework/model/display/driver/adapter_soc/hi35xx_disp.h",
+      "summary": "海思Hi35xx显示驱动头文件，定义MIPI DSI配置、LCD引脚复用、面板信息等平台相关数据结构。",
+      "tags": [
+        "display-driver",
+        "hi35xx",
+        "header-only",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/display/driver/hdf_disp.c",
+      "type": "file",
+      "name": "hdf_disp.c",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "summary": "HDF显示框架核心驱动，提供面板注册、显示开关、背光控制、电源管理、ESD检测恢复及命令分发功能。",
+      "tags": [
+        "display-driver",
+        "hdf-display",
+        "panel-management",
+        "backlight",
+        "esd-recovery"
+      ],
+      "complexity": "complex",
+      "languageNotes": "实现了完整的显示面板管理框架，包括ESD（静电放电）检测与恢复机制、电源状态管理和背光PWM控制。"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:RegisterPanel",
+      "type": "function",
+      "name": "RegisterPanel",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        19,
+        45
+      ],
+      "summary": "RegisterPanel——工具函数函数，位于hdf_disp.c第19-45行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:DispOn",
+      "type": "function",
+      "name": "DispOn",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        97,
+        100
+      ],
+      "summary": "DispOn——工具函数函数，位于hdf_disp.c第97-100行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:DispOff",
+      "type": "function",
+      "name": "DispOff",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        102,
+        105
+      ],
+      "summary": "DispOff——工具函数函数，位于hdf_disp.c第102-105行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:SetDispBacklight",
+      "type": "function",
+      "name": "SetDispBacklight",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        107,
+        122
+      ],
+      "summary": "SetDispBacklight——寄存器操作函数，位于hdf_disp.c第107-122行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:GetDispInfo",
+      "type": "function",
+      "name": "GetDispInfo",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        124,
+        158
+      ],
+      "summary": "GetDispInfo——寄存器操作函数，位于hdf_disp.c第124-158行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:SetDispPower",
+      "type": "function",
+      "name": "SetDispPower",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        160,
+        205
+      ],
+      "summary": "SetDispPower——电源管理、寄存器操作函数，位于hdf_disp.c第160-205行。",
+      "tags": [
+        "power-management",
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:SetPowerStatus",
+      "type": "function",
+      "name": "SetPowerStatus",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        207,
+        223
+      ],
+      "summary": "SetPowerStatus——电源管理、寄存器操作函数，位于hdf_disp.c第207-223行。",
+      "tags": [
+        "power-management",
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:GetPowerStatus",
+      "type": "function",
+      "name": "GetPowerStatus",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        225,
+        254
+      ],
+      "summary": "GetPowerStatus——电源管理、寄存器操作函数，位于hdf_disp.c第225-254行。",
+      "tags": [
+        "power-management",
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:SetBacklight",
+      "type": "function",
+      "name": "SetBacklight",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        256,
+        274
+      ],
+      "summary": "SetBacklight——寄存器操作函数，位于hdf_disp.c第256-274行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:GetBacklight",
+      "type": "function",
+      "name": "GetBacklight",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        276,
+        306
+      ],
+      "summary": "GetBacklight——寄存器操作函数，位于hdf_disp.c第276-306行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:GetInfo",
+      "type": "function",
+      "name": "GetInfo",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        308,
+        332
+      ],
+      "summary": "GetInfo——寄存器操作函数，位于hdf_disp.c第308-332行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:DispCmdProcess",
+      "type": "function",
+      "name": "DispCmdProcess",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        342,
+        359
+      ],
+      "summary": "DispCmdProcess——命令处理函数，位于hdf_disp.c第342-359行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:HdfDispBind",
+      "type": "function",
+      "name": "HdfDispBind",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        370,
+        381
+      ],
+      "summary": "HdfDispBind——生命周期函数，位于hdf_disp.c第370-381行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:PanelRecovery",
+      "type": "function",
+      "name": "PanelRecovery",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        383,
+        393
+      ],
+      "summary": "PanelRecovery——工具函数函数，位于hdf_disp.c第383-393行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:EsdTimerHandler",
+      "type": "function",
+      "name": "EsdTimerHandler",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        395,
+        411
+      ],
+      "summary": "EsdTimerHandler——命令处理函数，位于hdf_disp.c第395-411行。",
+      "tags": [
+        "command-handler",
+        "async"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:EsdWorkHandler",
+      "type": "function",
+      "name": "EsdWorkHandler",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        413,
+        462
+      ],
+      "summary": "EsdWorkHandler——命令处理函数，位于hdf_disp.c第413-462行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:EsdCheckStartUp",
+      "type": "function",
+      "name": "EsdCheckStartUp",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        464,
+        480
+      ],
+      "summary": "EsdCheckStartUp——设备控制函数，位于hdf_disp.c第464-480行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:EsdCheckEnd",
+      "type": "function",
+      "name": "EsdCheckEnd",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        482,
+        497
+      ],
+      "summary": "EsdCheckEnd——工具函数函数，位于hdf_disp.c第482-497行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:EsdMemFree",
+      "type": "function",
+      "name": "EsdMemFree",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        542,
+        557
+      ],
+      "summary": "EsdMemFree——工具函数函数，位于hdf_disp.c第542-557行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:EsdResInit",
+      "type": "function",
+      "name": "EsdResInit",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        559,
+        593
+      ],
+      "summary": "EsdResInit——生命周期函数，位于hdf_disp.c第559-593行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:EsdCheckInit",
+      "type": "function",
+      "name": "EsdCheckInit",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        595,
+        634
+      ],
+      "summary": "EsdCheckInit——生命周期函数，位于hdf_disp.c第595-634行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:DispManagerInit",
+      "type": "function",
+      "name": "DispManagerInit",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        636,
+        660
+      ],
+      "summary": "DispManagerInit——生命周期函数，位于hdf_disp.c第636-660行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/display/driver/hdf_disp.c:HdfDispEntryInit",
+      "type": "function",
+      "name": "HdfDispEntryInit",
+      "filePath": "framework/model/display/driver/hdf_disp.c",
+      "lineRange": [
+        662,
+        683
+      ],
+      "summary": "HdfDispEntryInit——生命周期函数，位于hdf_disp.c第662-683行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/model/camera/event/src/camera_event.c",
+      "target": "function:framework/model/camera/event/src/camera_event.c:HdfCameraAddDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/event/src/camera_event.c",
+      "target": "function:framework/model/camera/event/src/camera_event.c:HdfCameraAddDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/event/src/camera_event.c",
+      "target": "function:framework/model/camera/event/src/camera_event.c:HdfCameraDelDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/event/src/camera_event.c",
+      "target": "function:framework/model/camera/event/src/camera_event.c:HdfCameraDelDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/event/src/camera_event.c",
+      "target": "function:framework/model/camera/event/src/camera_event.c:HdfCameraSendEvent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/event/src/camera_event.c",
+      "target": "function:framework/model/camera/event/src/camera_event.c:HdfCameraSendEvent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:SetCtrlCapInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraSensorDeviceConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraIspDeviceConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraVcmDeviceConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraLensDeviceConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraFlashDeviceConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraStreamDeviceConfigs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraStreamDeviceConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraSensorConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraIspConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraLensConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraVcmConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraFlashConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraStreamConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraDeviceConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:HdfParseCameraConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/parser/src/camera_config_parser.c",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:HdfParseCameraConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraSensorDeviceConfig",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:SetCtrlCapInfo",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraIspDeviceConfig",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:SetCtrlCapInfo",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraVcmDeviceConfig",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:SetCtrlCapInfo",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraLensDeviceConfig",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:SetCtrlCapInfo",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraFlashDeviceConfig",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:SetCtrlCapInfo",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraStreamDeviceConfig",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraStreamDeviceConfigs",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraDeviceConfig",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraSensorConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraDeviceConfig",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraIspConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraDeviceConfig",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraVcmConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraDeviceConfig",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraLensConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraDeviceConfig",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraFlashConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraDeviceConfig",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraStreamConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/parser/src/camera_config_parser.c:HdfParseCameraConfig",
+      "target": "function:framework/model/camera/parser/src/camera_config_parser.c:ParseCameraConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:FindAvailableId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:FindAvailableId",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:AddPermissionId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:AddPermissionId",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:RemovePermissionId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:RemovePermissionId",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetCameraId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetCameraId",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CheckPermission",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CheckPermission",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CheckSwitchType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CheckCameraDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CheckCameraDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetSensorNum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetIspNum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetVcmNum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetLensNum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetFlashNum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetStreamNum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetStreamNum",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetUvcNum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetUvcNum",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetDeviceNum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetDeviceNum",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CheckFrameRate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CheckFrameRate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CameraGetDeviceInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CameraGetDeviceInfo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CameraGetNames",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CameraGetNames",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetDeviceOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetDeviceOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CameraDeviceGetCtrlConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CameraDeviceGetCtrlConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CameraGetDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CameraGetDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CameraDispatchCommonInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/utils/src/camera_utils.c",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CameraDispatchCommonInfo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/utils/src/camera_utils.c:CheckCameraDevice",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetCameraId",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/utils/src/camera_utils.c:CheckCameraDevice",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CheckSwitchType",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/utils/src/camera_utils.c:GetDeviceNum",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetSensorNum",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/utils/src/camera_utils.c:GetDeviceNum",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetIspNum",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/utils/src/camera_utils.c:GetDeviceNum",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetVcmNum",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/utils/src/camera_utils.c:GetDeviceNum",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetLensNum",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/utils/src/camera_utils.c:GetDeviceNum",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetFlashNum",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/utils/src/camera_utils.c:CheckFrameRate",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetDeviceNum",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/utils/src/camera_utils.c:CameraGetDeviceInfo",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetCameraId",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/utils/src/camera_utils.c:CameraGetDeviceInfo",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CheckCameraDevice",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/utils/src/camera_utils.c:CameraGetNames",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CheckCameraDevice",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/utils/src/camera_utils.c:GetDeviceOps",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetDeviceNum",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/utils/src/camera_utils.c:CameraDeviceGetCtrlConfig",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:GetDeviceNum",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/utils/src/camera_utils.c:CameraGetDevice",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CheckPermission",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/utils/src/camera_utils.c:CameraGetDevice",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CameraGetDeviceInfo",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/utils/src/camera_utils.c:CameraDispatchCommonInfo",
+      "target": "function:framework/model/camera/utils/src/camera_utils.c:CameraGetDevice",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:MipiMuxCfg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:Lcd6BitMuxCfg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:Lcd8BitMuxCfg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:Lcd24BitMuxCfg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:LcdPinMuxCfg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:PwmPinMuxCfg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:GetBitsPerPixel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:CalcPixelClk",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:CalcDataRate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:MipiDsiInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:GetLcdIntfType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:Hi35xxHardWareInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/adapter_soc/hi35xx_disp.c",
+      "target": "file:framework/model/display/driver/adapter_soc/hi35xx_disp.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:LcdPinMuxCfg",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:MipiMuxCfg",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:LcdPinMuxCfg",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:Lcd6BitMuxCfg",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:LcdPinMuxCfg",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:Lcd8BitMuxCfg",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:LcdPinMuxCfg",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:Lcd24BitMuxCfg",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:CalcDataRate",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:GetBitsPerPixel",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:MipiDsiInit",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:CalcPixelClk",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:MipiDsiInit",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:CalcDataRate",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:Hi35xxHardWareInit",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:PwmPinMuxCfg",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:Hi35xxHardWareInit",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:LcdPinMuxCfg",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:Hi35xxHardWareInit",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:MipiDsiInit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:Hi35xxHardWareInit",
+      "target": "function:framework/model/display/driver/adapter_soc/hi35xx_disp.c:GetLcdIntfType",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:RegisterPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:RegisterPanel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:DispOn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:DispOn",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:DispOff",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:DispOff",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:SetDispBacklight",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:SetDispBacklight",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:GetDispInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:SetDispPower",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:SetPowerStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:GetPowerStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:SetBacklight",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:GetBacklight",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:GetInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:DispCmdProcess",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:HdfDispBind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:PanelRecovery",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:EsdTimerHandler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:EsdWorkHandler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:EsdCheckStartUp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:EsdCheckEnd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:EsdMemFree",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:EsdResInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:EsdCheckInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:DispManagerInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "function:framework/model/display/driver/hdf_disp.c:HdfDispEntryInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/display/driver/hdf_disp.c",
+      "target": "file:framework/model/display/driver/hdf_disp.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:framework/model/display/driver/hdf_disp.c:DispOn",
+      "target": "function:framework/model/display/driver/hdf_disp.c:SetDispPower",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/hdf_disp.c:DispOff",
+      "target": "function:framework/model/display/driver/hdf_disp.c:SetDispPower",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/hdf_disp.c:SetDispPower",
+      "target": "function:framework/model/display/driver/hdf_disp.c:EsdCheckStartUp",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/hdf_disp.c:SetDispPower",
+      "target": "function:framework/model/display/driver/hdf_disp.c:EsdCheckEnd",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/hdf_disp.c:SetPowerStatus",
+      "target": "function:framework/model/display/driver/hdf_disp.c:SetDispPower",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/hdf_disp.c:SetBacklight",
+      "target": "function:framework/model/display/driver/hdf_disp.c:SetDispBacklight",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/hdf_disp.c:GetInfo",
+      "target": "function:framework/model/display/driver/hdf_disp.c:GetDispInfo",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/hdf_disp.c:EsdWorkHandler",
+      "target": "function:framework/model/display/driver/hdf_disp.c:PanelRecovery",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/hdf_disp.c:EsdResInit",
+      "target": "function:framework/model/display/driver/hdf_disp.c:EsdMemFree",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/hdf_disp.c:EsdResInit",
+      "target": "function:framework/model/display/driver/hdf_disp.c:EsdMemFree",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/hdf_disp.c:EsdResInit",
+      "target": "function:framework/model/display/driver/hdf_disp.c:EsdMemFree",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/hdf_disp.c:EsdCheckInit",
+      "target": "function:framework/model/display/driver/hdf_disp.c:EsdResInit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/hdf_disp.c:EsdCheckInit",
+      "target": "function:framework/model/display/driver/hdf_disp.c:EsdMemFree",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/hdf_disp.c:DispManagerInit",
+      "target": "function:framework/model/display/driver/hdf_disp.c:EsdCheckInit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/display/driver/hdf_disp.c:HdfDispEntryInit",
+      "target": "function:framework/model/display/driver/hdf_disp.c:DispManagerInit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

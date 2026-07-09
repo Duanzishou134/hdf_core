@@ -1,0 +1,615 @@
+{
+  "nodes": [
+    {
+      "id": "file:.clang-format",
+      "type": "file",
+      "name": ".clang-format",
+      "filePath": ".clang-format",
+      "summary": "C/C++代码格式化配置文件，定义项目统一的代码风格规范，包括缩进、换行、对齐等格式化规则。",
+      "tags": ["configuration", "代码风格", "格式化", "c++"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.claude/settings.local.json",
+      "type": "config",
+      "name": "settings.local.json",
+      "filePath": ".claude/settings.local.json",
+      "summary": "本地Claude开发环境配置文件，定义项目开发工具和权限设置。",
+      "tags": ["configuration", "开发工具", "本地设置"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:.gitcode/CODEOWNERS",
+      "type": "file",
+      "name": "CODEOWNERS",
+      "filePath": ".gitcode/CODEOWNERS",
+      "summary": "GitCode平台代码所有者配置文件，定义项目中各模块和目录的代码评审负责人。",
+      "tags": ["configuration", "代码审查", "所有者", "gitcode"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:.gitee/CODEOWNERS",
+      "type": "file",
+      "name": "CODEOWNERS",
+      "filePath": ".gitee/CODEOWNERS",
+      "summary": "Gitee平台代码所有者配置文件，定义项目中各模块和目录的代码评审负责人。",
+      "tags": ["configuration", "代码审查", "所有者", "gitee"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.gitee/ISSUE_TEMPLATE.zh-CN.md",
+      "type": "document",
+      "name": "ISSUE_TEMPLATE.zh-CN.md",
+      "filePath": ".gitee/ISSUE_TEMPLATE.zh-CN.md",
+      "summary": "Gitee Issue中文模板，定义问题报告的标准格式，包含问题描述、重现步骤和错误信息等字段。",
+      "tags": ["documentation", "issue模板", "中文模板", "贡献指南"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.gitee/PULL_REQUEST_TEMPLATE.zh-CN.md",
+      "type": "document",
+      "name": "PULL_REQUEST_TEMPLATE.zh-CN.md",
+      "filePath": ".gitee/PULL_REQUEST_TEMPLATE.zh-CN.md",
+      "summary": "Gitee Pull Request中文模板，定义代码合并请求的标准格式，包含关联Issue、变更原因、改动描述和测试用例等字段。",
+      "tags": ["documentation", "pr模板", "中文模板", "贡献指南"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:.understand-anything/.understandignore",
+      "type": "file",
+      "name": ".understandignore",
+      "filePath": ".understand-anything/.understandignore",
+      "summary": "Understand-Anything分析工具的忽略规则文件，定义项目分析时需要跳过的文件和目录。",
+      "tags": ["configuration", "分析工具", "忽略规则"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.understand-anything/config.json",
+      "type": "config",
+      "name": "config.json",
+      "filePath": ".understand-anything/config.json",
+      "summary": "Understand-Anything项目分析配置文件，指定输出语言等全局分析选项。",
+      "tags": ["configuration", "分析工具", "项目设置"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/BUILD.gn",
+      "type": "file",
+      "name": "BUILD.gn",
+      "filePath": "adapter/BUILD.gn",
+      "summary": "适配层GN构建文件，定义HDF适配层的编译配置、依赖关系和构建目标，整合所有适配子模块。",
+      "tags": ["build-system", "gn", "适配层", "入口点"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/manager/src/devmgr_load.c",
+      "type": "file",
+      "name": "devmgr_load.c",
+      "filePath": "adapter/khdf/hongmeng/manager/src/devmgr_load.c",
+      "summary": "鸿蒙内核设备管理器加载入口，实现HdfDeviceManagerInit函数，负责启动设备管理服务。",
+      "tags": ["设备管理", "鸿蒙内核", "入口点", "驱动加载"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/manager/src/devmgr_load.c:HdfDeviceManagerInit",
+      "type": "function",
+      "name": "HdfDeviceManagerInit",
+      "filePath": "adapter/khdf/hongmeng/manager/src/devmgr_load.c",
+      "lineRange": [24, 37],
+      "summary": "鸿蒙内核设备管理器初始化入口函数，调用DeviceManagerStart启动设备管理服务，并记录启动结果日志。",
+      "tags": ["入口点", "设备管理", "初始化", "鸿蒙内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/include/hdf_log_adapter.h",
+      "type": "file",
+      "name": "hdf_log_adapter.h",
+      "filePath": "adapter/khdf/hongmeng/osal/include/hdf_log_adapter.h",
+      "summary": "鸿蒙内核HDF日志适配接口头文件，定义鸿蒙系统下的日志输出宏和日志级别，对接鸿蒙内核日志接口。",
+      "tags": ["日志", "头文件", "鸿蒙内核", "适配层"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/include/hdf_types.h",
+      "type": "file",
+      "name": "hdf_types.h",
+      "filePath": "adapter/khdf/hongmeng/osal/include/hdf_types.h",
+      "summary": "鸿蒙内核HDF类型定义头文件，定义HDF框架在鸿蒙系统下的基础数据类型和结构体。",
+      "tags": ["类型定义", "头文件", "鸿蒙内核", "基础类型"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/include/hdf_workqueue.h",
+      "type": "file",
+      "name": "hdf_workqueue.h",
+      "filePath": "adapter/khdf/hongmeng/osal/include/hdf_workqueue.h",
+      "summary": "鸿蒙内核工作队列头文件，定义HDF工作队列和延迟工作队列的数据结构和接口函数声明。",
+      "tags": ["工作队列", "头文件", "鸿蒙内核", "并发"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/include/osal_atomic_def.h",
+      "type": "file",
+      "name": "osal_atomic_def.h",
+      "filePath": "adapter/khdf/hongmeng/osal/include/osal_atomic_def.h",
+      "summary": "鸿蒙内核原子操作定义头文件，提供操作系统抽象层的原子变量类型和操作宏定义。",
+      "tags": ["原子操作", "头文件", "鸿蒙内核", "并发同步"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/include/osal_cdev_adapter.h",
+      "type": "file",
+      "name": "osal_cdev_adapter.h",
+      "filePath": "adapter/khdf/hongmeng/osal/include/osal_cdev_adapter.h",
+      "summary": "鸿蒙内核字符设备适配头文件，定义OsalCdev等字符设备操作相关的数据结构和poll_wait等接口函数。",
+      "tags": ["字符设备", "头文件", "鸿蒙内核", "设备驱动"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/include/osal_math.h",
+      "type": "file",
+      "name": "osal_math.h",
+      "filePath": "adapter/khdf/hongmeng/osal/include/osal_math.h",
+      "summary": "鸿蒙内核数学运算头文件，提供OsalDivS64等安全整数除法运算接口。",
+      "tags": ["数学运算", "头文件", "鸿蒙内核", "工具函数"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/include/osal_uaccess.h",
+      "type": "file",
+      "name": "osal_uaccess.h",
+      "filePath": "adapter/khdf/hongmeng/osal/include/osal_uaccess.h",
+      "summary": "鸿蒙内核用户空间访问头文件，提供CopyToUser和CopyFromUser等内核态与用户态数据拷贝接口。",
+      "tags": ["用户空间访问", "头文件", "鸿蒙内核", "内存管理"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/src/osal_cdev.c",
+      "type": "file",
+      "name": "osal_cdev.c",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_cdev.c",
+      "summary": "鸿蒙内核字符设备操作实现文件，提供字符设备注册、注销、读写、ioctl、poll等完整操作接口，以及sysfs文件系统和uevent事件机制支持。",
+      "tags": ["字符设备", "鸿蒙内核", "设备驱动", "文件操作", "sysfs"],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:adapter/khdf/hongmeng/osal/src/osal_cdev.c:OsalCdev",
+      "type": "class",
+      "name": "OsalCdev",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_cdev.c",
+      "lineRange": [35, 41],
+      "summary": "鸿蒙内核字符设备控制结构体，包含操作实现、文件操作、字符设备对象、文件指针和私有数据等核心字段。",
+      "tags": ["数据结构", "字符设备", "鸿蒙内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_cdev.c:OsalRegisterCdev",
+      "type": "function",
+      "name": "OsalRegisterCdev",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_cdev.c",
+      "lineRange": [397, 414],
+      "summary": "在鸿蒙内核中注册字符设备，设置设备名称和权限，调用RegisterDev完成底层设备注册。",
+      "tags": ["字符设备", "设备注册", "鸿蒙内核", "公共服务"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_cdev.c:OsalUnregisterCdev",
+      "type": "function",
+      "name": "OsalUnregisterCdev",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_cdev.c",
+      "lineRange": [416, 423],
+      "summary": "注销鸿蒙内核中的字符设备，删除sysfs节点、销毁字符设备并从IDR中移除设备记录。",
+      "tags": ["字符设备", "设备注销", "鸿蒙内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_cdev.c:RegisterDev",
+      "type": "function",
+      "name": "RegisterDev",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_cdev.c",
+      "lineRange": [347, 374],
+      "summary": "底层字符设备注册函数，初始化字符设备区域、分配IDR、创建设备文件节点和sysfs属性文件。",
+      "tags": ["字符设备", "设备注册", "鸿蒙内核", "内部函数"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_cdev.c:UdkHdfSysfsAdd",
+      "type": "function",
+      "name": "UdkHdfSysfsAdd",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_cdev.c",
+      "lineRange": [241, 292],
+      "summary": "为字符设备创建sysfs文件系统节点，包括创建目录、设备目录和属性文件，提供用户空间访问接口。",
+      "tags": ["sysfs", "文件系统", "鸿蒙内核", "设备管理"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_cdev.c:UdkHdfUeventWrite",
+      "type": "function",
+      "name": "UdkHdfUeventWrite",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_cdev.c",
+      "lineRange": [180, 234],
+      "summary": "发送uevent事件到用户空间，构建包含设备主次编号等信息的uevent消息并通过网络广播。",
+      "tags": ["uevent", "事件通知", "鸿蒙内核", "设备管理"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/src/osal_deal_log_format.c",
+      "type": "file",
+      "name": "osal_deal_log_format.c",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_deal_log_format.c",
+      "summary": "鸿蒙内核日志格式处理实现文件，提供DealFormat函数，将标准printf格式字符串转换为鸿蒙系统日志格式。",
+      "tags": ["日志", "格式处理", "鸿蒙内核", "工具函数"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_deal_log_format.c:DealFormat",
+      "type": "function",
+      "name": "DealFormat",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_deal_log_format.c",
+      "lineRange": [23, 68],
+      "summary": "将C标准printf格式字符串转换为鸿蒙系统日志格式，处理%p等特殊格式符的替换。",
+      "tags": ["日志", "格式转换", "鸿蒙内核", "字符串处理"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/src/osal_file.c",
+      "type": "file",
+      "name": "osal_file.c",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_file.c",
+      "summary": "鸿蒙内核文件操作实现文件，提供OsalFileOpen/Close/Read/Write/Lseek等VFS文件系统操作接口，支持文件读写和定位。",
+      "tags": ["文件操作", "vfs", "鸿蒙内核", "io操作"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_file.c:OsalFileOpen",
+      "type": "function",
+      "name": "OsalFileOpen",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_file.c",
+      "lineRange": [29, 53],
+      "summary": "在鸿蒙内核中打开文件，通过udk_vfs_open打开VFS文件，分配文件资源并返回文件句柄。",
+      "tags": ["文件操作", "vfs", "鸿蒙内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_file.c:OsalFileRead",
+      "type": "function",
+      "name": "OsalFileRead",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_file.c",
+      "lineRange": [88, 106],
+      "summary": "从鸿蒙内核文件中读取数据，通过udk_vfs_pread进行读写操作。",
+      "tags": ["文件操作", "vfs", "鸿蒙内核", "读取"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/src/osal_firmware.c",
+      "type": "file",
+      "name": "osal_firmware.c",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_firmware.c",
+      "summary": "鸿蒙内核固件加载操作实现文件，提供OsalRequestFirmware等固件请求、读取和释放的接口封装。",
+      "tags": ["固件加载", "鸿蒙内核", "驱动管理"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/src/osal_irq.c",
+      "type": "file",
+      "name": "osal_irq.c",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_irq.c",
+      "summary": "鸿蒙内核中断管理实现文件，提供OsalRegisterIrq/UnregisterIrq/EnableIrq/DisableIrq等中断注册、注销和开关操作。",
+      "tags": ["中断管理", "鸿蒙内核", "irq", "驱动"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_irq.c:OsalRegisterIrq",
+      "type": "function",
+      "name": "OsalRegisterIrq",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_irq.c",
+      "lineRange": [22, 37],
+      "summary": "在鸿蒙内核中注册中断处理函数，调用udk_request_irq完成中断注册并记录日志。",
+      "tags": ["中断管理", "irq注册", "鸿蒙内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/src/osal_mem.c",
+      "type": "file",
+      "name": "osal_mem.c",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_mem.c",
+      "summary": "鸿蒙内核内存管理实现文件，提供OsalMemFree等内存分配释放函数，使用MemHdr和MemBlock结构管理内存块。",
+      "tags": ["内存管理", "鸿蒙内核", "内存释放"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_mem.c:OsalMemFree",
+      "type": "function",
+      "name": "OsalMemFree",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_mem.c",
+      "lineRange": [141, 160],
+      "summary": "鸿蒙内核内存释放函数，通过udk_free释放已分配的内存块。",
+      "tags": ["内存管理", "内存释放", "鸿蒙内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/src/osal_mutex.c",
+      "type": "file",
+      "name": "osal_mutex.c",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_mutex.c",
+      "summary": "鸿蒙内核互斥锁实现文件，提供OsalMutexInit/Lock/Unlock/Destroy/TimedLock等完整的互斥锁操作接口。",
+      "tags": ["互斥锁", "鸿蒙内核", "同步", "并发控制"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_mutex.c:OsalMutexInit",
+      "type": "function",
+      "name": "OsalMutexInit",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_mutex.c",
+      "lineRange": [23, 41],
+      "summary": "初始化鸿蒙内核互斥锁，分配内存并通过udk_mutex_init创建底层互斥锁对象。",
+      "tags": ["互斥锁", "初始化", "鸿蒙内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_mutex.c:OsalMutexLock",
+      "type": "function",
+      "name": "OsalMutexLock",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_mutex.c",
+      "lineRange": [56, 68],
+      "summary": "锁定鸿蒙内核互斥锁，调用udk_mutex_lock获取锁。",
+      "tags": ["互斥锁", "加锁", "鸿蒙内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/hongmeng/osal/src/osal_sem.c",
+      "type": "file",
+      "name": "osal_sem.c",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_sem.c",
+      "summary": "鸿蒙内核信号量实现文件，提供OsalSemInit/Wait/Post/Destroy等完整的信号量操作接口，支持超时等待。",
+      "tags": ["信号量", "鸿蒙内核", "同步", "并发控制"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_sem.c:OsalSemInit",
+      "type": "function",
+      "name": "OsalSemInit",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_sem.c",
+      "lineRange": [25, 48],
+      "summary": "初始化鸿蒙内核信号量，设置初始值并通过udk_sem_init创建底层信号量对象。",
+      "tags": ["信号量", "初始化", "鸿蒙内核"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/hongmeng/osal/src/osal_sem.c:OsalSemWait",
+      "type": "function",
+      "name": "OsalSemWait",
+      "filePath": "adapter/khdf/hongmeng/osal/src/osal_sem.c",
+      "lineRange": [50, 93],
+      "summary": "等待鸿蒙内核信号量，支持无限等待和超时等待两种模式，超时模式使用udk_sem_timedwait。",
+      "tags": ["信号量", "等待", "鸿蒙内核", "超时"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/khdf/hongmeng/manager/src/devmgr_load.c",
+      "target": "function:adapter/khdf/hongmeng/manager/src/devmgr_load.c:HdfDeviceManagerInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/manager/src/devmgr_load.c",
+      "target": "function:adapter/khdf/hongmeng/manager/src/devmgr_load.c:HdfDeviceManagerInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_cdev.c",
+      "target": "class:adapter/khdf/hongmeng/osal/src/osal_cdev.c:OsalCdev",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_cdev.c:OsalRegisterCdev",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_cdev.c:OsalRegisterCdev",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_cdev.c:OsalUnregisterCdev",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_cdev.c:OsalUnregisterCdev",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_cdev.c:RegisterDev",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_cdev.c:UdkHdfSysfsAdd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_cdev.c:UdkHdfUeventWrite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "function:adapter/khdf/hongmeng/osal/src/osal_cdev.c:OsalRegisterCdev",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_cdev.c:RegisterDev",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:adapter/khdf/hongmeng/osal/src/osal_cdev.c:RegisterDev",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_cdev.c:UdkHdfSysfsAdd",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_deal_log_format.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_deal_log_format.c:DealFormat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_deal_log_format.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_deal_log_format.c:DealFormat",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_file.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_file.c:OsalFileOpen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_file.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_file.c:OsalFileOpen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_file.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_file.c:OsalFileRead",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_file.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_file.c:OsalFileRead",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_irq.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_irq.c:OsalRegisterIrq",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_irq.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_irq.c:OsalRegisterIrq",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_mem.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_mem.c:OsalMemFree",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_mem.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_mem.c:OsalMemFree",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_mutex.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_mutex.c:OsalMutexInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_mutex.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_mutex.c:OsalMutexInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_mutex.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_mutex.c:OsalMutexLock",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_mutex.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_mutex.c:OsalMutexLock",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_sem.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_sem.c:OsalSemInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_sem.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_sem.c:OsalSemInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_sem.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_sem.c:OsalSemWait",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_sem.c",
+      "target": "function:adapter/khdf/hongmeng/osal/src/osal_sem.c:OsalSemWait",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/BUILD.gn",
+      "target": "file:adapter/khdf/hongmeng/osal/src/osal_cdev.c",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:adapter/khdf/hongmeng/osal/src/osal_cdev.c",
+      "target": "file:adapter/khdf/hongmeng/osal/include/osal_cdev_adapter.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

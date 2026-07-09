@@ -1,0 +1,879 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hc-gen/src/file.cpp",
+      "type": "file",
+      "name": "file.cpp",
+      "filePath": "framework/tools/hc-gen/src/file.cpp",
+      "summary": "文件路径工具函数实现，提供绝对路径转换、文件后缀去除、目录路径获取及文件名基名提取等实用函数。",
+      "tags": [
+        "utility",
+        "file-system",
+        "path-handling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/src/file.h",
+      "type": "file",
+      "name": "file.h",
+      "filePath": "framework/tools/hc-gen/src/file.h",
+      "summary": "文件路径工具函数头文件，声明AbsPath、StripSuffix、GetDir、FileNameBase等路径处理接口。",
+      "tags": [
+        "utility",
+        "interface",
+        "path-handling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "type": "file",
+      "name": "lexer.cpp",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "summary": "HCS词法分析器实现，负责将输入源文件解析为Token流，支持字符串字面量、十六进制/二进制数字、十进制数字、标识符及注释的词法识别和预处理指令解析。",
+      "tags": [
+        "lexer",
+        "tokenizer",
+        "parsing",
+        "string-processing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/src/lexer.h",
+      "type": "file",
+      "name": "lexer.h",
+      "filePath": "framework/tools/hc-gen/src/lexer.h",
+      "summary": "HCS词法分析器头文件，声明Lexer类及其词法分析核心接口Lex和各类Token识别方法。",
+      "tags": [
+        "lexer",
+        "interface",
+        "tokenizer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/file.cpp:AbsPath",
+      "type": "function",
+      "name": "AbsPath",
+      "filePath": "framework/tools/hc-gen/src/file.cpp",
+      "lineRange": [
+        16,
+        28
+      ],
+      "summary": "将相对路径转换为绝对路径（跨平台实现）。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/file.cpp:StripSuffix",
+      "type": "function",
+      "name": "StripSuffix",
+      "filePath": "framework/tools/hc-gen/src/file.cpp",
+      "lineRange": [
+        30,
+        39
+      ],
+      "summary": "去除文件路径的后缀名（扩展名）。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/file.cpp:GetDir",
+      "type": "function",
+      "name": "GetDir",
+      "filePath": "framework/tools/hc-gen/src/file.cpp",
+      "lineRange": [
+        41,
+        48
+      ],
+      "summary": "GetDir函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/file.cpp:FileNameBase",
+      "type": "function",
+      "name": "FileNameBase",
+      "filePath": "framework/tools/hc-gen/src/file.cpp",
+      "lineRange": [
+        50,
+        70
+      ],
+      "summary": "提取文件名的基名（不含目录和后缀的部分）。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:Lexer",
+      "type": "function",
+      "name": "Lexer",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        23,
+        23
+      ],
+      "summary": "Lexer类构造函数，初始化词法分析器。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:Initialize",
+      "type": "function",
+      "name": "Initialize",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        32,
+        49
+      ],
+      "summary": "初始化宏定义生成器，打开输出文件。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:SetTokenCharacter",
+      "type": "function",
+      "name": "SetTokenCharacter",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        51,
+        80
+      ],
+      "summary": "根据当前字符设置Token的类型（字符串、数字、标识符、操作符等）。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:Lex",
+      "type": "function",
+      "name": "Lex",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        82,
+        114
+      ],
+      "summary": "执行词法分析的主入口，循环读取字符并生成Token流。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:GetRawChar",
+      "type": "function",
+      "name": "GetRawChar",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        116,
+        123
+      ],
+      "summary": "GetRawChar函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:GetChar",
+      "type": "function",
+      "name": "GetChar",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        125,
+        140
+      ],
+      "summary": "从输入流读取下一个字符，跳过空白字符。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:PeekChar",
+      "type": "function",
+      "name": "PeekChar",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        142,
+        164
+      ],
+      "summary": "预览输入流中的下一个字符但不消费，跳过空白字符。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:IsSpace",
+      "type": "function",
+      "name": "IsSpace",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        166,
+        169
+      ],
+      "summary": "IsSpace函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:FillBuffer",
+      "type": "function",
+      "name": "FillBuffer",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        171,
+        183
+      ],
+      "summary": "从文件流读取数据填充内部缓冲区。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:ProcessComment",
+      "type": "function",
+      "name": "ProcessComment",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        185,
+        216
+      ],
+      "summary": "处理注释内容，支持C风格（//）和多行注释（/* */）的跳过。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:GetSourceName",
+      "type": "function",
+      "name": "GetSourceName",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        218,
+        221
+      ],
+      "summary": "GetSourceName函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:GetLineno",
+      "type": "function",
+      "name": "GetLineno",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        223,
+        226
+      ],
+      "summary": "GetLineno函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:GetLineLoc",
+      "type": "function",
+      "name": "GetLineLoc",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        228,
+        231
+      ],
+      "summary": "GetLineLoc函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:InitToken",
+      "type": "function",
+      "name": "InitToken",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        238,
+        245
+      ],
+      "summary": "InitToken函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:LexFromString",
+      "type": "function",
+      "name": "LexFromString",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        247,
+        271
+      ],
+      "summary": "解析字符串字面量，处理转义字符并提取字符串内容。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:LexHexAndBinaryNum",
+      "type": "function",
+      "name": "LexHexAndBinaryNum",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        273,
+        295
+      ],
+      "summary": "解析十六进制（0x前缀）和二进制（0b前缀）数字字面量。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:LexFromNumber",
+      "type": "function",
+      "name": "LexFromNumber",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        297,
+        341
+      ],
+      "summary": "解析十进制数字字面量，支持小数点和负号。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:LexFromLiteral",
+      "type": "function",
+      "name": "LexFromLiteral",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        343,
+        381
+      ],
+      "summary": "解析标识符/关键字字面量，包括include预处理指令的关键字。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:ConsumeChar",
+      "type": "function",
+      "name": "ConsumeChar",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        383,
+        387
+      ],
+      "summary": "ConsumeChar函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:IsNum",
+      "type": "function",
+      "name": "IsNum",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        389,
+        392
+      ],
+      "summary": "IsNum函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/lexer.cpp:LexInclude",
+      "type": "function",
+      "name": "LexInclude",
+      "filePath": "framework/tools/hc-gen/src/lexer.cpp",
+      "lineRange": [
+        394,
+        404
+      ],
+      "summary": "解析include预处理指令，提取被包含的文件路径。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hc-gen/src/file.cpp",
+      "target": "function:framework/tools/hc-gen/src/file.cpp:AbsPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/file.cpp",
+      "target": "function:framework/tools/hc-gen/src/file.cpp:AbsPath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/file.cpp",
+      "target": "function:framework/tools/hc-gen/src/file.cpp:StripSuffix",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/file.cpp",
+      "target": "function:framework/tools/hc-gen/src/file.cpp:StripSuffix",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/file.cpp",
+      "target": "function:framework/tools/hc-gen/src/file.cpp:GetDir",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/file.cpp",
+      "target": "function:framework/tools/hc-gen/src/file.cpp:GetDir",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/file.cpp",
+      "target": "function:framework/tools/hc-gen/src/file.cpp:FileNameBase",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/file.cpp",
+      "target": "function:framework/tools/hc-gen/src/file.cpp:FileNameBase",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:Lexer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:Lexer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:Initialize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:Initialize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:SetTokenCharacter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:SetTokenCharacter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:Lex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:Lex",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:GetRawChar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:GetRawChar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:GetChar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:GetChar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:PeekChar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:PeekChar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:IsSpace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:IsSpace",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:FillBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:FillBuffer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:ProcessComment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:ProcessComment",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:GetSourceName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:GetSourceName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:GetLineno",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:GetLineno",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:GetLineLoc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:GetLineLoc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:InitToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:InitToken",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:LexFromString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:LexFromString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:LexHexAndBinaryNum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:LexHexAndBinaryNum",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:LexFromNumber",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:LexFromNumber",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:LexFromLiteral",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:LexFromLiteral",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:ConsumeChar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:ConsumeChar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:IsNum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:IsNum",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:LexInclude",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "function:framework/tools/hc-gen/src/lexer.cpp:LexInclude",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/file.cpp",
+      "target": "file:framework/tools/hc-gen/src/file.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/file.cpp",
+      "target": "file:framework/tools/hc-gen/src/option.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/file.cpp",
+      "target": "file:framework/tools/hc-gen/src/logger.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "file:framework/tools/hc-gen/src/lexer.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "file:framework/tools/hc-gen/src/ast.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "file:framework/tools/hc-gen/src/option.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "file:framework/tools/hc-gen/src/logger.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "file:framework/tools/hc-gen/src/types.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/file.cpp",
+      "target": "file:framework/tools/hc-gen/src/file.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/lexer.cpp",
+      "target": "file:framework/tools/hc-gen/src/lexer.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

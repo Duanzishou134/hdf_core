@@ -1,0 +1,281 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/utils/src/hcs_parser/hcs_generate_tree.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 159,
+      "nonEmptyLines": 148,
+      "functions": [
+        {
+          "name": "UpdateTreeStack",
+          "startLine": 53,
+          "endLine": 64,
+          "params": [
+            "treeStack",
+            "treeLayer",
+            "newNode",
+            "offset"
+          ]
+        },
+        {
+          "name": "AddAttrInNode",
+          "startLine": 66,
+          "endLine": 82,
+          "params": [
+            "start",
+            "parentNode",
+            "treeMem"
+          ]
+        },
+        {
+          "name": "ParseByteCode",
+          "startLine": 84,
+          "endLine": 131,
+          "params": [
+            "treeStart",
+            "offset",
+            "treeMem",
+            "treeStack",
+            "treeLayerOrMemLen"
+          ]
+        },
+        {
+          "name": "GenerateCfgTree",
+          "startLine": 133,
+          "endLine": 159,
+          "params": [
+            "treeStart",
+            "length",
+            "treeMem",
+            "root"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "GenerateCfgTree",
+          "line": 133,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "UpdateTreeStack",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "AddAttrInNode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 71
+        },
+        {
+          "caller": "AddAttrInNode",
+          "callee": "HCS_STRING_LENGTH",
+          "lineNumber": 77
+        },
+        {
+          "caller": "ParseByteCode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 88
+        },
+        {
+          "caller": "ParseByteCode",
+          "callee": "HcsGetNodeOrAttrLength",
+          "lineNumber": 91
+        },
+        {
+          "caller": "ParseByteCode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 96
+        },
+        {
+          "caller": "ParseByteCode",
+          "callee": "HcsGetPrefix",
+          "lineNumber": 100
+        },
+        {
+          "caller": "ParseByteCode",
+          "callee": "GetParentNode",
+          "lineNumber": 106
+        },
+        {
+          "caller": "ParseByteCode",
+          "callee": "CreateTreeNode",
+          "lineNumber": 107
+        },
+        {
+          "caller": "ParseByteCode",
+          "callee": "HcsSwapToUint32",
+          "lineNumber": 108
+        },
+        {
+          "caller": "ParseByteCode",
+          "callee": "HCS_STRING_LENGTH",
+          "lineNumber": 108
+        },
+        {
+          "caller": "ParseByteCode",
+          "callee": "UpdateTreeStack",
+          "lineNumber": 111
+        },
+        {
+          "caller": "ParseByteCode",
+          "callee": "GetParentNode",
+          "lineNumber": 120
+        },
+        {
+          "caller": "ParseByteCode",
+          "callee": "AddAttrInNode",
+          "lineNumber": 121
+        },
+        {
+          "caller": "ParseByteCode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 122
+        },
+        {
+          "caller": "GenerateCfgTree",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 138
+        },
+        {
+          "caller": "GenerateCfgTree",
+          "callee": "HDF_LOGE",
+          "lineNumber": 140
+        },
+        {
+          "caller": "GenerateCfgTree",
+          "callee": "ParseByteCode",
+          "lineNumber": 145
+        },
+        {
+          "caller": "GenerateCfgTree",
+          "callee": "HDF_LOGE",
+          "lineNumber": 147
+        },
+        {
+          "caller": "GenerateCfgTree",
+          "callee": "OsalMemFree",
+          "lineNumber": 157
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/utils/src/hcs_parser/hcs_generate_tree.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 17,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/utils/src/hcs_parser/hcs_parser.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 52,
+      "nonEmptyLines": 46,
+      "functions": [
+        {
+          "name": "GetHcsTreeSize",
+          "startLine": 17,
+          "endLine": 20,
+          "params": [
+            "blob",
+            "nodeLength"
+          ]
+        },
+        {
+          "name": "HcsDecompile",
+          "startLine": 22,
+          "endLine": 52,
+          "params": [
+            "hcsBlob",
+            "offset",
+            "root"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HcsDecompile",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GetHcsTreeSize",
+          "callee": "GenerateCfgTree",
+          "lineNumber": 19
+        },
+        {
+          "caller": "HcsDecompile",
+          "callee": "HcsGetNodeLength",
+          "lineNumber": 24
+        },
+        {
+          "caller": "HcsDecompile",
+          "callee": "HDF_LOGE",
+          "lineNumber": 29
+        },
+        {
+          "caller": "HcsDecompile",
+          "callee": "GetHcsTreeSize",
+          "lineNumber": 33
+        },
+        {
+          "caller": "HcsDecompile",
+          "callee": "HDF_LOGE",
+          "lineNumber": 35
+        },
+        {
+          "caller": "HcsDecompile",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 39
+        },
+        {
+          "caller": "HcsDecompile",
+          "callee": "HDF_LOGE",
+          "lineNumber": 41
+        },
+        {
+          "caller": "HcsDecompile",
+          "callee": "GenerateCfgTree",
+          "lineNumber": 44
+        },
+        {
+          "caller": "HcsDecompile",
+          "callee": "HDF_LOGE",
+          "lineNumber": 46
+        },
+        {
+          "caller": "HcsDecompile",
+          "callee": "OsalMemFree",
+          "lineNumber": 47
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/utils/src/hcs_parser/hcs_generate_tree.c",
+      "type": "file",
+      "name": "hcs_generate_tree.c",
+      "filePath": "framework/utils/src/hcs_parser/hcs_generate_tree.c",
+      "summary": "HCS配置树生成器实现，将HCS解析结果转换为内部配置节点树结构，支持设备的递归展开和属性注入。",
+      "tags": [
+        "hcs-parser",
+        "tree-generator",
+        "configuration",
+        "device-tree"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/utils/src/hcs_parser/hcs_generate_tree.c:UpdateTreeStack",
+      "type": "function",
+      "name": "UpdateTreeStack",
+      "filePath": "framework/utils/src/hcs_parser/hcs_generate_tree.c",
+      "lineRange": [
+        53,
+        64
+      ],
+      "summary": "UpdateTreeStack函数的实现，属于HDF驱动框架的业务逻辑组成部分。",
+      "tags": [
+        "helper",
+        "internal"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/utils/src/hcs_parser/hcs_generate_tree.c:AddAttrInNode",
+      "type": "function",
+      "name": "AddAttrInNode",
+      "filePath": "framework/utils/src/hcs_parser/hcs_generate_tree.c",
+      "lineRange": [
+        66,
+        82
+      ],
+      "summary": "AddAttrInNode函数的实现，属于HDF驱动框架的业务逻辑组成部分。",
+      "tags": [
+        "helper",
+        "internal"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/utils/src/hcs_parser/hcs_generate_tree.c:ParseByteCode",
+      "type": "function",
+      "name": "ParseByteCode",
+      "filePath": "framework/utils/src/hcs_parser/hcs_generate_tree.c",
+      "lineRange": [
+        84,
+        131
+      ],
+      "summary": "ParseByteCode函数的实现，属于HDF驱动框架的业务逻辑组成部分。",
+      "tags": [
+        "helper",
+        "internal"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/utils/src/hcs_parser/hcs_generate_tree.c:GenerateCfgTree",
+      "type": "function",
+      "name": "GenerateCfgTree",
+      "filePath": "framework/utils/src/hcs_parser/hcs_generate_tree.c",
+      "lineRange": [
+        133,
+        159
+      ],
+      "summary": "GenerateCfgTree函数的实现，属于HDF驱动框架的业务逻辑组成部分。",
+      "tags": [
+        "helper",
+        "internal"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/utils/src/hcs_parser/hcs_generate_tree.h",
+      "type": "file",
+      "name": "hcs_generate_tree.h",
+      "filePath": "framework/utils/src/hcs_parser/hcs_generate_tree.h",
+      "summary": "HCS配置树生成器头文件，声明生成设备配置树的接口函数。",
+      "tags": [
+        "hcs-parser",
+        "header",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/utils/src/hcs_parser/hcs_parser.c",
+      "type": "file",
+      "name": "hcs_parser.c",
+      "filePath": "framework/utils/src/hcs_parser/hcs_parser.c",
+      "summary": "HCS解析器模块入口，提供HCS配置解析的统一API接口，调用底层解析和树生成功能。",
+      "tags": [
+        "hcs-parser",
+        "entry-point",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/utils/src/hcs_parser/hcs_parser.c:HcsDecompile",
+      "type": "function",
+      "name": "HcsDecompile",
+      "filePath": "framework/utils/src/hcs_parser/hcs_parser.c",
+      "lineRange": [
+        22,
+        52
+      ],
+      "summary": "HcsDecompile函数的实现，属于HDF驱动框架的业务逻辑组成部分。",
+      "tags": [
+        "helper",
+        "internal"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/utils/src/hcs_parser/hcs_generate_tree.c",
+      "target": "function:framework/utils/src/hcs_parser/hcs_generate_tree.c:UpdateTreeStack",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/utils/src/hcs_parser/hcs_generate_tree.c",
+      "target": "function:framework/utils/src/hcs_parser/hcs_generate_tree.c:AddAttrInNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/utils/src/hcs_parser/hcs_generate_tree.c",
+      "target": "function:framework/utils/src/hcs_parser/hcs_generate_tree.c:ParseByteCode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/utils/src/hcs_parser/hcs_generate_tree.c",
+      "target": "function:framework/utils/src/hcs_parser/hcs_generate_tree.c:GenerateCfgTree",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/utils/src/hcs_parser/hcs_generate_tree.c",
+      "target": "function:framework/utils/src/hcs_parser/hcs_generate_tree.c:GenerateCfgTree",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/utils/src/hcs_parser/hcs_generate_tree.c",
+      "target": "file:framework/utils/src/hcs_parser/hcs_generate_tree.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/utils/src/hcs_parser/hcs_parser.c",
+      "target": "function:framework/utils/src/hcs_parser/hcs_parser.c:HcsDecompile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/utils/src/hcs_parser/hcs_parser.c",
+      "target": "function:framework/utils/src/hcs_parser/hcs_parser.c:HcsDecompile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/utils/src/hcs_parser/hcs_parser.c",
+      "target": "file:framework/utils/src/hcs_parser/hcs_generate_tree.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

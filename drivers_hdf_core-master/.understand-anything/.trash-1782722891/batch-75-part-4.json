@@ -1,0 +1,4677 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/model/audio/usb/src/audio_usb_dma_adapter.c",
+      "type": "file",
+      "name": "audio_usb_dma_adapter.c",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_adapter.c",
+      "summary": "USB音频DMA驱动适配层，实现HDF驱动框架的Bind/Init/Release接口，注册USB音频DMA设备操作。",
+      "tags": [
+        "audio-usb",
+        "dma-adapter",
+        "driver-adapter",
+        "hdf-entry"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_adapter.c:AudioUsbDmaDriverBind",
+      "type": "function",
+      "name": "AudioUsbDmaDriverBind",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_adapter.c",
+      "lineRange": [
+        37,
+        58
+      ],
+      "summary": "AudioUsbDmaDriverBind——生命周期函数，位于audio_usb_dma_adapter.c第37-58行。",
+      "tags": [
+        "lifecycle",
+        "driver",
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_adapter.c:AudioUsbDmaDriverInit",
+      "type": "function",
+      "name": "AudioUsbDmaDriverInit",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_adapter.c",
+      "lineRange": [
+        60,
+        98
+      ],
+      "summary": "AudioUsbDmaDriverInit——生命周期函数，位于audio_usb_dma_adapter.c第60-98行。",
+      "tags": [
+        "lifecycle",
+        "driver",
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_adapter.c:AudioUsbDmaDriverRelease",
+      "type": "function",
+      "name": "AudioUsbDmaDriverRelease",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_adapter.c",
+      "lineRange": [
+        100,
+        128
+      ],
+      "summary": "AudioUsbDmaDriverRelease——生命周期函数，位于audio_usb_dma_adapter.c第100-128行。",
+      "tags": [
+        "lifecycle",
+        "driver",
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "type": "file",
+      "name": "audio_usb_dma_ops.c",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "summary": "USB音频DMA操作核心实现，包含DMA缓冲区管理、端点配置、URB准备/提交/回收、数据传输及暂停/恢复控制。",
+      "tags": [
+        "audio-usb",
+        "dma-ops",
+        "buffer-management",
+        "urb-handling",
+        "data-transfer"
+      ],
+      "complexity": "complex",
+      "languageNotes": "实现了完整的USB音频DMA引擎，支持播放和捕获双向数据传输，包含端点同步和分组大小协商逻辑。"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaDeviceInit",
+      "type": "function",
+      "name": "AudioUsbDmaDeviceInit",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        63,
+        83
+      ],
+      "summary": "AudioUsbDmaDeviceInit——生命周期函数，位于audio_usb_dma_ops.c第63-83行。",
+      "tags": [
+        "lifecycle",
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaDeviceRelease",
+      "type": "function",
+      "name": "AudioUsbDmaDeviceRelease",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        85,
+        119
+      ],
+      "summary": "AudioUsbDmaDeviceRelease——生命周期函数，位于audio_usb_dma_ops.c第85-119行。",
+      "tags": [
+        "lifecycle",
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbAutoresume",
+      "type": "function",
+      "name": "AudioUsbAutoresume",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        121,
+        142
+      ],
+      "summary": "AudioUsbAutoresume——工具函数函数，位于audio_usb_dma_ops.c第121-142行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaBufAlloc",
+      "type": "function",
+      "name": "AudioUsbDmaBufAlloc",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        144,
+        193
+      ],
+      "summary": "AudioUsbDmaBufAlloc——工具函数函数，位于audio_usb_dma_ops.c第144-193行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaBufFree",
+      "type": "function",
+      "name": "AudioUsbDmaBufFree",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        195,
+        220
+      ],
+      "summary": "AudioUsbDmaBufFree——工具函数函数，位于audio_usb_dma_ops.c第195-220行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaRequestChannel",
+      "type": "function",
+      "name": "AudioUsbDmaRequestChannel",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        222,
+        227
+      ],
+      "summary": "AudioUsbDmaRequestChannel——工具函数函数，位于audio_usb_dma_ops.c第222-227行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbEndpointInit",
+      "type": "function",
+      "name": "AudioUsbEndpointInit",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        229,
+        259
+      ],
+      "summary": "AudioUsbEndpointInit——生命周期函数，位于audio_usb_dma_ops.c第229-259行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbGetEndpoint",
+      "type": "function",
+      "name": "AudioUsbGetEndpoint",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        313,
+        355
+      ],
+      "summary": "AudioUsbGetEndpoint——寄存器操作函数，位于audio_usb_dma_ops.c第313-355行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbSetSyncEndpoint",
+      "type": "function",
+      "name": "AudioUsbSetSyncEndpoint",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        357,
+        411
+      ],
+      "summary": "AudioUsbSetSyncEndpoint——寄存器操作函数，位于audio_usb_dma_ops.c第357-411行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioSetFormatSub",
+      "type": "function",
+      "name": "AudioSetFormatSub",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        413,
+        445
+      ],
+      "summary": "AudioSetFormatSub——寄存器操作函数，位于audio_usb_dma_ops.c第413-445行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioSetFormat",
+      "type": "function",
+      "name": "AudioSetFormat",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        447,
+        498
+      ],
+      "summary": "AudioSetFormat——寄存器操作函数，位于audio_usb_dma_ops.c第447-498行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbFindFormatSub",
+      "type": "function",
+      "name": "AudioUsbFindFormatSub",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        500,
+        526
+      ],
+      "summary": "AudioUsbFindFormatSub——工具函数函数，位于audio_usb_dma_ops.c第500-526行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaConfigChannel",
+      "type": "function",
+      "name": "AudioUsbDmaConfigChannel",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        595,
+        650
+      ],
+      "summary": "AudioUsbDmaConfigChannel——配置解析函数，位于audio_usb_dma_ops.c第595-650行。",
+      "tags": [
+        "config-parsing",
+        "data-transfer"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbPcmPointer",
+      "type": "function",
+      "name": "AudioUsbPcmPointer",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        662,
+        691
+      ],
+      "summary": "AudioUsbPcmPointer——工具函数函数，位于audio_usb_dma_ops.c第662-691行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbConfigureEndpoint",
+      "type": "function",
+      "name": "AudioUsbConfigureEndpoint",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        698,
+        749
+      ],
+      "summary": "AudioUsbConfigureEndpoint——配置解析函数，位于audio_usb_dma_ops.c第698-749行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbStartEndpoints",
+      "type": "function",
+      "name": "AudioUsbStartEndpoints",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        751,
+        790
+      ],
+      "summary": "AudioUsbStartEndpoints——设备控制函数，位于audio_usb_dma_ops.c第751-790行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbBytesToFrames",
+      "type": "function",
+      "name": "AudioUsbBytesToFrames",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        792,
+        831
+      ],
+      "summary": "AudioUsbBytesToFrames——工具函数函数，位于audio_usb_dma_ops.c第792-831行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbSetupEp",
+      "type": "function",
+      "name": "AudioUsbSetupEp",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        833,
+        871
+      ],
+      "summary": "AudioUsbSetupEp——寄存器操作函数，位于audio_usb_dma_ops.c第833-871行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaPrep",
+      "type": "function",
+      "name": "AudioUsbDmaPrep",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        873,
+        927
+      ],
+      "summary": "AudioUsbDmaPrep——工具函数函数，位于audio_usb_dma_ops.c第873-927行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbCopyToUrb",
+      "type": "function",
+      "name": "AudioUsbCopyToUrb",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        929,
+        955
+      ],
+      "summary": "AudioUsbCopyToUrb——工具函数函数，位于audio_usb_dma_ops.c第929-955行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbUpdataEndpointPacket",
+      "type": "function",
+      "name": "AudioUsbUpdataEndpointPacket",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        957,
+        996
+      ],
+      "summary": "AudioUsbUpdataEndpointPacket——工具函数函数，位于audio_usb_dma_ops.c第957-996行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbPreparePlaybackUrb",
+      "type": "function",
+      "name": "AudioUsbPreparePlaybackUrb",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        998,
+        1030
+      ],
+      "summary": "AudioUsbPreparePlaybackUrb——工具函数函数，位于audio_usb_dma_ops.c第998-1030行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaSubmit",
+      "type": "function",
+      "name": "AudioUsbDmaSubmit",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        1043,
+        1047
+      ],
+      "summary": "AudioUsbDmaSubmit——工具函数函数，位于audio_usb_dma_ops.c第1043-1047行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbRetireCaptureUrb",
+      "type": "function",
+      "name": "AudioUsbRetireCaptureUrb",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        1049,
+        1089
+      ],
+      "summary": "AudioUsbRetireCaptureUrb——工具函数函数，位于audio_usb_dma_ops.c第1049-1089行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaPending",
+      "type": "function",
+      "name": "AudioUsbDmaPending",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        1091,
+        1104
+      ],
+      "summary": "AudioUsbDmaPending——工具函数函数，位于audio_usb_dma_ops.c第1091-1104行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbStopEndpoints",
+      "type": "function",
+      "name": "AudioUsbStopEndpoints",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        1106,
+        1116
+      ],
+      "summary": "AudioUsbStopEndpoints——设备控制函数，位于audio_usb_dma_ops.c第1106-1116行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaPause",
+      "type": "function",
+      "name": "AudioUsbDmaPause",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        1118,
+        1149
+      ],
+      "summary": "AudioUsbDmaPause——工具函数函数，位于audio_usb_dma_ops.c第1118-1149行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaResume",
+      "type": "function",
+      "name": "AudioUsbDmaResume",
+      "filePath": "framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "lineRange": [
+        1150,
+        1189
+      ],
+      "summary": "AudioUsbDmaResume——工具函数函数，位于audio_usb_dma_ops.c第1150-1189行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "type": "file",
+      "name": "audio_usb_endpoints.c",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "summary": "USB音频端点管理实现，处理端点启动/停止、URB队列管理、同步端点参数设置、数据包格式化及端点参数配置。",
+      "tags": [
+        "audio-usb",
+        "endpoint-management",
+        "urb-queue",
+        "sync-endpoint",
+        "pcm-format"
+      ],
+      "complexity": "complex",
+      "languageNotes": "支持隐式反馈同步端点和自适应端点，实现了完整的USB音频端点生命周期管理。"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointImplicitFeedbackSink",
+      "type": "function",
+      "name": "AudioUsbEndpointImplicitFeedbackSink",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        82,
+        104
+      ],
+      "summary": "AudioUsbEndpointImplicitFeedbackSink——工具函数函数，位于audio_usb_endpoints.c第82-104行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbPrepareInboundUrb",
+      "type": "function",
+      "name": "AudioUsbPrepareInboundUrb",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        106,
+        132
+      ],
+      "summary": "AudioUsbPrepareInboundUrb——工具函数函数，位于audio_usb_endpoints.c第106-132行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointSlaveNextPacketSize",
+      "type": "function",
+      "name": "AudioUsbEndpointSlaveNextPacketSize",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        134,
+        154
+      ],
+      "summary": "AudioUsbEndpointSlaveNextPacketSize——工具函数函数，位于audio_usb_endpoints.c第134-154行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointNextPacketSize",
+      "type": "function",
+      "name": "AudioUsbEndpointNextPacketSize",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        156,
+        178
+      ],
+      "summary": "AudioUsbEndpointNextPacketSize——工具函数函数，位于audio_usb_endpoints.c第156-178行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbPrepareSilentUrb",
+      "type": "function",
+      "name": "AudioUsbPrepareSilentUrb",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        180,
+        203
+      ],
+      "summary": "AudioUsbPrepareSilentUrb——工具函数函数，位于audio_usb_endpoints.c第180-203行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbPrepareOutboundUrb",
+      "type": "function",
+      "name": "AudioUsbPrepareOutboundUrb",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        208,
+        243
+      ],
+      "summary": "AudioUsbPrepareOutboundUrb——工具函数函数，位于audio_usb_endpoints.c第208-243行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDeactivateUrbs",
+      "type": "function",
+      "name": "AudioUsbDeactivateUrbs",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        248,
+        266
+      ],
+      "summary": "AudioUsbDeactivateUrbs——工具函数函数，位于audio_usb_endpoints.c第248-266行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointStop",
+      "type": "function",
+      "name": "AudioUsbEndpointStop",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        268,
+        278
+      ],
+      "summary": "AudioUsbEndpointStop——设备控制函数，位于audio_usb_endpoints.c第268-278行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointStart",
+      "type": "function",
+      "name": "AudioUsbEndpointStart",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        280,
+        337
+      ],
+      "summary": "AudioUsbEndpointStart——设备控制函数，位于audio_usb_endpoints.c第280-337行。",
+      "tags": [
+        "device-control"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbQueuePendingOutputUrbs",
+      "type": "function",
+      "name": "AudioUsbQueuePendingOutputUrbs",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        339,
+        379
+      ],
+      "summary": "AudioUsbQueuePendingOutputUrbs——工具函数函数，位于audio_usb_endpoints.c第339-379行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbUpdataOutPacket",
+      "type": "function",
+      "name": "AudioUsbUpdataOutPacket",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        381,
+        417
+      ],
+      "summary": "AudioUsbUpdataOutPacket——工具函数函数，位于audio_usb_endpoints.c第381-417行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbHandleSyncUrb",
+      "type": "function",
+      "name": "AudioUsbHandleSyncUrb",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        419,
+        472
+      ],
+      "summary": "AudioUsbHandleSyncUrb——命令处理函数，位于audio_usb_endpoints.c第419-472行。",
+      "tags": [
+        "data-transfer",
+        "command-handler"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbRetireInboundUrb",
+      "type": "function",
+      "name": "AudioUsbRetireInboundUrb",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        474,
+        489
+      ],
+      "summary": "AudioUsbRetireInboundUrb——工具函数函数，位于audio_usb_endpoints.c第474-489行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbOutboundUrb",
+      "type": "function",
+      "name": "AudioUsbOutboundUrb",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        498,
+        526
+      ],
+      "summary": "AudioUsbOutboundUrb——工具函数函数，位于audio_usb_endpoints.c第498-526行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbCompleteUrb",
+      "type": "function",
+      "name": "AudioUsbCompleteUrb",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        531,
+        576
+      ],
+      "summary": "AudioUsbCompleteUrb——工具函数函数，位于audio_usb_endpoints.c第531-576行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbWaitClearUrbs",
+      "type": "function",
+      "name": "AudioUsbWaitClearUrbs",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        581,
+        605
+      ],
+      "summary": "AudioUsbWaitClearUrbs——工具函数函数，位于audio_usb_endpoints.c第581-605行。",
+      "tags": [
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbReleaseUrbs",
+      "type": "function",
+      "name": "AudioUsbReleaseUrbs",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        623,
+        642
+      ],
+      "summary": "AudioUsbReleaseUrbs——生命周期函数，位于audio_usb_endpoints.c第623-642行。",
+      "tags": [
+        "lifecycle",
+        "data-transfer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbSyncEpSetParams",
+      "type": "function",
+      "name": "AudioUsbSyncEpSetParams",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        647,
+        682
+      ],
+      "summary": "AudioUsbSyncEpSetParams——寄存器操作函数，位于audio_usb_endpoints.c第647-682行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUSBPcmFormat",
+      "type": "function",
+      "name": "AudioUSBPcmFormat",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        689,
+        734
+      ],
+      "summary": "AudioUSBPcmFormat——工具函数函数，位于audio_usb_endpoints.c第689-734行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataEpSetParamsSub",
+      "type": "function",
+      "name": "AudioUsbDataEpSetParamsSub",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        736,
+        796
+      ],
+      "summary": "AudioUsbDataEpSetParamsSub——寄存器操作函数，位于audio_usb_endpoints.c第736-796行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbSetCaptureEpParams",
+      "type": "function",
+      "name": "AudioUsbSetCaptureEpParams",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        798,
+        821
+      ],
+      "summary": "AudioUsbSetCaptureEpParams——寄存器操作函数，位于audio_usb_endpoints.c第798-821行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbSetRenderEpParams",
+      "type": "function",
+      "name": "AudioUsbSetRenderEpParams",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        823,
+        877
+      ],
+      "summary": "AudioUsbSetRenderEpParams——寄存器操作函数，位于audio_usb_endpoints.c第823-877行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataUrbInit",
+      "type": "function",
+      "name": "AudioUsbDataUrbInit",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        879,
+        920
+      ],
+      "summary": "AudioUsbDataUrbInit——生命周期函数，位于audio_usb_endpoints.c第879-920行。",
+      "tags": [
+        "lifecycle",
+        "data-transfer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataEpSetParams",
+      "type": "function",
+      "name": "AudioUsbDataEpSetParams",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        925,
+        970
+      ],
+      "summary": "AudioUsbDataEpSetParams——寄存器操作函数，位于audio_usb_endpoints.c第925-970行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointSetParams",
+      "type": "function",
+      "name": "AudioUsbEndpointSetParams",
+      "filePath": "framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "lineRange": [
+        972,
+        1026
+      ],
+      "summary": "AudioUsbEndpointSetParams——寄存器操作函数，位于audio_usb_endpoints.c第972-1026行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/model/audio/usb/src/audio_usb_linux.c",
+      "type": "file",
+      "name": "audio_usb_linux.c",
+      "filePath": "framework/model/audio/usb/src/audio_usb_linux.c",
+      "summary": "USB音频Linux平台适配实现，包含USB音频驱动加载/初始化、设备探测/断开、USB ID获取等平台相关操作。",
+      "tags": [
+        "audio-usb",
+        "linux-platform",
+        "usb-driver",
+        "device-probe"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_linux.c:AudioUsbGetUsbId",
+      "type": "function",
+      "name": "AudioUsbGetUsbId",
+      "filePath": "framework/model/audio/usb/src/audio_usb_linux.c",
+      "lineRange": [
+        54,
+        58
+      ],
+      "summary": "AudioUsbGetUsbId——寄存器操作函数，位于audio_usb_linux.c第54-58行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_linux.c:AudioUsbDriverLoad",
+      "type": "function",
+      "name": "AudioUsbDriverLoad",
+      "filePath": "framework/model/audio/usb/src/audio_usb_linux.c",
+      "lineRange": [
+        60,
+        94
+      ],
+      "summary": "AudioUsbDriverLoad——工具函数函数，位于audio_usb_linux.c第60-94行。",
+      "tags": [
+        "driver"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_linux.c:AudioUsbDriverInit",
+      "type": "function",
+      "name": "AudioUsbDriverInit",
+      "filePath": "framework/model/audio/usb/src/audio_usb_linux.c",
+      "lineRange": [
+        96,
+        153
+      ],
+      "summary": "AudioUsbDriverInit——生命周期函数，位于audio_usb_linux.c第96-153行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_linux.c:LinuxAudioUsbProbe",
+      "type": "function",
+      "name": "LinuxAudioUsbProbe",
+      "filePath": "framework/model/audio/usb/src/audio_usb_linux.c",
+      "lineRange": [
+        155,
+        179
+      ],
+      "summary": "LinuxAudioUsbProbe——工具函数函数，位于audio_usb_linux.c第155-179行。",
+      "tags": [
+        "device-probe"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_linux.c:LinuxAudioUsbDisconnect",
+      "type": "function",
+      "name": "LinuxAudioUsbDisconnect",
+      "filePath": "framework/model/audio/usb/src/audio_usb_linux.c",
+      "lineRange": [
+        181,
+        197
+      ],
+      "summary": "LinuxAudioUsbDisconnect——工具函数函数，位于audio_usb_linux.c第181-197行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "type": "file",
+      "name": "audio_usb_mixer.c",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "summary": "USB音频混音器完整实现，包含混音器元素初始化、控件值获取/设置、Feature Unit/Mixer Unit/Selector Unit解析、控件名称管理及混音器创建/销毁。",
+      "tags": [
+        "audio-usb",
+        "mixer",
+        "control-management",
+        "feature-unit",
+        "selector-unit"
+      ],
+      "complexity": "complex",
+      "languageNotes": "支持UAC1/UAC2/UAC3多版本混音器规范，实现了完整的USB音频控件拓扑解析和管理框架。"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerElemInitStd",
+      "type": "function",
+      "name": "AudioUsbMixerElemInitStd",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        209,
+        218
+      ],
+      "summary": "AudioUsbMixerElemInitStd——生命周期函数，位于audio_usb_mixer.c第209-218行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbAutoResume",
+      "type": "function",
+      "name": "AudioUsbAutoResume",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        220,
+        244
+      ],
+      "summary": "AudioUsbAutoResume——工具函数函数，位于audio_usb_mixer.c第220-244行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbLockShutdown",
+      "type": "function",
+      "name": "AudioUsbLockShutdown",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        247,
+        270
+      ],
+      "summary": "AudioUsbLockShutdown——工具函数函数，位于audio_usb_mixer.c第247-270行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbAutoSuspend",
+      "type": "function",
+      "name": "AudioUsbAutoSuspend",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        272,
+        285
+      ],
+      "summary": "AudioUsbAutoSuspend——工具函数函数，位于audio_usb_mixer.c第272-285行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckMappedSelectorName",
+      "type": "function",
+      "name": "AudioUsbCheckMappedSelectorName",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        333,
+        352
+      ],
+      "summary": "AudioUsbCheckMappedSelectorName——工具函数函数，位于audio_usb_mixer.c第333-352行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCopyStringDesc",
+      "type": "function",
+      "name": "AudioUsbCopyStringDesc",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        382,
+        392
+      ],
+      "summary": "AudioUsbCopyStringDesc——工具函数函数，位于audio_usb_mixer.c第382-392行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbConvertSignedValue",
+      "type": "function",
+      "name": "AudioUsbConvertSignedValue",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        395,
+        426
+      ],
+      "summary": "AudioUsbConvertSignedValue——工具函数函数，位于audio_usb_mixer.c第395-426行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbConvertBytesValue",
+      "type": "function",
+      "name": "AudioUsbConvertBytesValue",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        429,
+        454
+      ],
+      "summary": "AudioUsbConvertBytesValue——工具函数函数，位于audio_usb_mixer.c第429-454行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetRelativeValue",
+      "type": "function",
+      "name": "AudioUsbGetRelativeValue",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        456,
+        470
+      ],
+      "summary": "AudioUsbGetRelativeValue——寄存器操作函数，位于audio_usb_mixer.c第456-470行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetAbsValue",
+      "type": "function",
+      "name": "AudioUsbGetAbsValue",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        472,
+        486
+      ],
+      "summary": "AudioUsbGetAbsValue——寄存器操作函数，位于audio_usb_mixer.c第472-486行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlValueSize",
+      "type": "function",
+      "name": "AudioUsbCtlValueSize",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        488,
+        501
+      ],
+      "summary": "AudioUsbCtlValueSize——工具函数函数，位于audio_usb_mixer.c第488-501行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtrlIntf",
+      "type": "function",
+      "name": "AudioUsbMixerCtrlIntf",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        504,
+        514
+      ],
+      "summary": "AudioUsbMixerCtrlIntf——工具函数函数，位于audio_usb_mixer.c第504-514行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValueV1",
+      "type": "function",
+      "name": "AudioUsbGetCtlValueV1",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        516,
+        556
+      ],
+      "summary": "AudioUsbGetCtlValueV1——寄存器操作函数，位于audio_usb_mixer.c第516-556行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValueV2",
+      "type": "function",
+      "name": "AudioUsbGetCtlValueV2",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        558,
+        615
+      ],
+      "summary": "AudioUsbGetCtlValueV2——寄存器操作函数，位于audio_usb_mixer.c第558-615行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValue",
+      "type": "function",
+      "name": "AudioUsbGetCtlValue",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        617,
+        627
+      ],
+      "summary": "AudioUsbGetCtlValue——寄存器操作函数，位于audio_usb_mixer.c第617-627行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCurMixValue",
+      "type": "function",
+      "name": "AudioUsbGetCurMixValue",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        639,
+        658
+      ],
+      "summary": "AudioUsbGetCurMixValue——寄存器操作函数，位于audio_usb_mixer.c第639-658行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerSetCtlValue",
+      "type": "function",
+      "name": "AudioUsbMixerSetCtlValue",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        661,
+        714
+      ],
+      "summary": "AudioUsbMixerSetCtlValue——寄存器操作函数，位于audio_usb_mixer.c第661-714行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetCurMixValue",
+      "type": "function",
+      "name": "AudioUsbSetCurMixValue",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        721,
+        743
+      ],
+      "summary": "AudioUsbSetCurMixValue——寄存器操作函数，位于audio_usb_mixer.c第721-743行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetTermNameSub",
+      "type": "function",
+      "name": "AudioUsbGetTermNameSub",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        756,
+        774
+      ],
+      "summary": "AudioUsbGetTermNameSub——寄存器操作函数，位于audio_usb_mixer.c第756-774行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetTermName",
+      "type": "function",
+      "name": "AudioUsbGetTermName",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        776,
+        829
+      ],
+      "summary": "AudioUsbGetTermName——寄存器操作函数，位于audio_usb_mixer.c第776-829行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetClusterChannelsV3",
+      "type": "function",
+      "name": "AudioUsbGetClusterChannelsV3",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        841,
+        866
+      ],
+      "summary": "AudioUsbGetClusterChannelsV3——寄存器操作函数，位于audio_usb_mixer.c第841-866行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerUnitGetChannels",
+      "type": "function",
+      "name": "AudioUsbMixerUnitGetChannels",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        869,
+        884
+      ],
+      "summary": "AudioUsbMixerUnitGetChannels——寄存器操作函数，位于audio_usb_mixer.c第869-884行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseTermUac1ItermUnit",
+      "type": "function",
+      "name": "AudioUsbParseTermUac1ItermUnit",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        889,
+        899
+      ],
+      "summary": "AudioUsbParseTermUac1ItermUnit——配置解析函数，位于audio_usb_mixer.c第889-899行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseTermMixerUnit",
+      "type": "function",
+      "name": "AudioUsbParseTermMixerUnit",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        901,
+        920
+      ],
+      "summary": "AudioUsbParseTermMixerUnit——配置解析函数，位于audio_usb_mixer.c第901-920行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseTermSelectorUnit",
+      "type": "function",
+      "name": "AudioUsbParseTermSelectorUnit",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        922,
+        937
+      ],
+      "summary": "AudioUsbParseTermSelectorUnit——配置解析函数，位于audio_usb_mixer.c第922-937行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseTermProcUnit",
+      "type": "function",
+      "name": "AudioUsbParseTermProcUnit",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        939,
+        968
+      ],
+      "summary": "AudioUsbParseTermProcUnit——配置解析函数，位于audio_usb_mixer.c第939-968行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckInputTermSub",
+      "type": "function",
+      "name": "AudioUsbCheckInputTermSub",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        970,
+        1025
+      ],
+      "summary": "AudioUsbCheckInputTermSub——工具函数函数，位于audio_usb_mixer.c第970-1025行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMaxVal",
+      "type": "function",
+      "name": "AudioUsbCtlGetMaxVal",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1058,
+        1090
+      ],
+      "summary": "AudioUsbCtlGetMaxVal——寄存器操作函数，位于audio_usb_mixer.c第1058-1090行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMinMaxValSub",
+      "type": "function",
+      "name": "AudioUsbCtlGetMinMaxValSub",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1092,
+        1136
+      ],
+      "summary": "AudioUsbCtlGetMinMaxValSub——寄存器操作函数，位于audio_usb_mixer.c第1092-1136行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMinMaxVal",
+      "type": "function",
+      "name": "AudioUsbCtlGetMinMaxVal",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1138,
+        1182
+      ],
+      "summary": "AudioUsbCtlGetMinMaxVal——寄存器操作函数，位于audio_usb_mixer.c第1138-1182行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlFeatureInfo",
+      "type": "function",
+      "name": "AudioUsbMixerCtlFeatureInfo",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1185,
+        1204
+      ],
+      "summary": "AudioUsbMixerCtlFeatureInfo——工具函数函数，位于audio_usb_mixer.c第1185-1204行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlFeatureGet",
+      "type": "function",
+      "name": "AudioUsbMixerCtlFeatureGet",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1207,
+        1225
+      ],
+      "summary": "AudioUsbMixerCtlFeatureGet——寄存器操作函数，位于audio_usb_mixer.c第1207-1225行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlFeatureMultGet",
+      "type": "function",
+      "name": "AudioUsbMixerCtlFeatureMultGet",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1228,
+        1244
+      ],
+      "summary": "AudioUsbMixerCtlFeatureMultGet——寄存器操作函数，位于audio_usb_mixer.c第1228-1244行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbmixerCtlFeatureSet",
+      "type": "function",
+      "name": "AudioUsbmixerCtlFeatureSet",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1247,
+        1264
+      ],
+      "summary": "AudioUsbmixerCtlFeatureSet——寄存器操作函数，位于audio_usb_mixer.c第1247-1264行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlFeatureMultSet",
+      "type": "function",
+      "name": "AudioUsbMixerCtlFeatureMultSet",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1267,
+        1284
+      ],
+      "summary": "AudioUsbMixerCtlFeatureMultSet——寄存器操作函数，位于audio_usb_mixer.c第1267-1284行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFeatureCtlInit",
+      "type": "function",
+      "name": "AudioUsbFeatureCtlInit",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1329,
+        1377
+      ],
+      "summary": "AudioUsbFeatureCtlInit——生命周期函数，位于audio_usb_mixer.c第1329-1377行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetVolumeItemName",
+      "type": "function",
+      "name": "AudioUsbSetVolumeItemName",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1379,
+        1412
+      ],
+      "summary": "AudioUsbSetVolumeItemName——寄存器操作函数，位于audio_usb_mixer.c第1379-1412行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetKctlItermName",
+      "type": "function",
+      "name": "AudioUsbSetKctlItermName",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1414,
+        1458
+      ],
+      "summary": "AudioUsbSetKctlItermName——寄存器操作函数，位于audio_usb_mixer.c第1414-1458行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:UsbBuildFeatureCtlSubInitKcontrol",
+      "type": "function",
+      "name": "UsbBuildFeatureCtlSubInitKcontrol",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1460,
+        1473
+      ],
+      "summary": "UsbBuildFeatureCtlSubInitKcontrol——生命周期函数，位于audio_usb_mixer.c第1460-1473行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbBuildFeatureCtlSub",
+      "type": "function",
+      "name": "AudioUsbBuildFeatureCtlSub",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1475,
+        1531
+      ],
+      "summary": "AudioUsbBuildFeatureCtlSub——工具函数函数，位于audio_usb_mixer.c第1475-1531行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseFeatureDescriptorParam",
+      "type": "function",
+      "name": "AudioUsbParseFeatureDescriptorParam",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1542,
+        1568
+      ],
+      "summary": "AudioUsbParseFeatureDescriptorParam——配置解析函数，位于audio_usb_mixer.c第1542-1568行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseFeatureUnit",
+      "type": "function",
+      "name": "AudioUsbParseFeatureUnit",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1571,
+        1619
+      ],
+      "summary": "AudioUsbParseFeatureUnit——配置解析函数，位于audio_usb_mixer.c第1571-1619行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerBitmapOverflow",
+      "type": "function",
+      "name": "AudioUsbMixerBitmapOverflow",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1621,
+        1645
+      ],
+      "summary": "AudioUsbMixerBitmapOverflow——工具函数函数，位于audio_usb_mixer.c第1621-1645行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:UsbBuildMixerUnitCtlInitKcontrol",
+      "type": "function",
+      "name": "UsbBuildMixerUnitCtlInitKcontrol",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1647,
+        1659
+      ],
+      "summary": "UsbBuildMixerUnitCtlInitKcontrol——生命周期函数，位于audio_usb_mixer.c第1647-1659行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbBuildMixerUnitCtl",
+      "type": "function",
+      "name": "AudioUsbBuildMixerUnitCtl",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1661,
+        1714
+      ],
+      "summary": "AudioUsbBuildMixerUnitCtl——工具函数函数，位于audio_usb_mixer.c第1661-1714行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseMixerUnitSub",
+      "type": "function",
+      "name": "AudioUsbParseMixerUnitSub",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1716,
+        1730
+      ],
+      "summary": "AudioUsbParseMixerUnitSub——配置解析函数，位于audio_usb_mixer.c第1716-1730行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseMixerUnit",
+      "type": "function",
+      "name": "AudioUsbParseMixerUnit",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1732,
+        1772
+      ],
+      "summary": "AudioUsbParseMixerUnit——配置解析函数，位于audio_usb_mixer.c第1732-1772行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlSelectorGet",
+      "type": "function",
+      "name": "AudioUsbMixerCtlSelectorGet",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1783,
+        1797
+      ],
+      "summary": "AudioUsbMixerCtlSelectorGet——寄存器操作函数，位于audio_usb_mixer.c第1783-1797行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlSelectorSet",
+      "type": "function",
+      "name": "AudioUsbMixerCtlSelectorSet",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1800,
+        1819
+      ],
+      "summary": "AudioUsbMixerCtlSelectorSet——寄存器操作函数，位于audio_usb_mixer.c第1800-1819行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetTermName",
+      "type": "function",
+      "name": "AudioUsbSetTermName",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1830,
+        1875
+      ],
+      "summary": "AudioUsbSetTermName——寄存器操作函数，位于audio_usb_mixer.c第1830-1875行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetCtlName",
+      "type": "function",
+      "name": "AudioUsbSetCtlName",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1877,
+        1909
+      ],
+      "summary": "AudioUsbSetCtlName——寄存器操作函数，位于audio_usb_mixer.c第1877-1909行。",
+      "tags": [
+        "register-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:UsbParseSelectorUnitInitKcontrol",
+      "type": "function",
+      "name": "UsbParseSelectorUnitInitKcontrol",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1911,
+        1940
+      ],
+      "summary": "UsbParseSelectorUnitInitKcontrol——生命周期、配置解析函数，位于audio_usb_mixer.c第1911-1940行。",
+      "tags": [
+        "lifecycle",
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseSelectorUnit",
+      "type": "function",
+      "name": "AudioUsbParseSelectorUnit",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1942,
+        1981
+      ],
+      "summary": "AudioUsbParseSelectorUnit——配置解析函数，位于audio_usb_mixer.c第1942-1981行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseUnit",
+      "type": "function",
+      "name": "AudioUsbParseUnit",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1984,
+        2032
+      ],
+      "summary": "AudioUsbParseUnit——配置解析函数，位于audio_usb_mixer.c第1984-2032行。",
+      "tags": [
+        "config-parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerDisconnect",
+      "type": "function",
+      "name": "AudioUsbMixerDisconnect",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        2034,
+        2050
+      ],
+      "summary": "AudioUsbMixerDisconnect——工具函数函数，位于audio_usb_mixer.c第2034-2050行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerFree",
+      "type": "function",
+      "name": "AudioUsbMixerFree",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        2052,
+        2065
+      ],
+      "summary": "AudioUsbMixerFree——工具函数函数，位于audio_usb_mixer.c第2052-2065行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerControls",
+      "type": "function",
+      "name": "AudioUsbMixerControls",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        2067,
+        2108
+      ],
+      "summary": "AudioUsbMixerControls——工具函数函数，位于audio_usb_mixer.c第2067-2108行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbChoiceUsbVersion",
+      "type": "function",
+      "name": "AudioUsbChoiceUsbVersion",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        2110,
+        2135
+      ],
+      "summary": "AudioUsbChoiceUsbVersion——工具函数函数，位于audio_usb_mixer.c第2110-2135行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCreateMixer",
+      "type": "function",
+      "name": "AudioUsbCreateMixer",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        2137,
+        2179
+      ],
+      "summary": "AudioUsbCreateMixer——工具函数函数，位于audio_usb_mixer.c第2137-2179行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerElemList",
+      "type": "class",
+      "name": "UsbMixerElemList",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        56,
+        61
+      ],
+      "summary": "UsbMixerElemList——结构体/类型定义，位于audio_usb_mixer.c。",
+      "tags": [
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerInterface",
+      "type": "class",
+      "name": "UsbMixerInterface",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        63,
+        75
+      ],
+      "summary": "UsbMixerInterface——结构体/类型定义，位于audio_usb_mixer.c。",
+      "tags": [
+        "interface",
+        "operations"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerElemInfo",
+      "type": "class",
+      "name": "UsbMixerElemInfo",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        128,
+        144
+      ],
+      "summary": "UsbMixerElemInfo——结构体/类型定义，位于audio_usb_mixer.c。",
+      "tags": [
+        "data-model",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerDBMap",
+      "type": "class",
+      "name": "UsbMixerDBMap",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        146,
+        149
+      ],
+      "summary": "UsbMixerDBMap——结构体/类型定义，位于audio_usb_mixer.c。",
+      "tags": [
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerNameMap",
+      "type": "class",
+      "name": "UsbMixerNameMap",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        151,
+        156
+      ],
+      "summary": "UsbMixerNameMap——结构体/类型定义，位于audio_usb_mixer.c。",
+      "tags": [
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerSelectorMap",
+      "type": "class",
+      "name": "UsbMixerSelectorMap",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        158,
+        162
+      ],
+      "summary": "UsbMixerSelectorMap——结构体/类型定义，位于audio_usb_mixer.c。",
+      "tags": [
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbAudioTerm",
+      "type": "class",
+      "name": "UsbAudioTerm",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        164,
+        170
+      ],
+      "summary": "UsbAudioTerm——结构体/类型定义，位于audio_usb_mixer.c。",
+      "tags": [
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerBuild",
+      "type": "class",
+      "name": "UsbMixerBuild",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        172,
+        182
+      ],
+      "summary": "UsbMixerBuild——结构体/类型定义，位于audio_usb_mixer.c。",
+      "tags": [
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbItermNameCombo",
+      "type": "class",
+      "name": "AudioUsbItermNameCombo",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        184,
+        187
+      ],
+      "summary": "AudioUsbItermNameCombo——结构体/类型定义，位于audio_usb_mixer.c。",
+      "tags": [
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFeatureControl",
+      "type": "class",
+      "name": "AudioUsbFeatureControl",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        189,
+        195
+      ],
+      "summary": "AudioUsbFeatureControl——结构体/类型定义，位于audio_usb_mixer.c。",
+      "tags": [
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFeatureParam",
+      "type": "class",
+      "name": "AudioUsbFeatureParam",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        197,
+        202
+      ],
+      "summary": "AudioUsbFeatureParam——结构体/类型定义，位于audio_usb_mixer.c。",
+      "tags": [
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/audio/usb/src/audio_usb_mixer.c:MixerUnitCtlParam",
+      "type": "class",
+      "name": "MixerUnitCtlParam",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        204,
+        207
+      ],
+      "summary": "MixerUnitCtlParam——结构体/类型定义，位于audio_usb_mixer.c。",
+      "tags": [
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFeatureControlInfo",
+      "type": "class",
+      "name": "AudioUsbFeatureControlInfo",
+      "filePath": "framework/model/audio/usb/src/audio_usb_mixer.c",
+      "lineRange": [
+        1035,
+        1040
+      ],
+      "summary": "AudioUsbFeatureControlInfo——结构体/类型定义，位于audio_usb_mixer.c。",
+      "tags": [
+        "data-model",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_adapter.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_adapter.c:AudioUsbDmaDriverBind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_adapter.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_adapter.c:AudioUsbDmaDriverInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_adapter.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_adapter.c:AudioUsbDmaDriverRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaDeviceInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaDeviceInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaDeviceRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaDeviceRelease",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbAutoresume",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaBufAlloc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaBufAlloc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaBufFree",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaBufFree",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaRequestChannel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaRequestChannel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbEndpointInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbGetEndpoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbSetSyncEndpoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioSetFormatSub",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioSetFormat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbFindFormatSub",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaConfigChannel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaConfigChannel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbPcmPointer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbPcmPointer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbConfigureEndpoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbStartEndpoints",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbBytesToFrames",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbSetupEp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaPrep",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaPrep",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbCopyToUrb",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbUpdataEndpointPacket",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbPreparePlaybackUrb",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaSubmit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaSubmit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbRetireCaptureUrb",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaPending",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaPending",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbStopEndpoints",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaPause",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaPause",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaResume",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_dma_ops.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaResume",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaBufAlloc",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbAutoresume",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbSetSyncEndpoint",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbGetEndpoint",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioSetFormatSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbSetSyncEndpoint",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioSetFormat",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioSetFormatSub",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaConfigChannel",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioSetFormat",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbBytesToFrames",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:BytesToFrames",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbBytesToFrames",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:BytesToFrames",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbBytesToFrames",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:BytesToFrames",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbBytesToFrames",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:BytesToFrames",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbSetupEp",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbConfigureEndpoint",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaPrep",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioSetFormat",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaPrep",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbSetupEp",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaPrep",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbBytesToFrames",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbPreparePlaybackUrb",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbUpdataEndpointPacket",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbPreparePlaybackUrb",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbCopyToUrb",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaPending",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaResume",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaPause",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbStopEndpoints",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaPause",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbStopEndpoints",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaResume",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbStartEndpoints",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbDmaResume",
+      "target": "function:framework/model/audio/usb/src/audio_usb_dma_ops.c:AudioUsbStartEndpoints",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointImplicitFeedbackSink",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointImplicitFeedbackSink",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbPrepareInboundUrb",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointSlaveNextPacketSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointSlaveNextPacketSize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointNextPacketSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointNextPacketSize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbPrepareSilentUrb",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbPrepareOutboundUrb",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDeactivateUrbs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointStop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointStop",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointStart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbQueuePendingOutputUrbs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbUpdataOutPacket",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbHandleSyncUrb",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbHandleSyncUrb",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbRetireInboundUrb",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbOutboundUrb",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbCompleteUrb",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbWaitClearUrbs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbReleaseUrbs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbSyncEpSetParams",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUSBPcmFormat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUSBPcmFormat",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataEpSetParamsSub",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbSetCaptureEpParams",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbSetRenderEpParams",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataUrbInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataEpSetParams",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointSetParams",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_endpoints.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointSetParams",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbPrepareSilentUrb",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointNextPacketSize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbPrepareOutboundUrb",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbPrepareSilentUrb",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointStop",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDeactivateUrbs",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointStart",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDeactivateUrbs",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointStart",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointImplicitFeedbackSink",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointStart",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbPrepareOutboundUrb",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointStart",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbPrepareInboundUrb",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointStart",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDeactivateUrbs",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbQueuePendingOutputUrbs",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbPrepareOutboundUrb",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbUpdataOutPacket",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbQueuePendingOutputUrbs",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbHandleSyncUrb",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointImplicitFeedbackSink",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbHandleSyncUrb",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbUpdataOutPacket",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbRetireInboundUrb",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbHandleSyncUrb",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbOutboundUrb",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbRetireOutboundUrb",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbOutboundUrb",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointImplicitFeedbackSink",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbOutboundUrb",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbQueuePendingOutputUrbs",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbOutboundUrb",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbPrepareOutboundUrb",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbCompleteUrb",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbOutboundUrb",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbCompleteUrb",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbRetireInboundUrb",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbCompleteUrb",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbPrepareInboundUrb",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbReleaseUrbs",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDeactivateUrbs",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbReleaseUrbs",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbWaitClearUrbs",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbReleaseUrbs",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbReleaseUrbCtx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbSyncEpSetParams",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbReleaseUrbs",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataEpSetParamsSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUSBPcmFormat",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbSetRenderEpParams",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUSBPcmFormat",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbSetRenderEpParams",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointImplicitFeedbackSink",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataUrbInit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbReleaseUrbs",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataUrbInit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbReleaseUrbs",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataEpSetParams",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUSBPcmFormat",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataEpSetParams",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataEpSetParamsSub",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataEpSetParams",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointImplicitFeedbackSink",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataEpSetParams",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointImplicitFeedbackSink",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataEpSetParams",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbSetCaptureEpParams",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataEpSetParams",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbSetRenderEpParams",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataEpSetParams",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataUrbInit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointSetParams",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbGetUsbSpeedRate",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointSetParams",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbGetUsbSpeedRate",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointSetParams",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbDataEpSetParams",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbEndpointSetParams",
+      "target": "function:framework/model/audio/usb/src/audio_usb_endpoints.c:AudioUsbSyncEpSetParams",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_linux.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_linux.c:AudioUsbGetUsbId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_linux.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_linux.c:AudioUsbGetUsbId",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_linux.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_linux.c:AudioUsbDriverLoad",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_linux.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_linux.c:AudioUsbDriverInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_linux.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_linux.c:LinuxAudioUsbProbe",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_linux.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_linux.c:LinuxAudioUsbDisconnect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_linux.c:AudioUsbDriverInit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_linux.c:AudioUsbGetUsbId",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_linux.c:LinuxAudioUsbProbe",
+      "target": "function:framework/model/audio/usb/src/audio_usb_linux.c:AudioUsbDriverInit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_linux.c:LinuxAudioUsbProbe",
+      "target": "function:framework/model/audio/usb/src/audio_usb_linux.c:AudioUsbDriverLoad",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_linux.c:LinuxAudioUsbProbe",
+      "target": "function:framework/model/audio/usb/src/audio_usb_linux.c:AudioUsbDriverLoad",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_linux.c:LinuxAudioUsbProbe",
+      "target": "function:framework/model/audio/usb/src/audio_usb_linux.c:AudioUsbDriverLoad",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerElemInitStd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbAutoResume",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbLockShutdown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbAutoSuspend",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckMappedSelectorName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCopyStringDesc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbConvertSignedValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbConvertBytesValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetRelativeValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetAbsValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlValueSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtrlIntf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValueV1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValueV2",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCurMixValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCurMixValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerSetCtlValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerSetCtlValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetCurMixValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetCurMixValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetTermNameSub",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetTermName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetClusterChannelsV3",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerUnitGetChannels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseTermUac1ItermUnit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseTermMixerUnit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseTermSelectorUnit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseTermProcUnit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckInputTermSub",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMaxVal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMinMaxValSub",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMinMaxVal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlFeatureInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlFeatureGet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlFeatureMultGet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbmixerCtlFeatureSet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlFeatureMultSet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFeatureCtlInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetVolumeItemName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetKctlItermName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:UsbBuildFeatureCtlSubInitKcontrol",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbBuildFeatureCtlSub",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseFeatureDescriptorParam",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseFeatureUnit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerBitmapOverflow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:UsbBuildMixerUnitCtlInitKcontrol",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbBuildMixerUnitCtl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseMixerUnitSub",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseMixerUnit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlSelectorGet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlSelectorSet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetTermName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetCtlName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:UsbParseSelectorUnitInitKcontrol",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseSelectorUnit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseUnit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerDisconnect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerDisconnect",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerFree",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerControls",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbChoiceUsbVersion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCreateMixer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCreateMixer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerElemList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerElemList",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerInterface",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerInterface",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerElemInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerElemInfo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerDBMap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerDBMap",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerNameMap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerNameMap",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerSelectorMap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerSelectorMap",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbAudioTerm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbAudioTerm",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerBuild",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:UsbMixerBuild",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbItermNameCombo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbItermNameCombo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFeatureControl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFeatureControl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFeatureParam",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFeatureParam",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:MixerUnitCtlParam",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:MixerUnitCtlParam",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFeatureControlInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/audio/usb/src/audio_usb_mixer.c",
+      "target": "class:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFeatureControlInfo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbLockShutdown",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbAutoResume",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValueV1",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbLockShutdown",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValueV1",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtrlIntf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValueV1",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbConvertSignedValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValueV1",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbUnlockShutdown",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValueV1",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbUnlockShutdown",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValueV1",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbUnlockShutdown",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValueV2",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlValueSize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValueV2",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbLockShutdown",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValueV2",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtrlIntf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValueV2",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbUnlockShutdown",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValueV2",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbConvertSignedValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValue",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValueV1",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValue",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValueV2",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCurMixValue",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCurMixRaw",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerSetCtlValue",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlValueSize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerSetCtlValue",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbConvertBytesValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerSetCtlValue",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbLockShutdown",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerSetCtlValue",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtrlIntf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerSetCtlValue",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbUnlockShutdown",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerSetCtlValue",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbUnlockShutdown",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerSetCtlValue",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbUnlockShutdown",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetCurMixValue",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerSetCtlValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetTermName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCopyStringDesc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetTermName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetTermNameSub",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetClusterChannelsV3",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtrlIntf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerUnitGetChannels",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetClusterChannelsV3",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseTermMixerUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerUnitGetChannels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseTermSelectorUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckInputTermSub",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseTermProcUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckInputTermSub",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckInputTermSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseTermUac1ItermUnit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckInputTermSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseTermMixerUnit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckInputTermSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseTermSelectorUnit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckInputTermSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseTermProcUnit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckInputTermSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseTermProcUnit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMaxVal",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCurMixRaw",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMaxVal",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetCurMixValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMaxVal",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCurMixRaw",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMaxVal",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetCurMixValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMinMaxValSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMinMaxValSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMinMaxValSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtrlIntf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMinMaxValSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMinMaxValSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerSetCtlValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMinMaxValSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCtlValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMinMaxValSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMaxVal",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMinMaxVal",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMinMaxValSub",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMinMaxVal",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbConvertSignedValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMinMaxVal",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbConvertSignedValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMinMaxVal",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtrlIntf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlFeatureGet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCurMixValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlFeatureGet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFilterError",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlFeatureGet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetRelativeValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlFeatureMultGet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCurMixValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlFeatureMultGet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFilterError",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlFeatureMultGet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetRelativeValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbmixerCtlFeatureSet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCurMixValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbmixerCtlFeatureSet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFilterError",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbmixerCtlFeatureSet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetAbsValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbmixerCtlFeatureSet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetCurMixValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlFeatureMultSet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCurMixValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlFeatureMultSet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFilterError",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlFeatureMultSet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetAbsValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlFeatureMultSet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetCurMixValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFeatureCtlInit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerElemInitStd",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetVolumeItemName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckMappedName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetVolumeItemName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCopyStringDesc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetVolumeItemName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetTermName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetVolumeItemName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetTermName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetVolumeItemName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbAppendCtlName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetVolumeItemName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbAppendCtlName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetVolumeItemName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbAppendCtlName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetKctlItermName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckMappedName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetKctlItermName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCopyStringDesc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetKctlItermName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetVolumeItemName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetKctlItermName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbAppendCtlName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetKctlItermName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbAppendCtlName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetKctlItermName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbAppendCtlName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbBuildFeatureCtlSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFeatureCtlInit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbBuildFeatureCtlSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetKctlItermName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbBuildFeatureCtlSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMinMaxVal",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbBuildFeatureCtlSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:UsbBuildFeatureCtlSubInitKcontrol",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseFeatureUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseFeatureDescriptorParam",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseFeatureUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseUnit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseFeatureUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckInputTerm",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseFeatureUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbBuildFeatureCtl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseFeatureUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbBuildFeatureCtl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbBuildMixerUnitCtl",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerElemInitStd",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbBuildMixerUnitCtl",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckMatrixBitmap",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbBuildMixerUnitCtl",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCtlGetMinMaxVal",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbBuildMixerUnitCtl",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:UsbBuildMixerUnitCtlInitKcontrol",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbBuildMixerUnitCtl",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckMappedName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbBuildMixerUnitCtl",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetTermName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbBuildMixerUnitCtl",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbAppendCtlName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseMixerUnitSub",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckMatrixBitmap",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseMixerUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerUnitGetChannels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseMixerUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseUnit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseMixerUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckInputTerm",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseMixerUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerBitmapOverflow",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseMixerUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseMixerUnitSub",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseMixerUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbBuildMixerUnitCtl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlSelectorGet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCurCtlValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlSelectorGet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFilterError",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlSelectorGet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetRelativeValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlSelectorSet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetCurCtlValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlSelectorSet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbFilterError",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlSelectorSet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetAbsValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerCtlSelectorSet",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetCurCtlValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetTermName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerElemInitStd",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetTermName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckMappedSelectorName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetTermName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckInputTerm",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetTermName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetTermName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetCtlName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCheckMappedName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetCtlName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCopyStringDesc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetCtlName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbGetTermName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetCtlName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbAppendCtlName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetCtlName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbAppendCtlName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetCtlName",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbAppendCtlName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:UsbParseSelectorUnitInitKcontrol",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetCtlName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseSelectorUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseUnit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseSelectorUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbSetTermName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseSelectorUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:UsbParseSelectorUnitInitKcontrol",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseMixerUnit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseSelectorUnit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseUnit",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseFeatureUnit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerFree",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerDisconnect",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerControls",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbParseUnit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCreateMixer",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerFree",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCreateMixer",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbChoiceUsbVersion",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCreateMixer",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerFree",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCreateMixer",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerControls",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbCreateMixer",
+      "target": "function:framework/model/audio/usb/src/audio_usb_mixer.c:AudioUsbMixerFree",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

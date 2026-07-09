@@ -1,0 +1,6291 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "adapter/platform/spi/spi_stm32f4xx.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 749,
+      "nonEmptyLines": 651,
+      "functions": [
+        {
+          "name": "EnableSpiClock",
+          "startLine": 191,
+          "endLine": 206,
+          "params": [
+            "spiNum"
+          ]
+        },
+        {
+          "name": "HalSpiSend",
+          "startLine": 226,
+          "endLine": 254,
+          "params": [
+            "spiDevice",
+            "data",
+            "size"
+          ]
+        },
+        {
+          "name": "HalSpiRecv",
+          "startLine": 256,
+          "endLine": 293,
+          "params": [
+            "spiDevice",
+            "data",
+            "size"
+          ]
+        },
+        {
+          "name": "HalSpiSendRecv",
+          "startLine": 295,
+          "endLine": 318,
+          "params": [
+            "spiDevice",
+            "txData",
+            "txSize",
+            "rxData",
+            "rxSize"
+          ]
+        },
+        {
+          "name": "InitSpiInitStruct",
+          "startLine": 320,
+          "endLine": 374,
+          "params": [
+            "spiInitStruct",
+            "resource"
+          ]
+        },
+        {
+          "name": "InitSpiDevice",
+          "startLine": 376,
+          "endLine": 406,
+          "params": [
+            "spiDevice"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "EnableSpiClock",
+          "callee": "LL_APB2_GRP1_EnableClock",
+          "lineNumber": 195
+        },
+        {
+          "caller": "EnableSpiClock",
+          "callee": "LL_APB1_GRP1_EnableClock",
+          "lineNumber": 198
+        },
+        {
+          "caller": "EnableSpiClock",
+          "callee": "LL_APB1_GRP1_EnableClock",
+          "lineNumber": 201
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "HDF_LOGE",
+          "lineNumber": 232
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "HDF_LOGE",
+          "lineNumber": 239
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "LL_SPI_Transmit",
+          "lineNumber": 248
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 263
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 270
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 273
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 275
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "memset_s",
+          "lineNumber": 279
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "LL_SPI_Transmit",
+          "lineNumber": 285
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "OsalMemFree",
+          "lineNumber": 291
+        },
+        {
+          "caller": "HalSpiSendRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 301
+        },
+        {
+          "caller": "HalSpiSendRecv",
+          "callee": "LL_SPI_Transmit",
+          "lineNumber": 311
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 381
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "EnableSpiClock",
+          "lineNumber": 388
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "InitSpiInitStruct",
+          "lineNumber": 389
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "LL_SPI_Disable",
+          "lineNumber": 393
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "LL_SPI_Init",
+          "lineNumber": 394
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 396
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "LL_SPI_SetStandard",
+          "lineNumber": 400
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "LL_SPI_SetStandard",
+          "lineNumber": 402
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 442
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HCS_NODE_HAS_PROP",
+          "lineNumber": 446
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HCS_FOREACH_CHILD_VARGS",
+          "lineNumber": 447
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 450
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 459
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 465
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 468
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 470
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "GetUint8",
+          "lineNumber": 475
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 476
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "memcpy_s",
+          "lineNumber": 480
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 482
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "GetUint16",
+          "lineNumber": 485
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 486
+        },
+        {
+          "caller": "SpiDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 566
+        },
+        {
+          "caller": "SpiDriverBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 569
+        },
+        {
+          "caller": "SpiDriverBind",
+          "callee": "SpiCntlrCreate",
+          "lineNumber": 570
+        },
+        {
+          "caller": "SpiDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 572
+        },
+        {
+          "caller": "SpiDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 585
+        },
+        {
+          "caller": "SpiDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 589
+        },
+        {
+          "caller": "SpiDriverInit",
+          "callee": "SpiCntlrFromDevice",
+          "lineNumber": 590
+        },
+        {
+          "caller": "SpiDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 592
+        },
+        {
+          "caller": "SpiDriverInit",
+          "callee": "AttachSpiDevice",
+          "lineNumber": 596
+        },
+        {
+          "caller": "SpiDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 598
+        },
+        {
+          "caller": "SpiDriverRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 612
+        },
+        {
+          "caller": "SpiDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 615
+        },
+        {
+          "caller": "SpiDriverRelease",
+          "callee": "SpiCntlrFromDevice",
+          "lineNumber": 619
+        },
+        {
+          "caller": "SpiDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 621
+        },
+        {
+          "caller": "SpiDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 626
+        },
+        {
+          "caller": "SpiDevOpen",
+          "callee": "HDF_LOGI",
+          "lineNumber": 633
+        },
+        {
+          "caller": "SpiDevOpen",
+          "callee": "LL_SPI_Enable",
+          "lineNumber": 638
+        },
+        {
+          "caller": "SpiDevClose",
+          "callee": "LL_SPI_Disable",
+          "lineNumber": 649
+        },
+        {
+          "caller": "SpiDevGetCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 659
+        },
+        {
+          "caller": "SpiDevSetCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 680
+        },
+        {
+          "caller": "SpiDevSetCfg",
+          "callee": "InitSpiDevice",
+          "lineNumber": 693
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 703
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "LL_GPIO_ResetOutputPin",
+          "lineNumber": 710
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "LL_GET_GPIOX",
+          "lineNumber": 710
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "LL_GET_HAL_PIN",
+          "lineNumber": 710
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "HalSpiSend",
+          "lineNumber": 718
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "HalSpiRecv",
+          "lineNumber": 727
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "HalSpiSendRecv",
+          "lineNumber": 731
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "LL_GPIO_SetOutputPin",
+          "lineNumber": 735
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "LL_GET_GPIOX",
+          "lineNumber": 735
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "LL_GET_HAL_PIN",
+          "lineNumber": 735
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "osDelay",
+          "lineNumber": 739
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "LL_GPIO_SetOutputPin",
+          "lineNumber": 745
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "LL_GET_GPIOX",
+          "lineNumber": 745
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "LL_GET_HAL_PIN",
+          "lineNumber": 745
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 6,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/platform/spi/spi_wm.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 498,
+      "nonEmptyLines": 431,
+      "functions": [
+        {
+          "name": "SpiIomuxInit",
+          "startLine": 43,
+          "endLine": 69,
+          "params": [
+            "spiDevice"
+          ]
+        },
+        {
+          "name": "HalSpiSend",
+          "startLine": 82,
+          "endLine": 112,
+          "params": [
+            "spiDevice",
+            "data",
+            "size",
+            "timeOut"
+          ]
+        },
+        {
+          "name": "HalSpiRecv",
+          "startLine": 125,
+          "endLine": 173,
+          "params": [
+            "spiDevice",
+            "data",
+            "size",
+            "timeOut"
+          ]
+        },
+        {
+          "name": "HalSpiSendRecv",
+          "startLine": 175,
+          "endLine": 200,
+          "params": [
+            "spiDevice",
+            "txData",
+            "txSize",
+            "rxData",
+            "rxSize"
+          ]
+        },
+        {
+          "name": "InitSpiDevice",
+          "startLine": 202,
+          "endLine": 225,
+          "params": [
+            "spiDevice"
+          ]
+        },
+        {
+          "name": "GetSpiDeviceResource",
+          "startLine": 228,
+          "endLine": 265,
+          "params": [
+            "spiDevice",
+            "resourceNode"
+          ]
+        },
+        {
+          "name": "AttachSpiDevice",
+          "startLine": 267,
+          "endLine": 293,
+          "params": [
+            "spiCntlr",
+            "device"
+          ]
+        },
+        {
+          "name": "SpiDriverBind",
+          "startLine": 325,
+          "endLine": 343,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "SpiDriverInit",
+          "startLine": 345,
+          "endLine": 371,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "SpiDriverRelease",
+          "startLine": 373,
+          "endLine": 394,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "SpiDevOpen",
+          "startLine": 396,
+          "endLine": 417,
+          "params": [
+            "spiCntlr"
+          ]
+        },
+        {
+          "name": "SpiDevClose",
+          "startLine": 419,
+          "endLine": 429,
+          "params": [
+            "spiCntlr"
+          ]
+        },
+        {
+          "name": "SpiDevGetCfg",
+          "startLine": 431,
+          "endLine": 445,
+          "params": [
+            "spiCntlr",
+            "spiCfg"
+          ]
+        },
+        {
+          "name": "SpiDevSetCfg",
+          "startLine": 446,
+          "endLine": 460,
+          "params": [
+            "spiCntlr",
+            "spiCfg"
+          ]
+        },
+        {
+          "name": "SpiDevTransfer",
+          "startLine": 462,
+          "endLine": 498,
+          "params": [
+            "spiCntlr",
+            "spiMsg",
+            "count"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SpiResource",
+          "startLine": 24,
+          "endLine": 35,
+          "methods": [],
+          "properties": [
+            "num",
+            "speed",
+            "transmode",
+            "mode",
+            "dataSize",
+            "spiCsSoft",
+            "spiClkPin",
+            "spiMosiPin",
+            "spiMisoPin",
+            "spiCsPin"
+          ]
+        },
+        {
+          "name": "SpiDevice",
+          "startLine": 37,
+          "endLine": 41,
+          "methods": [],
+          "properties": [
+            "spiId",
+            "resource",
+            "mutex"
+          ]
+        },
+        {
+          "name": "SpiCntlrMethod",
+          "startLine": 301,
+          "endLine": 301,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 315,
+          "endLine": 315,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SpiResource",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "SpiDevice",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "SpiCntlrMethod",
+          "line": 301,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 315,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SpiIomuxInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 47
+        },
+        {
+          "caller": "SpiIomuxInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "SpiIomuxInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "SpiIomuxInit",
+          "callee": "tls_gpio_cfg",
+          "lineNumber": 63
+        },
+        {
+          "caller": "SpiIomuxInit",
+          "callee": "wm_spi_cs_config",
+          "lineNumber": 65
+        },
+        {
+          "caller": "SpiIomuxInit",
+          "callee": "wm_spi_ck_config",
+          "lineNumber": 66
+        },
+        {
+          "caller": "SpiIomuxInit",
+          "callee": "wm_spi_di_config",
+          "lineNumber": 67
+        },
+        {
+          "caller": "SpiIomuxInit",
+          "callee": "wm_spi_do_config",
+          "lineNumber": 68
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "HDF_LOGE",
+          "lineNumber": 91
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "HDF_LOGE",
+          "lineNumber": 98
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "OsalMutexLock",
+          "lineNumber": 101
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "HDF_LOGE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "tls_spi_write",
+          "lineNumber": 106
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "HDF_LOGE",
+          "lineNumber": 108
+        },
+        {
+          "caller": "HalSpiSend",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 110
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 136
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 143
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 146
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 148
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "memset_s",
+          "lineNumber": 152
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "OsalMutexLock",
+          "lineNumber": 154
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 156
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "OsalMemFree",
+          "lineNumber": 157
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "tls_spi_read",
+          "lineNumber": 162
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 168
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 170
+        },
+        {
+          "caller": "HalSpiRecv",
+          "callee": "OsalMemFree",
+          "lineNumber": 171
+        },
+        {
+          "caller": "HalSpiSendRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 184
+        },
+        {
+          "caller": "HalSpiSendRecv",
+          "callee": "OsalMutexLock",
+          "lineNumber": 189
+        },
+        {
+          "caller": "HalSpiSendRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 191
+        },
+        {
+          "caller": "HalSpiSendRecv",
+          "callee": "tls_spi_xfer",
+          "lineNumber": 194
+        },
+        {
+          "caller": "HalSpiSendRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 196
+        },
+        {
+          "caller": "HalSpiSendRecv",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 198
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 208
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "SpiIomuxInit",
+          "lineNumber": 215
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "OsalMutexInit",
+          "lineNumber": 218
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 219
+        },
+        {
+          "caller": "InitSpiDevice",
+          "callee": "tls_spi_init",
+          "lineNumber": 223
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 234
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 239
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 242
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 244
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 248
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 249
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 254
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 255
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 259
+        },
+        {
+          "caller": "GetSpiDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 260
+        },
+        {
+          "caller": "AttachSpiDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 273
+        },
+        {
+          "caller": "AttachSpiDevice",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 277
+        },
+        {
+          "caller": "AttachSpiDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 279
+        },
+        {
+          "caller": "AttachSpiDevice",
+          "callee": "GetSpiDeviceResource",
+          "lineNumber": 284
+        },
+        {
+          "caller": "AttachSpiDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 286
+        },
+        {
+          "caller": "AttachSpiDevice",
+          "callee": "InitSpiDevice",
+          "lineNumber": 292
+        },
+        {
+          "caller": "SpiDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 330
+        },
+        {
+          "caller": "SpiDriverBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 333
+        },
+        {
+          "caller": "SpiDriverBind",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 334
+        },
+        {
+          "caller": "SpiDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 336
+        },
+        {
+          "caller": "SpiDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 351
+        },
+        {
+          "caller": "SpiDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 355
+        },
+        {
+          "caller": "SpiDriverInit",
+          "callee": "SpiCntlrFromDevice",
+          "lineNumber": 356
+        },
+        {
+          "caller": "SpiDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 358
+        },
+        {
+          "caller": "SpiDriverInit",
+          "callee": "AttachSpiDevice",
+          "lineNumber": 362
+        },
+        {
+          "caller": "SpiDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 364
+        },
+        {
+          "caller": "SpiDriverRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 378
+        },
+        {
+          "caller": "SpiDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 381
+        },
+        {
+          "caller": "SpiDriverRelease",
+          "callee": "SpiCntlrFromDevice",
+          "lineNumber": 385
+        },
+        {
+          "caller": "SpiDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 387
+        },
+        {
+          "caller": "SpiDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 392
+        },
+        {
+          "caller": "SpiDevOpen",
+          "callee": "HDF_LOGI",
+          "lineNumber": 398
+        },
+        {
+          "caller": "SpiDevOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 403
+        },
+        {
+          "caller": "SpiDevOpen",
+          "callee": "tls_spi_trans_type",
+          "lineNumber": 410
+        },
+        {
+          "caller": "SpiDevOpen",
+          "callee": "tls_spi_trans_type",
+          "lineNumber": 413
+        },
+        {
+          "caller": "SpiDevOpen",
+          "callee": "tls_spi_setup",
+          "lineNumber": 415
+        },
+        {
+          "caller": "SpiDevClose",
+          "callee": "HDF_LOGE",
+          "lineNumber": 424
+        },
+        {
+          "caller": "SpiDevGetCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 436
+        },
+        {
+          "caller": "SpiDevSetCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 451
+        },
+        {
+          "caller": "SpiDevSetCfg",
+          "callee": "SpiDevOpen",
+          "lineNumber": 459
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 469
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "HDF_LOGI",
+          "lineNumber": 472
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "tls_gpio_write",
+          "lineNumber": 479
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "HalSpiSend",
+          "lineNumber": 483
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "HalSpiRecv",
+          "lineNumber": 486
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "HalSpiSendRecv",
+          "lineNumber": 489
+        },
+        {
+          "caller": "SpiDevTransfer",
+          "callee": "tls_gpio_write",
+          "lineNumber": 494
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 15,
+        "classCount": 4
+      }
+    },
+    {
+      "path": "adapter/platform/uart/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 33,
+      "nonEmptyLines": 29,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/platform/uart/uart_asr.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 693,
+      "nonEmptyLines": 592,
+      "functions": [
+        {
+          "name": "Uart0Callback",
+          "startLine": 91,
+          "endLine": 98,
+          "params": [
+            "data"
+          ]
+        },
+        {
+          "name": "Uart1Callback",
+          "startLine": 100,
+          "endLine": 107,
+          "params": [
+            "data"
+          ]
+        },
+        {
+          "name": "Uart2Callback",
+          "startLine": 108,
+          "endLine": 115,
+          "params": [
+            "data"
+          ]
+        },
+        {
+          "name": "GetUartDataBits",
+          "startLine": 117,
+          "endLine": 140,
+          "params": [
+            "attrDataBits"
+          ]
+        },
+        {
+          "name": "GetUartStopBits",
+          "startLine": 142,
+          "endLine": 159,
+          "params": [
+            "attrStopBits"
+          ]
+        },
+        {
+          "name": "GetUartParity",
+          "startLine": 161,
+          "endLine": 181,
+          "params": [
+            "attrParity"
+          ]
+        },
+        {
+          "name": "GetUartFlowControl",
+          "startLine": 183,
+          "endLine": 198,
+          "params": [
+            "rts",
+            "cts"
+          ]
+        },
+        {
+          "name": "Asr582xUartConfig",
+          "startLine": 200,
+          "endLine": 226,
+          "params": [
+            "udd"
+          ]
+        },
+        {
+          "name": "UartHostDevRead",
+          "startLine": 228,
+          "endLine": 264,
+          "params": [
+            "host",
+            "data",
+            "size"
+          ]
+        },
+        {
+          "name": "UartHostDevWrite",
+          "startLine": 266,
+          "endLine": 291,
+          "params": [
+            "host",
+            "data",
+            "size"
+          ]
+        },
+        {
+          "name": "UartHostDevGetBaud",
+          "startLine": 293,
+          "endLine": 310,
+          "params": [
+            "host",
+            "baudRate"
+          ]
+        },
+        {
+          "name": "UartHostDevSetBaud",
+          "startLine": 312,
+          "endLine": 342,
+          "params": [
+            "host",
+            "baudRate"
+          ]
+        },
+        {
+          "name": "UartHostDevGetAttribute",
+          "startLine": 344,
+          "endLine": 360,
+          "params": [
+            "host",
+            "attribute"
+          ]
+        },
+        {
+          "name": "UartHostDevSetAttribute",
+          "startLine": 362,
+          "endLine": 387,
+          "params": [
+            "host",
+            "attribute"
+          ]
+        },
+        {
+          "name": "UartHostDevSetTransMode",
+          "startLine": 389,
+          "endLine": 413,
+          "params": [
+            "host",
+            "mode"
+          ]
+        },
+        {
+          "name": "UartDevSemInit",
+          "startLine": 415,
+          "endLine": 430,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "UartDevSemDeinit",
+          "startLine": 432,
+          "endLine": 444,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "UartHostDevInit",
+          "startLine": 446,
+          "endLine": 493,
+          "params": [
+            "host"
+          ]
+        },
+        {
+          "name": "UartHostDevDeinit",
+          "startLine": 495,
+          "endLine": 516,
+          "params": [
+            "host"
+          ]
+        },
+        {
+          "name": "UartGetPinConfigFromHcs",
+          "startLine": 530,
+          "endLine": 577,
+          "params": [
+            "udd",
+            "node"
+          ]
+        },
+        {
+          "name": "UartDevAttach",
+          "startLine": 579,
+          "endLine": 615,
+          "params": [
+            "host",
+            "device"
+          ]
+        },
+        {
+          "name": "UartDevDetach",
+          "startLine": 617,
+          "endLine": 633,
+          "params": [
+            "host"
+          ]
+        },
+        {
+          "name": "HdfUartDeviceBind",
+          "startLine": 635,
+          "endLine": 641,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HdfUartDeviceInit",
+          "startLine": 643,
+          "endLine": 664,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HdfUartDeviceRelease",
+          "startLine": 666,
+          "endLine": 683,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "UartResource",
+          "startLine": 56,
+          "endLine": 63,
+          "methods": [],
+          "properties": [
+            "port",
+            "pin_tx_pin",
+            "pin_tx_mux",
+            "pin_rx_pin",
+            "pin_rx_mux",
+            "tx_rx"
+          ]
+        },
+        {
+          "name": "UartDriverData",
+          "startLine": 65,
+          "endLine": 73,
+          "methods": [],
+          "properties": [
+            "params",
+            "attr",
+            "resource",
+            "config",
+            "count",
+            "state",
+            "flags"
+          ]
+        },
+        {
+          "name": "UartHostMethod",
+          "startLine": 518,
+          "endLine": 518,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 685,
+          "endLine": 685,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "UartResource",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "UartDriverData",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "UartHostMethod",
+          "line": 518,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 685,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Asr582xUartConfig",
+          "callee": "asr_pinmux_config",
+          "lineNumber": 208
+        },
+        {
+          "caller": "Asr582xUartConfig",
+          "callee": "asr_pinmux_config",
+          "lineNumber": 209
+        },
+        {
+          "caller": "Asr582xUartConfig",
+          "callee": "GetUartDataBits",
+          "lineNumber": 212
+        },
+        {
+          "caller": "Asr582xUartConfig",
+          "callee": "GetUartStopBits",
+          "lineNumber": 213
+        },
+        {
+          "caller": "Asr582xUartConfig",
+          "callee": "GetUartParity",
+          "lineNumber": 214
+        },
+        {
+          "caller": "Asr582xUartConfig",
+          "callee": "GetUartFlowControl",
+          "lineNumber": 215
+        },
+        {
+          "caller": "Asr582xUartConfig",
+          "callee": "asr_uart_init",
+          "lineNumber": 219
+        },
+        {
+          "caller": "Asr582xUartConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 221
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 236
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 243
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "LOS_MuxPend",
+          "lineNumber": 247
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "LOS_MuxPost",
+          "lineNumber": 261
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 272
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 277
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "LOS_MuxPend",
+          "lineNumber": 281
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "asr_uart_send",
+          "lineNumber": 282
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "LOS_MuxPost",
+          "lineNumber": 284
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 285
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "LOS_MuxPost",
+          "lineNumber": 288
+        },
+        {
+          "caller": "UartHostDevGetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 298
+        },
+        {
+          "caller": "UartHostDevGetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 304
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 317
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 323
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 329
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "config",
+          "lineNumber": 332
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 333
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 337
+        },
+        {
+          "caller": "UartHostDevGetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 349
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 367
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 372
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 378
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "config",
+          "lineNumber": 381
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 382
+        },
+        {
+          "caller": "UartHostDevSetTransMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 394
+        },
+        {
+          "caller": "UartHostDevSetTransMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 400
+        },
+        {
+          "caller": "UartHostDevSetTransMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 408
+        },
+        {
+          "caller": "UartDevSemInit",
+          "callee": "LOS_MuxCreate",
+          "lineNumber": 419
+        },
+        {
+          "caller": "UartDevSemInit",
+          "callee": "LOS_MuxCreate",
+          "lineNumber": 424
+        },
+        {
+          "caller": "UartDevSemDeinit",
+          "callee": "LOS_MuxDelete",
+          "lineNumber": 435
+        },
+        {
+          "caller": "UartDevSemDeinit",
+          "callee": "LOS_MuxDelete",
+          "lineNumber": 439
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 453
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 459
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 466
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 468
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "UartDevSemInit",
+          "lineNumber": 472
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 474
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "UartDevSemDeinit",
+          "lineNumber": 475
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "config",
+          "lineNumber": 482
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "UartDevSemDeinit",
+          "lineNumber": 483
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 484
+        },
+        {
+          "caller": "UartHostDevDeinit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 499
+        },
+        {
+          "caller": "UartHostDevDeinit",
+          "callee": "asr_uart_finalize",
+          "lineNumber": 507
+        },
+        {
+          "caller": "UartHostDevDeinit",
+          "callee": "UartDevSemDeinit",
+          "lineNumber": 508
+        },
+        {
+          "caller": "UartHostDevDeinit",
+          "callee": "OsalMemFree",
+          "lineNumber": 510
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 533
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 536
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 540
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 541
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 546
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 547
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 552
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 553
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 558
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 559
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 564
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 565
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 570
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 571
+        },
+        {
+          "caller": "UartDevAttach",
+          "callee": "HDF_LOGE",
+          "lineNumber": 585
+        },
+        {
+          "caller": "UartDevAttach",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 588
+        },
+        {
+          "caller": "UartDevAttach",
+          "callee": "HDF_LOGE",
+          "lineNumber": 590
+        },
+        {
+          "caller": "UartDevAttach",
+          "callee": "UartGetPinConfigFromHcs",
+          "lineNumber": 594
+        },
+        {
+          "caller": "UartDevAttach",
+          "callee": "OsalMemFree",
+          "lineNumber": 596
+        },
+        {
+          "caller": "UartDevAttach",
+          "callee": "asr_uart_struct_init",
+          "lineNumber": 604
+        },
+        {
+          "caller": "UartDevDetach",
+          "callee": "HDF_LOGE",
+          "lineNumber": 622
+        },
+        {
+          "caller": "UartDevDetach",
+          "callee": "HDF_LOGE",
+          "lineNumber": 627
+        },
+        {
+          "caller": "UartDevDetach",
+          "callee": "OsalMemFree",
+          "lineNumber": 631
+        },
+        {
+          "caller": "HdfUartDeviceBind",
+          "callee": "UartHostCreate",
+          "lineNumber": 640
+        },
+        {
+          "caller": "HdfUartDeviceInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 649
+        },
+        {
+          "caller": "HdfUartDeviceInit",
+          "callee": "UartHostFromDevice",
+          "lineNumber": 652
+        },
+        {
+          "caller": "HdfUartDeviceInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 654
+        },
+        {
+          "caller": "HdfUartDeviceInit",
+          "callee": "UartDevAttach",
+          "lineNumber": 657
+        },
+        {
+          "caller": "HdfUartDeviceInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 659
+        },
+        {
+          "caller": "HdfUartDeviceRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 671
+        },
+        {
+          "caller": "HdfUartDeviceRelease",
+          "callee": "UartHostFromDevice",
+          "lineNumber": 674
+        },
+        {
+          "caller": "HdfUartDeviceRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 676
+        },
+        {
+          "caller": "HdfUartDeviceRelease",
+          "callee": "UartDevDetach",
+          "lineNumber": 680
+        },
+        {
+          "caller": "HdfUartDeviceRelease",
+          "callee": "UartHostDestroy",
+          "lineNumber": 682
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 25,
+        "classCount": 4
+      }
+    },
+    {
+      "path": "adapter/platform/uart/uart_bes.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 1025,
+      "nonEmptyLines": 918,
+      "functions": [
+        {
+          "name": "HalSetUartIomux",
+          "startLine": 61,
+          "endLine": 78,
+          "params": [
+            "uartId"
+          ]
+        },
+        {
+          "name": "HalUartStartDmaRx",
+          "startLine": 80,
+          "endLine": 98,
+          "params": [
+            "uartId"
+          ]
+        },
+        {
+          "name": "UartRxHandler",
+          "startLine": 100,
+          "endLine": 119,
+          "params": [
+            "uartId",
+            "status"
+          ]
+        },
+        {
+          "name": "UartDmaRxHandler",
+          "startLine": 121,
+          "endLine": 136,
+          "params": [
+            "xferSize",
+            "dmaError",
+            "status"
+          ]
+        },
+        {
+          "name": "UartDmaTxHandler",
+          "startLine": 138,
+          "endLine": 143,
+          "params": [
+            "xferSize",
+            "dmaError"
+          ]
+        },
+        {
+          "name": "Uart1DmaRxHandler",
+          "startLine": 145,
+          "endLine": 159,
+          "params": [
+            "xferSize",
+            "dmaError",
+            "status"
+          ]
+        },
+        {
+          "name": "Uart1DmaTxHandler",
+          "startLine": 161,
+          "endLine": 166,
+          "params": [
+            "xferSize",
+            "dmaError"
+          ]
+        },
+        {
+          "name": "HalUartStartRx",
+          "startLine": 190,
+          "endLine": 203,
+          "params": [
+            "uartId"
+          ]
+        },
+        {
+          "name": "HalUartSend",
+          "startLine": 205,
+          "endLine": 226,
+          "params": [
+            "uartId",
+            "data",
+            "size",
+            "timeOut"
+          ]
+        },
+        {
+          "name": "HalUartRecv",
+          "startLine": 228,
+          "endLine": 269,
+          "params": [
+            "uartId",
+            "data",
+            "expectSize",
+            "recvSize",
+            "timeOut"
+          ]
+        },
+        {
+          "name": "InitUartCtxCfg",
+          "startLine": 271,
+          "endLine": 312,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HalUartHandlerInit",
+          "startLine": 314,
+          "endLine": 359,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "UartStart",
+          "startLine": 361,
+          "endLine": 381,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "InitUartDevice",
+          "startLine": 424,
+          "endLine": 464,
+          "params": [
+            "host"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "UART_CTX_OBJ",
+          "startLine": 46,
+          "endLine": 46,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HAL_UART_CFG_T",
+          "startLine": 47,
+          "endLine": 47,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 389,
+          "endLine": 389,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "UartHostMethod",
+          "startLine": 412,
+          "endLine": 412,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "UART_CTX_OBJ",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "HAL_UART_CFG_T",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 389,
+          "isDefault": false
+        },
+        {
+          "name": "UartHostMethod",
+          "line": 412,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HalSetUartIomux",
+          "callee": "HDF_LOGE",
+          "lineNumber": 64
+        },
+        {
+          "caller": "HalSetUartIomux",
+          "callee": "hal_iomux_set_uart0",
+          "lineNumber": 68
+        },
+        {
+          "caller": "HalSetUartIomux",
+          "callee": "hal_iomux_set_uart1",
+          "lineNumber": 71
+        },
+        {
+          "caller": "HalSetUartIomux",
+          "callee": "hal_iomux_set_uart2",
+          "lineNumber": 75
+        },
+        {
+          "caller": "HalUartStartDmaRx",
+          "callee": "HDF_LOGE",
+          "lineNumber": 83
+        },
+        {
+          "caller": "HalUartStartDmaRx",
+          "callee": "hal_uart_dma_recv_mask",
+          "lineNumber": 97
+        },
+        {
+          "caller": "UartRxHandler",
+          "callee": "HDF_LOGE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "UartRxHandler",
+          "callee": "OsalSemPost",
+          "lineNumber": 107
+        },
+        {
+          "caller": "UartRxHandler",
+          "callee": "HDF_LOGE",
+          "lineNumber": 108
+        },
+        {
+          "caller": "UartRxHandler",
+          "callee": "OsalSemPost",
+          "lineNumber": 114
+        },
+        {
+          "caller": "UartRxHandler",
+          "callee": "HDF_LOGE",
+          "lineNumber": 115
+        },
+        {
+          "caller": "UartDmaRxHandler",
+          "callee": "kfifo_put",
+          "lineNumber": 127
+        },
+        {
+          "caller": "UartDmaRxHandler",
+          "callee": "HDF_LOGE",
+          "lineNumber": 129
+        },
+        {
+          "caller": "UartDmaRxHandler",
+          "callee": "memset_s",
+          "lineNumber": 133
+        },
+        {
+          "caller": "UartDmaRxHandler",
+          "callee": "OsalSemPost",
+          "lineNumber": 134
+        },
+        {
+          "caller": "UartDmaRxHandler",
+          "callee": "HalUartStartDmaRx",
+          "lineNumber": 135
+        },
+        {
+          "caller": "UartDmaTxHandler",
+          "callee": "OsalSemPost",
+          "lineNumber": 142
+        },
+        {
+          "caller": "Uart1DmaRxHandler",
+          "callee": "kfifo_put",
+          "lineNumber": 151
+        },
+        {
+          "caller": "Uart1DmaRxHandler",
+          "callee": "HDF_LOGE",
+          "lineNumber": 153
+        },
+        {
+          "caller": "Uart1DmaRxHandler",
+          "callee": "memset_s",
+          "lineNumber": 156
+        },
+        {
+          "caller": "Uart1DmaRxHandler",
+          "callee": "OsalSemPost",
+          "lineNumber": 157
+        },
+        {
+          "caller": "Uart1DmaRxHandler",
+          "callee": "HalUartStartDmaRx",
+          "lineNumber": 158
+        },
+        {
+          "caller": "Uart1DmaTxHandler",
+          "callee": "OsalSemPost",
+          "lineNumber": 165
+        },
+        {
+          "caller": "Uart2DmaRxHandler",
+          "callee": "kfifo_put",
+          "lineNumber": 173
+        },
+        {
+          "caller": "Uart2DmaRxHandler",
+          "callee": "HDF_LOGE",
+          "lineNumber": 175
+        },
+        {
+          "caller": "Uart2DmaRxHandler",
+          "callee": "memset_s",
+          "lineNumber": 179
+        },
+        {
+          "caller": "Uart2DmaRxHandler",
+          "callee": "OsalSemPost",
+          "lineNumber": 180
+        },
+        {
+          "caller": "Uart2DmaRxHandler",
+          "callee": "HalUartStartDmaRx",
+          "lineNumber": 181
+        },
+        {
+          "caller": "Uart2DmaTxHandler",
+          "callee": "OsalSemPost",
+          "lineNumber": 186
+        },
+        {
+          "caller": "HalUartStartRx",
+          "callee": "HDF_LOGE",
+          "lineNumber": 193
+        },
+        {
+          "caller": "HalUartStartRx",
+          "callee": "hal_uart_irq_set_mask",
+          "lineNumber": 201
+        },
+        {
+          "caller": "HalUartStartRx",
+          "callee": "hal_uart_irq_set_handler",
+          "lineNumber": 202
+        },
+        {
+          "caller": "HalUartSend",
+          "callee": "HDF_LOGE",
+          "lineNumber": 210
+        },
+        {
+          "caller": "HalUartSend",
+          "callee": "HDF_LOGE",
+          "lineNumber": 215
+        },
+        {
+          "caller": "HalUartSend",
+          "callee": "hal_cache_sync_all",
+          "lineNumber": 220
+        },
+        {
+          "caller": "HalUartSend",
+          "callee": "hal_uart_dma_send",
+          "lineNumber": 222
+        },
+        {
+          "caller": "HalUartSend",
+          "callee": "OsalSemWait",
+          "lineNumber": 223
+        },
+        {
+          "caller": "HalUartRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 238
+        },
+        {
+          "caller": "HalUartRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 243
+        },
+        {
+          "caller": "HalUartRecv",
+          "callee": "TICKS_TO_MS",
+          "lineNumber": 246
+        },
+        {
+          "caller": "HalUartRecv",
+          "callee": "hal_sys_timer_get",
+          "lineNumber": 246
+        },
+        {
+          "caller": "HalUartRecv",
+          "callee": "kfifo_get",
+          "lineNumber": 248
+        },
+        {
+          "caller": "HalUartRecv",
+          "callee": "OsalSemWait",
+          "lineNumber": 259
+        },
+        {
+          "caller": "HalUartRecv",
+          "callee": "TICKS_TO_MS",
+          "lineNumber": 261
+        },
+        {
+          "caller": "HalUartRecv",
+          "callee": "hal_sys_timer_get",
+          "lineNumber": 261
+        },
+        {
+          "caller": "InitUartCtxCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 276
+        },
+        {
+          "caller": "InitUartCtxCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 281
+        },
+        {
+          "caller": "InitUartCtxCfg",
+          "callee": "HDF_LOGE",
+          "lineNumber": 286
+        },
+        {
+          "caller": "InitUartCtxCfg",
+          "callee": "memset_s",
+          "lineNumber": 289
+        },
+        {
+          "caller": "HalUartHandlerInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 320
+        },
+        {
+          "caller": "HalUartHandlerInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 326
+        },
+        {
+          "caller": "HalUartHandlerInit",
+          "callee": "InitUartCtxCfg",
+          "lineNumber": 329
+        },
+        {
+          "caller": "HalUartHandlerInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 331
+        },
+        {
+          "caller": "HalUartHandlerInit",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 335
+        },
+        {
+          "caller": "HalUartHandlerInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 337
+        },
+        {
+          "caller": "HalUartHandlerInit",
+          "callee": "kfifo_init",
+          "lineNumber": 340
+        },
+        {
+          "caller": "HalUartHandlerInit",
+          "callee": "OsalSemInit",
+          "lineNumber": 343
+        },
+        {
+          "caller": "HalUartHandlerInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 344
+        },
+        {
+          "caller": "HalUartHandlerInit",
+          "callee": "OsalSemInit",
+          "lineNumber": 347
+        },
+        {
+          "caller": "HalUartHandlerInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 348
+        },
+        {
+          "caller": "HalUartHandlerInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 353
+        },
+        {
+          "caller": "HalUartHandlerInit",
+          "callee": "hal_uart_irq_set_dma_handler",
+          "lineNumber": 354
+        },
+        {
+          "caller": "HalUartHandlerInit",
+          "callee": "HalUartStartDmaRx",
+          "lineNumber": 355
+        },
+        {
+          "caller": "HalUartHandlerInit",
+          "callee": "HalUartStartRx",
+          "lineNumber": 357
+        },
+        {
+          "caller": "UartStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 366
+        },
+        {
+          "caller": "UartStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 371
+        },
+        {
+          "caller": "UartStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 376
+        },
+        {
+          "caller": "UartStart",
+          "callee": "hal_uart_open",
+          "lineNumber": 379
+        },
+        {
+          "caller": "UartStart",
+          "callee": "HalUartHandlerInit",
+          "lineNumber": 380
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "HDF_LOGI",
+          "lineNumber": 426
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 432
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 439
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 444
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 449
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 458
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "HalSetUartIomux",
+          "lineNumber": 459
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "UartStart",
+          "lineNumber": 460
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 487
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HCS_NODE_EXISTS",
+          "lineNumber": 491
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HCS_FOREACH_CHILD_VARGS",
+          "lineNumber": 492
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 495
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 516
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 521
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 525
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 527
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 530
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 531
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 534
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 535
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 538
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 539
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 542
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 543
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 546
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 547
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetBool",
+          "lineNumber": 551
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetBool",
+          "lineNumber": 552
+        },
+        {
+          "caller": "UartDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 603
+        },
+        {
+          "caller": "UartDriverBind",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 606
+        },
+        {
+          "caller": "UartDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 608
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 620
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 626
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "UartHostFromDevice",
+          "lineNumber": 630
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 632
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "OsalSemDestroy",
+          "lineNumber": 640
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "OsalSemDestroy",
+          "lineNumber": 641
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 642
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 643
+        },
+        {
+          "caller": "UartDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 648
+        },
+        {
+          "caller": "UartDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 653
+        },
+        {
+          "caller": "UartDriverInit",
+          "callee": "UartHostFromDevice",
+          "lineNumber": 657
+        },
+        {
+          "caller": "UartDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 659
+        },
+        {
+          "caller": "UartDriverInit",
+          "callee": "AttachUartDevice",
+          "lineNumber": 663
+        },
+        {
+          "caller": "UartDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 665
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 677
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 679
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "InitUartDevice",
+          "lineNumber": 683
+        },
+        {
+          "caller": "UartHostDevDeinit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 688
+        },
+        {
+          "caller": "UartHostDevDeinit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 693
+        },
+        {
+          "caller": "UartHostDevDeinit",
+          "callee": "hal_uart_close",
+          "lineNumber": 702
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 713
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 720
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "HalUartSend",
+          "lineNumber": 724
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "hal_uart_blocked_putc",
+          "lineNumber": 728
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "hal_uart_putc",
+          "lineNumber": 730
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 746
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "HalUartRecv",
+          "lineNumber": 753
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 755
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "hal_uart_blocked_getc",
+          "lineNumber": 761
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "hal_uart_readable",
+          "lineNumber": 763
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "hal_uart_getc",
+          "lineNumber": 764
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGI",
+          "lineNumber": 775
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 781
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 788
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 793
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "hal_uart_open",
+          "lineNumber": 798
+        },
+        {
+          "caller": "UartHostDevGetBaud",
+          "callee": "HDF_LOGI",
+          "lineNumber": 805
+        },
+        {
+          "caller": "UartHostDevGetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 811
+        },
+        {
+          "caller": "UartHostDevGetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 817
+        },
+        {
+          "caller": "UartHostDevGetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 822
+        },
+        {
+          "caller": "UartHostDevGetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 827
+        },
+        {
+          "caller": "SetUartDevConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 838
+        },
+        {
+          "caller": "SetUartDevConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 844
+        },
+        {
+          "caller": "SetUartDevConfig",
+          "callee": "hal_uart_open",
+          "lineNumber": 887
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "HDF_LOGI",
+          "lineNumber": 893
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 898
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "SetUartDevConfig",
+          "lineNumber": 903
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 905
+        },
+        {
+          "caller": "GetUartDevConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 914
+        },
+        {
+          "caller": "UartHostDevGetAttribute",
+          "callee": "HDF_LOGI",
+          "lineNumber": 965
+        },
+        {
+          "caller": "UartHostDevGetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 970
+        },
+        {
+          "caller": "UartHostDevGetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 977
+        },
+        {
+          "caller": "UartHostDevGetAttribute",
+          "callee": "GetUartDevConfig",
+          "lineNumber": 981
+        },
+        {
+          "caller": "UartHostDevSetTransMode",
+          "callee": "HDF_LOGI",
+          "lineNumber": 986
+        },
+        {
+          "caller": "UartHostDevSetTransMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 991
+        },
+        {
+          "caller": "UartHostDevSetTransMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 998
+        },
+        {
+          "caller": "UartHostDevSetTransMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1021
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 14,
+        "classCount": 4
+      }
+    },
+    {
+      "path": "adapter/platform/uart/uart_bes.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 71,
+      "nonEmptyLines": 60,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/platform/uart/uart_gr5xx.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 737,
+      "nonEmptyLines": 619,
+      "functions": [
+        {
+          "name": "Uart0Callback",
+          "startLine": 62,
+          "endLine": 70,
+          "params": [
+            "event"
+          ]
+        },
+        {
+          "name": "Uart1Callback",
+          "startLine": 72,
+          "endLine": 80,
+          "params": [
+            "event"
+          ]
+        },
+        {
+          "name": "GetUartDataBits",
+          "startLine": 82,
+          "endLine": 103,
+          "params": [
+            "attrDataBits"
+          ]
+        },
+        {
+          "name": "GetUartStopBits",
+          "startLine": 105,
+          "endLine": 125,
+          "params": [
+            "attrStopBits"
+          ]
+        },
+        {
+          "name": "GetUartParity",
+          "startLine": 127,
+          "endLine": 147,
+          "params": [
+            "attrParity"
+          ]
+        },
+        {
+          "name": "Gr5xxUartConfig",
+          "startLine": 149,
+          "endLine": 173,
+          "params": [
+            "udd"
+          ]
+        },
+        {
+          "name": "UartHostDevRead",
+          "startLine": 175,
+          "endLine": 212,
+          "params": [
+            "host",
+            "data",
+            "size"
+          ]
+        },
+        {
+          "name": "UartHostDevWrite",
+          "startLine": 214,
+          "endLine": 239,
+          "params": [
+            "host",
+            "data",
+            "size"
+          ]
+        },
+        {
+          "name": "UartHostDevGetBaud",
+          "startLine": 241,
+          "endLine": 258,
+          "params": [
+            "host",
+            "baudRate"
+          ]
+        },
+        {
+          "name": "UartHostDevSetBaud",
+          "startLine": 260,
+          "endLine": 290,
+          "params": [
+            "host",
+            "baudRate"
+          ]
+        },
+        {
+          "name": "UartHostDevGetAttribute",
+          "startLine": 292,
+          "endLine": 308,
+          "params": [
+            "host",
+            "attribute"
+          ]
+        },
+        {
+          "name": "UartHostDevSetAttribute",
+          "startLine": 310,
+          "endLine": 335,
+          "params": [
+            "host",
+            "attribute"
+          ]
+        },
+        {
+          "name": "UartHostDevSetTransMode",
+          "startLine": 337,
+          "endLine": 359,
+          "params": [
+            "host",
+            "mode"
+          ]
+        },
+        {
+          "name": "UartDevSemInit",
+          "startLine": 361,
+          "endLine": 381,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "UartDevSemDeinit",
+          "startLine": 383,
+          "endLine": 400,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "UartHostDevInit",
+          "startLine": 402,
+          "endLine": 451,
+          "params": [
+            "host"
+          ]
+        },
+        {
+          "name": "UartHostDevDeinit",
+          "startLine": 453,
+          "endLine": 474,
+          "params": [
+            "host"
+          ]
+        },
+        {
+          "name": "UartHostDevPollEvent",
+          "startLine": 476,
+          "endLine": 493,
+          "params": [
+            "host",
+            "filep",
+            "table"
+          ]
+        },
+        {
+          "name": "UartGetPinConfigFromHcs",
+          "startLine": 508,
+          "endLine": 567,
+          "params": [
+            "udd",
+            "node"
+          ]
+        },
+        {
+          "name": "UartGetDefaultConfigFromHcs",
+          "startLine": 569,
+          "endLine": 615,
+          "params": [
+            "udd",
+            "node"
+          ]
+        },
+        {
+          "name": "UartDevAttach",
+          "startLine": 617,
+          "endLine": 659,
+          "params": [
+            "host",
+            "device"
+          ]
+        },
+        {
+          "name": "Gr55xxDetach",
+          "startLine": 661,
+          "endLine": 677,
+          "params": [
+            "host"
+          ]
+        },
+        {
+          "name": "HdfUartDeviceBind",
+          "startLine": 679,
+          "endLine": 685,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HdfUartDeviceInit",
+          "startLine": 687,
+          "endLine": 708,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HdfUartDeviceRelease",
+          "startLine": 710,
+          "endLine": 727,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "UartDriverData",
+          "startLine": 36,
+          "endLine": 47,
+          "methods": [],
+          "properties": [
+            "id",
+            "baudrate",
+            "count",
+            "attr",
+            "params",
+            "eventCallback",
+            "config",
+            "txBuffer",
+            "state",
+            "flags"
+          ]
+        },
+        {
+          "name": "UartHostMethod",
+          "startLine": 495,
+          "endLine": 495,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 729,
+          "endLine": 729,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "UartDriverData",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "UartHostMethod",
+          "line": 495,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 729,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Uart0Callback",
+          "callee": "LOS_SemPost",
+          "lineNumber": 66
+        },
+        {
+          "caller": "Uart0Callback",
+          "callee": "LOS_SemPost",
+          "lineNumber": 68
+        },
+        {
+          "caller": "Uart1Callback",
+          "callee": "LOS_SemPost",
+          "lineNumber": 76
+        },
+        {
+          "caller": "Uart1Callback",
+          "callee": "LOS_SemPost",
+          "lineNumber": 78
+        },
+        {
+          "caller": "Gr5xxUartConfig",
+          "callee": "GetUartDataBits",
+          "lineNumber": 162
+        },
+        {
+          "caller": "Gr5xxUartConfig",
+          "callee": "GetUartStopBits",
+          "lineNumber": 163
+        },
+        {
+          "caller": "Gr5xxUartConfig",
+          "callee": "GetUartParity",
+          "lineNumber": 164
+        },
+        {
+          "caller": "Gr5xxUartConfig",
+          "callee": "app_uart_init",
+          "lineNumber": 166
+        },
+        {
+          "caller": "Gr5xxUartConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 168
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 182
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 187
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "LOS_MuxPend",
+          "lineNumber": 191
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "LOS_SemPend",
+          "lineNumber": 194
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "app_uart_receive_async",
+          "lineNumber": 195
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 197
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "LOS_MuxPost",
+          "lineNumber": 198
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "LOS_SemPend",
+          "lineNumber": 202
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 204
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "LOS_MuxPost",
+          "lineNumber": 205
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "LOS_MuxPost",
+          "lineNumber": 209
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 220
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 225
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "LOS_MuxPend",
+          "lineNumber": 229
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "app_uart_transmit_sync",
+          "lineNumber": 230
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "LOS_MuxPost",
+          "lineNumber": 232
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 233
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "LOS_MuxPost",
+          "lineNumber": 236
+        },
+        {
+          "caller": "UartHostDevGetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 246
+        },
+        {
+          "caller": "UartHostDevGetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 252
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 265
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 271
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 277
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "config",
+          "lineNumber": 280
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 281
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 285
+        },
+        {
+          "caller": "UartHostDevGetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 297
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 315
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 320
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 326
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "config",
+          "lineNumber": 329
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 330
+        },
+        {
+          "caller": "UartHostDevSetTransMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 342
+        },
+        {
+          "caller": "UartHostDevSetTransMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 348
+        },
+        {
+          "caller": "UartHostDevSetTransMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 354
+        },
+        {
+          "caller": "UartDevSemInit",
+          "callee": "LOS_BinarySemCreate",
+          "lineNumber": 365
+        },
+        {
+          "caller": "UartDevSemInit",
+          "callee": "LOS_MuxCreate",
+          "lineNumber": 370
+        },
+        {
+          "caller": "UartDevSemInit",
+          "callee": "LOS_MuxCreate",
+          "lineNumber": 375
+        },
+        {
+          "caller": "UartDevSemDeinit",
+          "callee": "LOS_SemDelete",
+          "lineNumber": 386
+        },
+        {
+          "caller": "UartDevSemDeinit",
+          "callee": "LOS_SemDelete",
+          "lineNumber": 390
+        },
+        {
+          "caller": "UartDevSemDeinit",
+          "callee": "LOS_SemDelete",
+          "lineNumber": 394
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 409
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 415
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 422
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 424
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "UartDevSemInit",
+          "lineNumber": 428
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 430
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "UartDevSemDeinit",
+          "lineNumber": 431
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "config",
+          "lineNumber": 440
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "UartDevSemDeinit",
+          "lineNumber": 441
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 442
+        },
+        {
+          "caller": "UartHostDevDeinit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 457
+        },
+        {
+          "caller": "UartHostDevDeinit",
+          "callee": "UartDevSemDeinit",
+          "lineNumber": 466
+        },
+        {
+          "caller": "UartHostDevDeinit",
+          "callee": "OsalMemFree",
+          "lineNumber": 468
+        },
+        {
+          "caller": "UartHostDevPollEvent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 483
+        },
+        {
+          "caller": "UartHostDevPollEvent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 488
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 511
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 514
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 518
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 519
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 524
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 525
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 530
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 531
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 536
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 537
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 542
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 543
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 548
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 549
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 554
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 555
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 560
+        },
+        {
+          "caller": "UartGetPinConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 561
+        },
+        {
+          "caller": "UartGetDefaultConfigFromHcs",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 572
+        },
+        {
+          "caller": "UartGetDefaultConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 575
+        },
+        {
+          "caller": "UartGetDefaultConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 578
+        },
+        {
+          "caller": "UartGetDefaultConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 579
+        },
+        {
+          "caller": "UartGetDefaultConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 584
+        },
+        {
+          "caller": "UartGetDefaultConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 585
+        },
+        {
+          "caller": "UartGetDefaultConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 590
+        },
+        {
+          "caller": "UartGetDefaultConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 591
+        },
+        {
+          "caller": "UartGetDefaultConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 596
+        },
+        {
+          "caller": "UartGetDefaultConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 597
+        },
+        {
+          "caller": "UartGetDefaultConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 602
+        },
+        {
+          "caller": "UartGetDefaultConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 603
+        },
+        {
+          "caller": "UartGetDefaultConfigFromHcs",
+          "callee": "GetUint32",
+          "lineNumber": 608
+        },
+        {
+          "caller": "UartGetDefaultConfigFromHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 609
+        },
+        {
+          "caller": "UartDevAttach",
+          "callee": "HDF_LOGE",
+          "lineNumber": 623
+        },
+        {
+          "caller": "UartDevAttach",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 626
+        },
+        {
+          "caller": "UartDevAttach",
+          "callee": "HDF_LOGE",
+          "lineNumber": 628
+        },
+        {
+          "caller": "UartDevAttach",
+          "callee": "UartGetDefaultConfigFromHcs",
+          "lineNumber": 632
+        },
+        {
+          "caller": "UartDevAttach",
+          "callee": "OsalMemFree",
+          "lineNumber": 634
+        },
+        {
+          "caller": "UartDevAttach",
+          "callee": "UartGetPinConfigFromHcs",
+          "lineNumber": 638
+        },
+        {
+          "caller": "UartDevAttach",
+          "callee": "OsalMemFree",
+          "lineNumber": 640
+        },
+        {
+          "caller": "Gr55xxDetach",
+          "callee": "HDF_LOGE",
+          "lineNumber": 666
+        },
+        {
+          "caller": "Gr55xxDetach",
+          "callee": "HDF_LOGE",
+          "lineNumber": 671
+        },
+        {
+          "caller": "Gr55xxDetach",
+          "callee": "OsalMemFree",
+          "lineNumber": 675
+        },
+        {
+          "caller": "HdfUartDeviceBind",
+          "callee": "UartHostCreate",
+          "lineNumber": 684
+        },
+        {
+          "caller": "HdfUartDeviceInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 693
+        },
+        {
+          "caller": "HdfUartDeviceInit",
+          "callee": "UartHostFromDevice",
+          "lineNumber": 696
+        },
+        {
+          "caller": "HdfUartDeviceInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 698
+        },
+        {
+          "caller": "HdfUartDeviceInit",
+          "callee": "UartDevAttach",
+          "lineNumber": 701
+        },
+        {
+          "caller": "HdfUartDeviceInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 703
+        },
+        {
+          "caller": "HdfUartDeviceRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 715
+        },
+        {
+          "caller": "HdfUartDeviceRelease",
+          "callee": "UartHostFromDevice",
+          "lineNumber": 718
+        },
+        {
+          "caller": "HdfUartDeviceRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 720
+        },
+        {
+          "caller": "HdfUartDeviceRelease",
+          "callee": "Gr55xxDetach",
+          "lineNumber": 724
+        },
+        {
+          "caller": "HdfUartDeviceRelease",
+          "callee": "UartHostDestroy",
+          "lineNumber": 726
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 25,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "adapter/platform/uart/uart_stm32f4xx.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 1055,
+      "nonEmptyLines": 927,
+      "functions": [
+        {
+          "name": "USARTTxMode",
+          "startLine": 199,
+          "endLine": 208,
+          "params": [
+            "gpioPin",
+            "group"
+          ]
+        },
+        {
+          "name": "USARTRxMode",
+          "startLine": 210,
+          "endLine": 219,
+          "params": [
+            "gpioPin",
+            "group"
+          ]
+        },
+        {
+          "name": "InitUsartClock",
+          "startLine": 230,
+          "endLine": 254,
+          "params": [
+            "num"
+          ]
+        },
+        {
+          "name": "InitContextTransMode",
+          "startLine": 256,
+          "endLine": 287,
+          "params": [
+            "ctx",
+            "mode"
+          ]
+        },
+        {
+          "name": "InitUartDevice",
+          "startLine": 324,
+          "endLine": 367,
+          "params": [
+            "host"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 293,
+          "endLine": 293,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "UartHostMethod",
+          "startLine": 312,
+          "endLine": 312,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfDriverEntry",
+          "line": 293,
+          "isDefault": false
+        },
+        {
+          "name": "UartHostMethod",
+          "line": 312,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "USARTTxMode",
+          "callee": "LL_GET_HAL_PIN",
+          "lineNumber": 201
+        },
+        {
+          "caller": "USARTTxMode",
+          "callee": "LL_GET_GPIOX",
+          "lineNumber": 203
+        },
+        {
+          "caller": "USARTTxMode",
+          "callee": "LL_GPIO_SetOutputPin",
+          "lineNumber": 207
+        },
+        {
+          "caller": "USARTRxMode",
+          "callee": "LL_GET_HAL_PIN",
+          "lineNumber": 212
+        },
+        {
+          "caller": "USARTRxMode",
+          "callee": "LL_GET_GPIOX",
+          "lineNumber": 214
+        },
+        {
+          "caller": "USARTRxMode",
+          "callee": "LL_GPIO_ResetOutputPin",
+          "lineNumber": 218
+        },
+        {
+          "caller": "InitUsartClock",
+          "callee": "LL_APB2_GRP1_EnableClock",
+          "lineNumber": 234
+        },
+        {
+          "caller": "InitUsartClock",
+          "callee": "LL_APB1_GRP1_EnableClock",
+          "lineNumber": 237
+        },
+        {
+          "caller": "InitUsartClock",
+          "callee": "LL_APB1_GRP1_EnableClock",
+          "lineNumber": 240
+        },
+        {
+          "caller": "InitUsartClock",
+          "callee": "LL_APB1_GRP1_EnableClock",
+          "lineNumber": 243
+        },
+        {
+          "caller": "InitUsartClock",
+          "callee": "LL_APB1_GRP1_EnableClock",
+          "lineNumber": 246
+        },
+        {
+          "caller": "InitUsartClock",
+          "callee": "LL_APB2_GRP1_EnableClock",
+          "lineNumber": 249
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 332
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 339
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 344
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "InitContextTransMode",
+          "lineNumber": 347
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "LL_USART_Disable",
+          "lineNumber": 348
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "LL_USART_DeInit",
+          "lineNumber": 349
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "InitUsartClock",
+          "lineNumber": 350
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "LL_USART_Init",
+          "lineNumber": 353
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 355
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "LL_USART_ConfigAsyncMode",
+          "lineNumber": 358
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "LL_USART_Enable",
+          "lineNumber": 359
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "UART_IRQ_INIT",
+          "lineNumber": 360
+        },
+        {
+          "caller": "GetUartHcs",
+          "callee": "GetUint8",
+          "lineNumber": 373
+        },
+        {
+          "caller": "GetUartHcs",
+          "callee": "GetUint32",
+          "lineNumber": 377
+        },
+        {
+          "caller": "GetUartHcs",
+          "callee": "GetUint8",
+          "lineNumber": 381
+        },
+        {
+          "caller": "GetUartHcs",
+          "callee": "GetUint8",
+          "lineNumber": 385
+        },
+        {
+          "caller": "GetUartHcs",
+          "callee": "GetUint8",
+          "lineNumber": 389
+        },
+        {
+          "caller": "GetUartHcs",
+          "callee": "GetUint8",
+          "lineNumber": 393
+        },
+        {
+          "caller": "GetUartHcs",
+          "callee": "GetUint8",
+          "lineNumber": 397
+        },
+        {
+          "caller": "GetUartHcs",
+          "callee": "GetUint8",
+          "lineNumber": 401
+        },
+        {
+          "caller": "GetUartHcs",
+          "callee": "GetUint8",
+          "lineNumber": 405
+        },
+        {
+          "caller": "GetUartHcs",
+          "callee": "GetUint8",
+          "lineNumber": 409
+        },
+        {
+          "caller": "GetUartHcs",
+          "callee": "GetUint8",
+          "lineNumber": 413
+        },
+        {
+          "caller": "GetUartHcs",
+          "callee": "GetUint8",
+          "lineNumber": 417
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 451
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HCS_NODE_HAS_PROP",
+          "lineNumber": 455
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HCS_FOREACH_CHILD_VARGS",
+          "lineNumber": 456
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 459
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 482
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 487
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 491
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 493
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetUartHcs",
+          "lineNumber": 497
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 498
+        },
+        {
+          "caller": "UartDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 556
+        },
+        {
+          "caller": "UartDriverBind",
+          "callee": "UartHostCreate",
+          "lineNumber": 560
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 565
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 571
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "UartHostFromDevice",
+          "lineNumber": 575
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 577
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 585
+        },
+        {
+          "caller": "UartDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 590
+        },
+        {
+          "caller": "UartDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 595
+        },
+        {
+          "caller": "UartDriverInit",
+          "callee": "UartHostFromDevice",
+          "lineNumber": 599
+        },
+        {
+          "caller": "UartDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 601
+        },
+        {
+          "caller": "UartDriverInit",
+          "callee": "AttachUartDevice",
+          "lineNumber": 605
+        },
+        {
+          "caller": "UartDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 607
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 619
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 621
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "InitUartDevice",
+          "lineNumber": 625
+        },
+        {
+          "caller": "UartHostDevDeinit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 630
+        },
+        {
+          "caller": "UartHostDevDeinit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 635
+        },
+        {
+          "caller": "UartHostDevDeinit",
+          "callee": "UART_IRQ_DEINIT",
+          "lineNumber": 642
+        },
+        {
+          "caller": "UartHostDevDeinit",
+          "callee": "LL_USART_Disable",
+          "lineNumber": 643
+        },
+        {
+          "caller": "UartHostDevDeinit",
+          "callee": "LL_USART_DeInit",
+          "lineNumber": 645
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 654
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "USARTTxMode",
+          "lineNumber": 662
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 665
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "USART_TxData",
+          "lineNumber": 668
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "USARTRxMode",
+          "lineNumber": 671
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 684
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "USARTRxMode",
+          "lineNumber": 692
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 696
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "USART_RxData",
+          "lineNumber": 699
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGI",
+          "lineNumber": 707
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 713
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 721
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "UartHostDevDeinit",
+          "lineNumber": 726
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "UartHostDevInit",
+          "lineNumber": 727
+        },
+        {
+          "caller": "UartHostDevGetBaud",
+          "callee": "HDF_LOGI",
+          "lineNumber": 734
+        },
+        {
+          "caller": "UartHostDevGetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 740
+        },
+        {
+          "caller": "UartHostDevGetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 747
+        },
+        {
+          "caller": "TransDataWidth",
+          "callee": "HDF_LOGE",
+          "lineNumber": 757
+        },
+        {
+          "caller": "TransParity",
+          "callee": "HDF_LOGE",
+          "lineNumber": 787
+        },
+        {
+          "caller": "TransStopbit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 829
+        },
+        {
+          "caller": "TransFlowCtrl",
+          "callee": "HDF_LOGE",
+          "lineNumber": 871
+        },
+        {
+          "caller": "TransDir",
+          "callee": "HDF_LOGE",
+          "lineNumber": 916
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "HDF_LOGI",
+          "lineNumber": 959
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 965
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 973
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "TransDataWidth",
+          "lineNumber": 977
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "TransParity",
+          "lineNumber": 978
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "TransStopbit",
+          "lineNumber": 979
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "TransFlowCtrl",
+          "lineNumber": 980
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "TransDir",
+          "lineNumber": 981
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "UartHostDevDeinit",
+          "lineNumber": 983
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "UartHostDevInit",
+          "lineNumber": 984
+        },
+        {
+          "caller": "UartHostDevGetAttribute",
+          "callee": "HDF_LOGI",
+          "lineNumber": 991
+        },
+        {
+          "caller": "UartHostDevGetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 996
+        },
+        {
+          "caller": "UartHostDevGetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1003
+        },
+        {
+          "caller": "UartHostDevGetAttribute",
+          "callee": "TransDataWidth",
+          "lineNumber": 1007
+        },
+        {
+          "caller": "UartHostDevGetAttribute",
+          "callee": "TransParity",
+          "lineNumber": 1008
+        },
+        {
+          "caller": "UartHostDevGetAttribute",
+          "callee": "TransStopbit",
+          "lineNumber": 1009
+        },
+        {
+          "caller": "UartHostDevGetAttribute",
+          "callee": "TransFlowCtrl",
+          "lineNumber": 1010
+        },
+        {
+          "caller": "UartHostDevGetAttribute",
+          "callee": "TransDir",
+          "lineNumber": 1011
+        },
+        {
+          "caller": "UartHostDevSetTransMode",
+          "callee": "HDF_LOGI",
+          "lineNumber": 1018
+        },
+        {
+          "caller": "UartHostDevSetTransMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1023
+        },
+        {
+          "caller": "UartHostDevSetTransMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 1050
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 5,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "adapter/platform/uart/uart_wm.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 661,
+      "nonEmptyLines": 577,
+      "functions": [
+        {
+          "name": "HalSetUartIomux",
+          "startLine": 66,
+          "endLine": 93,
+          "params": [
+            "uartId"
+          ]
+        },
+        {
+          "name": "dma_tx_cmpl_callback",
+          "startLine": 95,
+          "endLine": 99,
+          "params": [
+            "arg"
+          ]
+        },
+        {
+          "name": "HalUartSend",
+          "startLine": 101,
+          "endLine": 114,
+          "params": [
+            "uartId",
+            "data",
+            "size",
+            "timeOut"
+          ]
+        },
+        {
+          "name": "HalUartRecv",
+          "startLine": 116,
+          "endLine": 154,
+          "params": [
+            "uartId",
+            "data",
+            "expectSize",
+            "recvSize",
+            "timeOut"
+          ]
+        },
+        {
+          "name": "HalUartHandlerInit",
+          "startLine": 156,
+          "endLine": 168,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "UartStart",
+          "startLine": 170,
+          "endLine": 189,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "InitUartDevice",
+          "startLine": 232,
+          "endLine": 251,
+          "params": [
+            "host"
+          ]
+        },
+        {
+          "name": "GetUartDeviceResource",
+          "startLine": 253,
+          "endLine": 299,
+          "params": [
+            "device",
+            "resourceNode"
+          ]
+        },
+        {
+          "name": "AttachUartDevice",
+          "startLine": 301,
+          "endLine": 326,
+          "params": [
+            "uartHost",
+            "device"
+          ]
+        },
+        {
+          "name": "UartDriverBind",
+          "startLine": 328,
+          "endLine": 345,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "UartDriverRelease",
+          "startLine": 347,
+          "endLine": 373,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "UartDriverInit",
+          "startLine": 375,
+          "endLine": 401,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "UartHostDevInit",
+          "startLine": 404,
+          "endLine": 413,
+          "params": [
+            "host"
+          ]
+        },
+        {
+          "name": "UartHostDevDeinit",
+          "startLine": 415,
+          "endLine": 430,
+          "params": [
+            "host"
+          ]
+        },
+        {
+          "name": "UartHostDevWrite",
+          "startLine": 431,
+          "endLine": 451,
+          "params": [
+            "host",
+            "data",
+            "size"
+          ]
+        },
+        {
+          "name": "UartHostDevRead",
+          "startLine": 453,
+          "endLine": 484,
+          "params": [
+            "host",
+            "data",
+            "size"
+          ]
+        },
+        {
+          "name": "UartHostDevSetBaud",
+          "startLine": 486,
+          "endLine": 510,
+          "params": [
+            "host",
+            "baudRate"
+          ]
+        },
+        {
+          "name": "UartHostDevGetBaud",
+          "startLine": 512,
+          "endLine": 532,
+          "params": [
+            "host",
+            "baudRate"
+          ]
+        },
+        {
+          "name": "UartHostDevSetAttribute",
+          "startLine": 534,
+          "endLine": 576,
+          "params": [
+            "host",
+            "attribute"
+          ]
+        },
+        {
+          "name": "UartHostDevGetAttribute",
+          "startLine": 578,
+          "endLine": 622,
+          "params": [
+            "host",
+            "attribute"
+          ]
+        },
+        {
+          "name": "UartHostDevSetTransMode",
+          "startLine": 624,
+          "endLine": 661,
+          "params": [
+            "host",
+            "mode"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "UartResource",
+          "startLine": 26,
+          "endLine": 34,
+          "methods": [],
+          "properties": [
+            "num",
+            "baudRate",
+            "wLen",
+            "parity",
+            "stopBit",
+            "txDMA",
+            "rxDMA"
+          ]
+        },
+        {
+          "name": "UART_CTX_OBJ",
+          "startLine": 41,
+          "endLine": 47,
+          "methods": [],
+          "properties": [
+            "txDMA",
+            "rxDMA",
+            "isBlock",
+            "rxSem",
+            "txSem"
+          ]
+        },
+        {
+          "name": "UartDevice",
+          "startLine": 49,
+          "endLine": 56,
+          "methods": [],
+          "properties": [
+            "ioService",
+            "resource",
+            "config",
+            "uartId",
+            "initFlag",
+            "transMode"
+          ]
+        },
+        {
+          "name": "UART_CTX_OBJ",
+          "startLine": 63,
+          "endLine": 63,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 197,
+          "endLine": 197,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "UartHostMethod",
+          "startLine": 220,
+          "endLine": 220,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "UartResource",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "UART_CTX_OBJ",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "UartDevice",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "UART_CTX_OBJ",
+          "line": 63,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 197,
+          "isDefault": false
+        },
+        {
+          "name": "UartHostMethod",
+          "line": 220,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HalSetUartIomux",
+          "callee": "wm_uart0_tx_config",
+          "lineNumber": 70
+        },
+        {
+          "caller": "HalSetUartIomux",
+          "callee": "wm_uart0_rx_config",
+          "lineNumber": 71
+        },
+        {
+          "caller": "HalSetUartIomux",
+          "callee": "wm_uart1_tx_config",
+          "lineNumber": 74
+        },
+        {
+          "caller": "HalSetUartIomux",
+          "callee": "wm_uart1_rx_config",
+          "lineNumber": 75
+        },
+        {
+          "caller": "HalSetUartIomux",
+          "callee": "wm_uart2_tx_scio_config",
+          "lineNumber": 78
+        },
+        {
+          "caller": "HalSetUartIomux",
+          "callee": "wm_uart2_rx_config",
+          "lineNumber": 79
+        },
+        {
+          "caller": "HalSetUartIomux",
+          "callee": "wm_uart3_tx_config",
+          "lineNumber": 82
+        },
+        {
+          "caller": "HalSetUartIomux",
+          "callee": "wm_uart3_rx_config",
+          "lineNumber": 83
+        },
+        {
+          "caller": "HalSetUartIomux",
+          "callee": "wm_uart4_tx_config",
+          "lineNumber": 86
+        },
+        {
+          "caller": "HalSetUartIomux",
+          "callee": "wm_uart4_rx_config",
+          "lineNumber": 87
+        },
+        {
+          "caller": "HalSetUartIomux",
+          "callee": "HDF_LOGE",
+          "lineNumber": 90
+        },
+        {
+          "caller": "dma_tx_cmpl_callback",
+          "callee": "OsalSemPost",
+          "lineNumber": 98
+        },
+        {
+          "caller": "HalUartSend",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "HalUartSend",
+          "callee": "tls_uart_dma_write",
+          "lineNumber": 110
+        },
+        {
+          "caller": "HalUartSend",
+          "callee": "OsalSemWait",
+          "lineNumber": 111
+        },
+        {
+          "caller": "HalUartRecv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 127
+        },
+        {
+          "caller": "HalUartRecv",
+          "callee": "OsalGetTime",
+          "lineNumber": 130
+        },
+        {
+          "caller": "HalUartRecv",
+          "callee": "tls_uart_read",
+          "lineNumber": 132
+        },
+        {
+          "caller": "HalUartRecv",
+          "callee": "OsalMSleep",
+          "lineNumber": 143
+        },
+        {
+          "caller": "HalUartRecv",
+          "callee": "OsalGetTime",
+          "lineNumber": 145
+        },
+        {
+          "caller": "HalUartRecv",
+          "callee": "OsalDiffTime",
+          "lineNumber": 146
+        },
+        {
+          "caller": "HalUartHandlerInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 161
+        },
+        {
+          "caller": "HalUartHandlerInit",
+          "callee": "OsalSemInit",
+          "lineNumber": 166
+        },
+        {
+          "caller": "HalUartHandlerInit",
+          "callee": "OsalSemInit",
+          "lineNumber": 167
+        },
+        {
+          "caller": "UartStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 175
+        },
+        {
+          "caller": "UartStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 181
+        },
+        {
+          "caller": "UartStart",
+          "callee": "tls_uart_port_init",
+          "lineNumber": 184
+        },
+        {
+          "caller": "UartStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 185
+        },
+        {
+          "caller": "UartStart",
+          "callee": "HDF_LOGI",
+          "lineNumber": 187
+        },
+        {
+          "caller": "UartStart",
+          "callee": "HalUartHandlerInit",
+          "lineNumber": 188
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "HDF_LOGI",
+          "lineNumber": 234
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 238
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "HDF_LOGI",
+          "lineNumber": 244
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "HalSetUartIomux",
+          "lineNumber": 245
+        },
+        {
+          "caller": "InitUartDevice",
+          "callee": "UartStart",
+          "lineNumber": 246
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 258
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 263
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 267
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 269
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 272
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 273
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 276
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 277
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 280
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 281
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 284
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 285
+        },
+        {
+          "caller": "GetUartDeviceResource",
+          "callee": "HDF_LOGI",
+          "lineNumber": 289
+        },
+        {
+          "caller": "AttachUartDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 307
+        },
+        {
+          "caller": "AttachUartDevice",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 311
+        },
+        {
+          "caller": "AttachUartDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 313
+        },
+        {
+          "caller": "AttachUartDevice",
+          "callee": "GetUartDeviceResource",
+          "lineNumber": 317
+        },
+        {
+          "caller": "AttachUartDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 319
+        },
+        {
+          "caller": "AttachUartDevice",
+          "callee": "InitUartDevice",
+          "lineNumber": 325
+        },
+        {
+          "caller": "UartDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 332
+        },
+        {
+          "caller": "UartDriverBind",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 335
+        },
+        {
+          "caller": "UartDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 337
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 349
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 355
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "UartHostFromDevice",
+          "lineNumber": 359
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 361
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "OsalSemDestroy",
+          "lineNumber": 369
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "OsalSemDestroy",
+          "lineNumber": 370
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 371
+        },
+        {
+          "caller": "UartDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 372
+        },
+        {
+          "caller": "UartDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 377
+        },
+        {
+          "caller": "UartDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 382
+        },
+        {
+          "caller": "UartDriverInit",
+          "callee": "UartHostFromDevice",
+          "lineNumber": 386
+        },
+        {
+          "caller": "UartDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 388
+        },
+        {
+          "caller": "UartDriverInit",
+          "callee": "AttachUartDevice",
+          "lineNumber": 392
+        },
+        {
+          "caller": "UartDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 394
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 406
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 408
+        },
+        {
+          "caller": "UartHostDevInit",
+          "callee": "InitUartDevice",
+          "lineNumber": 411
+        },
+        {
+          "caller": "UartHostDevDeinit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 417
+        },
+        {
+          "caller": "UartHostDevDeinit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 422
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 437
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "HalUartSend",
+          "lineNumber": 444
+        },
+        {
+          "caller": "UartHostDevWrite",
+          "callee": "tls_uart_write",
+          "lineNumber": 446
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 461
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "HalUartRecv",
+          "lineNumber": 468
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 470
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "tls_uart_try_read",
+          "lineNumber": 476
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "tls_uart_read",
+          "lineNumber": 477
+        },
+        {
+          "caller": "UartHostDevRead",
+          "callee": "tls_uart_read",
+          "lineNumber": 479
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGI",
+          "lineNumber": 488
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 494
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 502
+        },
+        {
+          "caller": "UartHostDevSetBaud",
+          "callee": "tls_uart_set_baud_rate",
+          "lineNumber": 507
+        },
+        {
+          "caller": "UartHostDevGetBaud",
+          "callee": "HDF_LOGI",
+          "lineNumber": 514
+        },
+        {
+          "caller": "UartHostDevGetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 520
+        },
+        {
+          "caller": "UartHostDevGetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 527
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 541
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 549
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "tls_uart_set_parity",
+          "lineNumber": 554
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "tls_uart_set_stop_bits",
+          "lineNumber": 567
+        },
+        {
+          "caller": "UartHostDevSetAttribute",
+          "callee": "tls_uart_set_fc_status",
+          "lineNumber": 574
+        },
+        {
+          "caller": "UartHostDevGetAttribute",
+          "callee": "HDF_LOGI",
+          "lineNumber": 580
+        },
+        {
+          "caller": "UartHostDevGetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 585
+        },
+        {
+          "caller": "UartHostDevGetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 592
+        },
+        {
+          "caller": "UartHostDevSetTransMode",
+          "callee": "HDF_LOGI",
+          "lineNumber": 626
+        },
+        {
+          "caller": "UartHostDevSetTransMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 631
+        },
+        {
+          "caller": "UartHostDevSetTransMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 657
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 21,
+        "classCount": 6
+      }
+    },
+    {
+      "path": "adapter/platform/watchdog/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 29,
+      "nonEmptyLines": 23,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/platform/watchdog/watchdog_bes.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 310,
+      "nonEmptyLines": 261,
+      "functions": [
+        {
+          "name": "WatchdogIrqHandler",
+          "startLine": 40,
+          "endLine": 43,
+          "params": [
+            "id",
+            "event"
+          ]
+        },
+        {
+          "name": "InitWatchdogDevice",
+          "startLine": 45,
+          "endLine": 63,
+          "params": [
+            "watchdogDevice"
+          ]
+        },
+        {
+          "name": "GetWatchdogDeviceResource",
+          "startLine": 65,
+          "endLine": 91,
+          "params": [
+            "device",
+            "resourceNode"
+          ]
+        },
+        {
+          "name": "AttachWatchdogDevice",
+          "startLine": 93,
+          "endLine": 119,
+          "params": [
+            "watchdogCntlr",
+            "device"
+          ]
+        },
+        {
+          "name": "WatchdogDriverBind",
+          "startLine": 137,
+          "endLine": 157,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "WatchdogDriverInit",
+          "startLine": 159,
+          "endLine": 188,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "WatchdogDriverRelease",
+          "startLine": 190,
+          "endLine": 209,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "WatchdogDevStart",
+          "startLine": 211,
+          "endLine": 226,
+          "params": [
+            "watchdogCntlr"
+          ]
+        },
+        {
+          "name": "WatchdogDevStop",
+          "startLine": 228,
+          "endLine": 243,
+          "params": [
+            "watchdogCntlr"
+          ]
+        },
+        {
+          "name": "WatchdogDevSetTimeout",
+          "startLine": 245,
+          "endLine": 259,
+          "params": [
+            "watchdogCntlr",
+            "seconds"
+          ]
+        },
+        {
+          "name": "WatchdogDevGetTimeout",
+          "startLine": 261,
+          "endLine": 269,
+          "params": [
+            "watchdogCntlr",
+            "seconds"
+          ]
+        },
+        {
+          "name": "WatchdogDevGetStatus",
+          "startLine": 271,
+          "endLine": 283,
+          "params": [
+            "watchdogCntlr",
+            "status"
+          ]
+        },
+        {
+          "name": "WatchdogDevFeed",
+          "startLine": 285,
+          "endLine": 298,
+          "params": [
+            "watchdogCntlr"
+          ]
+        },
+        {
+          "name": "WatchdogDevGetPriv",
+          "startLine": 300,
+          "endLine": 304,
+          "params": [
+            "watchdogCntlr"
+          ]
+        },
+        {
+          "name": "WatchdogDevReleasePriv",
+          "startLine": 306,
+          "endLine": 310,
+          "params": [
+            "watchdogCntlr"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "WatchdogMethod",
+          "startLine": 29,
+          "endLine": 29,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 126,
+          "endLine": 126,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "WatchdogMethod",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 126,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "WatchdogIrqHandler",
+          "callee": "HDF_LOGD",
+          "lineNumber": 42
+        },
+        {
+          "caller": "InitWatchdogDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "InitWatchdogDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "InitWatchdogDevice",
+          "callee": "hal_wdt_set_irq_callback",
+          "lineNumber": 61
+        },
+        {
+          "caller": "GetWatchdogDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 71
+        },
+        {
+          "caller": "GetWatchdogDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 77
+        },
+        {
+          "caller": "GetWatchdogDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 81
+        },
+        {
+          "caller": "GetWatchdogDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 83
+        },
+        {
+          "caller": "GetWatchdogDeviceResource",
+          "callee": "GetUint32",
+          "lineNumber": 86
+        },
+        {
+          "caller": "GetWatchdogDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 87
+        },
+        {
+          "caller": "AttachWatchdogDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 99
+        },
+        {
+          "caller": "AttachWatchdogDevice",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 103
+        },
+        {
+          "caller": "AttachWatchdogDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 105
+        },
+        {
+          "caller": "AttachWatchdogDevice",
+          "callee": "GetWatchdogDeviceResource",
+          "lineNumber": 109
+        },
+        {
+          "caller": "AttachWatchdogDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 111
+        },
+        {
+          "caller": "AttachWatchdogDevice",
+          "callee": "InitWatchdogDevice",
+          "lineNumber": 118
+        },
+        {
+          "caller": "WatchdogDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 142
+        },
+        {
+          "caller": "WatchdogDriverBind",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 146
+        },
+        {
+          "caller": "WatchdogDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 148
+        },
+        {
+          "caller": "WatchdogDriverBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 152
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 165
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 169
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "WatchdogCntlrFromDevice",
+          "lineNumber": 171
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 173
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "AttachWatchdogDevice",
+          "lineNumber": 177
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 179
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 180
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 186
+        },
+        {
+          "caller": "WatchdogDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 196
+        },
+        {
+          "caller": "WatchdogDriverRelease",
+          "callee": "WatchdogCntlrFromDevice",
+          "lineNumber": 200
+        },
+        {
+          "caller": "WatchdogDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 202
+        },
+        {
+          "caller": "WatchdogDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 207
+        },
+        {
+          "caller": "WatchdogDevStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 217
+        },
+        {
+          "caller": "WatchdogDevStart",
+          "callee": "hal_wdt_start",
+          "lineNumber": 223
+        },
+        {
+          "caller": "WatchdogDevStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 234
+        },
+        {
+          "caller": "WatchdogDevStop",
+          "callee": "hal_wdt_stop",
+          "lineNumber": 240
+        },
+        {
+          "caller": "WatchdogDevSetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 251
+        },
+        {
+          "caller": "WatchdogDevSetTimeout",
+          "callee": "hal_wdt_set_timeout",
+          "lineNumber": 257
+        },
+        {
+          "caller": "WatchdogDevGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 264
+        },
+        {
+          "caller": "WatchdogDevGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 274
+        },
+        {
+          "caller": "WatchdogDevFeed",
+          "callee": "HDF_LOGE",
+          "lineNumber": 290
+        },
+        {
+          "caller": "WatchdogDevFeed",
+          "callee": "hal_wdt_ping",
+          "lineNumber": 296
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 15,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "adapter/platform/watchdog/watchdog_bes.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 24,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/platform/watchdog/watchdog_stm32f4xx.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 368,
+      "nonEmptyLines": 311,
+      "functions": [
+        {
+          "name": "InitWatchdogDeviceInfo",
+          "startLine": 53,
+          "endLine": 60,
+          "params": [
+            "watchdogdeviceinfo"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "WatchdogMethod",
+          "startLine": 42,
+          "endLine": 42,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "WatchdogMethod",
+          "line": 42,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "InitWatchdogDeviceInfo",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "GetWatchdogDeviceInfoResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 77
+        },
+        {
+          "caller": "GetWatchdogDeviceInfoResource",
+          "callee": "HCS_NODE_HAS_PROP",
+          "lineNumber": 80
+        },
+        {
+          "caller": "GetWatchdogDeviceInfoResource",
+          "callee": "HCS_FOREACH_CHILD_VARGS",
+          "lineNumber": 81
+        },
+        {
+          "caller": "GetWatchdogDeviceInfoResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "GetWatchdogDeviceInfoResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 95
+        },
+        {
+          "caller": "GetWatchdogDeviceInfoResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 99
+        },
+        {
+          "caller": "GetWatchdogDeviceInfoResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 101
+        },
+        {
+          "caller": "GetWatchdogDeviceInfoResource",
+          "callee": "GetUint32",
+          "lineNumber": 105
+        },
+        {
+          "caller": "GetWatchdogDeviceInfoResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "GetWatchdogDeviceInfoResource",
+          "callee": "GetUint32",
+          "lineNumber": 109
+        },
+        {
+          "caller": "GetWatchdogDeviceInfoResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 110
+        },
+        {
+          "caller": "GetWatchdogDeviceInfoResource",
+          "callee": "HDF_LOGI",
+          "lineNumber": 114
+        },
+        {
+          "caller": "GetWatchdogDeviceInfoResource",
+          "callee": "HDF_LOGI",
+          "lineNumber": 115
+        },
+        {
+          "caller": "WatchdogDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 180
+        },
+        {
+          "caller": "WatchdogDriverBind",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 184
+        },
+        {
+          "caller": "WatchdogDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 186
+        },
+        {
+          "caller": "WatchdogDriverBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 190
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 203
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 207
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "WatchdogCntlrFromDevice",
+          "lineNumber": 209
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 211
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "AttachWatchdogDeviceInfo",
+          "lineNumber": 215
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 217
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 218
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 224
+        },
+        {
+          "caller": "WatchdogDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 234
+        },
+        {
+          "caller": "WatchdogDriverRelease",
+          "callee": "WatchdogCntlrFromDevice",
+          "lineNumber": 238
+        },
+        {
+          "caller": "WatchdogDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 240
+        },
+        {
+          "caller": "WatchdogDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 245
+        },
+        {
+          "caller": "WatchdogDevStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 257
+        },
+        {
+          "caller": "WatchdogDevStart",
+          "callee": "HDF_LOGW",
+          "lineNumber": 266
+        },
+        {
+          "caller": "WatchdogDevStart",
+          "callee": "HDF_LOGW",
+          "lineNumber": 270
+        },
+        {
+          "caller": "WatchdogDevStart",
+          "callee": "HDF_LOGI",
+          "lineNumber": 274
+        },
+        {
+          "caller": "WatchdogDevStart",
+          "callee": "LOS_TickCountGet",
+          "lineNumber": 282
+        },
+        {
+          "caller": "WatchdogDevStart",
+          "callee": "LOS_TickCountGet",
+          "lineNumber": 285
+        },
+        {
+          "caller": "WatchdogDevStop",
+          "callee": "HDF_LOGW",
+          "lineNumber": 299
+        },
+        {
+          "caller": "WatchdogDevSetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 308
+        },
+        {
+          "caller": "WatchdogDevGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 322
+        },
+        {
+          "caller": "WatchdogDevGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 328
+        },
+        {
+          "caller": "WatchdogDevGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 339
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/platform/watchdog/watchdog_wm.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 257,
+      "nonEmptyLines": 212,
+      "functions": [
+        {
+          "name": "WatchdogDevStart",
+          "startLine": 47,
+          "endLine": 52,
+          "params": [
+            "watchdogCntlr"
+          ]
+        },
+        {
+          "name": "WatchdogDevSetTimeout",
+          "startLine": 54,
+          "endLine": 59,
+          "params": [
+            "watchdogCntlr",
+            "seconds"
+          ]
+        },
+        {
+          "name": "WatchdogDevGetTimeout",
+          "startLine": 61,
+          "endLine": 72,
+          "params": [
+            "watchdogCntlr",
+            "seconds"
+          ]
+        },
+        {
+          "name": "WatchdogDevGetStatus",
+          "startLine": 74,
+          "endLine": 86,
+          "params": [
+            "watchdogCntlr",
+            "status"
+          ]
+        },
+        {
+          "name": "WatchdogDevFeed",
+          "startLine": 88,
+          "endLine": 97,
+          "params": [
+            "watchdogCntlr"
+          ]
+        },
+        {
+          "name": "InitWatchdogDevice",
+          "startLine": 99,
+          "endLine": 114,
+          "params": [
+            "watchdogDevice"
+          ]
+        },
+        {
+          "name": "GetWatchdogDeviceResource",
+          "startLine": 116,
+          "endLine": 139,
+          "params": [
+            "device",
+            "resourceNode"
+          ]
+        },
+        {
+          "name": "AttachWatchdogDevice",
+          "startLine": 141,
+          "endLine": 166,
+          "params": [
+            "watchdogCntlr",
+            "device"
+          ]
+        },
+        {
+          "name": "WatchdogDriverBind",
+          "startLine": 173,
+          "endLine": 193,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "WatchdogDriverInit",
+          "startLine": 195,
+          "endLine": 224,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "WatchdogDriverRelease",
+          "startLine": 226,
+          "endLine": 245,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "WatchdogResource",
+          "startLine": 19,
+          "endLine": 21,
+          "methods": [],
+          "properties": [
+            "watchdogId"
+          ]
+        },
+        {
+          "name": "WatchdogDevice",
+          "startLine": 23,
+          "endLine": 25,
+          "methods": [],
+          "properties": [
+            "resource"
+          ]
+        },
+        {
+          "name": "WatchdogMethod",
+          "startLine": 36,
+          "endLine": 36,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 248,
+          "endLine": 248,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "WatchdogResource",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogDevice",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogMethod",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 248,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "WatchdogDevStart",
+          "callee": "tls_watchdog_start_cal_elapsed_time",
+          "lineNumber": 49
+        },
+        {
+          "caller": "WatchdogDevSetTimeout",
+          "callee": "tls_watchdog_init",
+          "lineNumber": 57
+        },
+        {
+          "caller": "WatchdogDevGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 64
+        },
+        {
+          "caller": "WatchdogDevGetTimeout",
+          "callee": "tls_watchdog_stop_cal_elapsed_time",
+          "lineNumber": 68
+        },
+        {
+          "caller": "WatchdogDevGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 77
+        },
+        {
+          "caller": "WatchdogDevFeed",
+          "callee": "tls_sys_clk_get",
+          "lineNumber": 92
+        },
+        {
+          "caller": "WatchdogDevFeed",
+          "callee": "tls_sys_reset",
+          "lineNumber": 94
+        },
+        {
+          "caller": "InitWatchdogDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "InitWatchdogDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 109
+        },
+        {
+          "caller": "GetWatchdogDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 122
+        },
+        {
+          "caller": "GetWatchdogDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 128
+        },
+        {
+          "caller": "GetWatchdogDeviceResource",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 132
+        },
+        {
+          "caller": "GetWatchdogDeviceResource",
+          "callee": "HDF_LOGE",
+          "lineNumber": 134
+        },
+        {
+          "caller": "AttachWatchdogDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 147
+        },
+        {
+          "caller": "AttachWatchdogDevice",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 151
+        },
+        {
+          "caller": "AttachWatchdogDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 153
+        },
+        {
+          "caller": "AttachWatchdogDevice",
+          "callee": "GetWatchdogDeviceResource",
+          "lineNumber": 157
+        },
+        {
+          "caller": "AttachWatchdogDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 159
+        },
+        {
+          "caller": "AttachWatchdogDevice",
+          "callee": "InitWatchdogDevice",
+          "lineNumber": 165
+        },
+        {
+          "caller": "WatchdogDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 178
+        },
+        {
+          "caller": "WatchdogDriverBind",
+          "callee": "OsalMemAlloc",
+          "lineNumber": 182
+        },
+        {
+          "caller": "WatchdogDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 184
+        },
+        {
+          "caller": "WatchdogDriverBind",
+          "callee": "HDF_LOGI",
+          "lineNumber": 188
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 201
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 205
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "WatchdogCntlrFromDevice",
+          "lineNumber": 207
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 209
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "AttachWatchdogDevice",
+          "lineNumber": 213
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 215
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 216
+        },
+        {
+          "caller": "WatchdogDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 222
+        },
+        {
+          "caller": "WatchdogDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 232
+        },
+        {
+          "caller": "WatchdogDriverRelease",
+          "callee": "WatchdogCntlrFromDevice",
+          "lineNumber": 236
+        },
+        {
+          "caller": "WatchdogDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 238
+        },
+        {
+          "caller": "WatchdogDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 243
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 11,
+        "classCount": 4
+      }
+    },
+    {
+      "path": "adapter/uhdf/hdi_small.gni",
+      "language": "gni",
+      "fileCategory": "code",
+      "totalLines": 170,
+      "nonEmptyLines": 144,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf/manager/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 68,
+      "nonEmptyLines": 57,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf/platform/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 99,
+      "nonEmptyLines": 88,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf/posix/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 59,
+      "nonEmptyLines": 50,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf/posix/include/hdf_log_adapter.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 44,
+      "nonEmptyLines": 31,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/uhdf/posix/include/hdf_types.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 24,
+      "nonEmptyLines": 21,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/uhdf/posix/old/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 41,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf/README_zh.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 32,
+      "nonEmptyLines": 20,
+      "sections": [
+        {
+          "heading": "lite\\_uhdf<a name=\"ZH-CN_TOPIC_0000001078170046\"></a>",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "简介<a name=\"section11660541593\"></a>",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "目录<a name=\"section161941989596\"></a>",
+          "level": 2,
+          "line": 11
+        },
+        {
+          "heading": "相关仓<a name=\"section1371113476307\"></a>",
+          "level": 2,
+          "line": 21
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "adapter/uhdf/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 32,
+      "nonEmptyLines": 20,
+      "sections": [
+        {
+          "heading": "lite\\_uhdf<a name=\"EN-US_TOPIC_0000001078170046\"></a>",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Introduction<a name=\"section11660541593\"></a>",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "Directory Structure<a name=\"section161941989596\"></a>",
+          "level": 2,
+          "line": 11
+        },
+        {
+          "heading": "Repositories Involved<a name=\"section1371113476307\"></a>",
+          "level": 2,
+          "line": 21
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "adapter/uhdf/test/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 37,
+      "nonEmptyLines": 35,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf/test/platform_test.gni",
+      "language": "gni",
+      "fileCategory": "code",
+      "totalLines": 12,
+      "nonEmptyLines": 11,
+      "metrics": {}
+    }
+  ]
+}

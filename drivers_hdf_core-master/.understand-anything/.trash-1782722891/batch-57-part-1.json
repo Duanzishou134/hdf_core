@@ -1,0 +1,936 @@
+{
+  "nodes": [
+    {
+      "id": "file:adapter/khdf/liteos/osal/include/osal_io_adapter.h",
+      "type": "file",
+      "name": "osal_io_adapter.h",
+      "filePath": "adapter/khdf/liteos/osal/include/osal_io_adapter.h",
+      "summary": "定义字符设备IO适配器的接口类型和操作结构体，为上层驱动提供统一的文件操作抽象。",
+      "tags": [
+        "接口定义",
+        "字符设备",
+        "io适配",
+        "操作系统抽象"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/osal/include/osal_math.h",
+      "type": "file",
+      "name": "osal_math.h",
+      "filePath": "adapter/khdf/liteos/osal/include/osal_math.h",
+      "summary": "声明数学运算辅助宏和内联函数，提供位域操作等基础数学工具。",
+      "tags": [
+        "接口定义",
+        "数学工具",
+        "宏定义",
+        "操作系统抽象"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/osal/include/osal_uaccess.h",
+      "type": "file",
+      "name": "osal_uaccess.h",
+      "filePath": "adapter/khdf/liteos/osal/include/osal_uaccess.h",
+      "summary": "声明用户态与内核态数据拷贝接口（CopyToUser/CopyFromUser），确保跨地址空间安全传输。",
+      "tags": [
+        "接口定义",
+        "用户访问",
+        "内核通信",
+        "数据拷贝"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "type": "file",
+      "name": "osal_cdev.c",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "summary": "实现字符设备（cdev）的注册、注销和文件操作分发，封装LiteOS底层设备驱动接口。",
+      "tags": [
+        "字符设备",
+        "驱动注册",
+        "文件操作",
+        "liteos"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_cdev.c:OsalCdevOpen",
+      "type": "function",
+      "name": "OsalCdevOpen",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "lineRange": [
+        48,
+        59
+      ],
+      "summary": "打开 OsalCdevOpen，建立设备连接。",
+      "tags": [
+        "字符设备"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_cdev.c:AssignFileOps",
+      "type": "function",
+      "name": "AssignFileOps",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "lineRange": [
+        121,
+        130
+      ],
+      "summary": "执行 AssignFileOps 操作。",
+      "tags": [
+        "文件操作"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_cdev.c:OsalRegisterCdev",
+      "type": "function",
+      "name": "OsalRegisterCdev",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "lineRange": [
+        145,
+        161
+      ],
+      "summary": "注册 OsalRegisterCdev 到系统。",
+      "tags": [
+        "字符设备"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_cdev.c:OsalUnregisterCdev",
+      "type": "function",
+      "name": "OsalUnregisterCdev",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "lineRange": [
+        163,
+        168
+      ],
+      "summary": "销毁/注销 OsalUnregisterCdev，释放资源并清理状态。",
+      "tags": [
+        "字符设备",
+        "销毁"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_cdev.c:OsalFreeCdev",
+      "type": "function",
+      "name": "OsalFreeCdev",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "lineRange": [
+        170,
+        175
+      ],
+      "summary": "释放 OsalFreeCdev 内存资源。",
+      "tags": [
+        "字符设备"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_cdev.c:OsalSetFilePriv",
+      "type": "function",
+      "name": "OsalSetFilePriv",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "lineRange": [
+        182,
+        187
+      ],
+      "summary": "设置 OsalSetFilePriv 参数值。",
+      "tags": [
+        "文件操作"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:adapter/khdf/liteos/osal/src/osal_cdev.c:OsalCdev",
+      "type": "class",
+      "name": "OsalCdev",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "lineRange": [
+        41,
+        46
+      ],
+      "summary": "字符设备结构体，封装文件操作函数表、设备路径和私有数据。",
+      "tags": [
+        "字符设备",
+        "数据结构"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/osal/src/osal_file.c",
+      "type": "file",
+      "name": "osal_file.c",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_file.c",
+      "summary": "实现文件打开、读写、关闭和定位操作，封装LiteOS文件系统接口。",
+      "tags": [
+        "文件操作",
+        "操作系统抽象",
+        "liteos"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_file.c:OsalFileOpen",
+      "type": "function",
+      "name": "OsalFileOpen",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_file.c",
+      "lineRange": [
+        40,
+        65
+      ],
+      "summary": "打开 OsalFileOpen，建立设备连接。",
+      "tags": [
+        "文件操作"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_file.c:OsalFileWrite",
+      "type": "function",
+      "name": "OsalFileWrite",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_file.c",
+      "lineRange": [
+        67,
+        83
+      ],
+      "summary": "执行 OsalFileWrite 写入操作，将数据写入目标。",
+      "tags": [
+        "文件操作"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_file.c:OsalFileClose",
+      "type": "function",
+      "name": "OsalFileClose",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_file.c",
+      "lineRange": [
+        85,
+        94
+      ],
+      "summary": "关闭 OsalFileClose，断开设备连接。",
+      "tags": [
+        "文件操作"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_file.c:OsalFileRead",
+      "type": "function",
+      "name": "OsalFileRead",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_file.c",
+      "lineRange": [
+        96,
+        112
+      ],
+      "summary": "执行 OsalFileRead 读取操作，从指定源读取数据。",
+      "tags": [
+        "文件操作"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_file.c:OsalFileLseek",
+      "type": "function",
+      "name": "OsalFileLseek",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_file.c",
+      "lineRange": [
+        114,
+        130
+      ],
+      "summary": "执行 OsalFileLseek 文件定位。",
+      "tags": [
+        "文件操作"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/osal/src/osal_firmware.c",
+      "type": "file",
+      "name": "osal_firmware.c",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_firmware.c",
+      "summary": "实现固件请求、读取、定位和释放操作，支持从文件系统加载固件二进制数据。",
+      "tags": [
+        "固件管理",
+        "文件操作",
+        "操作系统抽象",
+        "liteos"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_firmware.c:OsalRequestFirmware",
+      "type": "function",
+      "name": "OsalRequestFirmware",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_firmware.c",
+      "lineRange": [
+        49,
+        110
+      ],
+      "summary": "执行 OsalRequestFirmware 操作。",
+      "tags": [
+        "固件"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_firmware.c:OsalSeekFirmware",
+      "type": "function",
+      "name": "OsalSeekFirmware",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_firmware.c",
+      "lineRange": [
+        112,
+        125
+      ],
+      "summary": "执行 OsalSeekFirmware 文件定位。",
+      "tags": [
+        "固件"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_firmware.c:OsalReadFirmware",
+      "type": "function",
+      "name": "OsalReadFirmware",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_firmware.c",
+      "lineRange": [
+        127,
+        178
+      ],
+      "summary": "执行 OsalReadFirmware 读取操作，从指定源读取数据。",
+      "tags": [
+        "固件"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_firmware.c:OsalReleaseFirmware",
+      "type": "function",
+      "name": "OsalReleaseFirmware",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_firmware.c",
+      "lineRange": [
+        180,
+        204
+      ],
+      "summary": "执行 OsalReleaseFirmware 操作。",
+      "tags": [
+        "固件"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:adapter/khdf/liteos/osal/src/osal_firmware.c:OsalFwDesc",
+      "type": "class",
+      "name": "OsalFwDesc",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_firmware.c",
+      "lineRange": [
+        42,
+        47
+      ],
+      "summary": "固件描述结构体，管理文件描述符、缓冲区和偏移信息。",
+      "tags": [
+        "固件",
+        "数据结构"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/osal/src/osal_irq.c",
+      "type": "file",
+      "name": "osal_irq.c",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_irq.c",
+      "summary": "实现中断注册、注销、启用和禁用，封装LiteOS硬件中断管理接口。",
+      "tags": [
+        "中断管理",
+        "irq",
+        "操作系统抽象",
+        "liteos"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_irq.c:OsalRegisterIrq",
+      "type": "function",
+      "name": "OsalRegisterIrq",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_irq.c",
+      "lineRange": [
+        37,
+        58
+      ],
+      "summary": "注册 OsalRegisterIrq 到系统。",
+      "tags": [
+        "中断"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_irq.c:OsalUnregisterIrq",
+      "type": "function",
+      "name": "OsalUnregisterIrq",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_irq.c",
+      "lineRange": [
+        60,
+        79
+      ],
+      "summary": "销毁/注销 OsalUnregisterIrq，释放资源并清理状态。",
+      "tags": [
+        "中断",
+        "销毁"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_irq.c:OsalEnableIrq",
+      "type": "function",
+      "name": "OsalEnableIrq",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_irq.c",
+      "lineRange": [
+        81,
+        91
+      ],
+      "summary": "中断相关的 OsalEnableIrq 操作。",
+      "tags": [
+        "中断"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_irq.c:OsalDisableIrq",
+      "type": "function",
+      "name": "OsalDisableIrq",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_irq.c",
+      "lineRange": [
+        93,
+        103
+      ],
+      "summary": "中断相关的 OsalDisableIrq 操作。",
+      "tags": [
+        "中断"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/osal/src/osal_mem.c",
+      "type": "file",
+      "name": "osal_mem.c",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_mem.c",
+      "summary": "实现内存释放操作，封装LiteOS内存管理接口。",
+      "tags": [
+        "内存管理",
+        "操作系统抽象",
+        "liteos"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_mem.c:OsalMemFree",
+      "type": "function",
+      "name": "OsalMemFree",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_mem.c",
+      "lineRange": [
+        83,
+        88
+      ],
+      "summary": "释放 OsalMemFree 内存资源。",
+      "tags": [
+        "内存管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/osal/src/osal_mutex.c",
+      "type": "file",
+      "name": "osal_mutex.c",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_mutex.c",
+      "summary": "实现互斥锁的初始化、加锁、解锁和销毁，支持超时锁定。",
+      "tags": [
+        "互斥锁",
+        "同步原语",
+        "操作系统抽象",
+        "liteos"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_mutex.c:OsalMutexInit",
+      "type": "function",
+      "name": "OsalMutexInit",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_mutex.c",
+      "lineRange": [
+        39,
+        66
+      ],
+      "summary": "初始化/创建 OsalMutexInit，分配资源并设置初始状态。",
+      "tags": [
+        "互斥锁",
+        "初始化"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_mutex.c:OsalMutexDestroy",
+      "type": "function",
+      "name": "OsalMutexDestroy",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_mutex.c",
+      "lineRange": [
+        68,
+        86
+      ],
+      "summary": "销毁/注销 OsalMutexDestroy，释放资源并清理状态。",
+      "tags": [
+        "互斥锁",
+        "销毁"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_mutex.c:OsalMutexLock",
+      "type": "function",
+      "name": "OsalMutexLock",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_mutex.c",
+      "lineRange": [
+        88,
+        104
+      ],
+      "summary": "获取 OsalMutexLock 锁，阻塞等待直至获得锁。",
+      "tags": [
+        "互斥锁",
+        "加锁"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_mutex.c:OsalMutexTimedLock",
+      "type": "function",
+      "name": "OsalMutexTimedLock",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_mutex.c",
+      "lineRange": [
+        106,
+        125
+      ],
+      "summary": "获取 OsalMutexTimedLock 锁，阻塞等待直至获得锁。",
+      "tags": [
+        "互斥锁",
+        "加锁"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:adapter/khdf/liteos/osal/src/osal_mutex.c:OsalMutexUnlock",
+      "type": "function",
+      "name": "OsalMutexUnlock",
+      "filePath": "adapter/khdf/liteos/osal/src/osal_mutex.c",
+      "lineRange": [
+        127,
+        143
+      ],
+      "summary": "释放 OsalMutexUnlock 锁，恢复资源访问。",
+      "tags": [
+        "互斥锁",
+        "解锁"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_cdev.c:OsalCdevOpen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_cdev.c:AssignFileOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_cdev.c:OsalRegisterCdev",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_cdev.c:OsalRegisterCdev",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_cdev.c:OsalUnregisterCdev",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_cdev.c:OsalUnregisterCdev",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_cdev.c:OsalFreeCdev",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_cdev.c:OsalFreeCdev",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_cdev.c:OsalSetFilePriv",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_cdev.c:OsalSetFilePriv",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "target": "class:adapter/khdf/liteos/osal/src/osal_cdev.c:OsalCdev",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_cdev.c",
+      "target": "class:adapter/khdf/liteos/osal/src/osal_cdev.c:OsalCdev",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_file.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_file.c:OsalFileOpen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_file.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_file.c:OsalFileOpen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_file.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_file.c:OsalFileWrite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_file.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_file.c:OsalFileWrite",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_file.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_file.c:OsalFileClose",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_file.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_file.c:OsalFileClose",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_file.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_file.c:OsalFileRead",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_file.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_file.c:OsalFileRead",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_file.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_file.c:OsalFileLseek",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_file.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_file.c:OsalFileLseek",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_firmware.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_firmware.c:OsalRequestFirmware",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_firmware.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_firmware.c:OsalRequestFirmware",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_firmware.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_firmware.c:OsalSeekFirmware",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_firmware.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_firmware.c:OsalSeekFirmware",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_firmware.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_firmware.c:OsalReadFirmware",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_firmware.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_firmware.c:OsalReadFirmware",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_firmware.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_firmware.c:OsalReleaseFirmware",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_firmware.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_firmware.c:OsalReleaseFirmware",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_firmware.c",
+      "target": "class:adapter/khdf/liteos/osal/src/osal_firmware.c:OsalFwDesc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_firmware.c",
+      "target": "class:adapter/khdf/liteos/osal/src/osal_firmware.c:OsalFwDesc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_irq.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_irq.c:OsalRegisterIrq",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_irq.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_irq.c:OsalRegisterIrq",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_irq.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_irq.c:OsalUnregisterIrq",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_irq.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_irq.c:OsalUnregisterIrq",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_irq.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_irq.c:OsalEnableIrq",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_irq.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_irq.c:OsalEnableIrq",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_irq.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_irq.c:OsalDisableIrq",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_irq.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_irq.c:OsalDisableIrq",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_mem.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mem.c:OsalMemFree",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_mem.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mem.c:OsalMemFree",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_mutex.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mutex.c:OsalMutexInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_mutex.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mutex.c:OsalMutexInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_mutex.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mutex.c:OsalMutexDestroy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_mutex.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mutex.c:OsalMutexDestroy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_mutex.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mutex.c:OsalMutexLock",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_mutex.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mutex.c:OsalMutexLock",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_mutex.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mutex.c:OsalMutexTimedLock",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_mutex.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mutex.c:OsalMutexTimedLock",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_mutex.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mutex.c:OsalMutexUnlock",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:adapter/khdf/liteos/osal/src/osal_mutex.c",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mutex.c:OsalMutexUnlock",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:adapter/khdf/liteos/osal/src/osal_cdev.c:OsalFreeCdev",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mem.c:OsalMemFree",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:adapter/khdf/liteos/osal/src/osal_firmware.c:OsalReleaseFirmware",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mem.c:OsalMemFree",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:adapter/khdf/liteos/osal/src/osal_mutex.c:OsalMutexInit",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mem.c:OsalMemFree",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:adapter/khdf/liteos/osal/src/osal_mutex.c:OsalMutexDestroy",
+      "target": "function:adapter/khdf/liteos/osal/src/osal_mem.c:OsalMemFree",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

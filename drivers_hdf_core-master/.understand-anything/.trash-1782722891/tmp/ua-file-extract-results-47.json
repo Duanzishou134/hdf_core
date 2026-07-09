@@ -1,0 +1,3460 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "adapter/khdf/hongmeng/osal/src/osal_spinlock.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 127,
+      "nonEmptyLines": 104,
+      "functions": [
+        {
+          "name": "OsalSpinInit",
+          "startLine": 23,
+          "endLine": 42,
+          "params": [
+            "spinlock"
+          ]
+        },
+        {
+          "name": "OsalSpinDestroy",
+          "startLine": 44,
+          "endLine": 54,
+          "params": [
+            "spinlock"
+          ]
+        },
+        {
+          "name": "OsalSpinLock",
+          "startLine": 56,
+          "endLine": 73,
+          "params": [
+            "spinlock"
+          ]
+        },
+        {
+          "name": "OsalSpinUnlock",
+          "startLine": 75,
+          "endLine": 87,
+          "params": [
+            "spinlock"
+          ]
+        },
+        {
+          "name": "OsalSpinLockIrq",
+          "startLine": 89,
+          "endLine": 97,
+          "params": [
+            "spinlock"
+          ]
+        },
+        {
+          "name": "OsalSpinUnlockIrq",
+          "startLine": 99,
+          "endLine": 107,
+          "params": [
+            "spinlock"
+          ]
+        },
+        {
+          "name": "OsalSpinLockIrqSave",
+          "startLine": 109,
+          "endLine": 117,
+          "params": [
+            "spinlock",
+            "flags"
+          ]
+        },
+        {
+          "name": "OsalSpinUnlockIrqRestore",
+          "startLine": 119,
+          "endLine": 127,
+          "params": [
+            "spinlock",
+            "flags"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "OsalSpinInit",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "OsalSpinDestroy",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "OsalSpinLock",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "OsalSpinUnlock",
+          "line": 75,
+          "isDefault": false
+        },
+        {
+          "name": "OsalSpinLockIrq",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "OsalSpinUnlockIrq",
+          "line": 99,
+          "isDefault": false
+        },
+        {
+          "name": "OsalSpinLockIrqSave",
+          "line": 109,
+          "isDefault": false
+        },
+        {
+          "name": "OsalSpinUnlockIrqRestore",
+          "line": 119,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OsalSpinInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 28
+        },
+        {
+          "caller": "OsalSpinInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 32
+        },
+        {
+          "caller": "OsalSpinInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 34
+        },
+        {
+          "caller": "OsalSpinInit",
+          "callee": "udk_spinlock_init",
+          "lineNumber": 39
+        },
+        {
+          "caller": "OsalSpinDestroy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 47
+        },
+        {
+          "caller": "OsalSpinDestroy",
+          "callee": "OsalMemFree",
+          "lineNumber": 51
+        },
+        {
+          "caller": "OsalSpinLock",
+          "callee": "HDF_LOGE",
+          "lineNumber": 62
+        },
+        {
+          "caller": "OsalSpinLock",
+          "callee": "udk_spinlock_lock",
+          "lineNumber": 67
+        },
+        {
+          "caller": "OsalSpinUnlock",
+          "callee": "HDF_LOGE",
+          "lineNumber": 80
+        },
+        {
+          "caller": "OsalSpinUnlock",
+          "callee": "udk_spinlock_unlock",
+          "lineNumber": 85
+        },
+        {
+          "caller": "OsalSpinLockIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "OsalSpinLockIrq",
+          "callee": "OsalSpinLock",
+          "lineNumber": 96
+        },
+        {
+          "caller": "OsalSpinUnlockIrq",
+          "callee": "HDF_LOGE",
+          "lineNumber": 102
+        },
+        {
+          "caller": "OsalSpinUnlockIrq",
+          "callee": "OsalSpinUnlock",
+          "lineNumber": 106
+        },
+        {
+          "caller": "OsalSpinLockIrqSave",
+          "callee": "HDF_LOGE",
+          "lineNumber": 112
+        },
+        {
+          "caller": "OsalSpinLockIrqSave",
+          "callee": "OsalSpinLock",
+          "lineNumber": 116
+        },
+        {
+          "caller": "OsalSpinUnlockIrqRestore",
+          "callee": "HDF_LOGE",
+          "lineNumber": 122
+        },
+        {
+          "caller": "OsalSpinUnlockIrqRestore",
+          "callee": "OsalSpinUnlock",
+          "lineNumber": 126
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 8,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/hongmeng/osal/src/osal_thread.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 234,
+      "nonEmptyLines": 195,
+      "functions": [
+        {
+          "name": "OsalThreadCreate",
+          "startLine": 47,
+          "endLine": 84,
+          "params": [
+            "thread",
+            "threadEntry",
+            "entryPara"
+          ]
+        },
+        {
+          "name": "OsalThreadBind",
+          "startLine": 86,
+          "endLine": 98,
+          "params": [
+            "thread",
+            "cpuId"
+          ]
+        },
+        {
+          "name": "OsalWakeUpProcess",
+          "startLine": 100,
+          "endLine": 118,
+          "params": [
+            "wrapper"
+          ]
+        },
+        {
+          "name": "OsalThreadBindCpu",
+          "startLine": 144,
+          "endLine": 166,
+          "params": [
+            "wrapper"
+          ]
+        },
+        {
+          "name": "OsalThreadStart",
+          "startLine": 168,
+          "endLine": 206,
+          "params": [
+            "thread",
+            "param"
+          ]
+        },
+        {
+          "name": "OsalThreadSuspend",
+          "startLine": 208,
+          "endLine": 212,
+          "params": [
+            "thread"
+          ]
+        },
+        {
+          "name": "OsalThreadDestroy",
+          "startLine": 214,
+          "endLine": 228,
+          "params": [
+            "thread"
+          ]
+        },
+        {
+          "name": "OsalThreadResume",
+          "startLine": 230,
+          "endLine": 234,
+          "params": [
+            "thread"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ThreadWrapper",
+          "startLine": 29,
+          "endLine": 39,
+          "methods": [],
+          "properties": [
+            "threadEntry",
+            "entryPara",
+            "threadRet",
+            "thread",
+            "lock",
+            "cond",
+            "state",
+            "cpuId"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ThreadWrapper",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "OsalThreadCreate",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "OsalThreadBind",
+          "line": 86,
+          "isDefault": false
+        },
+        {
+          "name": "OsalThreadStart",
+          "line": 168,
+          "isDefault": false
+        },
+        {
+          "name": "OsalThreadSuspend",
+          "line": 208,
+          "isDefault": false
+        },
+        {
+          "name": "OsalThreadDestroy",
+          "line": 214,
+          "isDefault": false
+        },
+        {
+          "name": "OsalThreadResume",
+          "line": 230,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OsalThreadCreate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 53
+        },
+        {
+          "caller": "OsalThreadCreate",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 57
+        },
+        {
+          "caller": "OsalThreadCreate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 59
+        },
+        {
+          "caller": "OsalThreadCreate",
+          "callee": "udk_mutex_init",
+          "lineNumber": 69
+        },
+        {
+          "caller": "OsalThreadCreate",
+          "callee": "udk_thread_cond_init",
+          "lineNumber": 70
+        },
+        {
+          "caller": "OsalThreadCreate",
+          "callee": "OsalMemFree",
+          "lineNumber": 72
+        },
+        {
+          "caller": "OsalThreadCreate",
+          "callee": "udk_atomic_int_alloc",
+          "lineNumber": 76
+        },
+        {
+          "caller": "OsalThreadCreate",
+          "callee": "OsalMemFree",
+          "lineNumber": 78
+        },
+        {
+          "caller": "OsalThreadBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 91
+        },
+        {
+          "caller": "OsalWakeUpProcess",
+          "callee": "udk_mutex_lock",
+          "lineNumber": 108
+        },
+        {
+          "caller": "OsalWakeUpProcess",
+          "callee": "udk_atomic_int_set",
+          "lineNumber": 109
+        },
+        {
+          "caller": "OsalWakeUpProcess",
+          "callee": "udk_thread_cond_signal",
+          "lineNumber": 110
+        },
+        {
+          "caller": "OsalWakeUpProcess",
+          "callee": "udk_mutex_unlock",
+          "lineNumber": 111
+        },
+        {
+          "caller": "OsalWakeUpProcess",
+          "callee": "HDF_LOGE",
+          "lineNumber": 113
+        },
+        {
+          "caller": "OsalThreadBindCpu",
+          "callee": "udk_cpuset_empty",
+          "lineNumber": 148
+        },
+        {
+          "caller": "OsalThreadBindCpu",
+          "callee": "HDF_LOGW",
+          "lineNumber": 151
+        },
+        {
+          "caller": "OsalThreadBindCpu",
+          "callee": "udk_cpuset_add",
+          "lineNumber": 155
+        },
+        {
+          "caller": "OsalThreadBindCpu",
+          "callee": "udk_cpuset_equal",
+          "lineNumber": 156
+        },
+        {
+          "caller": "OsalThreadBindCpu",
+          "callee": "udk_cpuset_empty",
+          "lineNumber": 156
+        },
+        {
+          "caller": "OsalThreadBindCpu",
+          "callee": "HDF_LOGW",
+          "lineNumber": 158
+        },
+        {
+          "caller": "OsalThreadBindCpu",
+          "callee": "udk_thread_setaffinity",
+          "lineNumber": 162
+        },
+        {
+          "caller": "OsalThreadBindCpu",
+          "callee": "HDF_LOGW",
+          "lineNumber": 164
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 175
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "udk_thread_create",
+          "lineNumber": 180
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 182
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "memset_s",
+          "lineNumber": 186
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "memcpy_s",
+          "lineNumber": 187
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "strlen",
+          "lineNumber": 187
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 189
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "udk_thread_setname",
+          "lineNumber": 193
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 195
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "OsalThreadBindCpu",
+          "lineNumber": 199
+        },
+        {
+          "caller": "OsalThreadStart",
+          "callee": "OsalWakeUpProcess",
+          "lineNumber": 200
+        },
+        {
+          "caller": "OsalThreadSuspend",
+          "callee": "UNUSED",
+          "lineNumber": 210
+        },
+        {
+          "caller": "OsalThreadDestroy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 218
+        },
+        {
+          "caller": "OsalThreadDestroy",
+          "callee": "udk_atomic_int_destroy",
+          "lineNumber": 223
+        },
+        {
+          "caller": "OsalThreadDestroy",
+          "callee": "OsalMemFree",
+          "lineNumber": 224
+        },
+        {
+          "caller": "OsalThreadResume",
+          "callee": "UNUSED",
+          "lineNumber": 232
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 8,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/khdf/hongmeng/osal/src/osal_time.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 114,
+      "nonEmptyLines": 94,
+      "functions": [
+        {
+          "name": "OsalMSleep",
+          "startLine": 26,
+          "endLine": 34,
+          "params": [
+            "ms"
+          ]
+        },
+        {
+          "name": "OsalSleep",
+          "startLine": 36,
+          "endLine": 39,
+          "params": [
+            "sec"
+          ]
+        },
+        {
+          "name": "OsalUSleep",
+          "startLine": 41,
+          "endLine": 49,
+          "params": [
+            "us"
+          ]
+        },
+        {
+          "name": "OsalGetTime",
+          "startLine": 51,
+          "endLine": 72,
+          "params": [
+            "time"
+          ]
+        },
+        {
+          "name": "OsalDiffTime",
+          "startLine": 74,
+          "endLine": 96,
+          "params": [
+            "start",
+            "end",
+            "diff"
+          ]
+        },
+        {
+          "name": "OsalGetSysTimeMs",
+          "startLine": 98,
+          "endLine": 104,
+          "params": []
+        },
+        {
+          "name": "OsalMDelay",
+          "startLine": 106,
+          "endLine": 109,
+          "params": [
+            "ms"
+          ]
+        },
+        {
+          "name": "OsalUDelay",
+          "startLine": 111,
+          "endLine": 114,
+          "params": [
+            "us"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "OsalMSleep",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "OsalSleep",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "OsalUSleep",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "OsalGetTime",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "OsalDiffTime",
+          "line": 74,
+          "isDefault": false
+        },
+        {
+          "name": "OsalGetSysTimeMs",
+          "line": 98,
+          "isDefault": false
+        },
+        {
+          "name": "OsalMDelay",
+          "line": 106,
+          "isDefault": false
+        },
+        {
+          "name": "OsalUDelay",
+          "line": 111,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OsalMSleep",
+          "callee": "udk_nanosleep",
+          "lineNumber": 33
+        },
+        {
+          "caller": "OsalSleep",
+          "callee": "OsalMSleep",
+          "lineNumber": 38
+        },
+        {
+          "caller": "OsalUSleep",
+          "callee": "udk_nanosleep",
+          "lineNumber": 48
+        },
+        {
+          "caller": "OsalGetTime",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "OsalGetTime",
+          "callee": "memset_s",
+          "lineNumber": 61
+        },
+        {
+          "caller": "OsalGetTime",
+          "callee": "udk_clock_gettime",
+          "lineNumber": 62
+        },
+        {
+          "caller": "OsalGetTime",
+          "callee": "HDF_LOGE",
+          "lineNumber": 64
+        },
+        {
+          "caller": "OsalDiffTime",
+          "callee": "HDF_LOGE",
+          "lineNumber": 79
+        },
+        {
+          "caller": "OsalDiffTime",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "OsalGetSysTimeMs",
+          "callee": "memset_s",
+          "lineNumber": 101
+        },
+        {
+          "caller": "OsalGetSysTimeMs",
+          "callee": "OsalGetTime",
+          "lineNumber": 102
+        },
+        {
+          "caller": "OsalGetSysTimeMs",
+          "callee": "OsalDivS64",
+          "lineNumber": 103
+        },
+        {
+          "caller": "OsalMDelay",
+          "callee": "udk_mdelay",
+          "lineNumber": 108
+        },
+        {
+          "caller": "OsalUDelay",
+          "callee": "udk_udelay",
+          "lineNumber": 113
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 8,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/hongmeng/osal/src/osal_timer.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 136,
+      "nonEmptyLines": 111,
+      "functions": [
+        {
+          "name": "OsalTimerCreate",
+          "startLine": 31,
+          "endLine": 58,
+          "params": [
+            "timer",
+            "interval",
+            "func",
+            "arg"
+          ]
+        },
+        {
+          "name": "OsalTimerStart",
+          "startLine": 60,
+          "endLine": 90,
+          "params": [
+            "timer",
+            "mode"
+          ]
+        },
+        {
+          "name": "OsalTimerStartOnce",
+          "startLine": 92,
+          "endLine": 95,
+          "params": [
+            "timer"
+          ]
+        },
+        {
+          "name": "OsalTimerStartLoop",
+          "startLine": 97,
+          "endLine": 100,
+          "params": [
+            "timer"
+          ]
+        },
+        {
+          "name": "OsalTimerSetTimeout",
+          "startLine": 102,
+          "endLine": 120,
+          "params": [
+            "timer",
+            "interval"
+          ]
+        },
+        {
+          "name": "OsalTimerDelete",
+          "startLine": 122,
+          "endLine": 136,
+          "params": [
+            "timer"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "OsalTimerCreate",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "OsalTimerStartOnce",
+          "line": 92,
+          "isDefault": false
+        },
+        {
+          "name": "OsalTimerStartLoop",
+          "line": 97,
+          "isDefault": false
+        },
+        {
+          "name": "OsalTimerSetTimeout",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "OsalTimerDelete",
+          "line": 122,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OsalTimerCreate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "OsalTimerCreate",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 41
+        },
+        {
+          "caller": "OsalTimerCreate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 43
+        },
+        {
+          "caller": "OsalTimerCreate",
+          "callee": "udk_timer_init",
+          "lineNumber": 48
+        },
+        {
+          "caller": "OsalTimerCreate",
+          "callee": "udk_timer_setprecision",
+          "lineNumber": 49
+        },
+        {
+          "caller": "OsalTimerCreate",
+          "callee": "HDF_LOGE",
+          "lineNumber": 51
+        },
+        {
+          "caller": "OsalTimerCreate",
+          "callee": "OsalMemFree",
+          "lineNumber": 52
+        },
+        {
+          "caller": "OsalTimerStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 66
+        },
+        {
+          "caller": "OsalTimerStart",
+          "callee": "udk_timer_setflags",
+          "lineNumber": 74
+        },
+        {
+          "caller": "OsalTimerStart",
+          "callee": "HDF_LOGD",
+          "lineNumber": 80
+        },
+        {
+          "caller": "OsalTimerStart",
+          "callee": "udk_timer_add",
+          "lineNumber": 83
+        },
+        {
+          "caller": "OsalTimerStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 85
+        },
+        {
+          "caller": "OsalTimerStartOnce",
+          "callee": "OsalTimerStart",
+          "lineNumber": 94
+        },
+        {
+          "caller": "OsalTimerStartLoop",
+          "callee": "OsalTimerStart",
+          "lineNumber": 99
+        },
+        {
+          "caller": "OsalTimerSetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 108
+        },
+        {
+          "caller": "OsalTimerSetTimeout",
+          "callee": "udk_timer_mod",
+          "lineNumber": 113
+        },
+        {
+          "caller": "OsalTimerSetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 115
+        },
+        {
+          "caller": "OsalTimerDelete",
+          "callee": "HDF_LOGE",
+          "lineNumber": 127
+        },
+        {
+          "caller": "OsalTimerDelete",
+          "callee": "udk_timer_del",
+          "lineNumber": 132
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 6,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/hongmeng/osal/src/osal_workqueue.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 282,
+      "nonEmptyLines": 229,
+      "functions": [
+        {
+          "name": "HdfWorkQueueInit",
+          "startLine": 39,
+          "endLine": 62,
+          "params": [
+            "queue",
+            "name"
+          ]
+        },
+        {
+          "name": "HdfWorkHandler",
+          "startLine": 64,
+          "endLine": 83,
+          "params": [
+            "work"
+          ]
+        },
+        {
+          "name": "HdfWorkInit",
+          "startLine": 85,
+          "endLine": 113,
+          "params": [
+            "work",
+            "func",
+            "para"
+          ]
+        },
+        {
+          "name": "HdfDelayedWorkHandler",
+          "startLine": 115,
+          "endLine": 136,
+          "params": [
+            "work"
+          ]
+        },
+        {
+          "name": "HdfDelayedWorkInit",
+          "startLine": 138,
+          "endLine": 166,
+          "params": [
+            "work",
+            "func",
+            "para"
+          ]
+        },
+        {
+          "name": "HdfWorkDestroy",
+          "startLine": 168,
+          "endLine": 178,
+          "params": [
+            "work"
+          ]
+        },
+        {
+          "name": "HdfDelayedWorkDestroy",
+          "startLine": 180,
+          "endLine": 188,
+          "params": [
+            "work"
+          ]
+        },
+        {
+          "name": "HdfWorkQueueDestroy",
+          "startLine": 190,
+          "endLine": 200,
+          "params": [
+            "queue"
+          ]
+        },
+        {
+          "name": "HdfAddWork",
+          "startLine": 202,
+          "endLine": 218,
+          "params": [
+            "queue",
+            "work"
+          ]
+        },
+        {
+          "name": "HdfAddDelayedWork",
+          "startLine": 220,
+          "endLine": 236,
+          "params": [
+            "queue",
+            "work",
+            "ms"
+          ]
+        },
+        {
+          "name": "HdfWorkBusy",
+          "startLine": 238,
+          "endLine": 242,
+          "params": [
+            "work"
+          ]
+        },
+        {
+          "name": "HdfCancelWorkSync",
+          "startLine": 244,
+          "endLine": 262,
+          "params": [
+            "work"
+          ]
+        },
+        {
+          "name": "HdfCancelDelayedWorkSync",
+          "startLine": 264,
+          "endLine": 282,
+          "params": [
+            "work"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "OsalHdfWork",
+          "startLine": 27,
+          "endLine": 31,
+          "methods": [],
+          "properties": [
+            "work",
+            "func",
+            "para"
+          ]
+        },
+        {
+          "name": "OsalHdfDelayedWork",
+          "startLine": 33,
+          "endLine": 37,
+          "methods": [],
+          "properties": [
+            "dwork",
+            "func",
+            "para"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "OsalHdfWork",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "OsalHdfDelayedWork",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "HdfWorkQueueInit",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "HdfWorkInit",
+          "line": 85,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDelayedWorkInit",
+          "line": 138,
+          "isDefault": false
+        },
+        {
+          "name": "HdfWorkDestroy",
+          "line": 168,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDelayedWorkDestroy",
+          "line": 180,
+          "isDefault": false
+        },
+        {
+          "name": "HdfWorkQueueDestroy",
+          "line": 190,
+          "isDefault": false
+        },
+        {
+          "name": "HdfAddWork",
+          "line": 202,
+          "isDefault": false
+        },
+        {
+          "name": "HdfAddDelayedWork",
+          "line": 220,
+          "isDefault": false
+        },
+        {
+          "name": "HdfWorkBusy",
+          "line": 238,
+          "isDefault": false
+        },
+        {
+          "name": "HdfCancelWorkSync",
+          "line": 244,
+          "isDefault": false
+        },
+        {
+          "name": "HdfCancelDelayedWorkSync",
+          "line": 264,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfWorkQueueInit",
+          "callee": "HDF_LOGD",
+          "lineNumber": 44
+        },
+        {
+          "caller": "HdfWorkQueueInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 46
+        },
+        {
+          "caller": "HdfWorkQueueInit",
+          "callee": "memset_s",
+          "lineNumber": 50
+        },
+        {
+          "caller": "HdfWorkQueueInit",
+          "callee": "udk_workqueue_alloc",
+          "lineNumber": 54
+        },
+        {
+          "caller": "HdfWorkQueueInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "HdfWorkHandler",
+          "callee": "HDF_LOGE",
+          "lineNumber": 69
+        },
+        {
+          "caller": "HdfWorkHandler",
+          "callee": "container_of",
+          "lineNumber": 73
+        },
+        {
+          "caller": "HdfWorkHandler",
+          "callee": "udk_work_destroy",
+          "lineNumber": 74
+        },
+        {
+          "caller": "HdfWorkHandler",
+          "callee": "func",
+          "lineNumber": 77
+        },
+        {
+          "caller": "HdfWorkHandler",
+          "callee": "HDF_LOGW",
+          "lineNumber": 79
+        },
+        {
+          "caller": "HdfWorkInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 91
+        },
+        {
+          "caller": "HdfWorkInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 96
+        },
+        {
+          "caller": "HdfWorkInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 98
+        },
+        {
+          "caller": "HdfWorkInit",
+          "callee": "udk_work_init",
+          "lineNumber": 104
+        },
+        {
+          "caller": "HdfWorkInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "HdfWorkInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 107
+        },
+        {
+          "caller": "HdfDelayedWorkHandler",
+          "callee": "HDF_LOGE",
+          "lineNumber": 121
+        },
+        {
+          "caller": "HdfDelayedWorkHandler",
+          "callee": "container_of",
+          "lineNumber": 125
+        },
+        {
+          "caller": "HdfDelayedWorkHandler",
+          "callee": "container_of",
+          "lineNumber": 126
+        },
+        {
+          "caller": "HdfDelayedWorkHandler",
+          "callee": "udk_delayed_work_destroy",
+          "lineNumber": 127
+        },
+        {
+          "caller": "HdfDelayedWorkHandler",
+          "callee": "func",
+          "lineNumber": 130
+        },
+        {
+          "caller": "HdfDelayedWorkHandler",
+          "callee": "HDF_LOGW",
+          "lineNumber": 132
+        },
+        {
+          "caller": "HdfDelayedWorkInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 144
+        },
+        {
+          "caller": "HdfDelayedWorkInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 149
+        },
+        {
+          "caller": "HdfDelayedWorkInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 151
+        },
+        {
+          "caller": "HdfDelayedWorkInit",
+          "callee": "udk_delayed_work_init",
+          "lineNumber": 157
+        },
+        {
+          "caller": "HdfDelayedWorkInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 159
+        },
+        {
+          "caller": "HdfDelayedWorkInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 160
+        },
+        {
+          "caller": "HdfWorkDestroy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 171
+        },
+        {
+          "caller": "HdfWorkDestroy",
+          "callee": "OsalMemFree",
+          "lineNumber": 175
+        },
+        {
+          "caller": "HdfDelayedWorkDestroy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 183
+        },
+        {
+          "caller": "HdfDelayedWorkDestroy",
+          "callee": "HdfWorkDestroy",
+          "lineNumber": 187
+        },
+        {
+          "caller": "HdfWorkQueueDestroy",
+          "callee": "HDF_LOGE",
+          "lineNumber": 193
+        },
+        {
+          "caller": "HdfWorkQueueDestroy",
+          "callee": "udk_workqueue_destroy",
+          "lineNumber": 197
+        },
+        {
+          "caller": "HdfAddWork",
+          "callee": "HDF_LOGE",
+          "lineNumber": 207
+        },
+        {
+          "caller": "HdfAddWork",
+          "callee": "udk_workqueue_add_work",
+          "lineNumber": 211
+        },
+        {
+          "caller": "HdfAddWork",
+          "callee": "HDF_LOGE",
+          "lineNumber": 213
+        },
+        {
+          "caller": "HdfAddDelayedWork",
+          "callee": "HDF_LOGE",
+          "lineNumber": 225
+        },
+        {
+          "caller": "HdfAddDelayedWork",
+          "callee": "udk_workqueue_add_delayed_work",
+          "lineNumber": 229
+        },
+        {
+          "caller": "HdfAddDelayedWork",
+          "callee": "HDF_LOGE",
+          "lineNumber": 231
+        },
+        {
+          "caller": "HdfWorkBusy",
+          "callee": "HDF_LOGW",
+          "lineNumber": 240
+        },
+        {
+          "caller": "HdfCancelWorkSync",
+          "callee": "HDF_LOGE",
+          "lineNumber": 250
+        },
+        {
+          "caller": "HdfCancelWorkSync",
+          "callee": "udk_workqueue_cancel_work",
+          "lineNumber": 255
+        },
+        {
+          "caller": "HdfCancelWorkSync",
+          "callee": "HDF_LOGE",
+          "lineNumber": 257
+        },
+        {
+          "caller": "HdfCancelDelayedWorkSync",
+          "callee": "HDF_LOGE",
+          "lineNumber": 270
+        },
+        {
+          "caller": "HdfCancelDelayedWorkSync",
+          "callee": "udk_workqueue_cancel_delayed_work",
+          "lineNumber": 275
+        },
+        {
+          "caller": "HdfCancelDelayedWorkSync",
+          "callee": "HDF_LOGE",
+          "lineNumber": 277
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 13,
+        "functionCount": 13,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "adapter/khdf/hongmeng/README_zh.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 1,
+      "nonEmptyLines": 1,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/hongmeng/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 1,
+      "nonEmptyLines": 0,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/include/core/hdf_driver_module.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 41,
+      "nonEmptyLines": 36,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/Kconfig",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 33,
+      "nonEmptyLines": 29,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/linux/manager/Makefile",
+      "language": "makefile",
+      "fileCategory": "infra",
+      "totalLines": 91,
+      "nonEmptyLines": 87,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "stepCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/manager/src/devmgr_load.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 40,
+      "nonEmptyLines": 35,
+      "functions": [
+        {
+          "name": "DeviceManagerInit",
+          "startLine": 25,
+          "endLine": 37,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DeviceManagerInit",
+          "callee": "HDF_LOGD",
+          "lineNumber": 29
+        },
+        {
+          "caller": "DeviceManagerInit",
+          "callee": "DeviceManagerStart",
+          "lineNumber": 30
+        },
+        {
+          "caller": "DeviceManagerInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 32
+        },
+        {
+          "caller": "DeviceManagerInit",
+          "callee": "HDF_LOGD",
+          "lineNumber": 34
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/manager/src/devmgr_pm_reg.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 94,
+      "nonEmptyLines": 82,
+      "functions": [
+        {
+          "name": "DevmgrPmSuspend",
+          "startLine": 28,
+          "endLine": 46,
+          "params": []
+        },
+        {
+          "name": "DevmgrPmResume",
+          "startLine": 48,
+          "endLine": 59,
+          "params": []
+        },
+        {
+          "name": "DevmgrPmNotifier",
+          "startLine": 61,
+          "endLine": 77,
+          "params": [
+            "nb",
+            "mode",
+            "data"
+          ]
+        },
+        {
+          "name": "DevMgrPmRegister",
+          "startLine": 82,
+          "endLine": 93,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "notifier_block",
+          "startLine": 78,
+          "endLine": 78,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "notifier_block",
+          "line": 78,
+          "isDefault": false
+        },
+        {
+          "name": "DevMgrPmRegister",
+          "line": 82,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DevmgrPmSuspend",
+          "callee": "HDF_LOGD",
+          "lineNumber": 30
+        },
+        {
+          "caller": "DevmgrPmSuspend",
+          "callee": "DevmgrServiceGetInstance",
+          "lineNumber": 31
+        },
+        {
+          "caller": "DevmgrPmSuspend",
+          "callee": "PowerStateChange",
+          "lineNumber": 36
+        },
+        {
+          "caller": "DevmgrPmSuspend",
+          "callee": "HDF_LOGE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "DevmgrPmSuspend",
+          "callee": "PowerStateChange",
+          "lineNumber": 38
+        },
+        {
+          "caller": "DevmgrPmSuspend",
+          "callee": "HDF_LOGE",
+          "lineNumber": 40
+        },
+        {
+          "caller": "DevmgrPmResume",
+          "callee": "HDF_LOGD",
+          "lineNumber": 50
+        },
+        {
+          "caller": "DevmgrPmResume",
+          "callee": "DevmgrServiceGetInstance",
+          "lineNumber": 51
+        },
+        {
+          "caller": "DevmgrPmResume",
+          "callee": "PowerStateChange",
+          "lineNumber": 56
+        },
+        {
+          "caller": "DevmgrPmResume",
+          "callee": "HDF_LOGD",
+          "lineNumber": 57
+        },
+        {
+          "caller": "DevmgrPmNotifier",
+          "callee": "DevmgrPmSuspend",
+          "lineNumber": 68
+        },
+        {
+          "caller": "DevmgrPmNotifier",
+          "callee": "DevmgrPmResume",
+          "lineNumber": 71
+        },
+        {
+          "caller": "DevMgrPmRegister",
+          "callee": "HDF_LOGD",
+          "lineNumber": 86
+        },
+        {
+          "caller": "DevMgrPmRegister",
+          "callee": "register_pm_notifier",
+          "lineNumber": 87
+        },
+        {
+          "caller": "DevMgrPmRegister",
+          "callee": "HDF_LOGE",
+          "lineNumber": 89
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/manager/src/hdf_kevent.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 460,
+      "nonEmptyLines": 386,
+      "functions": [
+        {
+          "name": "HdfKeventWaitFree",
+          "startLine": 75,
+          "endLine": 80,
+          "params": [
+            "wait"
+          ]
+        },
+        {
+          "name": "SendKevent",
+          "startLine": 122,
+          "endLine": 172,
+          "params": [
+            "keventModule",
+            "class",
+            "event",
+            "content",
+            "sync"
+          ]
+        },
+        {
+          "name": "HdfSysEventSend",
+          "startLine": 174,
+          "endLine": 182,
+          "params": [
+            "eventClass",
+            "event",
+            "content",
+            "sync"
+          ]
+        },
+        {
+          "name": "KernalSpacePmNotify",
+          "startLine": 184,
+          "endLine": 212,
+          "params": [
+            "powerEvent"
+          ]
+        },
+        {
+          "name": "KeventPmNotifierFn",
+          "startLine": 214,
+          "endLine": 244,
+          "params": [
+            "nb",
+            "action",
+            "dummy"
+          ]
+        },
+        {
+          "name": "KeventFbNotifierFn",
+          "startLine": 246,
+          "endLine": 282,
+          "params": [
+            "nb",
+            "event",
+            "data"
+          ]
+        },
+        {
+          "name": "CompleteKevent",
+          "startLine": 284,
+          "endLine": 303,
+          "params": [
+            "keventModule",
+            "tokenBuffer"
+          ]
+        },
+        {
+          "name": "HdfKeventIoServiceDispatch",
+          "startLine": 305,
+          "endLine": 321,
+          "params": [
+            "client",
+            "id",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "HdfKeventDriverOpen",
+          "startLine": 323,
+          "endLine": 347,
+          "params": [
+            "client"
+          ]
+        },
+        {
+          "name": "HdfKeventDriverClose",
+          "startLine": 349,
+          "endLine": 372,
+          "params": [
+            "client"
+          ]
+        },
+        {
+          "name": "HdfKeventDriverRelease",
+          "startLine": 374,
+          "endLine": 388,
+          "params": [
+            "object"
+          ]
+        },
+        {
+          "name": "HdfKeventDriverBind",
+          "startLine": 390,
+          "endLine": 424,
+          "params": [
+            "dev"
+          ]
+        },
+        {
+          "name": "HdfKeventDriverInit",
+          "startLine": 426,
+          "endLine": 450,
+          "params": [
+            "dev"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfKeventWait",
+          "startLine": 41,
+          "endLine": 45,
+          "methods": [],
+          "properties": [
+            "comp",
+            "listNode",
+            "waitCount"
+          ]
+        },
+        {
+          "name": "HdfKeventClient",
+          "startLine": 47,
+          "endLine": 50,
+          "methods": [],
+          "properties": [
+            "ioClient",
+            "listNode"
+          ]
+        },
+        {
+          "name": "HdfKeventModule",
+          "startLine": 52,
+          "endLine": 61,
+          "methods": [],
+          "properties": [
+            "devObj",
+            "keventPmNotifier",
+            "fbNotifier",
+            "waitList",
+            "mutex",
+            "clientMutex",
+            "clientList",
+            "clientCount"
+          ]
+        },
+        {
+          "name": "HdfKeventModule",
+          "startLine": 63,
+          "endLine": 63,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 452,
+          "endLine": 452,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfKeventWait",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "HdfKeventClient",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "HdfKeventModule",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "HdfKeventModule",
+          "line": 63,
+          "isDefault": false
+        },
+        {
+          "name": "HdfSysEventSend",
+          "line": 174,
+          "isDefault": false
+        },
+        {
+          "name": "CompleteKevent",
+          "line": 284,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 452,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfKeventWaitFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 78
+        },
+        {
+          "caller": "SendKevent",
+          "callee": "PrepareEvent",
+          "lineNumber": 134
+        },
+        {
+          "caller": "SendKevent",
+          "callee": "OsalMutexLock",
+          "lineNumber": 139
+        },
+        {
+          "caller": "SendKevent",
+          "callee": "DListInsertTail",
+          "lineNumber": 141
+        },
+        {
+          "caller": "SendKevent",
+          "callee": "OsalMutexLock",
+          "lineNumber": 144
+        },
+        {
+          "caller": "SendKevent",
+          "callee": "DLIST_FOR_EACH_ENTRY",
+          "lineNumber": 149
+        },
+        {
+          "caller": "SendKevent",
+          "callee": "HdfDeviceSendEventToClient",
+          "lineNumber": 150
+        },
+        {
+          "caller": "SendKevent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 152
+        },
+        {
+          "caller": "SendKevent",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 155
+        },
+        {
+          "caller": "SendKevent",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 158
+        },
+        {
+          "caller": "SendKevent",
+          "callee": "wait_for_completion_timeout",
+          "lineNumber": 159
+        },
+        {
+          "caller": "SendKevent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 160
+        },
+        {
+          "caller": "SendKevent",
+          "callee": "OsalMutexLock",
+          "lineNumber": 164
+        },
+        {
+          "caller": "SendKevent",
+          "callee": "DListRemove",
+          "lineNumber": 165
+        },
+        {
+          "caller": "SendKevent",
+          "callee": "HdfKeventWaitFree",
+          "lineNumber": 166
+        },
+        {
+          "caller": "SendKevent",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 169
+        },
+        {
+          "caller": "SendKevent",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 170
+        },
+        {
+          "caller": "HdfSysEventSend",
+          "callee": "SendKevent",
+          "lineNumber": 181
+        },
+        {
+          "caller": "KernalSpacePmNotify",
+          "callee": "DevmgrServiceClntGetInstance",
+          "lineNumber": 206
+        },
+        {
+          "caller": "KernalSpacePmNotify",
+          "callee": "PowerStateChange",
+          "lineNumber": 211
+        },
+        {
+          "caller": "KeventPmNotifierFn",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 222
+        },
+        {
+          "caller": "KeventPmNotifierFn",
+          "callee": "HDF_LOGI",
+          "lineNumber": 223
+        },
+        {
+          "caller": "KeventPmNotifierFn",
+          "callee": "HDF_LOGI",
+          "lineNumber": 226
+        },
+        {
+          "caller": "KeventPmNotifierFn",
+          "callee": "HDF_LOGI",
+          "lineNumber": 231
+        },
+        {
+          "caller": "KeventPmNotifierFn",
+          "callee": "SendKevent",
+          "lineNumber": 238
+        },
+        {
+          "caller": "KeventPmNotifierFn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 240
+        },
+        {
+          "caller": "KeventPmNotifierFn",
+          "callee": "KernalSpacePmNotify",
+          "lineNumber": 243
+        },
+        {
+          "caller": "KeventFbNotifierFn",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 263
+        },
+        {
+          "caller": "KeventFbNotifierFn",
+          "callee": "HDF_LOGI",
+          "lineNumber": 266
+        },
+        {
+          "caller": "KeventFbNotifierFn",
+          "callee": "HDF_LOGI",
+          "lineNumber": 268
+        },
+        {
+          "caller": "KeventFbNotifierFn",
+          "callee": "HDF_LOGI",
+          "lineNumber": 271
+        },
+        {
+          "caller": "KeventFbNotifierFn",
+          "callee": "SendKevent",
+          "lineNumber": 276
+        },
+        {
+          "caller": "KeventFbNotifierFn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 278
+        },
+        {
+          "caller": "KeventFbNotifierFn",
+          "callee": "KernalSpacePmNotify",
+          "lineNumber": 281
+        },
+        {
+          "caller": "CompleteKevent",
+          "callee": "HdfSbufReadUint64",
+          "lineNumber": 289
+        },
+        {
+          "caller": "CompleteKevent",
+          "callee": "OsalMutexLock",
+          "lineNumber": 293
+        },
+        {
+          "caller": "CompleteKevent",
+          "callee": "DLIST_FOR_EACH_ENTRY",
+          "lineNumber": 294
+        },
+        {
+          "caller": "CompleteKevent",
+          "callee": "complete",
+          "lineNumber": 298
+        },
+        {
+          "caller": "CompleteKevent",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 302
+        },
+        {
+          "caller": "HdfKeventIoServiceDispatch",
+          "callee": "CompleteKevent",
+          "lineNumber": 317
+        },
+        {
+          "caller": "HdfKeventDriverOpen",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 333
+        },
+        {
+          "caller": "HdfKeventDriverOpen",
+          "callee": "OsalMutexLock",
+          "lineNumber": 340
+        },
+        {
+          "caller": "HdfKeventDriverOpen",
+          "callee": "DListInsertTail",
+          "lineNumber": 341
+        },
+        {
+          "caller": "HdfKeventDriverOpen",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 343
+        },
+        {
+          "caller": "HdfKeventDriverOpen",
+          "callee": "HDF_LOGI",
+          "lineNumber": 345
+        },
+        {
+          "caller": "HdfKeventDriverClose",
+          "callee": "OsalMutexLock",
+          "lineNumber": 364
+        },
+        {
+          "caller": "HdfKeventDriverClose",
+          "callee": "DListRemove",
+          "lineNumber": 365
+        },
+        {
+          "caller": "HdfKeventDriverClose",
+          "callee": "OsalMemFree",
+          "lineNumber": 367
+        },
+        {
+          "caller": "HdfKeventDriverClose",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 369
+        },
+        {
+          "caller": "HdfKeventDriverClose",
+          "callee": "HDF_LOGI",
+          "lineNumber": 371
+        },
+        {
+          "caller": "HdfKeventDriverRelease",
+          "callee": "unregister_pm_notifier",
+          "lineNumber": 381
+        },
+        {
+          "caller": "HdfKeventDriverRelease",
+          "callee": "fb_unregister_client",
+          "lineNumber": 382
+        },
+        {
+          "caller": "HdfKeventDriverRelease",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 383
+        },
+        {
+          "caller": "HdfKeventDriverRelease",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 384
+        },
+        {
+          "caller": "HdfKeventDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 385
+        },
+        {
+          "caller": "HdfKeventDriverBind",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 402
+        },
+        {
+          "caller": "HdfKeventDriverBind",
+          "callee": "OsalMutexInit",
+          "lineNumber": 407
+        },
+        {
+          "caller": "HdfKeventDriverBind",
+          "callee": "OsalMemFree",
+          "lineNumber": 408
+        },
+        {
+          "caller": "HdfKeventDriverBind",
+          "callee": "OsalMutexInit",
+          "lineNumber": 412
+        },
+        {
+          "caller": "HdfKeventDriverBind",
+          "callee": "OsalMutexDestroy",
+          "lineNumber": 413
+        },
+        {
+          "caller": "HdfKeventDriverBind",
+          "callee": "OsalMemFree",
+          "lineNumber": 414
+        },
+        {
+          "caller": "HdfKeventDriverBind",
+          "callee": "DListHeadInit",
+          "lineNumber": 417
+        },
+        {
+          "caller": "HdfKeventDriverBind",
+          "callee": "DListHeadInit",
+          "lineNumber": 418
+        },
+        {
+          "caller": "HdfKeventDriverInit",
+          "callee": "register_pm_notifier",
+          "lineNumber": 432
+        },
+        {
+          "caller": "HdfKeventDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 434
+        },
+        {
+          "caller": "HdfKeventDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 436
+        },
+        {
+          "caller": "HdfKeventDriverInit",
+          "callee": "fb_register_client",
+          "lineNumber": 440
+        },
+        {
+          "caller": "HdfKeventDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 442
+        },
+        {
+          "caller": "HdfKeventDriverInit",
+          "callee": "unregister_pm_notifier",
+          "lineNumber": 443
+        },
+        {
+          "caller": "HdfKeventDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 445
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 13,
+        "classCount": 5
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/manager/src/sym_export.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 43,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/model/audio/Kconfig",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 102,
+      "nonEmptyLines": 89,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/khdf/linux/model/audio/Makefile",
+      "language": "makefile",
+      "fileCategory": "infra",
+      "totalLines": 138,
+      "nonEmptyLines": 125,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "stepCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/model/camera/include/camera_buffer_manager_adapter.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 54,
+      "nonEmptyLines": 47,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/model/camera/include/contig_dma.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 26,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/model/camera/include/sg_dma.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 26,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/model/camera/include/virtual_malloc.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 14,
+      "nonEmptyLines": 11,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/model/camera/src/camera_buffer_manager_adapter.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 158,
+      "nonEmptyLines": 132,
+      "functions": [
+        {
+          "name": "DestroyFrameVec",
+          "startLine": 49,
+          "endLine": 53,
+          "params": [
+            "vec"
+          ]
+        },
+        {
+          "name": "CommonVmOpen",
+          "startLine": 55,
+          "endLine": 66,
+          "params": [
+            "vma"
+          ]
+        },
+        {
+          "name": "CommonVmClose",
+          "startLine": 68,
+          "endLine": 80,
+          "params": [
+            "vma"
+          ]
+        },
+        {
+          "name": "MemoryAdapterQueueImpInit",
+          "startLine": 92,
+          "endLine": 100,
+          "params": [
+            "queue"
+          ]
+        },
+        {
+          "name": "MemoryAdapterDriverMutexLock",
+          "startLine": 102,
+          "endLine": 110,
+          "params": [
+            "queue"
+          ]
+        },
+        {
+          "name": "MemoryAdapterDriverMutexUnLock",
+          "startLine": 112,
+          "endLine": 120,
+          "params": [
+            "queue"
+          ]
+        },
+        {
+          "name": "MemoryAdapterIsErrOrNullPtr",
+          "startLine": 122,
+          "endLine": 125,
+          "params": [
+            "ptr"
+          ]
+        },
+        {
+          "name": "MemoryAdapterIsErrPtr",
+          "startLine": 127,
+          "endLine": 130,
+          "params": [
+            "ptr"
+          ]
+        },
+        {
+          "name": "MemoryAdapterPtrErr",
+          "startLine": 132,
+          "endLine": 135,
+          "params": [
+            "ptr"
+          ]
+        },
+        {
+          "name": "MemoryAdapterPageAlign",
+          "startLine": 137,
+          "endLine": 140,
+          "params": [
+            "size"
+          ]
+        },
+        {
+          "name": "MemoryAdapterPutDmaBuffer",
+          "startLine": 147,
+          "endLine": 150,
+          "params": [
+            "dmaBuf"
+          ]
+        },
+        {
+          "name": "MemoryAdapterDmaBufSize",
+          "startLine": 152,
+          "endLine": 158,
+          "params": [
+            "dmaBuf"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "vm_operations_struct",
+          "startLine": 82,
+          "endLine": 82,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "DestroyFrameVec",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "vm_operations_struct",
+          "line": 82,
+          "isDefault": false
+        },
+        {
+          "name": "MemoryAdapterQueueImpInit",
+          "line": 92,
+          "isDefault": false
+        },
+        {
+          "name": "MemoryAdapterDriverMutexLock",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "MemoryAdapterDriverMutexUnLock",
+          "line": 112,
+          "isDefault": false
+        },
+        {
+          "name": "MemoryAdapterIsErrOrNullPtr",
+          "line": 122,
+          "isDefault": false
+        },
+        {
+          "name": "MemoryAdapterIsErrPtr",
+          "line": 127,
+          "isDefault": false
+        },
+        {
+          "name": "MemoryAdapterPtrErr",
+          "line": 132,
+          "isDefault": false
+        },
+        {
+          "name": "MemoryAdapterPageAlign",
+          "line": 137,
+          "isDefault": false
+        },
+        {
+          "name": "MemoryAdapterPutDmaBuffer",
+          "line": 147,
+          "isDefault": false
+        },
+        {
+          "name": "MemoryAdapterDmaBufSize",
+          "line": 152,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DestroyFrameVec",
+          "callee": "put_vaddr_frames",
+          "lineNumber": 51
+        },
+        {
+          "caller": "DestroyFrameVec",
+          "callee": "frame_vector_destroy",
+          "lineNumber": 52
+        },
+        {
+          "caller": "CommonVmOpen",
+          "callee": "refcount_inc",
+          "lineNumber": 65
+        },
+        {
+          "caller": "CommonVmClose",
+          "callee": "free",
+          "lineNumber": 79
+        },
+        {
+          "caller": "MemoryAdapterQueueImpInit",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 97
+        },
+        {
+          "caller": "MemoryAdapterDriverMutexLock",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 107
+        },
+        {
+          "caller": "MemoryAdapterDriverMutexLock",
+          "callee": "mutex_lock",
+          "lineNumber": 109
+        },
+        {
+          "caller": "MemoryAdapterDriverMutexUnLock",
+          "callee": "CONTAINER_OF",
+          "lineNumber": 117
+        },
+        {
+          "caller": "MemoryAdapterDriverMutexUnLock",
+          "callee": "mutex_unlock",
+          "lineNumber": 119
+        },
+        {
+          "caller": "MemoryAdapterIsErrOrNullPtr",
+          "callee": "IS_ERR_OR_NULL",
+          "lineNumber": 124
+        },
+        {
+          "caller": "MemoryAdapterIsErrPtr",
+          "callee": "IS_ERR",
+          "lineNumber": 129
+        },
+        {
+          "caller": "MemoryAdapterPtrErr",
+          "callee": "PTR_ERR",
+          "lineNumber": 134
+        },
+        {
+          "caller": "MemoryAdapterPageAlign",
+          "callee": "PAGE_ALIGN",
+          "lineNumber": 139
+        },
+        {
+          "caller": "MemoryAdapterPutDmaBuffer",
+          "callee": "dma_buf_put",
+          "lineNumber": 149
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 11,
+        "functionCount": 12,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/model/camera/src/contig_dma.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 478,
+      "nonEmptyLines": 414,
+      "functions": [
+        {
+          "name": "GetContiguousSize",
+          "startLine": 35,
+          "endLine": 54,
+          "params": [
+            "sgt"
+          ]
+        },
+        {
+          "name": "ContigMmapFree",
+          "startLine": 57,
+          "endLine": 75,
+          "params": [
+            "bufPriv"
+          ]
+        },
+        {
+          "name": "ContigMmap",
+          "startLine": 123,
+          "endLine": 145,
+          "params": [
+            "bufPriv",
+            "vm"
+          ]
+        },
+        {
+          "name": "ContigFreeUserPtr",
+          "startLine": 237,
+          "endLine": 266,
+          "params": [
+            "bufPriv"
+          ]
+        },
+        {
+          "name": "ContigMapDmaBuf",
+          "startLine": 269,
+          "endLine": 304,
+          "params": [
+            "bufPriv"
+          ]
+        },
+        {
+          "name": "ContigUnmapDmaBuf",
+          "startLine": 306,
+          "endLine": 330,
+          "params": [
+            "bufPriv"
+          ]
+        },
+        {
+          "name": "ContigDetachDmaBuf",
+          "startLine": 376,
+          "endLine": 391,
+          "params": [
+            "bufPriv"
+          ]
+        },
+        {
+          "name": "ContigNumUsers",
+          "startLine": 418,
+          "endLine": 426,
+          "params": [
+            "bufPriv"
+          ]
+        },
+        {
+          "name": "ContigPrepareMem",
+          "startLine": 428,
+          "endLine": 441,
+          "params": [
+            "bufPriv"
+          ]
+        },
+        {
+          "name": "ContigFinishMem",
+          "startLine": 443,
+          "endLine": 456,
+          "params": [
+            "bufPriv"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ContigBuffer",
+          "startLine": 14,
+          "endLine": 32,
+          "methods": [],
+          "properties": [
+            "dev",
+            "vaddr",
+            "size",
+            "cookie",
+            "dmaAddr",
+            "dmaAttrs",
+            "dmaDir",
+            "dmaSgt",
+            "vec",
+            "handler",
+            "refCount",
+            "sgtBase",
+            "dbAttach"
+          ]
+        },
+        {
+          "name": "MemOps",
+          "startLine": 458,
+          "endLine": 458,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ContigBuffer",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "MemOps",
+          "line": 458,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GetContiguousSize",
+          "callee": "sg_dma_address",
+          "lineNumber": 38
+        },
+        {
+          "caller": "GetContiguousSize",
+          "callee": "HDF_LOGE",
+          "lineNumber": 42
+        },
+        {
+          "caller": "for_each_sgtable_dma_sg",
+          "callee": "sg_dma_address",
+          "lineNumber": 47
+        },
+        {
+          "caller": "for_each_sgtable_dma_sg",
+          "callee": "sg_dma_len",
+          "lineNumber": 50
+        },
+        {
+          "caller": "for_each_sgtable_dma_sg",
+          "callee": "sg_dma_len",
+          "lineNumber": 51
+        },
+        {
+          "caller": "ContigMmapFree",
+          "callee": "refcount_dec_and_test",
+          "lineNumber": 63
+        },
+        {
+          "caller": "ContigMmapFree",
+          "callee": "sg_free_table",
+          "lineNumber": 68
+        },
+        {
+          "caller": "ContigMmapFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 69
+        },
+        {
+          "caller": "ContigMmapFree",
+          "callee": "dma_free_attrs",
+          "lineNumber": 72
+        },
+        {
+          "caller": "ContigMmapFree",
+          "callee": "put_device",
+          "lineNumber": 73
+        },
+        {
+          "caller": "ContigMmapFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 74
+        },
+        {
+          "caller": "ContigMmap",
+          "callee": "dma_mmap_attrs",
+          "lineNumber": 133
+        },
+        {
+          "caller": "ContigMmap",
+          "callee": "GetVmOps",
+          "lineNumber": 140
+        },
+        {
+          "caller": "ContigMmap",
+          "callee": "open",
+          "lineNumber": 142
+        },
+        {
+          "caller": "ContigFreeUserPtr",
+          "callee": "dma_unmap_sgtable",
+          "lineNumber": 247
+        },
+        {
+          "caller": "ContigFreeUserPtr",
+          "callee": "frame_vector_pages",
+          "lineNumber": 248
+        },
+        {
+          "caller": "ContigFreeUserPtr",
+          "callee": "IS_ERR",
+          "lineNumber": 250
+        },
+        {
+          "caller": "ContigFreeUserPtr",
+          "callee": "frame_vector_count",
+          "lineNumber": 254
+        },
+        {
+          "caller": "ContigFreeUserPtr",
+          "callee": "set_page_dirty_lock",
+          "lineNumber": 256
+        },
+        {
+          "caller": "ContigFreeUserPtr",
+          "callee": "sg_free_table",
+          "lineNumber": 259
+        },
+        {
+          "caller": "ContigFreeUserPtr",
+          "callee": "OsalMemFree",
+          "lineNumber": 260
+        },
+        {
+          "caller": "ContigFreeUserPtr",
+          "callee": "dma_unmap_resource",
+          "lineNumber": 262
+        },
+        {
+          "caller": "ContigFreeUserPtr",
+          "callee": "DestroyFrameVec",
+          "lineNumber": 264
+        },
+        {
+          "caller": "ContigFreeUserPtr",
+          "callee": "OsalMemFree",
+          "lineNumber": 265
+        },
+        {
+          "caller": "ContigMapDmaBuf",
+          "callee": "dma_buf_map_attachment",
+          "lineNumber": 287
+        },
+        {
+          "caller": "ContigMapDmaBuf",
+          "callee": "IS_ERR",
+          "lineNumber": 288
+        },
+        {
+          "caller": "ContigMapDmaBuf",
+          "callee": "GetContiguousSize",
+          "lineNumber": 293
+        },
+        {
+          "caller": "ContigMapDmaBuf",
+          "callee": "dma_buf_unmap_attachment",
+          "lineNumber": 295
+        },
+        {
+          "caller": "ContigMapDmaBuf",
+          "callee": "sg_dma_address",
+          "lineNumber": 299
+        },
+        {
+          "caller": "ContigUnmapDmaBuf",
+          "callee": "dma_buf_vunmap",
+          "lineNumber": 323
+        },
+        {
+          "caller": "ContigUnmapDmaBuf",
+          "callee": "dma_buf_unmap_attachment",
+          "lineNumber": 326
+        },
+        {
+          "caller": "ContigDetachDmaBuf",
+          "callee": "ContigUnmapDmaBuf",
+          "lineNumber": 385
+        },
+        {
+          "caller": "ContigDetachDmaBuf",
+          "callee": "dma_buf_detach",
+          "lineNumber": 389
+        },
+        {
+          "caller": "ContigDetachDmaBuf",
+          "callee": "OsalMemFree",
+          "lineNumber": 390
+        },
+        {
+          "caller": "ContigNumUsers",
+          "callee": "refcount_read",
+          "lineNumber": 425
+        },
+        {
+          "caller": "ContigPrepareMem",
+          "callee": "dma_sync_sgtable_for_device",
+          "lineNumber": 440
+        },
+        {
+          "caller": "ContigFinishMem",
+          "callee": "dma_sync_sgtable_for_cpu",
+          "lineNumber": 455
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 10,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/model/camera/src/sg_dma.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 469,
+      "nonEmptyLines": 413,
+      "functions": [
+        {
+          "name": "SgMmapFree",
+          "startLine": 30,
+          "endLine": 52,
+          "params": [
+            "bufPriv"
+          ]
+        },
+        {
+          "name": "SgAllocCompacted",
+          "startLine": 54,
+          "endLine": 101,
+          "params": [
+            "buf",
+            "gfpFlags"
+          ]
+        },
+        {
+          "name": "SgMmap",
+          "startLine": 170,
+          "endLine": 190,
+          "params": [
+            "bufPriv",
+            "vm"
+          ]
+        },
+        {
+          "name": "SgFreeUserPtr",
+          "startLine": 249,
+          "endLine": 270,
+          "params": [
+            "bufPriv"
+          ]
+        },
+        {
+          "name": "SgMapDmaBuf",
+          "startLine": 272,
+          "endLine": 301,
+          "params": [
+            "memPriv"
+          ]
+        },
+        {
+          "name": "SgUnmapDmaBuf",
+          "startLine": 303,
+          "endLine": 328,
+          "params": [
+            "memPriv"
+          ]
+        },
+        {
+          "name": "SgDetachDmaBuf",
+          "startLine": 330,
+          "endLine": 345,
+          "params": [
+            "memPriv"
+          ]
+        },
+        {
+          "name": "SgNumUsers",
+          "startLine": 417,
+          "endLine": 425,
+          "params": [
+            "bufPriv"
+          ]
+        },
+        {
+          "name": "SgPrepareMem",
+          "startLine": 427,
+          "endLine": 436,
+          "params": [
+            "bufPriv"
+          ]
+        },
+        {
+          "name": "SgFinishMem",
+          "startLine": 438,
+          "endLine": 447,
+          "params": [
+            "bufPriv"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SgDmaBuffer",
+          "startLine": 14,
+          "endLine": 28,
+          "methods": [],
+          "properties": [
+            "dev",
+            "vaddr",
+            "pages",
+            "vec",
+            "offset",
+            "dmaDir",
+            "sgTable",
+            "dmaSgt",
+            "size",
+            "numPages",
+            "refCount",
+            "handler",
+            "dbAttach"
+          ]
+        },
+        {
+          "name": "MemOps",
+          "startLine": 449,
+          "endLine": 449,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SgDmaBuffer",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "MemOps",
+          "line": 449,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SgMmapFree",
+          "callee": "refcount_dec_and_test",
+          "lineNumber": 39
+        },
+        {
+          "caller": "SgMmapFree",
+          "callee": "dma_unmap_sgtable",
+          "lineNumber": 40
+        },
+        {
+          "caller": "SgMmapFree",
+          "callee": "vm_unmap_ram",
+          "lineNumber": 42
+        },
+        {
+          "caller": "SgMmapFree",
+          "callee": "sg_free_table",
+          "lineNumber": 44
+        },
+        {
+          "caller": "SgMmapFree",
+          "callee": "__free_page",
+          "lineNumber": 46
+        },
+        {
+          "caller": "SgMmapFree",
+          "callee": "kvfree",
+          "lineNumber": 48
+        },
+        {
+          "caller": "SgMmapFree",
+          "callee": "put_device",
+          "lineNumber": 49
+        },
+        {
+          "caller": "SgMmapFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 50
+        },
+        {
+          "caller": "SgAllocCompacted",
+          "callee": "get_order",
+          "lineNumber": 67
+        },
+        {
+          "caller": "SgAllocCompacted",
+          "callee": "alloc_pages",
+          "lineNumber": 74
+        },
+        {
+          "caller": "SgAllocCompacted",
+          "callee": "__free_page",
+          "lineNumber": 83
+        },
+        {
+          "caller": "SgAllocCompacted",
+          "callee": "split_page",
+          "lineNumber": 88
+        },
+        {
+          "caller": "SgAllocCompacted",
+          "callee": "HDF_LOGE",
+          "lineNumber": 93
+        },
+        {
+          "caller": "SgMmap",
+          "callee": "HDF_LOGE",
+          "lineNumber": 177
+        },
+        {
+          "caller": "SgMmap",
+          "callee": "vm_map_pages",
+          "lineNumber": 181
+        },
+        {
+          "caller": "SgMmap",
+          "callee": "HDF_LOGE",
+          "lineNumber": 183
+        },
+        {
+          "caller": "SgMmap",
+          "callee": "GetVmOps",
+          "lineNumber": 187
+        },
+        {
+          "caller": "SgMmap",
+          "callee": "open",
+          "lineNumber": 188
+        },
+        {
+          "caller": "SgFreeUserPtr",
+          "callee": "dma_unmap_sgtable",
+          "lineNumber": 258
+        },
+        {
+          "caller": "SgFreeUserPtr",
+          "callee": "vm_unmap_ram",
+          "lineNumber": 260
+        },
+        {
+          "caller": "SgFreeUserPtr",
+          "callee": "sg_free_table",
+          "lineNumber": 262
+        },
+        {
+          "caller": "SgFreeUserPtr",
+          "callee": "set_page_dirty_lock",
+          "lineNumber": 265
+        },
+        {
+          "caller": "SgFreeUserPtr",
+          "callee": "DestroyFrameVec",
+          "lineNumber": 268
+        },
+        {
+          "caller": "SgFreeUserPtr",
+          "callee": "OsalMemFree",
+          "lineNumber": 269
+        },
+        {
+          "caller": "SgMapDmaBuf",
+          "callee": "WARN_ON",
+          "lineNumber": 280
+        },
+        {
+          "caller": "SgMapDmaBuf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 281
+        },
+        {
+          "caller": "SgMapDmaBuf",
+          "callee": "WARN_ON",
+          "lineNumber": 285
+        },
+        {
+          "caller": "SgMapDmaBuf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 286
+        },
+        {
+          "caller": "SgMapDmaBuf",
+          "callee": "dma_buf_map_attachment",
+          "lineNumber": 291
+        },
+        {
+          "caller": "SgMapDmaBuf",
+          "callee": "IS_ERR",
+          "lineNumber": 292
+        },
+        {
+          "caller": "SgMapDmaBuf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 293
+        },
+        {
+          "caller": "SgUnmapDmaBuf",
+          "callee": "WARN_ON",
+          "lineNumber": 311
+        },
+        {
+          "caller": "SgUnmapDmaBuf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 312
+        },
+        {
+          "caller": "SgUnmapDmaBuf",
+          "callee": "WARN_ON",
+          "lineNumber": 316
+        },
+        {
+          "caller": "SgUnmapDmaBuf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 317
+        },
+        {
+          "caller": "SgUnmapDmaBuf",
+          "callee": "dma_buf_vunmap",
+          "lineNumber": 322
+        },
+        {
+          "caller": "SgUnmapDmaBuf",
+          "callee": "dma_buf_unmap_attachment",
+          "lineNumber": 325
+        },
+        {
+          "caller": "SgDetachDmaBuf",
+          "callee": "WARN_ON",
+          "lineNumber": 338
+        },
+        {
+          "caller": "SgDetachDmaBuf",
+          "callee": "SgUnmapDmaBuf",
+          "lineNumber": 339
+        },
+        {
+          "caller": "SgDetachDmaBuf",
+          "callee": "dma_buf_detach",
+          "lineNumber": 343
+        },
+        {
+          "caller": "SgDetachDmaBuf",
+          "callee": "kfree",
+          "lineNumber": 344
+        },
+        {
+          "caller": "SgNumUsers",
+          "callee": "refcount_read",
+          "lineNumber": 424
+        },
+        {
+          "caller": "SgPrepareMem",
+          "callee": "dma_sync_sgtable_for_device",
+          "lineNumber": 435
+        },
+        {
+          "caller": "SgFinishMem",
+          "callee": "dma_sync_sgtable_for_cpu",
+          "lineNumber": 446
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 10,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/model/camera/src/virtual_malloc.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 272,
+      "nonEmptyLines": 237,
+      "functions": [
+        {
+          "name": "VmallocMmapFree",
+          "startLine": 24,
+          "endLine": 35,
+          "params": [
+            "bufPriv"
+          ]
+        },
+        {
+          "name": "VmallocFreeUserptr",
+          "startLine": 116,
+          "endLine": 141,
+          "params": [
+            "bufPriv"
+          ]
+        },
+        {
+          "name": "VmallocNumUsers",
+          "startLine": 158,
+          "endLine": 165,
+          "params": [
+            "bufPriv"
+          ]
+        },
+        {
+          "name": "VmallocMmap",
+          "startLine": 167,
+          "endLine": 186,
+          "params": [
+            "bufPriv",
+            "vm"
+          ]
+        },
+        {
+          "name": "VmallocMapDmaBuf",
+          "startLine": 188,
+          "endLine": 198,
+          "params": [
+            "memPriv"
+          ]
+        },
+        {
+          "name": "VmallocUnmapDmaBuf",
+          "startLine": 200,
+          "endLine": 209,
+          "params": [
+            "memPriv"
+          ]
+        },
+        {
+          "name": "VmallocDetachDmaBuf",
+          "startLine": 211,
+          "endLine": 223,
+          "params": [
+            "memPriv"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "VmallocBuffer",
+          "startLine": 14,
+          "endLine": 22,
+          "methods": [],
+          "properties": [
+            "vaddr",
+            "vec",
+            "dmaDir",
+            "size",
+            "refCount",
+            "handler",
+            "dbuf"
+          ]
+        },
+        {
+          "name": "MemOps",
+          "startLine": 255,
+          "endLine": 255,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "VmallocBuffer",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "MemOps",
+          "line": 255,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "VmallocMmapFree",
+          "callee": "refcount_dec_and_test",
+          "lineNumber": 31
+        },
+        {
+          "caller": "VmallocMmapFree",
+          "callee": "vfree",
+          "lineNumber": 32
+        },
+        {
+          "caller": "VmallocMmapFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 33
+        },
+        {
+          "caller": "VmallocFreeUserptr",
+          "callee": "frame_vector_count",
+          "lineNumber": 126
+        },
+        {
+          "caller": "VmallocFreeUserptr",
+          "callee": "frame_vector_pages",
+          "lineNumber": 127
+        },
+        {
+          "caller": "VmallocFreeUserptr",
+          "callee": "vm_unmap_ram",
+          "lineNumber": 129
+        },
+        {
+          "caller": "VmallocFreeUserptr",
+          "callee": "set_page_dirty_lock",
+          "lineNumber": 133
+        },
+        {
+          "caller": "VmallocFreeUserptr",
+          "callee": "iounmap",
+          "lineNumber": 137
+        },
+        {
+          "caller": "VmallocFreeUserptr",
+          "callee": "DestroyFrameVec",
+          "lineNumber": 139
+        },
+        {
+          "caller": "VmallocFreeUserptr",
+          "callee": "OsalMemFree",
+          "lineNumber": 140
+        },
+        {
+          "caller": "VmallocNumUsers",
+          "callee": "refcount_read",
+          "lineNumber": 164
+        },
+        {
+          "caller": "VmallocMmap",
+          "callee": "HDF_LOGE",
+          "lineNumber": 173
+        },
+        {
+          "caller": "VmallocMmap",
+          "callee": "remap_vmalloc_range",
+          "lineNumber": 176
+        },
+        {
+          "caller": "VmallocMmap",
+          "callee": "HDF_LOGE",
+          "lineNumber": 178
+        },
+        {
+          "caller": "VmallocMmap",
+          "callee": "GetVmOps",
+          "lineNumber": 183
+        },
+        {
+          "caller": "VmallocMmap",
+          "callee": "open",
+          "lineNumber": 184
+        },
+        {
+          "caller": "VmallocMapDmaBuf",
+          "callee": "HDF_LOGE",
+          "lineNumber": 192
+        },
+        {
+          "caller": "VmallocMapDmaBuf",
+          "callee": "dma_buf_vmap",
+          "lineNumber": 195
+        },
+        {
+          "caller": "VmallocUnmapDmaBuf",
+          "callee": "dma_buf_vunmap",
+          "lineNumber": 207
+        },
+        {
+          "caller": "VmallocDetachDmaBuf",
+          "callee": "dma_buf_vunmap",
+          "lineNumber": 219
+        },
+        {
+          "caller": "VmallocDetachDmaBuf",
+          "callee": "OsalMemFree",
+          "lineNumber": 222
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 7,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/model/display/Kconfig",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 30,
+      "metrics": {}
+    }
+  ]
+}

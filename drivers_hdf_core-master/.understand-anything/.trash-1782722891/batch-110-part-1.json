@@ -1,0 +1,672 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hc-gen/test/34_template/golden.c.gen",
+      "type": "file",
+      "name": "golden.c.gen",
+      "filePath": "framework/tools/hc-gen/test/34_template/golden.c.gen",
+      "summary": "测试用例34（模板功能）期望生成的C代码文件，验证模板展开后的C代码生成正确性。",
+      "tags": ["test", "golden-file", "c-codegen", "template"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/34_template/golden.d.hcs",
+      "type": "file",
+      "name": "golden.d.hcs",
+      "filePath": "framework/tools/hc-gen/test/34_template/golden.d.hcs",
+      "summary": "测试用例34（模板功能）期望的反编译HCS文件，验证模板展开后的反编译输出正确性。",
+      "tags": ["test", "golden-file", "hcs-decompile", "template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/34_template/golden.h.gen",
+      "type": "file",
+      "name": "golden.h.gen",
+      "filePath": "framework/tools/hc-gen/test/34_template/golden.h.gen",
+      "summary": "测试用例34（模板功能）期望生成的头文件，验证模板展开后头文件生成的正确性。",
+      "tags": ["test", "golden-file", "h-codegen", "template"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/34_template/golden.hcb",
+      "type": "file",
+      "name": "golden.hcb",
+      "filePath": "framework/tools/hc-gen/test/34_template/golden.hcb",
+      "summary": "测试用例34（模板功能）期望生成的二进制HCB文件，为空文件表示无额外二进制验证。",
+      "tags": ["test", "golden-file", "binary-hcb", "template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/35_nested_template/case.hcs",
+      "type": "file",
+      "name": "case.hcs",
+      "filePath": "framework/tools/hc-gen/test/35_nested_template/case.hcs",
+      "summary": "hc-gen 测试用例35的HCS源文件，测试嵌套模板（nested template）功能的编译与反编译处理。",
+      "tags": ["test", "hcs-config", "nested-template", "test-fixture"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/35_nested_template/golden_binary_compile_result.txt",
+      "type": "document",
+      "name": "golden_binary_compile_result.txt",
+      "filePath": "framework/tools/hc-gen/test/35_nested_template/golden_binary_compile_result.txt",
+      "summary": "测试用例35的二进制编译期望结果文件，记录嵌套模板场景下的预期编译状态。",
+      "tags": ["test", "golden-file", "compile-result", "nested-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/35_nested_template/golden_text_compile_result.txt",
+      "type": "document",
+      "name": "golden_text_compile_result.txt",
+      "filePath": "framework/tools/hc-gen/test/35_nested_template/golden_text_compile_result.txt",
+      "summary": "测试用例35的文本编译期望结果文件，记录嵌套模板场景下的预期编译状态。",
+      "tags": ["test", "golden-file", "compile-result", "nested-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/35_nested_template/golden.c.gen",
+      "type": "file",
+      "name": "golden.c.gen",
+      "filePath": "framework/tools/hc-gen/test/35_nested_template/golden.c.gen",
+      "summary": "测试用例35期望生成的C代码文件，验证嵌套模板展开后C代码生成的正确性。",
+      "tags": ["test", "golden-file", "c-codegen", "nested-template"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/35_nested_template/golden.d.hcs",
+      "type": "file",
+      "name": "golden.d.hcs",
+      "filePath": "framework/tools/hc-gen/test/35_nested_template/golden.d.hcs",
+      "summary": "测试用例35期望的反编译HCS文件，验证嵌套模板展开后的反编译输出正确性。",
+      "tags": ["test", "golden-file", "hcs-decompile", "nested-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/35_nested_template/golden.h.gen",
+      "type": "file",
+      "name": "golden.h.gen",
+      "filePath": "framework/tools/hc-gen/test/35_nested_template/golden.h.gen",
+      "summary": "测试用例35期望生成的头文件，验证嵌套模板展开后头文件生成的正确性。",
+      "tags": ["test", "golden-file", "h-codegen", "nested-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/35_nested_template/golden.hcb",
+      "type": "file",
+      "name": "golden.hcb",
+      "filePath": "framework/tools/hc-gen/test/35_nested_template/golden.hcb",
+      "summary": "测试用例35期望生成的二进制HCB文件，为空文件表示无额外二进制验证。",
+      "tags": ["test", "golden-file", "binary-hcb", "nested-template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "type": "file",
+      "name": "hcgen_test.py",
+      "filePath": "framework/tools/hc-gen/test/hcgen_test.py",
+      "summary": "hc-gen编译器自动化测试框架核心脚本，提供编译、反编译、代码生成等功能的测试基础设施，支持二进制和文本两种模式，包含17个导出函数和1个配置类。",
+      "tags": ["test", "test-framework", "automation", "hc-gen", "entry-point"],
+      "complexity": "complex",
+      "languageNotes": "使用Python标准库实现测试自动化，通过subprocess调用hc-gen编译器，支持二进制与文本两种编译模式的金标准对比验证。"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/test/hcgen_test.py:text_file_compare",
+      "type": "function",
+      "name": "text_file_compare",
+      "filePath": "framework/tools/hc-gen/test/hcgen_test.py",
+      "lineRange": [52, 60],
+      "summary": "比较两个文本文件内容是否一致，忽略尾部空白字符差异。",
+      "tags": ["utility", "comparison", "text-file"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/test/hcgen_test.py:binary_file_compare",
+      "type": "function",
+      "name": "binary_file_compare",
+      "filePath": "framework/tools/hc-gen/test/hcgen_test.py",
+      "lineRange": [63, 74],
+      "summary": "比较两个二进制文件内容是否一致，支持跳过指定大小和base64编码的目标文件处理。",
+      "tags": ["utility", "comparison", "binary-file"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/test/hcgen_test.py:setup_hcgen_compiler",
+      "type": "function",
+      "name": "setup_hcgen_compiler",
+      "filePath": "framework/tools/hc-gen/test/hcgen_test.py",
+      "lineRange": [81, 102],
+      "summary": "定位并验证hc-gen编译器可执行文件路径，支持Windows和Linux平台，自动搜索out目录下的编译产物。",
+      "tags": ["setup", "compiler", "cross-platform", "initialization"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/test/hcgen_test.py:get_golden_compile_result",
+      "type": "function",
+      "name": "get_golden_compile_result",
+      "filePath": "framework/tools/hc-gen/test/hcgen_test.py",
+      "lineRange": [114, 125],
+      "summary": "从金标准结果文件中读取预期的编译状态码和控制台输出，用于与当前编译结果对比。",
+      "tags": ["test", "golden-file", "compile-result", "reader"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/test/hcgen_test.py:test_compile",
+      "type": "function",
+      "name": "test_compile",
+      "filePath": "framework/tools/hc-gen/test/hcgen_test.py",
+      "lineRange": [135, 166],
+      "summary": "执行编译测试核心逻辑，调用hc-gen编译器处理指定用例，并将输出与金标准文件进行对比验证。",
+      "tags": ["test", "compile", "core-logic", "validation"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/test/hcgen_test.py:binary_code_compile",
+      "type": "function",
+      "name": "binary_code_compile",
+      "filePath": "framework/tools/hc-gen/test/hcgen_test.py",
+      "lineRange": [169, 194],
+      "summary": "执行二进制模式编译测试：编译HCS→HCB，对比二进制金标准，然后反编译HCB→HCS并验证。",
+      "tags": ["test", "binary-compile", "decompile", "integration"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/test/hcgen_test.py:test_text_code_compile",
+      "type": "function",
+      "name": "test_text_code_compile",
+      "filePath": "framework/tools/hc-gen/test/hcgen_test.py",
+      "lineRange": [197, 214],
+      "summary": "执行文本模式编译测试：生成C代码和头文件并与金标准文件进行文本对比验证。",
+      "tags": ["test", "text-compile", "codegen", "validation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/test/hcgen_test.py:test_decompile",
+      "type": "function",
+      "name": "test_decompile",
+      "filePath": "framework/tools/hc-gen/test/hcgen_test.py",
+      "lineRange": [217, 240],
+      "summary": "执行反编译测试：将HCB二进制文件反编译为HCS文本，与金标准反编译文件进行对比。",
+      "tags": ["test", "decompile", "validation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/test/hcgen_test.py:test_cases",
+      "type": "function",
+      "name": "test_cases",
+      "filePath": "framework/tools/hc-gen/test/hcgen_test.py",
+      "lineRange": [247, 271],
+      "summary": "批量测试入口函数，对给定用例列表依次执行二进制编译和文本代码编译，汇总失败用例。",
+      "tags": ["test", "batch-test", "entry-point", "orchestrator"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:framework/tools/hc-gen/test/hcgen_test.py:TestConfig",
+      "type": "class",
+      "name": "TestConfig",
+      "filePath": "framework/tools/hc-gen/test/hcgen_test.py",
+      "lineRange": [41, 49],
+      "summary": "测试框架全局配置类，定义编译器路径、工作目录、错误颜色标记等静态配置常量。",
+      "tags": ["config", "test-configuration", "singleton"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/test/update_case.py",
+      "type": "file",
+      "name": "update_case.py",
+      "filePath": "framework/tools/hc-gen/test/update_case.py",
+      "summary": "hc-gen测试用例金标准文件更新工具，自动批量编译测试用例并生成/更新期望输出文件（golden files），包含11个导出函数和1个配置类。",
+      "tags": ["test", "test-utility", "golden-update", "automation", "entry-point"],
+      "complexity": "complex",
+      "languageNotes": "用于批量更新所有测试用例的金标准文件，支持二进制、文本和宏三种编译模式，自动生成C代码、头文件和反编译HCS的期望输出。"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/test/update_case.py:setup_hcgen_compiler",
+      "type": "function",
+      "name": "setup_hcgen_compiler",
+      "filePath": "framework/tools/hc-gen/test/update_case.py",
+      "lineRange": [49, 70],
+      "summary": "定位并验证hc-gen编译器可执行文件路径，与hcgen_test.py中的同名函数功能类似。",
+      "tags": ["setup", "compiler", "cross-platform", "initialization"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/test/update_case.py:save_compile_result",
+      "type": "function",
+      "name": "save_compile_result",
+      "filePath": "framework/tools/hc-gen/test/update_case.py",
+      "lineRange": [82, 92],
+      "summary": "将编译状态码和输出内容保存为金标准结果文件，用于后续测试对比。",
+      "tags": ["utility", "golden-file", "writer"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/test/update_case.py:gen_decompile_golden",
+      "type": "function",
+      "name": "gen_decompile_golden",
+      "filePath": "framework/tools/hc-gen/test/update_case.py",
+      "lineRange": [95, 104],
+      "summary": "调用hc-gen将HCB二进制文件反编译为HCS，并将输出保存为反编译金标准文件。",
+      "tags": ["utility", "decompile", "golden-file", "generator"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/test/update_case.py:recode_hcb_file",
+      "type": "function",
+      "name": "recode_hcb_file",
+      "filePath": "framework/tools/hc-gen/test/update_case.py",
+      "lineRange": [107, 115],
+      "summary": "读取原始HCB二进制文件并以base64编码重新写入，标准化金标准文件格式。",
+      "tags": ["utility", "binary-file", "base64", "encoding"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/test/update_case.py:build_binary",
+      "type": "function",
+      "name": "build_binary",
+      "filePath": "framework/tools/hc-gen/test/update_case.py",
+      "lineRange": [118, 144],
+      "summary": "执行二进制模式编译并自动生成金标准文件：编译HCS→HCB，保存编译结果，生成反编译和重新编码的金标准。",
+      "tags": ["utility", "binary-compile", "golden-update", "automation"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/test/update_case.py:build_text",
+      "type": "function",
+      "name": "build_text",
+      "filePath": "framework/tools/hc-gen/test/update_case.py",
+      "lineRange": [147, 172],
+      "summary": "执行文本模式编译并自动生成金标准文件：生成C代码和头文件，保存编译结果和生成文件。",
+      "tags": ["utility", "text-compile", "golden-update", "codegen"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/test/update_case.py:build_macro",
+      "type": "function",
+      "name": "build_macro",
+      "filePath": "framework/tools/hc-gen/test/update_case.py",
+      "lineRange": [175, 199],
+      "summary": "执行宏模式编译并自动生成金标准文件：使用-oM参数生成头文件宏定义，保存编译结果。",
+      "tags": ["utility", "macro-compile", "golden-update", "codegen"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/test/update_case.py:build_cases",
+      "type": "function",
+      "name": "build_cases",
+      "filePath": "framework/tools/hc-gen/test/update_case.py",
+      "lineRange": [202, 219],
+      "summary": "批量更新入口函数，对给定用例列表依次执行文本、二进制和宏三种模式的编译及金标准生成。",
+      "tags": ["utility", "batch-update", "entry-point", "orchestrator"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/tools/hc-gen/test/update_case.py:TestConfig",
+      "type": "class",
+      "name": "TestConfig",
+      "filePath": "framework/tools/hc-gen/test/update_case.py",
+      "lineRange": [41, 46],
+      "summary": "更新工具全局配置类，定义编译器路径、工作目录、错误颜色标记等静态配置常量。",
+      "tags": ["config", "test-configuration", "singleton"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "function:framework/tools/hc-gen/test/hcgen_test.py:text_file_compare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "function:framework/tools/hc-gen/test/hcgen_test.py:binary_file_compare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "function:framework/tools/hc-gen/test/hcgen_test.py:setup_hcgen_compiler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "function:framework/tools/hc-gen/test/hcgen_test.py:get_golden_compile_result",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "function:framework/tools/hc-gen/test/hcgen_test.py:test_compile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "function:framework/tools/hc-gen/test/hcgen_test.py:binary_code_compile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "function:framework/tools/hc-gen/test/hcgen_test.py:test_text_code_compile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "function:framework/tools/hc-gen/test/hcgen_test.py:test_decompile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "function:framework/tools/hc-gen/test/hcgen_test.py:test_cases",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "class:framework/tools/hc-gen/test/hcgen_test.py:TestConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "function:framework/tools/hc-gen/test/hcgen_test.py:text_file_compare",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "function:framework/tools/hc-gen/test/hcgen_test.py:binary_file_compare",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "function:framework/tools/hc-gen/test/hcgen_test.py:setup_hcgen_compiler",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "function:framework/tools/hc-gen/test/hcgen_test.py:get_golden_compile_result",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "function:framework/tools/hc-gen/test/hcgen_test.py:test_compile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "function:framework/tools/hc-gen/test/hcgen_test.py:binary_code_compile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "function:framework/tools/hc-gen/test/hcgen_test.py:test_text_code_compile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "function:framework/tools/hc-gen/test/hcgen_test.py:test_decompile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "function:framework/tools/hc-gen/test/hcgen_test.py:test_cases",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "class:framework/tools/hc-gen/test/hcgen_test.py:TestConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/update_case.py",
+      "target": "function:framework/tools/hc-gen/test/update_case.py:setup_hcgen_compiler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/update_case.py",
+      "target": "function:framework/tools/hc-gen/test/update_case.py:save_compile_result",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/update_case.py",
+      "target": "function:framework/tools/hc-gen/test/update_case.py:gen_decompile_golden",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/update_case.py",
+      "target": "function:framework/tools/hc-gen/test/update_case.py:recode_hcb_file",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/update_case.py",
+      "target": "function:framework/tools/hc-gen/test/update_case.py:build_binary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/update_case.py",
+      "target": "function:framework/tools/hc-gen/test/update_case.py:build_text",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/update_case.py",
+      "target": "function:framework/tools/hc-gen/test/update_case.py:build_macro",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/update_case.py",
+      "target": "function:framework/tools/hc-gen/test/update_case.py:build_cases",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/update_case.py",
+      "target": "class:framework/tools/hc-gen/test/update_case.py:TestConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/update_case.py",
+      "target": "function:framework/tools/hc-gen/test/update_case.py:setup_hcgen_compiler",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/update_case.py",
+      "target": "function:framework/tools/hc-gen/test/update_case.py:save_compile_result",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/update_case.py",
+      "target": "function:framework/tools/hc-gen/test/update_case.py:gen_decompile_golden",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/update_case.py",
+      "target": "function:framework/tools/hc-gen/test/update_case.py:recode_hcb_file",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/update_case.py",
+      "target": "function:framework/tools/hc-gen/test/update_case.py:build_binary",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/update_case.py",
+      "target": "function:framework/tools/hc-gen/test/update_case.py:build_text",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/update_case.py",
+      "target": "function:framework/tools/hc-gen/test/update_case.py:build_macro",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/update_case.py",
+      "target": "function:framework/tools/hc-gen/test/update_case.py:build_cases",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/update_case.py",
+      "target": "class:framework/tools/hc-gen/test/update_case.py:TestConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/34_template/golden_binary_compile_result.txt",
+      "target": "file:framework/tools/hc-gen/test/34_template/case.hcs",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/34_template/golden_text_compile_result.txt",
+      "target": "file:framework/tools/hc-gen/test/34_template/case.hcs",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/34_template/golden.c.gen",
+      "target": "file:framework/tools/hc-gen/test/34_template/case.hcs",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/34_template/golden.d.hcs",
+      "target": "file:framework/tools/hc-gen/test/34_template/case.hcs",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/34_template/golden.h.gen",
+      "target": "file:framework/tools/hc-gen/test/34_template/case.hcs",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/34_template/golden.hcb",
+      "target": "file:framework/tools/hc-gen/test/34_template/case.hcs",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/35_nested_template/golden_binary_compile_result.txt",
+      "target": "file:framework/tools/hc-gen/test/35_nested_template/case.hcs",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/35_nested_template/golden_text_compile_result.txt",
+      "target": "file:framework/tools/hc-gen/test/35_nested_template/case.hcs",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/35_nested_template/golden.c.gen",
+      "target": "file:framework/tools/hc-gen/test/35_nested_template/case.hcs",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/35_nested_template/golden.d.hcs",
+      "target": "file:framework/tools/hc-gen/test/35_nested_template/case.hcs",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/35_nested_template/golden.h.gen",
+      "target": "file:framework/tools/hc-gen/test/35_nested_template/case.hcs",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/35_nested_template/golden.hcb",
+      "target": "file:framework/tools/hc-gen/test/35_nested_template/case.hcs",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:framework/tools/hc-gen/test/hcgen_test.py",
+      "target": "file:framework/tools/hc-gen/test/update_case.py",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

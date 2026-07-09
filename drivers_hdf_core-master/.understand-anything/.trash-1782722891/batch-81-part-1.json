@@ -1,0 +1,1901 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/model/sensor/driver/common/include/sensor_config_parser.h",
+      "type": "file",
+      "name": "sensor_config_parser.h",
+      "filePath": "framework/model/sensor/driver/common/include/sensor_config_parser.h",
+      "summary": "传感器配置解析器头文件，定义传感器寄存器配置解析接口和数据结构。",
+      "tags": [
+        "头文件",
+        "接口定义",
+        "传感器",
+        "配置解析",
+        "设备驱动"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/common/include/sensor_device_manager.h",
+      "type": "file",
+      "name": "sensor_device_manager.h",
+      "filePath": "framework/model/sensor/driver/common/include/sensor_device_manager.h",
+      "summary": "传感器设备管理器头文件，声明传感器设备的增删、事件上报和命令分发接口。",
+      "tags": [
+        "头文件",
+        "接口定义",
+        "传感器",
+        "设备驱动"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "type": "file",
+      "name": "sensor_config_controller.c",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "summary": "传感器配置控制器实现，提供寄存器读写的操作回调集合，支持位运算更新、扩展缓冲区读写等底层操作。",
+      "tags": [
+        "驱动实现",
+        "c-source",
+        "传感器",
+        "配置解析",
+        "设备驱动"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SensorOpsRead",
+      "type": "function",
+      "name": "SensorOpsRead",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "lineRange": [
+        24,
+        33
+      ],
+      "summary": "执行传感器寄存器读操作并校验结果。",
+      "tags": [
+        "数据读取",
+        "操作接口"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:GetSensorRegRealValueMask",
+      "type": "function",
+      "name": "GetSensorRegRealValueMask",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "lineRange": [
+        35,
+        51
+      ],
+      "summary": "获取传感器寄存器的真实值与掩码计算。",
+      "tags": [
+        "数据获取"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SensorOpsWrite",
+      "type": "function",
+      "name": "SensorOpsWrite",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "lineRange": [
+        53,
+        90
+      ],
+      "summary": "执行传感器寄存器写操作，支持掩码处理。",
+      "tags": [
+        "数据写入",
+        "操作接口"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SensorOpsReadCheck",
+      "type": "function",
+      "name": "SensorOpsReadCheck",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "lineRange": [
+        92,
+        114
+      ],
+      "summary": "执行传感器寄存器读操作，进行值校验。",
+      "tags": [
+        "数据读取",
+        "操作接口"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SensorBitwiseCalculate",
+      "type": "function",
+      "name": "SensorBitwiseCalculate",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "lineRange": [
+        116,
+        148
+      ],
+      "summary": "对传感器寄存器值执行位运算计算。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SensorOpsUpdateBitwise",
+      "type": "function",
+      "name": "SensorOpsUpdateBitwise",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "lineRange": [
+        150,
+        175
+      ],
+      "summary": "以位运算方式更新传感器寄存器值。",
+      "tags": [
+        "操作接口"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SensorOpsExtBuffRead",
+      "type": "function",
+      "name": "SensorOpsExtBuffRead",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "lineRange": [
+        177,
+        191
+      ],
+      "summary": "通过扩展缓冲区批量读取传感器数据。",
+      "tags": [
+        "数据读取",
+        "操作接口"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SensorOpsExtBuffWrite",
+      "type": "function",
+      "name": "SensorOpsExtBuffWrite",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "lineRange": [
+        193,
+        224
+      ],
+      "summary": "通过扩展缓冲区批量写入传感器寄存器。",
+      "tags": [
+        "数据写入",
+        "操作接口"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SetSensorRegCfgArray",
+      "type": "function",
+      "name": "SetSensorRegCfgArray",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "lineRange": [
+        236,
+        272
+      ],
+      "summary": "批量设置传感器寄存器组配置数据。",
+      "tags": [
+        "配置设置",
+        "配置管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SetSensorRegCfgArrayByBuff",
+      "type": "function",
+      "name": "SetSensorRegCfgArrayByBuff",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "lineRange": [
+        274,
+        317
+      ],
+      "summary": "通过缓冲区批量设置传感器寄存器组。",
+      "tags": [
+        "配置设置",
+        "配置管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:ReadSensorRegCfgArray",
+      "type": "function",
+      "name": "ReadSensorRegCfgArray",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "lineRange": [
+        319,
+        341
+      ],
+      "summary": "批量读取传感器寄存器组数据。",
+      "tags": [
+        "数据读取",
+        "配置管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:WriteSensorRegCfgArray",
+      "type": "function",
+      "name": "WriteSensorRegCfgArray",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "lineRange": [
+        343,
+        363
+      ],
+      "summary": "批量写入传感器寄存器组数据。",
+      "tags": [
+        "数据写入",
+        "配置管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/common/src/sensor_config_controller.c:SensorOpsCall",
+      "type": "class",
+      "name": "SensorOpsCall",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "lineRange": [
+        226,
+        226
+      ],
+      "summary": "SensorOpsCall数据结构，用于sensor_config_controller驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "type": "file",
+      "name": "sensor_config_parser.c",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "summary": "传感器配置解析器实现，负责解析HCS配置文件中的寄存器组、总线参数和方向映射等传感器配置信息。",
+      "tags": [
+        "驱动实现",
+        "c-source",
+        "传感器",
+        "配置解析",
+        "设备驱动"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:GetSensorRegGroupNameIndex",
+      "type": "function",
+      "name": "GetSensorRegGroupNameIndex",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        23,
+        38
+      ],
+      "summary": "获取传感器寄存器组名称对应的索引。",
+      "tags": [
+        "数据获取"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ReleaseSensorAllRegConfig",
+      "type": "function",
+      "name": "ReleaseSensorAllRegConfig",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        40,
+        58
+      ],
+      "summary": "释放传感器所有寄存器配置的分配内存。",
+      "tags": [
+        "资源释放",
+        "配置管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorRegItem",
+      "type": "function",
+      "name": "ParseSensorRegItem",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        60,
+        108
+      ],
+      "summary": "解析HCS配置中的单个寄存器项。",
+      "tags": [
+        "配置解析"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorRegGroup",
+      "type": "function",
+      "name": "ParseSensorRegGroup",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        110,
+        156
+      ],
+      "summary": "解析HCS配置中的寄存器组，将各寄存器项填充到组结构中。",
+      "tags": [
+        "配置解析"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorRegConfig",
+      "type": "function",
+      "name": "ParseSensorRegConfig",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        158,
+        195
+      ],
+      "summary": "解析HCS配置中所有传感器寄存器组配置。",
+      "tags": [
+        "配置解析",
+        "配置管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:GetSensorI2cHandle",
+      "type": "function",
+      "name": "GetSensorI2cHandle",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        197,
+        208
+      ],
+      "summary": "获取传感器的I2C总线操作句柄。",
+      "tags": [
+        "数据获取",
+        "i2c"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:GetSensorBusHandle",
+      "type": "function",
+      "name": "GetSensorBusHandle",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        232,
+        245
+      ],
+      "summary": "根据总线类型获取传感器总线句柄（I2C或SPI）。",
+      "tags": [
+        "数据获取",
+        "总线操作"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ReleaseSensorBusHandle",
+      "type": "function",
+      "name": "ReleaseSensorBusHandle",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        247,
+        265
+      ],
+      "summary": "释放传感器总线句柄和关闭总线连接。",
+      "tags": [
+        "资源释放",
+        "总线操作"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:DetectSensorDevice",
+      "type": "function",
+      "name": "DetectSensorDevice",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        267,
+        301
+      ],
+      "summary": "通过总线读取设备ID检测传感器设备是否存在。",
+      "tags": [
+        "设备检测"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorString",
+      "type": "function",
+      "name": "ParseSensorString",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        303,
+        337
+      ],
+      "summary": "解析HCS配置中的传感器字符串属性。",
+      "tags": [
+        "配置解析"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorValue",
+      "type": "function",
+      "name": "ParseSensorValue",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        339,
+        368
+      ],
+      "summary": "解析HCS配置中的传感器数值属性（uint16/32/64）。",
+      "tags": [
+        "配置解析"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorInfo",
+      "type": "function",
+      "name": "ParseSensorInfo",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        370,
+        379
+      ],
+      "summary": "解析传感器基础信息（字符串和数值属性）。",
+      "tags": [
+        "配置解析"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorSpiBus",
+      "type": "function",
+      "name": "ParseSensorSpiBus",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        381,
+        396
+      ],
+      "summary": "解析SPI总线配置参数（模式、速率、位宽等）。",
+      "tags": [
+        "配置解析",
+        "总线操作",
+        "spi"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorBus",
+      "type": "function",
+      "name": "ParseSensorBus",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        398,
+        434
+      ],
+      "summary": "解析传感器总线配置（I2C地址/SPI参数）。",
+      "tags": [
+        "配置解析",
+        "总线操作"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorAttr",
+      "type": "function",
+      "name": "ParseSensorAttr",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        436,
+        448
+      ],
+      "summary": "解析传感器属性配置（名称、最大/最小范围等）。",
+      "tags": [
+        "配置解析"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ReleaseSensorDirectionConfig",
+      "type": "function",
+      "name": "ReleaseSensorDirectionConfig",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        450,
+        458
+      ],
+      "summary": "释放传感器方向映射配置内存。",
+      "tags": [
+        "资源释放",
+        "配置管理",
+        "方向映射"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorDirection",
+      "type": "function",
+      "name": "ParseSensorDirection",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        460,
+        511
+      ],
+      "summary": "解析传感器数据方向映射配置。",
+      "tags": [
+        "配置解析",
+        "方向映射"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:SensorRawDataToRemapData",
+      "type": "function",
+      "name": "SensorRawDataToRemapData",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        513,
+        543
+      ],
+      "summary": "将传感器原始数据根据方向映射转换为重映射数据。",
+      "tags": [
+        "数据处理",
+        "数据转换"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:GetSensorBaseConfigData",
+      "type": "function",
+      "name": "GetSensorBaseConfigData",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "lineRange": [
+        545,
+        581
+      ],
+      "summary": "获取传感器基础配置数据的入口函数，依次解析信息、总线和属性。",
+      "tags": [
+        "数据获取",
+        "数据处理",
+        "配置管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "type": "file",
+      "name": "sensor_device_manager.c",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "summary": "传感器设备管理器核心实现，管理传感器设备链表，处理设备注册/注销、数据采集和命令路由分发。",
+      "tags": [
+        "驱动实现",
+        "c-source",
+        "传感器",
+        "设备驱动"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:AddSensorDevice",
+      "type": "function",
+      "name": "AddSensorDevice",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "lineRange": [
+        27,
+        62
+      ],
+      "summary": "向全局管理器中添加一个传感器设备节点。",
+      "tags": [
+        "工具函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:DeleteSensorDevice",
+      "type": "function",
+      "name": "DeleteSensorDevice",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "lineRange": [
+        64,
+        86
+      ],
+      "summary": "从全局管理器中删除指定传感器设备。",
+      "tags": [
+        "删除"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:ReportSensorEvent",
+      "type": "function",
+      "name": "ReportSensorEvent",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "lineRange": [
+        88,
+        129
+      ],
+      "summary": "向HDF框架上报传感器数据事件。",
+      "tags": [
+        "事件上报"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:GetAllSensorInfo",
+      "type": "function",
+      "name": "GetAllSensorInfo",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "lineRange": [
+        131,
+        160
+      ],
+      "summary": "获取当前注册的所有传感器设备信息列表。",
+      "tags": [
+        "数据获取"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:SetBatch",
+      "type": "function",
+      "name": "SetBatch",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "lineRange": [
+        181,
+        197
+      ],
+      "summary": "设置传感器批量采样参数和时间间隔。",
+      "tags": [
+        "配置设置",
+        "批量处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:SetMode",
+      "type": "function",
+      "name": "SetMode",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "lineRange": [
+        199,
+        214
+      ],
+      "summary": "设置传感器工作模式。",
+      "tags": [
+        "配置设置",
+        "模式控制"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:SetOption",
+      "type": "function",
+      "name": "SetOption",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "lineRange": [
+        216,
+        231
+      ],
+      "summary": "设置传感器可选参数。",
+      "tags": [
+        "配置设置",
+        "参数配置"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:ReadData",
+      "type": "function",
+      "name": "ReadData",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "lineRange": [
+        233,
+        258
+      ],
+      "summary": "从传感器设备读取当前采集数据。",
+      "tags": [
+        "数据读取",
+        "数据处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:DispatchCmdHandle",
+      "type": "function",
+      "name": "DispatchCmdHandle",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "lineRange": [
+        269,
+        295
+      ],
+      "summary": "分派传感器命令到对应的处理函数。",
+      "tags": [
+        "命令分发"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:DispatchSensor",
+      "type": "function",
+      "name": "DispatchSensor",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "lineRange": [
+        297,
+        335
+      ],
+      "summary": "传感器命令入口分发函数。",
+      "tags": [
+        "命令分发"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:BindSensorDevManager",
+      "type": "function",
+      "name": "BindSensorDevManager",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "lineRange": [
+        337,
+        355
+      ],
+      "summary": "绑定传感器设备管理器驱动。",
+      "tags": [
+        "绑定"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:InitSensorDevManager",
+      "type": "function",
+      "name": "InitSensorDevManager",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "lineRange": [
+        357,
+        383
+      ],
+      "summary": "初始化传感器设备管理器，分配资源并初始化互斥锁。",
+      "tags": [
+        "初始化"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:ReleaseSensorDevManager",
+      "type": "function",
+      "name": "ReleaseSensorDevManager",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "lineRange": [
+        385,
+        405
+      ],
+      "summary": "释放传感器设备管理器资源，注销所有设备并销毁互斥锁。",
+      "tags": [
+        "资源释放"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/common/src/sensor_device_manager.c:SensorDevMgrData",
+      "type": "class",
+      "name": "SensorDevMgrData",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "lineRange": [
+        20,
+        20
+      ],
+      "summary": "SensorDevMgrData数据结构，用于sensor_device_manager驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/common/src/sensor_device_manager.c:SensorCmdHandleList",
+      "type": "class",
+      "name": "SensorCmdHandleList",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "lineRange": [
+        260,
+        260
+      ],
+      "summary": "SensorCmdHandleList数据结构，用于sensor_device_manager驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/common/src/sensor_device_manager.c:HdfDriverEntry",
+      "type": "class",
+      "name": "HdfDriverEntry",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "lineRange": [
+        407,
+        407
+      ],
+      "summary": "HdfDriverEntry数据结构，用于sensor_device_manager驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/common/src/sensor_platform_if.c",
+      "type": "file",
+      "name": "sensor_platform_if.c",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_platform_if.c",
+      "summary": "传感器平台接口层实现，封装I2C和SPI总线的读写操作及引脚复用设置。",
+      "tags": [
+        "驱动实现",
+        "c-source",
+        "传感器",
+        "设备驱动"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_platform_if.c:ReadSensor",
+      "type": "function",
+      "name": "ReadSensor",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_platform_if.c",
+      "lineRange": [
+        27,
+        74
+      ],
+      "summary": "通过I2C或SPI总线从传感器读取数据。",
+      "tags": [
+        "数据读取"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_platform_if.c:WriteSensor",
+      "type": "function",
+      "name": "WriteSensor",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_platform_if.c",
+      "lineRange": [
+        76,
+        106
+      ],
+      "summary": "通过I2C或SPI总线向传感器写入数据。",
+      "tags": [
+        "数据写入"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/common/src/sensor_platform_if.c:SetSensorPinMux",
+      "type": "function",
+      "name": "SetSensorPinMux",
+      "filePath": "framework/model/sensor/driver/common/src/sensor_platform_if.c",
+      "lineRange": [
+        108,
+        129
+      ],
+      "summary": "设置传感器引脚复用功能（I/O内存映射方式）。",
+      "tags": [
+        "配置设置"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "type": "file",
+      "name": "sensor_gas_driver.c",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "summary": "气体传感器驱动实现，包含传感器数据采集定时器、工作队列处理及芯片操作注册机制。",
+      "tags": [
+        "驱动实现",
+        "c-source",
+        "传感器",
+        "设备驱动"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasRegisterChipOps",
+      "type": "function",
+      "name": "GasRegisterChipOps",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "lineRange": [
+        32,
+        43
+      ],
+      "summary": "注册芯片厂商提供的底层操作函数集。",
+      "tags": [
+        "操作接口",
+        "注册"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasDataWorkEntry",
+      "type": "function",
+      "name": "GasDataWorkEntry",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "lineRange": [
+        45,
+        67
+      ],
+      "summary": "数据采集工作队列回调入口，读取数据并上报事件。",
+      "tags": [
+        "数据处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasTimerEntry",
+      "type": "function",
+      "name": "GasTimerEntry",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "lineRange": [
+        69,
+        86
+      ],
+      "summary": "定时器触发回调，启动下一次数据采集周期。",
+      "tags": [
+        "定时器"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:InitGasData",
+      "type": "function",
+      "name": "InitGasData",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "lineRange": [
+        88,
+        105
+      ],
+      "summary": "初始化传感器驱动的工作队列和定时器。",
+      "tags": [
+        "初始化",
+        "数据处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:SetGasEnable",
+      "type": "function",
+      "name": "SetGasEnable",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "lineRange": [
+        107,
+        140
+      ],
+      "summary": "使能传感器，下发寄存器配置并启动定时采样。",
+      "tags": [
+        "配置设置",
+        "使能"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:SetGasDisable",
+      "type": "function",
+      "name": "SetGasDisable",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "lineRange": [
+        142,
+        169
+      ],
+      "summary": "禁用传感器，停止定时采样并清理寄存器配置。",
+      "tags": [
+        "配置设置",
+        "禁用"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:SetGasBatch",
+      "type": "function",
+      "name": "SetGasBatch",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "lineRange": [
+        171,
+        183
+      ],
+      "summary": "设置传感器采样间隔参数。",
+      "tags": [
+        "配置设置",
+        "批量处理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:DispatchGas",
+      "type": "function",
+      "name": "DispatchGas",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "lineRange": [
+        201,
+        210
+      ],
+      "summary": "传感器命令分发入口。",
+      "tags": [
+        "命令分发"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasBindDriver",
+      "type": "function",
+      "name": "GasBindDriver",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "lineRange": [
+        212,
+        228
+      ],
+      "summary": "绑定传感器驱动设备。",
+      "tags": [
+        "绑定",
+        "驱动管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:InitGasOps",
+      "type": "function",
+      "name": "InitGasOps",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "lineRange": [
+        230,
+        249
+      ],
+      "summary": "初始化传感器操作接口（从芯片ops拷贝）。",
+      "tags": [
+        "初始化",
+        "操作接口"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:InitGasAfterDetected",
+      "type": "function",
+      "name": "InitGasAfterDetected",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "lineRange": [
+        251,
+        281
+      ],
+      "summary": "设备检测成功后初始化传感器配置和操作接口。",
+      "tags": [
+        "初始化",
+        "设备检测"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasReleaseCfgData",
+      "type": "function",
+      "name": "GasReleaseCfgData",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "lineRange": [
+        332,
+        345
+      ],
+      "summary": "释放传感器配置数据和资源。",
+      "tags": [
+        "资源释放",
+        "数据处理",
+        "配置管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasInitDriver",
+      "type": "function",
+      "name": "GasInitDriver",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "lineRange": [
+        347,
+        369
+      ],
+      "summary": "传感器驱动初始化入口。",
+      "tags": [
+        "初始化",
+        "驱动管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasReleaseDriver",
+      "type": "function",
+      "name": "GasReleaseDriver",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "lineRange": [
+        371,
+        388
+      ],
+      "summary": "传感器驱动资源释放。",
+      "tags": [
+        "资源释放",
+        "驱动管理"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasDrvData",
+      "type": "class",
+      "name": "GasDrvData",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "lineRange": [
+        23,
+        23
+      ],
+      "summary": "GasDrvData数据结构，用于sensor_gas_driver驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/gas/sensor_gas_driver.c:SensorRegCfgGroupNode",
+      "type": "class",
+      "name": "SensorRegCfgGroupNode",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "lineRange": [
+        30,
+        30
+      ],
+      "summary": "SensorRegCfgGroupNode数据结构，用于sensor_gas_driver驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:framework/model/sensor/driver/gas/sensor_gas_driver.c:HdfDriverEntry",
+      "type": "class",
+      "name": "HdfDriverEntry",
+      "filePath": "framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "lineRange": [
+        390,
+        390
+      ],
+      "summary": "HdfDriverEntry数据结构，用于sensor_gas_driver驱动中的状态管理。",
+      "tags": [
+        "数据结构",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SensorOpsRead",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:GetSensorRegRealValueMask",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SensorOpsWrite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SensorOpsReadCheck",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SensorBitwiseCalculate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SensorOpsUpdateBitwise",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SensorOpsExtBuffRead",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SensorOpsExtBuffWrite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SetSensorRegCfgArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SetSensorRegCfgArrayByBuff",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:ReadSensorRegCfgArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:WriteSensorRegCfgArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "target": "class:framework/model/sensor/driver/common/src/sensor_config_controller.c:SensorOpsCall",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "target": "class:framework/model/sensor/driver/common/src/sensor_config_controller.c:SensorOpsCall",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SetSensorRegCfgArray",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:SetSensorRegCfgArrayByBuff",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:ReadSensorRegCfgArray",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_controller.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_controller.c:WriteSensorRegCfgArray",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:GetSensorRegGroupNameIndex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ReleaseSensorAllRegConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorRegItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorRegGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorRegConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:GetSensorI2cHandle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:GetSensorBusHandle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ReleaseSensorBusHandle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:DetectSensorDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorSpiBus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorBus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorAttr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ReleaseSensorDirectionConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorDirection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:SensorRawDataToRemapData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:GetSensorBaseConfigData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ReleaseSensorAllRegConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorRegGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorRegConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:GetSensorBusHandle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ReleaseSensorBusHandle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:DetectSensorDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ReleaseSensorDirectionConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:ParseSensorDirection",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:SensorRawDataToRemapData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_config_parser.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_config_parser.c:GetSensorBaseConfigData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:AddSensorDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:DeleteSensorDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:ReportSensorEvent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:GetAllSensorInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:SetBatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:SetMode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:SetOption",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:ReadData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:DispatchCmdHandle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:DispatchSensor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:BindSensorDevManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:InitSensorDevManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:ReleaseSensorDevManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "class:framework/model/sensor/driver/common/src/sensor_device_manager.c:SensorDevMgrData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "class:framework/model/sensor/driver/common/src/sensor_device_manager.c:SensorCmdHandleList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "class:framework/model/sensor/driver/common/src/sensor_device_manager.c:HdfDriverEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "class:framework/model/sensor/driver/common/src/sensor_device_manager.c:SensorDevMgrData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:AddSensorDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:DeleteSensorDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:ReportSensorEvent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "class:framework/model/sensor/driver/common/src/sensor_device_manager.c:SensorCmdHandleList",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:BindSensorDevManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:InitSensorDevManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_device_manager.c:ReleaseSensorDevManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_device_manager.c",
+      "target": "class:framework/model/sensor/driver/common/src/sensor_device_manager.c:HdfDriverEntry",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_platform_if.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_platform_if.c:ReadSensor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_platform_if.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_platform_if.c:WriteSensor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_platform_if.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_platform_if.c:SetSensorPinMux",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_platform_if.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_platform_if.c:ReadSensor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_platform_if.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_platform_if.c:WriteSensor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/common/src/sensor_platform_if.c",
+      "target": "function:framework/model/sensor/driver/common/src/sensor_platform_if.c:SetSensorPinMux",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasRegisterChipOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasDataWorkEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasTimerEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:InitGasData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:SetGasEnable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:SetGasDisable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:SetGasBatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:DispatchGas",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasBindDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:InitGasOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:InitGasAfterDetected",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasReleaseCfgData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasInitDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasReleaseDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "class:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasDrvData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "class:framework/model/sensor/driver/gas/sensor_gas_driver.c:SensorRegCfgGroupNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "class:framework/model/sensor/driver/gas/sensor_gas_driver.c:HdfDriverEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "class:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasDrvData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "class:framework/model/sensor/driver/gas/sensor_gas_driver.c:SensorRegCfgGroupNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasRegisterChipOps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasBindDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasReleaseCfgData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasInitDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "function:framework/model/sensor/driver/gas/sensor_gas_driver.c:GasReleaseDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "class:framework/model/sensor/driver/gas/sensor_gas_driver.c:HdfDriverEntry",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/sensor/driver/gas/sensor_gas_driver.c",
+      "target": "file:framework/model/sensor/driver/gas/sensor_gas_driver.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

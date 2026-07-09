@@ -1,0 +1,975 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 4,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "adapter/khdf/linux/platform/regulator/regulator_adapter.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 526,
+      "nonEmptyLines": 458,
+      "functions": [
+        {
+          "name": "LinuxRegulatorOpen",
+          "startLine": 26,
+          "endLine": 54,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "LinuxRegulatorClose",
+          "startLine": 56,
+          "endLine": 73,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "LinuxRegulatorRemove",
+          "startLine": 75,
+          "endLine": 91,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "LinuxRegulatorEnable",
+          "startLine": 93,
+          "endLine": 116,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "LinuxRegulatorDisable",
+          "startLine": 118,
+          "endLine": 141,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "LinuxRegulatorForceDisable",
+          "startLine": 143,
+          "endLine": 163,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "LinuxRegulatorSetVoltage",
+          "startLine": 165,
+          "endLine": 183,
+          "params": [
+            "node",
+            "minUv",
+            "maxUv"
+          ]
+        },
+        {
+          "name": "LinuxRegulatorGetVoltage",
+          "startLine": 185,
+          "endLine": 205,
+          "params": [
+            "node",
+            "voltage"
+          ]
+        },
+        {
+          "name": "LinuxRegulatorSetCurrent",
+          "startLine": 207,
+          "endLine": 224,
+          "params": [
+            "node",
+            "minUa",
+            "maxUa"
+          ]
+        },
+        {
+          "name": "LinuxRegulatorGetCurrent",
+          "startLine": 226,
+          "endLine": 246,
+          "params": [
+            "node",
+            "regCurrent"
+          ]
+        },
+        {
+          "name": "LinuxRegulatorGetStatus",
+          "startLine": 248,
+          "endLine": 266,
+          "params": [
+            "node",
+            "status"
+          ]
+        },
+        {
+          "name": "LinuxRegulatorSetConsumerDev",
+          "startLine": 283,
+          "endLine": 292,
+          "params": [
+            "dev"
+          ]
+        },
+        {
+          "name": "LinuxRegulatorBind",
+          "startLine": 294,
+          "endLine": 298,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "LinuxRegulatorReadHcs",
+          "startLine": 300,
+          "endLine": 357,
+          "params": [
+            "regNode",
+            "node"
+          ]
+        },
+        {
+          "name": "LinuxRegulatorReadAdapterHcs",
+          "startLine": 359,
+          "endLine": 386,
+          "params": [
+            "info",
+            "node"
+          ]
+        },
+        {
+          "name": "LinuxRegulatorParseAndInit",
+          "startLine": 388,
+          "endLine": 447,
+          "params": [
+            "device",
+            "node"
+          ]
+        },
+        {
+          "name": "LinuxRegulatorInit",
+          "startLine": 450,
+          "endLine": 469,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "LinuxRegulatorParseAndRelease",
+          "startLine": 470,
+          "endLine": 500,
+          "params": [
+            "device",
+            "node"
+          ]
+        },
+        {
+          "name": "LinuxRegulatorRelease",
+          "startLine": 502,
+          "endLine": 517,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "RegulatorMethod",
+          "startLine": 268,
+          "endLine": 268,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "device",
+          "startLine": 282,
+          "endLine": 282,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 519,
+          "endLine": 519,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "RegulatorMethod",
+          "line": 268,
+          "isDefault": false
+        },
+        {
+          "name": "device",
+          "line": 282,
+          "isDefault": false
+        },
+        {
+          "name": "LinuxRegulatorSetConsumerDev",
+          "line": 283,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 519,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "LinuxRegulatorOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 29
+        },
+        {
+          "caller": "LinuxRegulatorOpen",
+          "callee": "dev_name",
+          "lineNumber": 35
+        },
+        {
+          "caller": "LinuxRegulatorOpen",
+          "callee": "strcmp",
+          "lineNumber": 36
+        },
+        {
+          "caller": "LinuxRegulatorOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "LinuxRegulatorOpen",
+          "callee": "regulator_get",
+          "lineNumber": 41
+        },
+        {
+          "caller": "LinuxRegulatorOpen",
+          "callee": "IS_ERR",
+          "lineNumber": 42
+        },
+        {
+          "caller": "LinuxRegulatorOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 43
+        },
+        {
+          "caller": "LinuxRegulatorOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 48
+        },
+        {
+          "caller": "LinuxRegulatorClose",
+          "callee": "HDF_LOGE",
+          "lineNumber": 59
+        },
+        {
+          "caller": "LinuxRegulatorClose",
+          "callee": "regulator_disable",
+          "lineNumber": 65
+        },
+        {
+          "caller": "LinuxRegulatorClose",
+          "callee": "HDF_LOGE",
+          "lineNumber": 66
+        },
+        {
+          "caller": "LinuxRegulatorClose",
+          "callee": "regulator_put",
+          "lineNumber": 69
+        },
+        {
+          "caller": "LinuxRegulatorRemove",
+          "callee": "HDF_LOGE",
+          "lineNumber": 78
+        },
+        {
+          "caller": "LinuxRegulatorRemove",
+          "callee": "HDF_LOGI",
+          "lineNumber": 83
+        },
+        {
+          "caller": "LinuxRegulatorRemove",
+          "callee": "LinuxRegulatorClose",
+          "lineNumber": 84
+        },
+        {
+          "caller": "LinuxRegulatorRemove",
+          "callee": "HDF_LOGE",
+          "lineNumber": 85
+        },
+        {
+          "caller": "LinuxRegulatorRemove",
+          "callee": "OsalMemFree",
+          "lineNumber": 88
+        },
+        {
+          "caller": "LinuxRegulatorEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 96
+        },
+        {
+          "caller": "LinuxRegulatorEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 102
+        },
+        {
+          "caller": "LinuxRegulatorEnable",
+          "callee": "regulator_enable",
+          "lineNumber": 105
+        },
+        {
+          "caller": "LinuxRegulatorEnable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 107
+        },
+        {
+          "caller": "LinuxRegulatorEnable",
+          "callee": "regulator_is_enabled",
+          "lineNumber": 110
+        },
+        {
+          "caller": "LinuxRegulatorDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 121
+        },
+        {
+          "caller": "LinuxRegulatorDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 127
+        },
+        {
+          "caller": "LinuxRegulatorDisable",
+          "callee": "regulator_disable",
+          "lineNumber": 130
+        },
+        {
+          "caller": "LinuxRegulatorDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 131
+        },
+        {
+          "caller": "LinuxRegulatorDisable",
+          "callee": "regulator_is_enabled",
+          "lineNumber": 135
+        },
+        {
+          "caller": "LinuxRegulatorForceDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 146
+        },
+        {
+          "caller": "LinuxRegulatorForceDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 152
+        },
+        {
+          "caller": "LinuxRegulatorForceDisable",
+          "callee": "regulator_force_disable",
+          "lineNumber": 155
+        },
+        {
+          "caller": "LinuxRegulatorForceDisable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 156
+        },
+        {
+          "caller": "LinuxRegulatorForceDisable",
+          "callee": "HDF_LOGI",
+          "lineNumber": 161
+        },
+        {
+          "caller": "LinuxRegulatorSetVoltage",
+          "callee": "HDF_LOGE",
+          "lineNumber": 168
+        },
+        {
+          "caller": "LinuxRegulatorSetVoltage",
+          "callee": "HDF_LOGE",
+          "lineNumber": 174
+        },
+        {
+          "caller": "LinuxRegulatorSetVoltage",
+          "callee": "regulator_set_voltage",
+          "lineNumber": 177
+        },
+        {
+          "caller": "LinuxRegulatorSetVoltage",
+          "callee": "HDF_LOGE",
+          "lineNumber": 178
+        },
+        {
+          "caller": "LinuxRegulatorGetVoltage",
+          "callee": "HDF_LOGE",
+          "lineNumber": 188
+        },
+        {
+          "caller": "LinuxRegulatorGetVoltage",
+          "callee": "HDF_LOGE",
+          "lineNumber": 194
+        },
+        {
+          "caller": "LinuxRegulatorGetVoltage",
+          "callee": "regulator_get_voltage",
+          "lineNumber": 197
+        },
+        {
+          "caller": "LinuxRegulatorGetVoltage",
+          "callee": "HDF_LOGE",
+          "lineNumber": 199
+        },
+        {
+          "caller": "LinuxRegulatorSetCurrent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 210
+        },
+        {
+          "caller": "LinuxRegulatorSetCurrent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 216
+        },
+        {
+          "caller": "LinuxRegulatorSetCurrent",
+          "callee": "regulator_set_current_limit",
+          "lineNumber": 219
+        },
+        {
+          "caller": "LinuxRegulatorSetCurrent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 220
+        },
+        {
+          "caller": "LinuxRegulatorGetCurrent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 229
+        },
+        {
+          "caller": "LinuxRegulatorGetCurrent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 235
+        },
+        {
+          "caller": "LinuxRegulatorGetCurrent",
+          "callee": "regulator_get_current_limit",
+          "lineNumber": 238
+        },
+        {
+          "caller": "LinuxRegulatorGetCurrent",
+          "callee": "HDF_LOGE",
+          "lineNumber": 240
+        },
+        {
+          "caller": "LinuxRegulatorGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 251
+        },
+        {
+          "caller": "LinuxRegulatorGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 256
+        },
+        {
+          "caller": "LinuxRegulatorGetStatus",
+          "callee": "regulator_is_enabled",
+          "lineNumber": 260
+        },
+        {
+          "caller": "LinuxRegulatorSetConsumerDev",
+          "callee": "HDF_LOGE",
+          "lineNumber": 286
+        },
+        {
+          "caller": "LinuxRegulatorReadHcs",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 305
+        },
+        {
+          "caller": "LinuxRegulatorReadHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 307
+        },
+        {
+          "caller": "LinuxRegulatorReadHcs",
+          "callee": "GetString",
+          "lineNumber": 311
+        },
+        {
+          "caller": "LinuxRegulatorReadHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 313
+        },
+        {
+          "caller": "LinuxRegulatorReadHcs",
+          "callee": "HDF_LOGD",
+          "lineNumber": 316
+        },
+        {
+          "caller": "LinuxRegulatorReadHcs",
+          "callee": "GetUint8",
+          "lineNumber": 318
+        },
+        {
+          "caller": "LinuxRegulatorReadHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 320
+        },
+        {
+          "caller": "LinuxRegulatorReadHcs",
+          "callee": "GetUint32",
+          "lineNumber": 324
+        },
+        {
+          "caller": "LinuxRegulatorReadHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 326
+        },
+        {
+          "caller": "LinuxRegulatorReadHcs",
+          "callee": "GetUint32",
+          "lineNumber": 330
+        },
+        {
+          "caller": "LinuxRegulatorReadHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 332
+        },
+        {
+          "caller": "LinuxRegulatorReadHcs",
+          "callee": "GetUint32",
+          "lineNumber": 336
+        },
+        {
+          "caller": "LinuxRegulatorReadHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 338
+        },
+        {
+          "caller": "LinuxRegulatorReadHcs",
+          "callee": "GetUint32",
+          "lineNumber": 342
+        },
+        {
+          "caller": "LinuxRegulatorReadHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 344
+        },
+        {
+          "caller": "LinuxRegulatorReadHcs",
+          "callee": "HDF_LOGI",
+          "lineNumber": 351
+        },
+        {
+          "caller": "LinuxRegulatorReadAdapterHcs",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 364
+        },
+        {
+          "caller": "LinuxRegulatorReadAdapterHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 366
+        },
+        {
+          "caller": "LinuxRegulatorReadAdapterHcs",
+          "callee": "GetString",
+          "lineNumber": 370
+        },
+        {
+          "caller": "LinuxRegulatorReadAdapterHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 372
+        },
+        {
+          "caller": "LinuxRegulatorReadAdapterHcs",
+          "callee": "HDF_LOGI",
+          "lineNumber": 375
+        },
+        {
+          "caller": "LinuxRegulatorReadAdapterHcs",
+          "callee": "GetString",
+          "lineNumber": 377
+        },
+        {
+          "caller": "LinuxRegulatorReadAdapterHcs",
+          "callee": "HDF_LOGE",
+          "lineNumber": 379
+        },
+        {
+          "caller": "LinuxRegulatorReadAdapterHcs",
+          "callee": "HDF_LOGI",
+          "lineNumber": 382
+        },
+        {
+          "caller": "LinuxRegulatorParseAndInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 395
+        },
+        {
+          "caller": "LinuxRegulatorParseAndInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 397
+        },
+        {
+          "caller": "LinuxRegulatorParseAndInit",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 401
+        },
+        {
+          "caller": "LinuxRegulatorParseAndInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 403
+        },
+        {
+          "caller": "LinuxRegulatorParseAndInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 404
+        },
+        {
+          "caller": "LinuxRegulatorParseAndInit",
+          "callee": "LinuxRegulatorReadHcs",
+          "lineNumber": 410
+        },
+        {
+          "caller": "LinuxRegulatorParseAndInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 412
+        },
+        {
+          "caller": "LinuxRegulatorParseAndInit",
+          "callee": "LinuxRegulatorReadAdapterHcs",
+          "lineNumber": 416
+        },
+        {
+          "caller": "LinuxRegulatorParseAndInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 418
+        },
+        {
+          "caller": "LinuxRegulatorParseAndInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 422
+        },
+        {
+          "caller": "LinuxRegulatorParseAndInit",
+          "callee": "RegulatorNodeAdd",
+          "lineNumber": 431
+        },
+        {
+          "caller": "LinuxRegulatorParseAndInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 433
+        },
+        {
+          "caller": "LinuxRegulatorParseAndInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 439
+        },
+        {
+          "caller": "LinuxRegulatorParseAndInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 440
+        },
+        {
+          "caller": "LinuxRegulatorParseAndInit",
+          "callee": "OsalMemFree",
+          "lineNumber": 442
+        },
+        {
+          "caller": "LinuxRegulatorInit",
+          "callee": "RegulatorAdapterConsumerInit",
+          "lineNumber": 454
+        },
+        {
+          "caller": "LinuxRegulatorInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 457
+        },
+        {
+          "caller": "LinuxRegulatorInit",
+          "callee": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "lineNumber": 461
+        },
+        {
+          "caller": "LinuxRegulatorInit",
+          "callee": "LinuxRegulatorParseAndInit",
+          "lineNumber": 462
+        },
+        {
+          "caller": "LinuxRegulatorInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 464
+        },
+        {
+          "caller": "LinuxRegulatorParseAndRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 476
+        },
+        {
+          "caller": "LinuxRegulatorParseAndRelease",
+          "callee": "DeviceResourceGetIfaceInstance",
+          "lineNumber": 478
+        },
+        {
+          "caller": "LinuxRegulatorParseAndRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 480
+        },
+        {
+          "caller": "LinuxRegulatorParseAndRelease",
+          "callee": "GetString",
+          "lineNumber": 485
+        },
+        {
+          "caller": "LinuxRegulatorParseAndRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 487
+        },
+        {
+          "caller": "LinuxRegulatorParseAndRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 491
+        },
+        {
+          "caller": "LinuxRegulatorParseAndRelease",
+          "callee": "RegulatorNodeRemove",
+          "lineNumber": 493
+        },
+        {
+          "caller": "LinuxRegulatorParseAndRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 495
+        },
+        {
+          "caller": "LinuxRegulatorParseAndRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 498
+        },
+        {
+          "caller": "LinuxRegulatorRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 504
+        },
+        {
+          "caller": "LinuxRegulatorRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 506
+        },
+        {
+          "caller": "LinuxRegulatorRelease",
+          "callee": "DEV_RES_NODE_FOR_EACH_CHILD_NODE",
+          "lineNumber": 511
+        },
+        {
+          "caller": "LinuxRegulatorRelease",
+          "callee": "LinuxRegulatorParseAndRelease",
+          "lineNumber": 512
+        },
+        {
+          "caller": "LinuxRegulatorRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 514
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 4,
+        "functionCount": 19,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/platform/regulator/regulator_adapter.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 29,
+      "nonEmptyLines": 26,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/platform/regulator/regulator_adapter_consumer.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 103,
+      "nonEmptyLines": 90,
+      "functions": [
+        {
+          "name": "RegulatorAdapterConsumerDevRelease",
+          "startLine": 26,
+          "endLine": 29,
+          "params": [
+            "dev"
+          ]
+        },
+        {
+          "name": "RegulatorAdapterConsumerPlatformProbe",
+          "startLine": 39,
+          "endLine": 49,
+          "params": [
+            "platform_dev"
+          ]
+        },
+        {
+          "name": "RegulatorAdapterConsumerPlatformRemove",
+          "startLine": 51,
+          "endLine": 59,
+          "params": [
+            "platform_dev"
+          ]
+        },
+        {
+          "name": "RegulatorAdapterConsumerInit",
+          "startLine": 70,
+          "endLine": 82,
+          "params": []
+        },
+        {
+          "name": "RegulatorAdapterConsumerModuleInit",
+          "startLine": 84,
+          "endLine": 95,
+          "params": []
+        },
+        {
+          "name": "RegulatorAdapterConsumerExit",
+          "startLine": 96,
+          "endLine": 100,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "platform_device",
+          "startLine": 31,
+          "endLine": 31,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "platform_driver",
+          "startLine": 61,
+          "endLine": 61,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "platform_device",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "platform_driver",
+          "line": 61,
+          "isDefault": false
+        },
+        {
+          "name": "RegulatorAdapterConsumerInit",
+          "line": 70,
+          "isDefault": false
+        },
+        {
+          "name": "RegulatorAdapterConsumerModuleInit",
+          "line": 84,
+          "isDefault": false
+        },
+        {
+          "name": "RegulatorAdapterConsumerExit",
+          "line": 96,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "RegulatorAdapterConsumerPlatformProbe",
+          "callee": "LinuxRegulatorSetConsumerDev",
+          "lineNumber": 42
+        },
+        {
+          "caller": "RegulatorAdapterConsumerPlatformProbe",
+          "callee": "HDF_LOGI",
+          "lineNumber": 43
+        },
+        {
+          "caller": "RegulatorAdapterConsumerPlatformProbe",
+          "callee": "HDF_LOGE",
+          "lineNumber": 47
+        },
+        {
+          "caller": "RegulatorAdapterConsumerPlatformRemove",
+          "callee": "HDF_LOGE",
+          "lineNumber": 54
+        },
+        {
+          "caller": "RegulatorAdapterConsumerPlatformRemove",
+          "callee": "HDF_LOGI",
+          "lineNumber": 57
+        },
+        {
+          "caller": "RegulatorAdapterConsumerInit",
+          "callee": "platform_device_register",
+          "lineNumber": 74
+        },
+        {
+          "caller": "RegulatorAdapterConsumerInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 76
+        },
+        {
+          "caller": "RegulatorAdapterConsumerInit",
+          "callee": "platform_driver_register",
+          "lineNumber": 80
+        },
+        {
+          "caller": "RegulatorAdapterConsumerModuleInit",
+          "callee": "platform_device_register",
+          "lineNumber": 88
+        },
+        {
+          "caller": "RegulatorAdapterConsumerModuleInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 90
+        },
+        {
+          "caller": "RegulatorAdapterConsumerModuleInit",
+          "callee": "platform_driver_register",
+          "lineNumber": 93
+        },
+        {
+          "caller": "RegulatorAdapterConsumerExit",
+          "callee": "platform_device_unregister",
+          "lineNumber": 98
+        },
+        {
+          "caller": "RegulatorAdapterConsumerExit",
+          "callee": "platform_driver_unregister",
+          "lineNumber": 99
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 5,
+        "functionCount": 6,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "adapter/khdf/linux/platform/regulator/regulator_adapter_consumer.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

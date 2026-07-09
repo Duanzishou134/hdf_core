@@ -1,0 +1,122 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/test/unittest/platform/entry/hdf_pcie_bus_entry_test.c",
+      "type": "file",
+      "name": "hdf_pcie_bus_entry_test.c",
+      "filePath": "framework/test/unittest/platform/entry/hdf_pcie_bus_entry_test.c",
+      "summary": "PCIe总线测试入口文件，提供PCIe总线模块统一测试用例的注册和调度入口。",
+      "tags": [
+        "test",
+        "unit-test",
+        "pcie",
+        "entry-point"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/entry/hdf_pcie_bus_entry_test.c:HdfPcieBusUnitTestEntry",
+      "type": "function",
+      "name": "HdfPcieBusUnitTestEntry",
+      "filePath": "framework/test/unittest/platform/entry/hdf_pcie_bus_entry_test.c",
+      "lineRange": [
+        15,
+        24
+      ],
+      "summary": "测试/检查函数，验证设备状态或数据有效性的条件判断逻辑。",
+      "tags": [
+        "validation",
+        "check"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/entry/hdf_pcie_entry_test.c",
+      "type": "file",
+      "name": "hdf_pcie_entry_test.c",
+      "filePath": "framework/test/unittest/platform/entry/hdf_pcie_entry_test.c",
+      "summary": "PCIe设备测试入口文件，提供PCIe设备模块统一测试用例的注册和调度入口。",
+      "tags": [
+        "test",
+        "unit-test",
+        "pcie",
+        "entry-point"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/test/unittest/platform/entry/hdf_pcie_entry_test.c:HdfPcieUnitTestEntry",
+      "type": "function",
+      "name": "HdfPcieUnitTestEntry",
+      "filePath": "framework/test/unittest/platform/entry/hdf_pcie_entry_test.c",
+      "lineRange": [
+        15,
+        25
+      ],
+      "summary": "测试/检查函数，验证设备状态或数据有效性的条件判断逻辑。",
+      "tags": [
+        "validation",
+        "check"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/test/unittest/platform/entry/hdf_pcie_entry_test.h",
+      "type": "file",
+      "name": "hdf_pcie_entry_test.h",
+      "filePath": "framework/test/unittest/platform/entry/hdf_pcie_entry_test.h",
+      "summary": "PCIe测试入口头文件，声明测试注册函数。",
+      "tags": [
+        "test",
+        "unit-test",
+        "pcie",
+        "header"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/test/unittest/platform/entry/hdf_pcie_bus_entry_test.c",
+      "target": "function:framework/test/unittest/platform/entry/hdf_pcie_bus_entry_test.c:HdfPcieBusUnitTestEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/entry/hdf_pcie_bus_entry_test.c",
+      "target": "function:framework/test/unittest/platform/entry/hdf_pcie_bus_entry_test.c:HdfPcieBusUnitTestEntry",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/entry/hdf_pcie_bus_entry_test.c",
+      "target": "file:framework/test/unittest/platform/entry/hdf_pcie_entry_test.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/test/unittest/platform/entry/hdf_pcie_entry_test.c",
+      "target": "function:framework/test/unittest/platform/entry/hdf_pcie_entry_test.c:HdfPcieUnitTestEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/test/unittest/platform/entry/hdf_pcie_entry_test.c",
+      "target": "function:framework/test/unittest/platform/entry/hdf_pcie_entry_test.c:HdfPcieUnitTestEntry",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/test/unittest/platform/entry/hdf_pcie_entry_test.c",
+      "target": "file:framework/test/unittest/platform/entry/hdf_pcie_entry_test.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

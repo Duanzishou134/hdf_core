@@ -1,0 +1,938 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "adapter/uhdf2/security/src/hdf_security.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 251,
+      "nonEmptyLines": 229,
+      "functions": [
+        {
+          "name": "InitStrToIndexMap",
+          "startLine": 88,
+          "endLine": 94,
+          "params": []
+        },
+        {
+          "name": "HdfSetBit",
+          "startLine": 96,
+          "endLine": 101,
+          "params": [
+            "nr",
+            "addr"
+          ]
+        },
+        {
+          "name": "HdfGetRandom",
+          "startLine": 103,
+          "endLine": 110,
+          "params": [
+            "numBytes",
+            "random"
+          ]
+        },
+        {
+          "name": "HdfCalculatePerms",
+          "startLine": 112,
+          "endLine": 121,
+          "params": [
+            "permStr",
+            "perms"
+          ]
+        },
+        {
+          "name": "HdfSecCheckParameters",
+          "startLine": 123,
+          "endLine": 135,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "HdfUpdateSecurityId",
+          "startLine": 137,
+          "endLine": 186,
+          "params": [
+            "id",
+            "perms",
+            "isSetCurrentSecId"
+          ]
+        },
+        {
+          "name": "HdfRegisterSecurityId",
+          "startLine": 188,
+          "endLine": 191,
+          "params": [
+            "id",
+            "perm"
+          ]
+        },
+        {
+          "name": "HdfRegisterAllDevSecId",
+          "startLine": 193,
+          "endLine": 235,
+          "params": [
+            "hostRoot"
+          ]
+        },
+        {
+          "name": "HdfSetCurrentHostSecurity",
+          "startLine": 237,
+          "endLine": 240,
+          "params": [
+            "hostName",
+            "procId"
+          ]
+        },
+        {
+          "name": "HdfDelSecurity",
+          "startLine": 242,
+          "endLine": 251,
+          "params": [
+            "hostName"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfRegisterAllDevSecId",
+          "line": 193,
+          "isDefault": false
+        },
+        {
+          "name": "HdfSetCurrentHostSecurity",
+          "line": 237,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDelSecurity",
+          "line": 242,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "InitStrToIndexMap",
+          "callee": "MapInit",
+          "lineNumber": 90
+        },
+        {
+          "caller": "InitStrToIndexMap",
+          "callee": "MapSet",
+          "lineNumber": 92
+        },
+        {
+          "caller": "HdfSetBit",
+          "callee": "BIT_MASK",
+          "lineNumber": 98
+        },
+        {
+          "caller": "HdfSetBit",
+          "callee": "BIT_WORD",
+          "lineNumber": 99
+        },
+        {
+          "caller": "HdfGetRandom",
+          "callee": "RAND_bytes",
+          "lineNumber": 105
+        },
+        {
+          "caller": "HdfGetRandom",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "HdfCalculatePerms",
+          "callee": "MapGet",
+          "lineNumber": 115
+        },
+        {
+          "caller": "HdfCalculatePerms",
+          "callee": "HDF_LOGE",
+          "lineNumber": 117
+        },
+        {
+          "caller": "HdfCalculatePerms",
+          "callee": "HdfSetBit",
+          "lineNumber": 120
+        },
+        {
+          "caller": "HdfSecCheckParameters",
+          "callee": "HDF_LOGE",
+          "lineNumber": 126
+        },
+        {
+          "caller": "HdfSecCheckParameters",
+          "callee": "strlen",
+          "lineNumber": 129
+        },
+        {
+          "caller": "HdfSecCheckParameters",
+          "callee": "HDF_LOGE",
+          "lineNumber": 131
+        },
+        {
+          "caller": "HdfUpdateSecurityId",
+          "callee": "HdfSecCheckParameters",
+          "lineNumber": 139
+        },
+        {
+          "caller": "HdfUpdateSecurityId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 140
+        },
+        {
+          "caller": "HdfUpdateSecurityId",
+          "callee": "strncpy_s",
+          "lineNumber": 147
+        },
+        {
+          "caller": "HdfUpdateSecurityId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 149
+        },
+        {
+          "caller": "HdfUpdateSecurityId",
+          "callee": "realpath",
+          "lineNumber": 155
+        },
+        {
+          "caller": "HdfUpdateSecurityId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 156
+        },
+        {
+          "caller": "HdfUpdateSecurityId",
+          "callee": "fopen",
+          "lineNumber": 159
+        },
+        {
+          "caller": "HdfUpdateSecurityId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 161
+        },
+        {
+          "caller": "HdfUpdateSecurityId",
+          "callee": "fileno",
+          "lineNumber": 164
+        },
+        {
+          "caller": "HdfUpdateSecurityId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 166
+        },
+        {
+          "caller": "HdfUpdateSecurityId",
+          "callee": "fclose",
+          "lineNumber": 167
+        },
+        {
+          "caller": "HdfUpdateSecurityId",
+          "callee": "ioctl",
+          "lineNumber": 172
+        },
+        {
+          "caller": "HdfUpdateSecurityId",
+          "callee": "ioctl",
+          "lineNumber": 174
+        },
+        {
+          "caller": "HdfUpdateSecurityId",
+          "callee": "ioctl",
+          "lineNumber": 176
+        },
+        {
+          "caller": "HdfUpdateSecurityId",
+          "callee": "fclose",
+          "lineNumber": 179
+        },
+        {
+          "caller": "HdfUpdateSecurityId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 182
+        },
+        {
+          "caller": "HdfRegisterSecurityId",
+          "callee": "HdfUpdateSecurityId",
+          "lineNumber": 190
+        },
+        {
+          "caller": "HdfRegisterAllDevSecId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 196
+        },
+        {
+          "caller": "HdfRegisterAllDevSecId",
+          "callee": "HdfGetRandom",
+          "lineNumber": 201
+        },
+        {
+          "caller": "HdfRegisterAllDevSecId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 203
+        },
+        {
+          "caller": "HdfRegisterAllDevSecId",
+          "callee": "InitStrToIndexMap",
+          "lineNumber": 207
+        },
+        {
+          "caller": "HdfRegisterAllDevSecId",
+          "callee": "HcsGetElemNum",
+          "lineNumber": 215
+        },
+        {
+          "caller": "HdfRegisterAllDevSecId",
+          "callee": "HDF_LOGD",
+          "lineNumber": 216
+        },
+        {
+          "caller": "HdfRegisterAllDevSecId",
+          "callee": "HcsGetStringArrayElem",
+          "lineNumber": 218
+        },
+        {
+          "caller": "HdfRegisterAllDevSecId",
+          "callee": "HdfCalculatePerms",
+          "lineNumber": 219
+        },
+        {
+          "caller": "HdfRegisterAllDevSecId",
+          "callee": "HcsGetString",
+          "lineNumber": 227
+        },
+        {
+          "caller": "HdfRegisterAllDevSecId",
+          "callee": "HdfRegisterSecurityId",
+          "lineNumber": 228
+        },
+        {
+          "caller": "HdfRegisterAllDevSecId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 230
+        },
+        {
+          "caller": "HdfSetCurrentHostSecurity",
+          "callee": "HdfUpdateSecurityId",
+          "lineNumber": 239
+        },
+        {
+          "caller": "HdfDelSecurity",
+          "callee": "HdfUpdateSecurityId",
+          "lineNumber": 247
+        },
+        {
+          "caller": "HdfDelSecurity",
+          "callee": "HDF_LOGE",
+          "lineNumber": 249
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 10,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/uhdf2/shared/include/dev_attribute_serialize.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 28,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/uhdf2/shared/src/dev_attribute_serialize.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 165,
+      "nonEmptyLines": 145,
+      "functions": [
+        {
+          "name": "DeviceAttributeSerialize",
+          "startLine": 26,
+          "endLine": 54,
+          "params": [
+            "attribute",
+            "sbuf"
+          ]
+        },
+        {
+          "name": "DeviceAttributeSet",
+          "startLine": 56,
+          "endLine": 114,
+          "params": [
+            "attribute",
+            "sbuf"
+          ]
+        },
+        {
+          "name": "DeviceSerializedAttributeRelease",
+          "startLine": 146,
+          "endLine": 165,
+          "params": [
+            "attribute"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DeviceAttributeSerialize",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceSerializedAttributeRelease",
+          "line": 146,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DeviceAttributeSerialize",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 32
+        },
+        {
+          "caller": "DeviceAttributeSerialize",
+          "callee": "HdfSbufWriteUint16",
+          "lineNumber": 33
+        },
+        {
+          "caller": "DeviceAttributeSerialize",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 34
+        },
+        {
+          "caller": "DeviceAttributeSerialize",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 35
+        },
+        {
+          "caller": "DeviceAttributeSerialize",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 36
+        },
+        {
+          "caller": "DeviceAttributeSerialize",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 41
+        },
+        {
+          "caller": "DeviceAttributeSerialize",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 42
+        },
+        {
+          "caller": "DeviceAttributeSerialize",
+          "callee": "HDF_LOGE",
+          "lineNumber": 43
+        },
+        {
+          "caller": "DeviceAttributeSerialize",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 47
+        },
+        {
+          "caller": "DeviceAttributeSerialize",
+          "callee": "HDF_LOGE",
+          "lineNumber": 48
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 58
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "HDF_LOGE",
+          "lineNumber": 60
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "strlen",
+          "lineNumber": 63
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "HDF_LOGE",
+          "lineNumber": 64
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "strlen",
+          "lineNumber": 64
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "strdup",
+          "lineNumber": 67
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "HDF_LOGE",
+          "lineNumber": 69
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 73
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "HDF_LOGE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "strdup",
+          "lineNumber": 78
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "HDF_LOGE",
+          "lineNumber": 80
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 84
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "HDF_LOGE",
+          "lineNumber": 86
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "strdup",
+          "lineNumber": 89
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "HDF_LOGE",
+          "lineNumber": 91
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 96
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "HDF_LOGE",
+          "lineNumber": 97
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 101
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "HDF_LOGE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "strdup",
+          "lineNumber": 106
+        },
+        {
+          "caller": "DeviceAttributeSet",
+          "callee": "HDF_LOGE",
+          "lineNumber": 108
+        },
+        {
+          "caller": "DeviceSerializedAttributeRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 153
+        },
+        {
+          "caller": "DeviceSerializedAttributeRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 156
+        },
+        {
+          "caller": "DeviceSerializedAttributeRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 159
+        },
+        {
+          "caller": "DeviceSerializedAttributeRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 162
+        },
+        {
+          "caller": "DeviceSerializedAttributeRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 164
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/uhdf2/shared/src/hcb_config_entry.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 79,
+      "nonEmptyLines": 68,
+      "functions": [
+        {
+          "name": "GetProductName",
+          "startLine": 34,
+          "endLine": 37,
+          "params": [
+            "name",
+            "maxLen"
+          ]
+        },
+        {
+          "name": "GetConfigFilePath",
+          "startLine": 39,
+          "endLine": 59,
+          "params": [
+            "productName",
+            "configPath",
+            "configPathLen"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GetProductName",
+          "callee": "strcpy_s",
+          "lineNumber": 36
+        },
+        {
+          "caller": "GetConfigFilePath",
+          "callee": "sprintf_s",
+          "lineNumber": 48
+        },
+        {
+          "caller": "GetConfigFilePath",
+          "callee": "HDF_LOGE",
+          "lineNumber": 49
+        },
+        {
+          "caller": "GetConfigFilePath",
+          "callee": "access",
+          "lineNumber": 53
+        },
+        {
+          "caller": "GetConfigFilePath",
+          "callee": "HDF_LOGD",
+          "lineNumber": 56
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/uhdf2/shared/test/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 41,
+      "nonEmptyLines": 35,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/shared/test/dev_attribute_serialize_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 301,
+      "nonEmptyLines": 253,
+      "functions": [
+        {
+          "name": "SetUpTestCase",
+          "startLine": 25,
+          "endLine": 25,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 26,
+          "endLine": 26,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "DevAttributeSerializeTest",
+          "startLine": 23,
+          "endLine": 30,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetUpTestCase",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "DevAttributeSerializeTest",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "adapter/uhdf2/test/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 72,
+      "nonEmptyLines": 68,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/test/fuzztest/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 11,
+      "nonEmptyLines": 10,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/test/resource/audio/audiofile/audiorendertest.wav",
+      "language": "wav",
+      "fileCategory": "code",
+      "totalLines": 4215,
+      "nonEmptyLines": 4202,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/test/resource/audio/audiofile/lowlatencyrendertest.wav",
+      "language": "wav",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 25,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/test/resource/audio/ohos_test.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 29,
+      "nonEmptyLines": 25,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/test/resource/config/ohos_test.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 22,
+      "nonEmptyLines": 19,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/test/resource/load_vdi/arch32/ohos_test.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 24,
+      "nonEmptyLines": 21,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/test/resource/load_vdi/arch64/ohos_test.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 24,
+      "nonEmptyLines": 21,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/test/resource/manager/ohos_test.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 22,
+      "nonEmptyLines": 19,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/test/resource/osal/ohos_test.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 22,
+      "nonEmptyLines": 19,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/test/resource/platform/ohos_test.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 22,
+      "nonEmptyLines": 19,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/test/resource/wlan/ohos_test.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 32,
+      "nonEmptyLines": 29,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/test/unittest/config/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 39,
+      "nonEmptyLines": 35,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/test/unittest/load_vdi/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 86,
+      "nonEmptyLines": 76,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/test/unittest/manager/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 216,
+      "nonEmptyLines": 202,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/test/unittest/osal/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 87,
+      "nonEmptyLines": 79,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/test/unittest/platform/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 72,
+      "nonEmptyLines": 67,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/test/unittest/platform/i2c/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 27,
+      "nonEmptyLines": 24,
+      "metrics": {}
+    },
+    {
+      "path": "adapter/uhdf2/test/unittest/platform/i2c/ui2c_test.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 76,
+      "nonEmptyLines": 63,
+      "functions": [
+        {
+          "name": "SetUpTestCase",
+          "startLine": 31,
+          "endLine": 31,
+          "params": []
+        },
+        {
+          "name": "TearDownTestCase",
+          "startLine": 32,
+          "endLine": 32,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "I2cTest",
+          "startLine": 29,
+          "endLine": 35,
+          "methods": [
+            "SetUpTestCase",
+            "TearDownTestCase",
+            "SetUp",
+            "TearDown"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SetUpTestCase",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "TearDownTestCase",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "SetUp",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "TearDown",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "I2cTest",
+          "line": 29,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    }
+  ]
+}

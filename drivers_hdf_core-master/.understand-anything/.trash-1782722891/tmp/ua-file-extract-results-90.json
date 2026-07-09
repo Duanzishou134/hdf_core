@@ -1,0 +1,2162 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/support/platform/src/uart/uart_service.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 184,
+      "nonEmptyLines": 156,
+      "functions": [
+        {
+          "name": "UartIoRead",
+          "startLine": 17,
+          "endLine": 54,
+          "params": [
+            "host",
+            "data",
+            "reply"
+          ]
+        },
+        {
+          "name": "UartIoWrite",
+          "startLine": 56,
+          "endLine": 66,
+          "params": [
+            "host",
+            "data"
+          ]
+        },
+        {
+          "name": "UartIoGetBaud",
+          "startLine": 68,
+          "endLine": 83,
+          "params": [
+            "host",
+            "reply"
+          ]
+        },
+        {
+          "name": "UartIoSetBaud",
+          "startLine": 85,
+          "endLine": 94,
+          "params": [
+            "host",
+            "data"
+          ]
+        },
+        {
+          "name": "UartIoGetAttribute",
+          "startLine": 96,
+          "endLine": 110,
+          "params": [
+            "host",
+            "reply"
+          ]
+        },
+        {
+          "name": "UartIoSetAttribute",
+          "startLine": 112,
+          "endLine": 128,
+          "params": [
+            "host",
+            "data"
+          ]
+        },
+        {
+          "name": "UartIoSetTransMode",
+          "startLine": 130,
+          "endLine": 139,
+          "params": [
+            "host",
+            "data"
+          ]
+        },
+        {
+          "name": "UartIoDispatch",
+          "startLine": 141,
+          "endLine": 184,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "UartIoDispatch",
+          "line": 141,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "UartIoRead",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 23
+        },
+        {
+          "caller": "UartIoRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 24
+        },
+        {
+          "caller": "UartIoRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 29
+        },
+        {
+          "caller": "UartIoRead",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 33
+        },
+        {
+          "caller": "UartIoRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 35
+        },
+        {
+          "caller": "UartIoRead",
+          "callee": "UartHostRead",
+          "lineNumber": 39
+        },
+        {
+          "caller": "UartIoRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 41
+        },
+        {
+          "caller": "UartIoRead",
+          "callee": "OsalMemFree",
+          "lineNumber": 42
+        },
+        {
+          "caller": "UartIoRead",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 46
+        },
+        {
+          "caller": "UartIoRead",
+          "callee": "HDF_LOGE",
+          "lineNumber": 47
+        },
+        {
+          "caller": "UartIoRead",
+          "callee": "OsalMemFree",
+          "lineNumber": 48
+        },
+        {
+          "caller": "UartIoRead",
+          "callee": "OsalMemFree",
+          "lineNumber": 52
+        },
+        {
+          "caller": "UartIoWrite",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 61
+        },
+        {
+          "caller": "UartIoWrite",
+          "callee": "HDF_LOGE",
+          "lineNumber": 62
+        },
+        {
+          "caller": "UartIoWrite",
+          "callee": "UartHostWrite",
+          "lineNumber": 65
+        },
+        {
+          "caller": "UartIoGetBaud",
+          "callee": "UartHostGetBaud",
+          "lineNumber": 73
+        },
+        {
+          "caller": "UartIoGetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "UartIoGetBaud",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 78
+        },
+        {
+          "caller": "UartIoGetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 79
+        },
+        {
+          "caller": "UartIoSetBaud",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 89
+        },
+        {
+          "caller": "UartIoSetBaud",
+          "callee": "HDF_LOGE",
+          "lineNumber": 90
+        },
+        {
+          "caller": "UartIoSetBaud",
+          "callee": "UartHostSetBaud",
+          "lineNumber": 93
+        },
+        {
+          "caller": "UartIoGetAttribute",
+          "callee": "UartHostGetAttribute",
+          "lineNumber": 100
+        },
+        {
+          "caller": "UartIoGetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 102
+        },
+        {
+          "caller": "UartIoGetAttribute",
+          "callee": "HdfSbufWriteBuffer",
+          "lineNumber": 105
+        },
+        {
+          "caller": "UartIoGetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "UartIoSetAttribute",
+          "callee": "HdfSbufReadBuffer",
+          "lineNumber": 117
+        },
+        {
+          "caller": "UartIoSetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 118
+        },
+        {
+          "caller": "UartIoSetAttribute",
+          "callee": "HDF_LOGE",
+          "lineNumber": 123
+        },
+        {
+          "caller": "UartIoSetAttribute",
+          "callee": "UartHostSetAttribute",
+          "lineNumber": 127
+        },
+        {
+          "caller": "UartIoSetTransMode",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 134
+        },
+        {
+          "caller": "UartIoSetTransMode",
+          "callee": "HDF_LOGE",
+          "lineNumber": 135
+        },
+        {
+          "caller": "UartIoSetTransMode",
+          "callee": "UartHostSetTransMode",
+          "lineNumber": 138
+        },
+        {
+          "caller": "UartIoDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 146
+        },
+        {
+          "caller": "UartIoDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 151
+        },
+        {
+          "caller": "UartIoDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 156
+        },
+        {
+          "caller": "UartIoDispatch",
+          "callee": "UartHostRequest",
+          "lineNumber": 163
+        },
+        {
+          "caller": "UartIoDispatch",
+          "callee": "UartHostRelease",
+          "lineNumber": 165
+        },
+        {
+          "caller": "UartIoDispatch",
+          "callee": "UartIoRead",
+          "lineNumber": 167
+        },
+        {
+          "caller": "UartIoDispatch",
+          "callee": "UartIoWrite",
+          "lineNumber": 169
+        },
+        {
+          "caller": "UartIoDispatch",
+          "callee": "UartIoGetBaud",
+          "lineNumber": 171
+        },
+        {
+          "caller": "UartIoDispatch",
+          "callee": "UartIoSetBaud",
+          "lineNumber": 173
+        },
+        {
+          "caller": "UartIoDispatch",
+          "callee": "UartIoGetAttribute",
+          "lineNumber": 175
+        },
+        {
+          "caller": "UartIoDispatch",
+          "callee": "UartIoSetAttribute",
+          "lineNumber": 177
+        },
+        {
+          "caller": "UartIoDispatch",
+          "callee": "UartIoSetTransMode",
+          "lineNumber": 179
+        },
+        {
+          "caller": "UartIoDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 181
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 8,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/src/watchdog/watchdog_core.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 371,
+      "nonEmptyLines": 326,
+      "functions": [
+        {
+          "name": "WatchdogCntlrAdd",
+          "startLine": 20,
+          "endLine": 47,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "WatchdogCntlrRemove",
+          "startLine": 49,
+          "endLine": 63,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "WatchdogGetPrivData",
+          "startLine": 65,
+          "endLine": 75,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "WatchdogReleasePriv",
+          "startLine": 77,
+          "endLine": 87,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "WatchdogCntlrGetStatus",
+          "startLine": 89,
+          "endLine": 119,
+          "params": [
+            "cntlr",
+            "status"
+          ]
+        },
+        {
+          "name": "WatchdogCntlrStart",
+          "startLine": 121,
+          "endLine": 149,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "WatchdogCntlrStop",
+          "startLine": 151,
+          "endLine": 180,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "WatchdogCntlrSetTimeout",
+          "startLine": 182,
+          "endLine": 203,
+          "params": [
+            "cntlr",
+            "seconds"
+          ]
+        },
+        {
+          "name": "WatchdogCntlrGetTimeout",
+          "startLine": 205,
+          "endLine": 230,
+          "params": [
+            "cntlr",
+            "seconds"
+          ]
+        },
+        {
+          "name": "WatchdogCntlrFeed",
+          "startLine": 232,
+          "endLine": 253,
+          "params": [
+            "cntlr"
+          ]
+        },
+        {
+          "name": "WatchdogUserGetPrivData",
+          "startLine": 255,
+          "endLine": 269,
+          "params": [
+            "cntlr",
+            "reply"
+          ]
+        },
+        {
+          "name": "WatchdogUserGetStatus",
+          "startLine": 271,
+          "endLine": 290,
+          "params": [
+            "cntlr",
+            "reply"
+          ]
+        },
+        {
+          "name": "WatchdogUserSetTimeout",
+          "startLine": 292,
+          "endLine": 307,
+          "params": [
+            "cntlr",
+            "data"
+          ]
+        },
+        {
+          "name": "WatchdogUserGetTimeout",
+          "startLine": 309,
+          "endLine": 329,
+          "params": [
+            "cntlr",
+            "reply"
+          ]
+        },
+        {
+          "name": "WatchdogIoDispatch",
+          "startLine": 331,
+          "endLine": 371,
+          "params": [
+            "client",
+            "cmd",
+            "data",
+            "reply"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "WatchdogCntlrAdd",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogCntlrRemove",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogGetPrivData",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogReleasePriv",
+          "line": 77,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogCntlrGetStatus",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogCntlrStart",
+          "line": 121,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogCntlrStop",
+          "line": 151,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogCntlrSetTimeout",
+          "line": 182,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogCntlrGetTimeout",
+          "line": 205,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogCntlrFeed",
+          "line": 232,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "WatchdogCntlrAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 29
+        },
+        {
+          "caller": "WatchdogCntlrAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 34
+        },
+        {
+          "caller": "WatchdogCntlrAdd",
+          "callee": "OsalSpinInit",
+          "lineNumber": 38
+        },
+        {
+          "caller": "WatchdogCntlrAdd",
+          "callee": "HDF_LOGE",
+          "lineNumber": 40
+        },
+        {
+          "caller": "WatchdogCntlrRemove",
+          "callee": "HDF_LOGE",
+          "lineNumber": 52
+        },
+        {
+          "caller": "WatchdogCntlrRemove",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "WatchdogCntlrRemove",
+          "callee": "OsalSpinDestroy",
+          "lineNumber": 62
+        },
+        {
+          "caller": "WatchdogGetPrivData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 68
+        },
+        {
+          "caller": "WatchdogGetPrivData",
+          "callee": "getPriv",
+          "lineNumber": 72
+        },
+        {
+          "caller": "WatchdogReleasePriv",
+          "callee": "HDF_LOGE",
+          "lineNumber": 80
+        },
+        {
+          "caller": "WatchdogReleasePriv",
+          "callee": "releasePriv",
+          "lineNumber": 84
+        },
+        {
+          "caller": "WatchdogCntlrGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 95
+        },
+        {
+          "caller": "WatchdogCntlrGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 99
+        },
+        {
+          "caller": "WatchdogCntlrGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "WatchdogCntlrGetStatus",
+          "callee": "OsalSpinLockIrqSave",
+          "lineNumber": 107
+        },
+        {
+          "caller": "WatchdogCntlrGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 108
+        },
+        {
+          "caller": "WatchdogCntlrGetStatus",
+          "callee": "getStatus",
+          "lineNumber": 111
+        },
+        {
+          "caller": "WatchdogCntlrGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 113
+        },
+        {
+          "caller": "WatchdogCntlrGetStatus",
+          "callee": "OsalSpinUnlockIrqRestore",
+          "lineNumber": 114
+        },
+        {
+          "caller": "WatchdogCntlrGetStatus",
+          "callee": "OsalSpinUnlockIrqRestore",
+          "lineNumber": 117
+        },
+        {
+          "caller": "WatchdogCntlrStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 127
+        },
+        {
+          "caller": "WatchdogCntlrStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 131
+        },
+        {
+          "caller": "WatchdogCntlrStart",
+          "callee": "OsalSpinLockIrqSave",
+          "lineNumber": 135
+        },
+        {
+          "caller": "WatchdogCntlrStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 136
+        },
+        {
+          "caller": "WatchdogCntlrStart",
+          "callee": "start",
+          "lineNumber": 139
+        },
+        {
+          "caller": "WatchdogCntlrStart",
+          "callee": "PlatformTraceStart",
+          "lineNumber": 140
+        },
+        {
+          "caller": "WatchdogCntlrStart",
+          "callee": "PlatformTraceAddUintMsg",
+          "lineNumber": 143
+        },
+        {
+          "caller": "WatchdogCntlrStart",
+          "callee": "PlatformTraceStop",
+          "lineNumber": 145
+        },
+        {
+          "caller": "WatchdogCntlrStart",
+          "callee": "OsalSpinUnlockIrqRestore",
+          "lineNumber": 147
+        },
+        {
+          "caller": "WatchdogCntlrStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 157
+        },
+        {
+          "caller": "WatchdogCntlrStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 161
+        },
+        {
+          "caller": "WatchdogCntlrStop",
+          "callee": "OsalSpinLockIrqSave",
+          "lineNumber": 165
+        },
+        {
+          "caller": "WatchdogCntlrStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 166
+        },
+        {
+          "caller": "WatchdogCntlrStop",
+          "callee": "stop",
+          "lineNumber": 169
+        },
+        {
+          "caller": "WatchdogCntlrStop",
+          "callee": "PlatformTraceStart",
+          "lineNumber": 170
+        },
+        {
+          "caller": "WatchdogCntlrStop",
+          "callee": "PlatformTraceAddUintMsg",
+          "lineNumber": 173
+        },
+        {
+          "caller": "WatchdogCntlrStop",
+          "callee": "PlatformTraceStop",
+          "lineNumber": 175
+        },
+        {
+          "caller": "WatchdogCntlrStop",
+          "callee": "PlatformTraceInfoDump",
+          "lineNumber": 176
+        },
+        {
+          "caller": "WatchdogCntlrStop",
+          "callee": "OsalSpinUnlockIrqRestore",
+          "lineNumber": 178
+        },
+        {
+          "caller": "WatchdogCntlrSetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 188
+        },
+        {
+          "caller": "WatchdogCntlrSetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 192
+        },
+        {
+          "caller": "WatchdogCntlrSetTimeout",
+          "callee": "OsalSpinLockIrqSave",
+          "lineNumber": 196
+        },
+        {
+          "caller": "WatchdogCntlrSetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 197
+        },
+        {
+          "caller": "WatchdogCntlrSetTimeout",
+          "callee": "setTimeout",
+          "lineNumber": 200
+        },
+        {
+          "caller": "WatchdogCntlrSetTimeout",
+          "callee": "OsalSpinUnlockIrqRestore",
+          "lineNumber": 201
+        },
+        {
+          "caller": "WatchdogCntlrGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 211
+        },
+        {
+          "caller": "WatchdogCntlrGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 215
+        },
+        {
+          "caller": "WatchdogCntlrGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 219
+        },
+        {
+          "caller": "WatchdogCntlrGetTimeout",
+          "callee": "OsalSpinLockIrqSave",
+          "lineNumber": 223
+        },
+        {
+          "caller": "WatchdogCntlrGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 224
+        },
+        {
+          "caller": "WatchdogCntlrGetTimeout",
+          "callee": "getTimeout",
+          "lineNumber": 227
+        },
+        {
+          "caller": "WatchdogCntlrGetTimeout",
+          "callee": "OsalSpinUnlockIrqRestore",
+          "lineNumber": 228
+        },
+        {
+          "caller": "WatchdogCntlrFeed",
+          "callee": "HDF_LOGE",
+          "lineNumber": 238
+        },
+        {
+          "caller": "WatchdogCntlrFeed",
+          "callee": "HDF_LOGE",
+          "lineNumber": 242
+        },
+        {
+          "caller": "WatchdogCntlrFeed",
+          "callee": "OsalSpinLockIrqSave",
+          "lineNumber": 246
+        },
+        {
+          "caller": "WatchdogCntlrFeed",
+          "callee": "HDF_LOGE",
+          "lineNumber": 247
+        },
+        {
+          "caller": "WatchdogCntlrFeed",
+          "callee": "feed",
+          "lineNumber": 250
+        },
+        {
+          "caller": "WatchdogCntlrFeed",
+          "callee": "OsalSpinUnlockIrqRestore",
+          "lineNumber": 251
+        },
+        {
+          "caller": "WatchdogUserGetPrivData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 260
+        },
+        {
+          "caller": "WatchdogUserGetPrivData",
+          "callee": "WatchdogGetPrivData",
+          "lineNumber": 263
+        },
+        {
+          "caller": "WatchdogUserGetPrivData",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 264
+        },
+        {
+          "caller": "WatchdogUserGetPrivData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 265
+        },
+        {
+          "caller": "WatchdogUserGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 277
+        },
+        {
+          "caller": "WatchdogUserGetStatus",
+          "callee": "WatchdogCntlrGetStatus",
+          "lineNumber": 280
+        },
+        {
+          "caller": "WatchdogUserGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 282
+        },
+        {
+          "caller": "WatchdogUserGetStatus",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 285
+        },
+        {
+          "caller": "WatchdogUserGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 286
+        },
+        {
+          "caller": "WatchdogUserSetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 297
+        },
+        {
+          "caller": "WatchdogUserSetTimeout",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 301
+        },
+        {
+          "caller": "WatchdogUserSetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 302
+        },
+        {
+          "caller": "WatchdogUserSetTimeout",
+          "callee": "WatchdogCntlrSetTimeout",
+          "lineNumber": 306
+        },
+        {
+          "caller": "WatchdogUserGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 315
+        },
+        {
+          "caller": "WatchdogUserGetTimeout",
+          "callee": "WatchdogCntlrGetTimeout",
+          "lineNumber": 318
+        },
+        {
+          "caller": "WatchdogUserGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 320
+        },
+        {
+          "caller": "WatchdogUserGetTimeout",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 324
+        },
+        {
+          "caller": "WatchdogUserGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 325
+        },
+        {
+          "caller": "WatchdogIoDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 337
+        },
+        {
+          "caller": "WatchdogIoDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 341
+        },
+        {
+          "caller": "WatchdogIoDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 345
+        },
+        {
+          "caller": "WatchdogIoDispatch",
+          "callee": "WatchdogUserGetPrivData",
+          "lineNumber": 352
+        },
+        {
+          "caller": "WatchdogIoDispatch",
+          "callee": "WatchdogReleasePriv",
+          "lineNumber": 354
+        },
+        {
+          "caller": "WatchdogIoDispatch",
+          "callee": "WatchdogUserGetStatus",
+          "lineNumber": 356
+        },
+        {
+          "caller": "WatchdogIoDispatch",
+          "callee": "WatchdogCntlrStart",
+          "lineNumber": 358
+        },
+        {
+          "caller": "WatchdogIoDispatch",
+          "callee": "WatchdogCntlrStop",
+          "lineNumber": 360
+        },
+        {
+          "caller": "WatchdogIoDispatch",
+          "callee": "WatchdogUserSetTimeout",
+          "lineNumber": 362
+        },
+        {
+          "caller": "WatchdogIoDispatch",
+          "callee": "WatchdogUserGetTimeout",
+          "lineNumber": 364
+        },
+        {
+          "caller": "WatchdogIoDispatch",
+          "callee": "WatchdogCntlrFeed",
+          "lineNumber": 366
+        },
+        {
+          "caller": "WatchdogIoDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 368
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 10,
+        "functionCount": 15,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/src/watchdog/watchdog_if_u.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 292,
+      "nonEmptyLines": 242,
+      "functions": [
+        {
+          "name": "WatchdogOpen",
+          "startLine": 43,
+          "endLine": 91,
+          "params": [
+            "wdtId",
+            "handle"
+          ]
+        },
+        {
+          "name": "WatchdogClose",
+          "startLine": 93,
+          "endLine": 110,
+          "params": [
+            "handle"
+          ]
+        },
+        {
+          "name": "WatchdogGetStatus",
+          "startLine": 112,
+          "endLine": 149,
+          "params": [
+            "handle",
+            "status"
+          ]
+        },
+        {
+          "name": "WatchdogStart",
+          "startLine": 151,
+          "endLine": 174,
+          "params": [
+            "handle"
+          ]
+        },
+        {
+          "name": "WatchdogStop",
+          "startLine": 176,
+          "endLine": 199,
+          "params": [
+            "handle"
+          ]
+        },
+        {
+          "name": "WatchdogSetTimeout",
+          "startLine": 201,
+          "endLine": 233,
+          "params": [
+            "handle",
+            "seconds"
+          ]
+        },
+        {
+          "name": "WatchdogGetTimeout",
+          "startLine": 235,
+          "endLine": 272,
+          "params": [
+            "handle",
+            "seconds"
+          ]
+        },
+        {
+          "name": "WatchdogFeed",
+          "startLine": 274,
+          "endLine": 292,
+          "params": [
+            "handle"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "WatchdogOpen",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogClose",
+          "line": 93,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogGetStatus",
+          "line": 112,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogStart",
+          "line": 151,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogStop",
+          "line": 176,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogSetTimeout",
+          "line": 201,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogGetTimeout",
+          "line": 235,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogFeed",
+          "line": 274,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "WatchdogOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "WatchdogServiceGetById",
+          "lineNumber": 54
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 61
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 62
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 66
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 68
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 69
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "Dispatch",
+          "lineNumber": 73
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 76
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 77
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 81
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 82
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 83
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 84
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 88
+        },
+        {
+          "caller": "WatchdogClose",
+          "callee": "HDF_LOGE",
+          "lineNumber": 100
+        },
+        {
+          "caller": "WatchdogClose",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 101
+        },
+        {
+          "caller": "WatchdogClose",
+          "callee": "Dispatch",
+          "lineNumber": 105
+        },
+        {
+          "caller": "WatchdogClose",
+          "callee": "HDF_LOGE",
+          "lineNumber": 107
+        },
+        {
+          "caller": "WatchdogClose",
+          "callee": "HdfIoServiceRecycle",
+          "lineNumber": 109
+        },
+        {
+          "caller": "WatchdogGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "WatchdogGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 125
+        },
+        {
+          "caller": "WatchdogGetStatus",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 129
+        },
+        {
+          "caller": "WatchdogGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 131
+        },
+        {
+          "caller": "WatchdogGetStatus",
+          "callee": "Dispatch",
+          "lineNumber": 135
+        },
+        {
+          "caller": "WatchdogGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 137
+        },
+        {
+          "caller": "WatchdogGetStatus",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 138
+        },
+        {
+          "caller": "WatchdogGetStatus",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 142
+        },
+        {
+          "caller": "WatchdogGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 143
+        },
+        {
+          "caller": "WatchdogGetStatus",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 144
+        },
+        {
+          "caller": "WatchdogGetStatus",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 147
+        },
+        {
+          "caller": "WatchdogStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 157
+        },
+        {
+          "caller": "WatchdogStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 163
+        },
+        {
+          "caller": "WatchdogStart",
+          "callee": "Dispatch",
+          "lineNumber": 167
+        },
+        {
+          "caller": "WatchdogStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 169
+        },
+        {
+          "caller": "WatchdogStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 182
+        },
+        {
+          "caller": "WatchdogStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 188
+        },
+        {
+          "caller": "WatchdogStop",
+          "callee": "Dispatch",
+          "lineNumber": 192
+        },
+        {
+          "caller": "WatchdogStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 194
+        },
+        {
+          "caller": "WatchdogSetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 209
+        },
+        {
+          "caller": "WatchdogSetTimeout",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 213
+        },
+        {
+          "caller": "WatchdogSetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 215
+        },
+        {
+          "caller": "WatchdogSetTimeout",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 219
+        },
+        {
+          "caller": "WatchdogSetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 220
+        },
+        {
+          "caller": "WatchdogSetTimeout",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 221
+        },
+        {
+          "caller": "WatchdogSetTimeout",
+          "callee": "Dispatch",
+          "lineNumber": 225
+        },
+        {
+          "caller": "WatchdogSetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 227
+        },
+        {
+          "caller": "WatchdogSetTimeout",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 228
+        },
+        {
+          "caller": "WatchdogSetTimeout",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 231
+        },
+        {
+          "caller": "WatchdogGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 242
+        },
+        {
+          "caller": "WatchdogGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 248
+        },
+        {
+          "caller": "WatchdogGetTimeout",
+          "callee": "HdfSbufObtainDefaultSize",
+          "lineNumber": 252
+        },
+        {
+          "caller": "WatchdogGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 254
+        },
+        {
+          "caller": "WatchdogGetTimeout",
+          "callee": "Dispatch",
+          "lineNumber": 258
+        },
+        {
+          "caller": "WatchdogGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 260
+        },
+        {
+          "caller": "WatchdogGetTimeout",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 261
+        },
+        {
+          "caller": "WatchdogGetTimeout",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 265
+        },
+        {
+          "caller": "WatchdogGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 266
+        },
+        {
+          "caller": "WatchdogGetTimeout",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 267
+        },
+        {
+          "caller": "WatchdogGetTimeout",
+          "callee": "HdfSbufRecycle",
+          "lineNumber": 270
+        },
+        {
+          "caller": "WatchdogFeed",
+          "callee": "HDF_LOGE",
+          "lineNumber": 281
+        },
+        {
+          "caller": "WatchdogFeed",
+          "callee": "Dispatch",
+          "lineNumber": 285
+        },
+        {
+          "caller": "WatchdogFeed",
+          "callee": "HDF_LOGE",
+          "lineNumber": 287
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 8,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/src/watchdog/watchdog_if.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 141,
+      "nonEmptyLines": 124,
+      "functions": [
+        {
+          "name": "WatchdogOpen",
+          "startLine": 50,
+          "endLine": 75,
+          "params": [
+            "wdtId",
+            "handle"
+          ]
+        },
+        {
+          "name": "WatchdogClose",
+          "startLine": 77,
+          "endLine": 87,
+          "params": [
+            "handle"
+          ]
+        },
+        {
+          "name": "WatchdogGetStatus",
+          "startLine": 89,
+          "endLine": 96,
+          "params": [
+            "handle",
+            "status"
+          ]
+        },
+        {
+          "name": "WatchdogStart",
+          "startLine": 98,
+          "endLine": 105,
+          "params": [
+            "handle"
+          ]
+        },
+        {
+          "name": "WatchdogStop",
+          "startLine": 107,
+          "endLine": 114,
+          "params": [
+            "handle"
+          ]
+        },
+        {
+          "name": "WatchdogSetTimeout",
+          "startLine": 116,
+          "endLine": 123,
+          "params": [
+            "handle",
+            "seconds"
+          ]
+        },
+        {
+          "name": "WatchdogGetTimeout",
+          "startLine": 125,
+          "endLine": 132,
+          "params": [
+            "handle",
+            "seconds"
+          ]
+        },
+        {
+          "name": "WatchdogFeed",
+          "startLine": 134,
+          "endLine": 141,
+          "params": [
+            "handle"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "WatchdogOpen",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogClose",
+          "line": 77,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogGetStatus",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogStart",
+          "line": 98,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogStop",
+          "line": 107,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogSetTimeout",
+          "line": 116,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogGetTimeout",
+          "line": 125,
+          "isDefault": false
+        },
+        {
+          "name": "WatchdogFeed",
+          "line": 134,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "WatchdogOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "WatchdogGetById",
+          "lineNumber": 60
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 63
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "WatchdogGetPrivData",
+          "lineNumber": 67
+        },
+        {
+          "caller": "WatchdogOpen",
+          "callee": "HDF_LOGE",
+          "lineNumber": 70
+        },
+        {
+          "caller": "WatchdogClose",
+          "callee": "HDF_LOGE",
+          "lineNumber": 80
+        },
+        {
+          "caller": "WatchdogClose",
+          "callee": "WatchdogReleasePriv",
+          "lineNumber": 83
+        },
+        {
+          "caller": "WatchdogClose",
+          "callee": "HDF_LOGE",
+          "lineNumber": 84
+        },
+        {
+          "caller": "WatchdogGetStatus",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "WatchdogGetStatus",
+          "callee": "WatchdogCntlrGetStatus",
+          "lineNumber": 95
+        },
+        {
+          "caller": "WatchdogStart",
+          "callee": "HDF_LOGE",
+          "lineNumber": 101
+        },
+        {
+          "caller": "WatchdogStart",
+          "callee": "WatchdogCntlrStart",
+          "lineNumber": 104
+        },
+        {
+          "caller": "WatchdogStop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 110
+        },
+        {
+          "caller": "WatchdogStop",
+          "callee": "WatchdogCntlrStop",
+          "lineNumber": 113
+        },
+        {
+          "caller": "WatchdogSetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "WatchdogSetTimeout",
+          "callee": "WatchdogCntlrSetTimeout",
+          "lineNumber": 122
+        },
+        {
+          "caller": "WatchdogGetTimeout",
+          "callee": "HDF_LOGE",
+          "lineNumber": 128
+        },
+        {
+          "caller": "WatchdogGetTimeout",
+          "callee": "WatchdogCntlrGetTimeout",
+          "lineNumber": 131
+        },
+        {
+          "caller": "WatchdogFeed",
+          "callee": "HDF_LOGE",
+          "lineNumber": 137
+        },
+        {
+          "caller": "WatchdogFeed",
+          "callee": "WatchdogCntlrFeed",
+          "lineNumber": 140
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 8,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 19,
+      "nonEmptyLines": 18,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/fuzz.gni",
+      "language": "gni",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 25,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/gpio_fuzzer/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 18,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/gpio_fuzzer/corpus/init",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 7,
+      "nonEmptyLines": 6,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/gpio_fuzzer/gpio_fuzzer.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 78,
+      "nonEmptyLines": 68,
+      "functions": [
+        {
+          "name": "GpioTestIrqHandler",
+          "startLine": 31,
+          "endLine": 36,
+          "params": [
+            "gpio",
+            "data"
+          ]
+        },
+        {
+          "name": "GpioFuzzTest",
+          "startLine": 39,
+          "endLine": 59,
+          "params": [
+            "data",
+            "size"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AllParameters",
+          "startLine": 25,
+          "endLine": 29,
+          "methods": [],
+          "properties": [
+            "descVal",
+            "descDir",
+            "descMode"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AllParameters",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GpioFuzzTest",
+          "callee": "reinterpret_cast<const struct AllParameters *>",
+          "lineNumber": 42
+        },
+        {
+          "caller": "GpioFuzzTest",
+          "callee": "randNum",
+          "lineNumber": 44
+        },
+        {
+          "caller": "GpioFuzzTest",
+          "callee": "static_cast<ApiTestCmd>",
+          "lineNumber": 45
+        },
+        {
+          "caller": "GpioFuzzTest",
+          "callee": "GpioWrite",
+          "lineNumber": 47
+        },
+        {
+          "caller": "GpioFuzzTest",
+          "callee": "GpioSetDir",
+          "lineNumber": 50
+        },
+        {
+          "caller": "GpioFuzzTest",
+          "callee": "GpioSetIrq",
+          "lineNumber": 53
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "HDF_LOGE",
+          "lineNumber": 67
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "HDF_LOGE",
+          "lineNumber": 72
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "OHOS::GpioFuzzTest",
+          "lineNumber": 76
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/gpio_fuzzer/gpio_fuzzer.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 20,
+      "nonEmptyLines": 16,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/gpio_fuzzer/project.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 18,
+      "nonEmptyLines": 17,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/i2c_fuzzer/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 18,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/i2c_fuzzer/corpus/init",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 7,
+      "nonEmptyLines": 6,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/i2c_fuzzer/i2c_fuzzer.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 77,
+      "nonEmptyLines": 68,
+      "functions": [
+        {
+          "name": "I2cFuzzTest",
+          "startLine": 25,
+          "endLine": 59,
+          "params": [
+            "data",
+            "size"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AllParameters",
+          "startLine": 18,
+          "endLine": 22,
+          "methods": [],
+          "properties": [
+            "addr",
+            "flags",
+            "buf"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AllParameters",
+          "line": 18,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "I2cFuzzTest",
+          "callee": "reinterpret_cast<const struct AllParameters *>",
+          "lineNumber": 28
+        },
+        {
+          "caller": "I2cFuzzTest",
+          "callee": "I2cOpen",
+          "lineNumber": 31
+        },
+        {
+          "caller": "I2cFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 33
+        },
+        {
+          "caller": "I2cFuzzTest",
+          "callee": "reinterpret_cast<uint8_t *>",
+          "lineNumber": 40
+        },
+        {
+          "caller": "I2cFuzzTest",
+          "callee": "malloc",
+          "lineNumber": 40
+        },
+        {
+          "caller": "I2cFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 42
+        },
+        {
+          "caller": "I2cFuzzTest",
+          "callee": "I2cClose",
+          "lineNumber": 43
+        },
+        {
+          "caller": "I2cFuzzTest",
+          "callee": "memcpy_s",
+          "lineNumber": 46
+        },
+        {
+          "caller": "I2cFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 47
+        },
+        {
+          "caller": "I2cFuzzTest",
+          "callee": "free",
+          "lineNumber": 48
+        },
+        {
+          "caller": "I2cFuzzTest",
+          "callee": "I2cClose",
+          "lineNumber": 50
+        },
+        {
+          "caller": "I2cFuzzTest",
+          "callee": "I2cTransfer",
+          "lineNumber": 53
+        },
+        {
+          "caller": "I2cFuzzTest",
+          "callee": "free",
+          "lineNumber": 54
+        },
+        {
+          "caller": "I2cFuzzTest",
+          "callee": "I2cClose",
+          "lineNumber": 56
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "HDF_LOGE",
+          "lineNumber": 67
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "HDF_LOGE",
+          "lineNumber": 72
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "OHOS::I2cFuzzTest",
+          "lineNumber": 75
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/i2c_fuzzer/i2c_fuzzer.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 19,
+      "nonEmptyLines": 16,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/i2c_fuzzer/project.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 18,
+      "nonEmptyLines": 17,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/pwm_fuzzer/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 18,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/pwm_fuzzer/corpus/init",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 7,
+      "nonEmptyLines": 6,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/pwm_fuzzer/project.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 18,
+      "nonEmptyLines": 17,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/pwm_fuzzer/pwm_fuzzer.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 77,
+      "nonEmptyLines": 69,
+      "functions": [
+        {
+          "name": "PwmFuzzTest",
+          "startLine": 32,
+          "endLine": 59,
+          "params": [
+            "data",
+            "size"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AllParameters",
+          "startLine": 25,
+          "endLine": 29,
+          "methods": [],
+          "properties": [
+            "descPer",
+            "descDuty",
+            "descPolar"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AllParameters",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PwmFuzzTest",
+          "callee": "reinterpret_cast<const struct AllParameters *>",
+          "lineNumber": 36
+        },
+        {
+          "caller": "PwmFuzzTest",
+          "callee": "randNum",
+          "lineNumber": 38
+        },
+        {
+          "caller": "PwmFuzzTest",
+          "callee": "PwmOpen",
+          "lineNumber": 39
+        },
+        {
+          "caller": "PwmFuzzTest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 41
+        },
+        {
+          "caller": "PwmFuzzTest",
+          "callee": "static_cast<ApiTestCmd>",
+          "lineNumber": 44
+        },
+        {
+          "caller": "PwmFuzzTest",
+          "callee": "PwmSetPeriod",
+          "lineNumber": 46
+        },
+        {
+          "caller": "PwmFuzzTest",
+          "callee": "PwmSetDuty",
+          "lineNumber": 49
+        },
+        {
+          "caller": "PwmFuzzTest",
+          "callee": "PwmSetPolarity",
+          "lineNumber": 52
+        },
+        {
+          "caller": "PwmFuzzTest",
+          "callee": "PwmClose",
+          "lineNumber": 57
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "HDF_LOGE",
+          "lineNumber": 67
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "HDF_LOGE",
+          "lineNumber": 72
+        },
+        {
+          "caller": "LLVMFuzzerTestOneInput",
+          "callee": "OHOS::PwmFuzzTest",
+          "lineNumber": 75
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/pwm_fuzzer/pwm_fuzzer.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 20,
+      "nonEmptyLines": 16,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/random.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 23,
+      "nonEmptyLines": 19,
+      "callGraph": [
+        {
+          "caller": "randNum",
+          "callee": "randomNum",
+          "lineNumber": 20
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/rtc_fuzzer/BUILD.gn",
+      "language": "gn",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 18,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/rtc_fuzzer/corpus/init",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 7,
+      "nonEmptyLines": 6,
+      "metrics": {}
+    },
+    {
+      "path": "framework/support/platform/test/fuzztest/rtc_fuzzer/project.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 18,
+      "nonEmptyLines": 17,
+      "metrics": {}
+    }
+  ]
+}

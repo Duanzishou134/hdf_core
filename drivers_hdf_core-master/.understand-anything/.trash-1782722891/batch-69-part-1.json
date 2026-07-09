@@ -1,0 +1,1980 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/core/host/include/hdf_pm_reg.h",
+      "type": "file",
+      "name": "hdf_pm_reg.h",
+      "filePath": "framework/core/host/include/hdf_pm_reg.h",
+      "summary": "定义了设备电源管理注册宏和电源状态注册相关接口，用于HDF电源管理框架的注册机制。",
+      "tags": [
+        "header-file",
+        "interface-definition",
+        "device-host",
+        "public-api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/core/host/include/hdf_power_manager.h",
+      "type": "file",
+      "name": "hdf_power_manager.h",
+      "filePath": "framework/core/host/include/hdf_power_manager.h",
+      "summary": "定义了电源管理器接口，包括PM任务队列管理和电源状态通知机制，用于设备电源状态管理。",
+      "tags": [
+        "header-file",
+        "interface-definition",
+        "device-host",
+        "public-api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/core/host/include/hdf_service_observer.h",
+      "type": "file",
+      "name": "hdf_service_observer.h",
+      "filePath": "framework/core/host/include/hdf_service_observer.h",
+      "summary": "定义了服务观察者接口，提供服务订阅、发布和记录管理功能，用于HDF服务状态监听。",
+      "tags": [
+        "header-file",
+        "interface-definition",
+        "device-host",
+        "public-api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/core/host/include/hdf_service_subscriber.h",
+      "type": "file",
+      "name": "hdf_service_subscriber.h",
+      "filePath": "framework/core/host/include/hdf_service_subscriber.h",
+      "summary": "定义了服务订阅者接口，用于管理服务订阅者的生命周期和回调通知。",
+      "tags": [
+        "header-file",
+        "interface-definition",
+        "device-host",
+        "public-api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/core/host/include/power_state_token.h",
+      "type": "file",
+      "name": "power_state_token.h",
+      "filePath": "framework/core/host/include/power_state_token.h",
+      "summary": "定义了电源状态令牌接口，提供唤醒锁管理和电源状态变更通知机制。",
+      "tags": [
+        "header-file",
+        "interface-definition",
+        "device-host",
+        "public-api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/core/host/src/devhost_service.c",
+      "type": "file",
+      "name": "devhost_service.c",
+      "filePath": "framework/core/host/src/devhost_service.c",
+      "summary": "设备宿主服务核心实现，负责设备的添加、删除、启动以及电源管理通知处理。",
+      "tags": [
+        "device-host",
+        "implementation",
+        "driver-framework"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/host/src/devhost_service.c:DevHostServiceAddDevice",
+      "type": "function",
+      "name": "DevHostServiceAddDevice",
+      "filePath": "framework/core/host/src/devhost_service.c",
+      "lineRange": [
+        63,
+        119
+      ],
+      "summary": "注册或添加设备服务到系统中。",
+      "tags": [
+        "exported-function",
+        "service-management",
+        "device-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/host/src/devhost_service.c:DevHostServiceDelDevice",
+      "type": "function",
+      "name": "DevHostServiceDelDevice",
+      "filePath": "framework/core/host/src/devhost_service.c",
+      "lineRange": [
+        121,
+        155
+      ],
+      "summary": "从系统中移除设备服务。",
+      "tags": [
+        "exported-function",
+        "service-management",
+        "device-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/host/src/devhost_service.c:ApplyDevicesPowerState",
+      "type": "function",
+      "name": "ApplyDevicesPowerState",
+      "filePath": "framework/core/host/src/devhost_service.c",
+      "lineRange": [
+        167,
+        197
+      ],
+      "summary": "ApplyDevicesPowerState的实现函数。",
+      "tags": [
+        "power-management",
+        "device-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/host/src/devhost_service.c:DevHostServicePmNotify",
+      "type": "function",
+      "name": "DevHostServicePmNotify",
+      "filePath": "framework/core/host/src/devhost_service.c",
+      "lineRange": [
+        199,
+        225
+      ],
+      "summary": "通知电源状态变化，驱动设备状态切换。",
+      "tags": [
+        "power-management",
+        "service-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/devhost_service.c:DevHostServiceConstruct",
+      "type": "function",
+      "name": "DevHostServiceConstruct",
+      "filePath": "framework/core/host/src/devhost_service.c",
+      "lineRange": [
+        227,
+        239
+      ],
+      "summary": "构造并初始化DevHostService对象。",
+      "tags": [
+        "exported-function",
+        "constructor",
+        "service-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/devhost_service.c:DevHostServiceDestruct",
+      "type": "function",
+      "name": "DevHostServiceDestruct",
+      "filePath": "framework/core/host/src/devhost_service.c",
+      "lineRange": [
+        241,
+        253
+      ],
+      "summary": "析构并释放DevHostService对象的资源。",
+      "tags": [
+        "exported-function",
+        "destructor",
+        "service-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/devhost_service.c:DevHostServiceRelease",
+      "type": "function",
+      "name": "DevHostServiceRelease",
+      "filePath": "framework/core/host/src/devhost_service.c",
+      "lineRange": [
+        264,
+        271
+      ],
+      "summary": "释放DevHostService相关资源。",
+      "tags": [
+        "exported-function",
+        "destructor",
+        "service-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/devhost_service.c:DevHostServiceFreeInstance",
+      "type": "function",
+      "name": "DevHostServiceFreeInstance",
+      "filePath": "framework/core/host/src/devhost_service.c",
+      "lineRange": [
+        284,
+        289
+      ],
+      "summary": "释放DevHostServiceInstance相关资源。",
+      "tags": [
+        "exported-function",
+        "destructor",
+        "service-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/core/host/src/devmgr_service_clnt.c",
+      "type": "file",
+      "name": "devmgr_service_clnt.c",
+      "filePath": "framework/core/host/src/devmgr_service_clnt.c",
+      "summary": "设备管理服务客户端实现，提供与DevMgr服务通信的客户端接口，包括设备附着和分离。",
+      "tags": [
+        "device-host",
+        "implementation",
+        "driver-framework"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/host/src/devmgr_service_clnt.c:DevmgrServiceClntAttachDeviceHost",
+      "type": "function",
+      "name": "DevmgrServiceClntAttachDeviceHost",
+      "filePath": "framework/core/host/src/devmgr_service_clnt.c",
+      "lineRange": [
+        17,
+        32
+      ],
+      "summary": "将设备节点或驱动附着到设备管理器。",
+      "tags": [
+        "exported-function",
+        "service-management",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/devmgr_service_clnt.c:DevmgrServiceClntAttachDevice",
+      "type": "function",
+      "name": "DevmgrServiceClntAttachDevice",
+      "filePath": "framework/core/host/src/devmgr_service_clnt.c",
+      "lineRange": [
+        34,
+        49
+      ],
+      "summary": "将设备节点或驱动附着到设备管理器。",
+      "tags": [
+        "exported-function",
+        "service-management",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/devmgr_service_clnt.c:DevmgrServiceClntDetachDevice",
+      "type": "function",
+      "name": "DevmgrServiceClntDetachDevice",
+      "filePath": "framework/core/host/src/devmgr_service_clnt.c",
+      "lineRange": [
+        51,
+        65
+      ],
+      "summary": "将设备节点或驱动从设备管理器分离。",
+      "tags": [
+        "exported-function",
+        "service-management",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/devmgr_service_clnt.c:DevmgrServiceClntFreeInstance",
+      "type": "function",
+      "name": "DevmgrServiceClntFreeInstance",
+      "filePath": "framework/core/host/src/devmgr_service_clnt.c",
+      "lineRange": [
+        76,
+        82
+      ],
+      "summary": "释放DevmgrServiceClntInstance相关资源。",
+      "tags": [
+        "exported-function",
+        "destructor",
+        "service-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/core/host/src/devsvc_manager_clnt.c",
+      "type": "file",
+      "name": "devsvc_manager_clnt.c",
+      "filePath": "framework/core/host/src/devsvc_manager_clnt.c",
+      "summary": "设备服务管理客户端实现，提供服务注册、更新、订阅和移除的客户端代理接口。",
+      "tags": [
+        "device-host",
+        "implementation",
+        "driver-framework"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/host/src/devsvc_manager_clnt.c:DevSvcManagerClntAddService",
+      "type": "function",
+      "name": "DevSvcManagerClntAddService",
+      "filePath": "framework/core/host/src/devsvc_manager_clnt.c",
+      "lineRange": [
+        15,
+        34
+      ],
+      "summary": "注册或添加服务到系统中。",
+      "tags": [
+        "exported-function",
+        "service-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/devsvc_manager_clnt.c:DevSvcManagerClntUpdateService",
+      "type": "function",
+      "name": "DevSvcManagerClntUpdateService",
+      "filePath": "framework/core/host/src/devsvc_manager_clnt.c",
+      "lineRange": [
+        36,
+        55
+      ],
+      "summary": "DevSvcManagerClntUpdateService的实现函数。",
+      "tags": [
+        "exported-function",
+        "service-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/devsvc_manager_clnt.c:DevSvcManagerClntSubscribeService",
+      "type": "function",
+      "name": "DevSvcManagerClntSubscribeService",
+      "filePath": "framework/core/host/src/devsvc_manager_clnt.c",
+      "lineRange": [
+        91,
+        106
+      ],
+      "summary": "订阅指定服务或事件，注册回调函数。",
+      "tags": [
+        "exported-function",
+        "service-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/devsvc_manager_clnt.c:DevSvcManagerClntUnsubscribeService",
+      "type": "function",
+      "name": "DevSvcManagerClntUnsubscribeService",
+      "filePath": "framework/core/host/src/devsvc_manager_clnt.c",
+      "lineRange": [
+        108,
+        123
+      ],
+      "summary": "DevSvcManagerClntUnsubscribeService的实现函数。",
+      "tags": [
+        "exported-function",
+        "service-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/devsvc_manager_clnt.c:DevSvcManagerClntRemoveService",
+      "type": "function",
+      "name": "DevSvcManagerClntRemoveService",
+      "filePath": "framework/core/host/src/devsvc_manager_clnt.c",
+      "lineRange": [
+        125,
+        139
+      ],
+      "summary": "从系统中移除服务。",
+      "tags": [
+        "exported-function",
+        "service-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/devsvc_manager_clnt.c:DevSvcManagerClntFreeInstance",
+      "type": "function",
+      "name": "DevSvcManagerClntFreeInstance",
+      "filePath": "framework/core/host/src/devsvc_manager_clnt.c",
+      "lineRange": [
+        157,
+        162
+      ],
+      "summary": "释放DevSvcManagerClntInstance相关资源。",
+      "tags": [
+        "exported-function",
+        "destructor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/core/host/src/hdf_device_node.c",
+      "type": "file",
+      "name": "hdf_device_node.c",
+      "filePath": "framework/core/host/src/hdf_device_node.c",
+      "summary": "设备节点管理核心实现，负责设备节点的构造、启动、服务发布和电源状态监听管理。",
+      "tags": [
+        "device-host",
+        "implementation",
+        "driver-framework"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodePublishLocalService",
+      "type": "function",
+      "name": "HdfDeviceNodePublishLocalService",
+      "filePath": "framework/core/host/src/hdf_device_node.c",
+      "lineRange": [
+        30,
+        42
+      ],
+      "summary": "发布或广播本地服务到服务管理器。",
+      "tags": [
+        "service-management",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodePublishService",
+      "type": "function",
+      "name": "HdfDeviceNodePublishService",
+      "filePath": "framework/core/host/src/hdf_device_node.c",
+      "lineRange": [
+        44,
+        63
+      ],
+      "summary": "发布或广播服务到服务管理器。",
+      "tags": [
+        "service-management",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_node.c:DeviceDriverBind",
+      "type": "function",
+      "name": "DeviceDriverBind",
+      "filePath": "framework/core/host/src/hdf_device_node.c",
+      "lineRange": [
+        65,
+        88
+      ],
+      "summary": "DeviceDriverBind的实现函数。",
+      "tags": [
+        "exported-function",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceLaunchNode",
+      "type": "function",
+      "name": "HdfDeviceLaunchNode",
+      "filePath": "framework/core/host/src/hdf_device_node.c",
+      "lineRange": [
+        90,
+        127
+      ],
+      "summary": "启动设备节点或服务。",
+      "tags": [
+        "exported-function",
+        "device-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodeAddPowerStateListener",
+      "type": "function",
+      "name": "HdfDeviceNodeAddPowerStateListener",
+      "filePath": "framework/core/host/src/hdf_device_node.c",
+      "lineRange": [
+        129,
+        138
+      ],
+      "summary": "注册或添加设备电源监听器到系统中。",
+      "tags": [
+        "exported-function",
+        "power-management",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodeRemovePowerStateListener",
+      "type": "function",
+      "name": "HdfDeviceNodeRemovePowerStateListener",
+      "filePath": "framework/core/host/src/hdf_device_node.c",
+      "lineRange": [
+        140,
+        150
+      ],
+      "summary": "从系统中移除设备电源监听器。",
+      "tags": [
+        "exported-function",
+        "power-management",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodePublishPublicService",
+      "type": "function",
+      "name": "HdfDeviceNodePublishPublicService",
+      "filePath": "framework/core/host/src/hdf_device_node.c",
+      "lineRange": [
+        152,
+        167
+      ],
+      "summary": "发布或广播公共服务到服务管理器。",
+      "tags": [
+        "exported-function",
+        "service-management",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodeRemoveService",
+      "type": "function",
+      "name": "HdfDeviceNodeRemoveService",
+      "filePath": "framework/core/host/src/hdf_device_node.c",
+      "lineRange": [
+        169,
+        177
+      ],
+      "summary": "从系统中移除设备服务。",
+      "tags": [
+        "exported-function",
+        "service-management",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceUnlaunchNode",
+      "type": "function",
+      "name": "HdfDeviceUnlaunchNode",
+      "filePath": "framework/core/host/src/hdf_device_node.c",
+      "lineRange": [
+        179,
+        218
+      ],
+      "summary": "HdfDeviceUnlaunchNode的实现函数。",
+      "tags": [
+        "device-management",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodeConstruct",
+      "type": "function",
+      "name": "HdfDeviceNodeConstruct",
+      "filePath": "framework/core/host/src/hdf_device_node.c",
+      "lineRange": [
+        220,
+        231
+      ],
+      "summary": "构造并初始化HdfDeviceNode对象。",
+      "tags": [
+        "exported-function",
+        "constructor",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodeDestruct",
+      "type": "function",
+      "name": "HdfDeviceNodeDestruct",
+      "filePath": "framework/core/host/src/hdf_device_node.c",
+      "lineRange": [
+        233,
+        258
+      ],
+      "summary": "析构并释放HdfDeviceNode对象的资源。",
+      "tags": [
+        "exported-function",
+        "destructor",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodeFreeInstance",
+      "type": "function",
+      "name": "HdfDeviceNodeFreeInstance",
+      "filePath": "framework/core/host/src/hdf_device_node.c",
+      "lineRange": [
+        298,
+        301
+      ],
+      "summary": "释放HdfDeviceNodeInstance相关资源。",
+      "tags": [
+        "exported-function",
+        "destructor",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/core/host/src/hdf_device_object.c",
+      "type": "file",
+      "name": "hdf_device_object.c",
+      "filePath": "framework/core/host/src/hdf_device_object.c",
+      "summary": "设备对象管理实现，提供设备对象的注册、注销、服务发布、电源管理和接口描述设置功能。",
+      "tags": [
+        "device-host",
+        "implementation",
+        "driver-framework"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceSubscribeService",
+      "type": "function",
+      "name": "HdfDeviceSubscribeService",
+      "filePath": "framework/core/host/src/hdf_device_object.c",
+      "lineRange": [
+        30,
+        48
+      ],
+      "summary": "订阅指定服务或事件，注册回调函数。",
+      "tags": [
+        "exported-function",
+        "service-management",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_object.c:HdfPmRegisterPowerListener",
+      "type": "function",
+      "name": "HdfPmRegisterPowerListener",
+      "filePath": "framework/core/host/src/hdf_device_object.c",
+      "lineRange": [
+        62,
+        71
+      ],
+      "summary": "注册或添加电源监听器到系统中。",
+      "tags": [
+        "exported-function",
+        "power-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_object.c:HdfPmUnregisterPowerListener",
+      "type": "function",
+      "name": "HdfPmUnregisterPowerListener",
+      "filePath": "framework/core/host/src/hdf_device_object.c",
+      "lineRange": [
+        73,
+        82
+      ],
+      "summary": "从系统中移除电源监听器。",
+      "tags": [
+        "exported-function",
+        "power-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_object.c:HdfPmAcquireDevice",
+      "type": "function",
+      "name": "HdfPmAcquireDevice",
+      "filePath": "framework/core/host/src/hdf_device_object.c",
+      "lineRange": [
+        84,
+        98
+      ],
+      "summary": "HdfPmAcquireDevice的实现函数。",
+      "tags": [
+        "exported-function",
+        "power-management",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_object.c:HdfPmReleaseDevice",
+      "type": "function",
+      "name": "HdfPmReleaseDevice",
+      "filePath": "framework/core/host/src/hdf_device_object.c",
+      "lineRange": [
+        100,
+        114
+      ],
+      "summary": "释放HdfPmDevice相关资源。",
+      "tags": [
+        "exported-function",
+        "destructor",
+        "power-management",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_object.c:HdfPmSetMode",
+      "type": "function",
+      "name": "HdfPmSetMode",
+      "filePath": "framework/core/host/src/hdf_device_object.c",
+      "lineRange": [
+        146,
+        160
+      ],
+      "summary": "HdfPmSetMode的实现函数。",
+      "tags": [
+        "exported-function",
+        "power-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceSetClass",
+      "type": "function",
+      "name": "HdfDeviceSetClass",
+      "filePath": "framework/core/host/src/hdf_device_object.c",
+      "lineRange": [
+        162,
+        169
+      ],
+      "summary": "HdfDeviceSetClass的实现函数。",
+      "tags": [
+        "exported-function",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectConstruct",
+      "type": "function",
+      "name": "HdfDeviceObjectConstruct",
+      "filePath": "framework/core/host/src/hdf_device_object.c",
+      "lineRange": [
+        171,
+        185
+      ],
+      "summary": "构造并初始化HdfDeviceObject对象。",
+      "tags": [
+        "exported-function",
+        "constructor",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectRelease",
+      "type": "function",
+      "name": "HdfDeviceObjectRelease",
+      "filePath": "framework/core/host/src/hdf_device_object.c",
+      "lineRange": [
+        218,
+        229
+      ],
+      "summary": "释放HdfDeviceObject相关资源。",
+      "tags": [
+        "exported-function",
+        "destructor",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectRegister",
+      "type": "function",
+      "name": "HdfDeviceObjectRegister",
+      "filePath": "framework/core/host/src/hdf_device_object.c",
+      "lineRange": [
+        231,
+        256
+      ],
+      "summary": "注册或添加设备到系统中。",
+      "tags": [
+        "exported-function",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectUnRegister",
+      "type": "function",
+      "name": "HdfDeviceObjectUnRegister",
+      "filePath": "framework/core/host/src/hdf_device_object.c",
+      "lineRange": [
+        258,
+        266
+      ],
+      "summary": "注册或添加设备到系统中。",
+      "tags": [
+        "exported-function",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectPublishService",
+      "type": "function",
+      "name": "HdfDeviceObjectPublishService",
+      "filePath": "framework/core/host/src/hdf_device_object.c",
+      "lineRange": [
+        268,
+        299
+      ],
+      "summary": "发布或广播服务到服务管理器。",
+      "tags": [
+        "exported-function",
+        "service-management",
+        "device-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectRemoveService",
+      "type": "function",
+      "name": "HdfDeviceObjectRemoveService",
+      "filePath": "framework/core/host/src/hdf_device_object.c",
+      "lineRange": [
+        301,
+        309
+      ],
+      "summary": "从系统中移除设备服务。",
+      "tags": [
+        "exported-function",
+        "service-management",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectSetServInfo",
+      "type": "function",
+      "name": "HdfDeviceObjectSetServInfo",
+      "filePath": "framework/core/host/src/hdf_device_object.c",
+      "lineRange": [
+        310,
+        325
+      ],
+      "summary": "HdfDeviceObjectSetServInfo的实现函数。",
+      "tags": [
+        "exported-function",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectUpdate",
+      "type": "function",
+      "name": "HdfDeviceObjectUpdate",
+      "filePath": "framework/core/host/src/hdf_device_object.c",
+      "lineRange": [
+        327,
+        336
+      ],
+      "summary": "HdfDeviceObjectUpdate的实现函数。",
+      "tags": [
+        "exported-function",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectSetInterfaceDesc",
+      "type": "function",
+      "name": "HdfDeviceObjectSetInterfaceDesc",
+      "filePath": "framework/core/host/src/hdf_device_object.c",
+      "lineRange": [
+        338,
+        346
+      ],
+      "summary": "HdfDeviceObjectSetInterfaceDesc的实现函数。",
+      "tags": [
+        "exported-function",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectCheckInterfaceDesc",
+      "type": "function",
+      "name": "HdfDeviceObjectCheckInterfaceDesc",
+      "filePath": "framework/core/host/src/hdf_device_object.c",
+      "lineRange": [
+        348,
+        353
+      ],
+      "summary": "HdfDeviceObjectCheckInterfaceDesc的实现函数。",
+      "tags": [
+        "exported-function",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/core/host/src/hdf_device_token.c",
+      "type": "file",
+      "name": "hdf_device_token.c",
+      "filePath": "framework/core/host/src/hdf_device_token.c",
+      "summary": "设备令牌实现，管理设备令牌的构造、释放和内存回收。",
+      "tags": [
+        "device-host",
+        "implementation",
+        "driver-framework"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_token.c:HdfDeviceTokenRelease",
+      "type": "function",
+      "name": "HdfDeviceTokenRelease",
+      "filePath": "framework/core/host/src/hdf_device_token.c",
+      "lineRange": [
+        28,
+        36
+      ],
+      "summary": "释放HdfDeviceToken相关资源。",
+      "tags": [
+        "exported-function",
+        "destructor",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device_token.c:HdfDeviceTokenFreeInstance",
+      "type": "function",
+      "name": "HdfDeviceTokenFreeInstance",
+      "filePath": "framework/core/host/src/hdf_device_token.c",
+      "lineRange": [
+        43,
+        48
+      ],
+      "summary": "释放HdfDeviceTokenInstance相关资源。",
+      "tags": [
+        "exported-function",
+        "destructor",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/core/host/src/hdf_device.c",
+      "type": "file",
+      "name": "hdf_device.c",
+      "filePath": "framework/core/host/src/hdf_device.c",
+      "summary": "HDF设备核心实现，管理设备的附着、分离、设备ID分配和设备节点生命周期。",
+      "tags": [
+        "device-host",
+        "implementation",
+        "driver-framework"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device.c:FindUsableDevNodeId",
+      "type": "function",
+      "name": "FindUsableDevNodeId",
+      "filePath": "framework/core/host/src/hdf_device.c",
+      "lineRange": [
+        29,
+        47
+      ],
+      "summary": "FindUsableDevNodeId的实现函数。",
+      "tags": [
+        "device-management",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device.c:AcquireNodeDeivceId",
+      "type": "function",
+      "name": "AcquireNodeDeivceId",
+      "filePath": "framework/core/host/src/hdf_device.c",
+      "lineRange": [
+        49,
+        77
+      ],
+      "summary": "AcquireNodeDeivceId的实现函数。",
+      "tags": [
+        "device-management",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device.c:HdfDeviceAttach",
+      "type": "function",
+      "name": "HdfDeviceAttach",
+      "filePath": "framework/core/host/src/hdf_device.c",
+      "lineRange": [
+        79,
+        103
+      ],
+      "summary": "将设备节点或驱动附着到设备管理器。",
+      "tags": [
+        "device-management",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device.c:HdfDeviceDetach",
+      "type": "function",
+      "name": "HdfDeviceDetach",
+      "filePath": "framework/core/host/src/hdf_device.c",
+      "lineRange": [
+        105,
+        127
+      ],
+      "summary": "将设备节点或驱动从设备管理器分离。",
+      "tags": [
+        "exported-function",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device.c:HdfDeviceDetachWithDevid",
+      "type": "function",
+      "name": "HdfDeviceDetachWithDevid",
+      "filePath": "framework/core/host/src/hdf_device.c",
+      "lineRange": [
+        141,
+        152
+      ],
+      "summary": "将设备节点或驱动从设备管理器分离。",
+      "tags": [
+        "device-management",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device.c:HdfDeviceConstruct",
+      "type": "function",
+      "name": "HdfDeviceConstruct",
+      "filePath": "framework/core/host/src/hdf_device.c",
+      "lineRange": [
+        154,
+        162
+      ],
+      "summary": "构造并初始化HdfDevice对象。",
+      "tags": [
+        "exported-function",
+        "constructor",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device.c:HdfDeviceDestruct",
+      "type": "function",
+      "name": "HdfDeviceDestruct",
+      "filePath": "framework/core/host/src/hdf_device.c",
+      "lineRange": [
+        164,
+        172
+      ],
+      "summary": "析构并释放HdfDevice对象的资源。",
+      "tags": [
+        "exported-function",
+        "destructor",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device.c:HdfDeviceRelease",
+      "type": "function",
+      "name": "HdfDeviceRelease",
+      "filePath": "framework/core/host/src/hdf_device.c",
+      "lineRange": [
+        183,
+        190
+      ],
+      "summary": "释放HdfDevice相关资源。",
+      "tags": [
+        "exported-function",
+        "destructor",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_device.c:HdfDeviceFreeInstance",
+      "type": "function",
+      "name": "HdfDeviceFreeInstance",
+      "filePath": "framework/core/host/src/hdf_device.c",
+      "lineRange": [
+        197,
+        202
+      ],
+      "summary": "释放HdfDeviceInstance相关资源。",
+      "tags": [
+        "exported-function",
+        "destructor",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/core/host/src/hdf_driver_loader.c",
+      "type": "file",
+      "name": "hdf_driver_loader.c",
+      "filePath": "framework/core/host/src/hdf_driver_loader.c",
+      "summary": "驱动加载器实现，负责动态加载和注册驱动入口，并提供驱动回收功能。",
+      "tags": [
+        "device-host",
+        "implementation",
+        "driver-framework"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_driver_loader.c:HdfDriverEntryConstruct",
+      "type": "function",
+      "name": "HdfDriverEntryConstruct",
+      "filePath": "framework/core/host/src/hdf_driver_loader.c",
+      "lineRange": [
+        16,
+        38
+      ],
+      "summary": "构造并初始化HdfDriverEntry对象。",
+      "tags": [
+        "exported-function",
+        "constructor",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_driver_loader.c:HdfDriverLoaderReclaimDriver",
+      "type": "function",
+      "name": "HdfDriverLoaderReclaimDriver",
+      "filePath": "framework/core/host/src/hdf_driver_loader.c",
+      "lineRange": [
+        50,
+        54
+      ],
+      "summary": "HdfDriverLoaderReclaimDriver的实现函数。",
+      "tags": [
+        "exported-function",
+        "device-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/core/host/src/hdf_driver_loader.c:HdfDriverLoaderConstruct",
+      "type": "function",
+      "name": "HdfDriverLoaderConstruct",
+      "filePath": "framework/core/host/src/hdf_driver_loader.c",
+      "lineRange": [
+        56,
+        62
+      ],
+      "summary": "构造并初始化HdfDriverLoader对象。",
+      "tags": [
+        "exported-function",
+        "constructor",
+        "device-management"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/core/host/src/devhost_service.c",
+      "target": "function:framework/core/host/src/devhost_service.c:DevHostServiceAddDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/devhost_service.c",
+      "target": "function:framework/core/host/src/devhost_service.c:DevHostServiceAddDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/devhost_service.c",
+      "target": "function:framework/core/host/src/devhost_service.c:DevHostServiceDelDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/devhost_service.c",
+      "target": "function:framework/core/host/src/devhost_service.c:DevHostServiceDelDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/devhost_service.c",
+      "target": "function:framework/core/host/src/devhost_service.c:ApplyDevicesPowerState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/devhost_service.c",
+      "target": "function:framework/core/host/src/devhost_service.c:DevHostServicePmNotify",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/devhost_service.c",
+      "target": "function:framework/core/host/src/devhost_service.c:DevHostServiceConstruct",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/devhost_service.c",
+      "target": "function:framework/core/host/src/devhost_service.c:DevHostServiceConstruct",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/devhost_service.c",
+      "target": "function:framework/core/host/src/devhost_service.c:DevHostServiceDestruct",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/devhost_service.c",
+      "target": "function:framework/core/host/src/devhost_service.c:DevHostServiceDestruct",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/devhost_service.c",
+      "target": "function:framework/core/host/src/devhost_service.c:DevHostServiceRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/devhost_service.c",
+      "target": "function:framework/core/host/src/devhost_service.c:DevHostServiceRelease",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/devhost_service.c",
+      "target": "function:framework/core/host/src/devhost_service.c:DevHostServiceFreeInstance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/devhost_service.c",
+      "target": "function:framework/core/host/src/devhost_service.c:DevHostServiceFreeInstance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/devmgr_service_clnt.c",
+      "target": "function:framework/core/host/src/devmgr_service_clnt.c:DevmgrServiceClntAttachDeviceHost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/devmgr_service_clnt.c",
+      "target": "function:framework/core/host/src/devmgr_service_clnt.c:DevmgrServiceClntAttachDeviceHost",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/devmgr_service_clnt.c",
+      "target": "function:framework/core/host/src/devmgr_service_clnt.c:DevmgrServiceClntAttachDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/devmgr_service_clnt.c",
+      "target": "function:framework/core/host/src/devmgr_service_clnt.c:DevmgrServiceClntAttachDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/devmgr_service_clnt.c",
+      "target": "function:framework/core/host/src/devmgr_service_clnt.c:DevmgrServiceClntDetachDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/devmgr_service_clnt.c",
+      "target": "function:framework/core/host/src/devmgr_service_clnt.c:DevmgrServiceClntDetachDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/devmgr_service_clnt.c",
+      "target": "function:framework/core/host/src/devmgr_service_clnt.c:DevmgrServiceClntFreeInstance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/devmgr_service_clnt.c",
+      "target": "function:framework/core/host/src/devmgr_service_clnt.c:DevmgrServiceClntFreeInstance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/devsvc_manager_clnt.c",
+      "target": "function:framework/core/host/src/devsvc_manager_clnt.c:DevSvcManagerClntAddService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/devsvc_manager_clnt.c",
+      "target": "function:framework/core/host/src/devsvc_manager_clnt.c:DevSvcManagerClntAddService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/devsvc_manager_clnt.c",
+      "target": "function:framework/core/host/src/devsvc_manager_clnt.c:DevSvcManagerClntUpdateService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/devsvc_manager_clnt.c",
+      "target": "function:framework/core/host/src/devsvc_manager_clnt.c:DevSvcManagerClntUpdateService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/devsvc_manager_clnt.c",
+      "target": "function:framework/core/host/src/devsvc_manager_clnt.c:DevSvcManagerClntSubscribeService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/devsvc_manager_clnt.c",
+      "target": "function:framework/core/host/src/devsvc_manager_clnt.c:DevSvcManagerClntSubscribeService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/devsvc_manager_clnt.c",
+      "target": "function:framework/core/host/src/devsvc_manager_clnt.c:DevSvcManagerClntUnsubscribeService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/devsvc_manager_clnt.c",
+      "target": "function:framework/core/host/src/devsvc_manager_clnt.c:DevSvcManagerClntUnsubscribeService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/devsvc_manager_clnt.c",
+      "target": "function:framework/core/host/src/devsvc_manager_clnt.c:DevSvcManagerClntRemoveService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/devsvc_manager_clnt.c",
+      "target": "function:framework/core/host/src/devsvc_manager_clnt.c:DevSvcManagerClntRemoveService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/devsvc_manager_clnt.c",
+      "target": "function:framework/core/host/src/devsvc_manager_clnt.c:DevSvcManagerClntFreeInstance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/devsvc_manager_clnt.c",
+      "target": "function:framework/core/host/src/devsvc_manager_clnt.c:DevSvcManagerClntFreeInstance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodePublishLocalService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodePublishService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:DeviceDriverBind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:DeviceDriverBind",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceLaunchNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceLaunchNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodeAddPowerStateListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodeAddPowerStateListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodeRemovePowerStateListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodeRemovePowerStateListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodePublishPublicService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodePublishPublicService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodeRemoveService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodeRemoveService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceUnlaunchNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodeConstruct",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodeConstruct",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodeDestruct",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodeDestruct",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodeFreeInstance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_node.c",
+      "target": "function:framework/core/host/src/hdf_device_node.c:HdfDeviceNodeFreeInstance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceSubscribeService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceSubscribeService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfPmRegisterPowerListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfPmRegisterPowerListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfPmUnregisterPowerListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfPmUnregisterPowerListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfPmAcquireDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfPmAcquireDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfPmReleaseDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfPmReleaseDevice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfPmSetMode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfPmSetMode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceSetClass",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceSetClass",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectConstruct",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectConstruct",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectRelease",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectRegister",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectRegister",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectUnRegister",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectUnRegister",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectPublishService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectPublishService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectRemoveService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectRemoveService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectSetServInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectSetServInfo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectUpdate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectUpdate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectSetInterfaceDesc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectSetInterfaceDesc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectCheckInterfaceDesc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_object.c",
+      "target": "function:framework/core/host/src/hdf_device_object.c:HdfDeviceObjectCheckInterfaceDesc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_token.c",
+      "target": "function:framework/core/host/src/hdf_device_token.c:HdfDeviceTokenRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_token.c",
+      "target": "function:framework/core/host/src/hdf_device_token.c:HdfDeviceTokenRelease",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_token.c",
+      "target": "function:framework/core/host/src/hdf_device_token.c:HdfDeviceTokenFreeInstance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device_token.c",
+      "target": "function:framework/core/host/src/hdf_device_token.c:HdfDeviceTokenFreeInstance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device.c",
+      "target": "function:framework/core/host/src/hdf_device.c:FindUsableDevNodeId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device.c",
+      "target": "function:framework/core/host/src/hdf_device.c:AcquireNodeDeivceId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device.c",
+      "target": "function:framework/core/host/src/hdf_device.c:HdfDeviceAttach",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device.c",
+      "target": "function:framework/core/host/src/hdf_device.c:HdfDeviceDetach",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device.c",
+      "target": "function:framework/core/host/src/hdf_device.c:HdfDeviceDetach",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device.c",
+      "target": "function:framework/core/host/src/hdf_device.c:HdfDeviceDetachWithDevid",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device.c",
+      "target": "function:framework/core/host/src/hdf_device.c:HdfDeviceConstruct",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device.c",
+      "target": "function:framework/core/host/src/hdf_device.c:HdfDeviceConstruct",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device.c",
+      "target": "function:framework/core/host/src/hdf_device.c:HdfDeviceDestruct",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device.c",
+      "target": "function:framework/core/host/src/hdf_device.c:HdfDeviceDestruct",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device.c",
+      "target": "function:framework/core/host/src/hdf_device.c:HdfDeviceRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device.c",
+      "target": "function:framework/core/host/src/hdf_device.c:HdfDeviceRelease",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device.c",
+      "target": "function:framework/core/host/src/hdf_device.c:HdfDeviceFreeInstance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_device.c",
+      "target": "function:framework/core/host/src/hdf_device.c:HdfDeviceFreeInstance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_driver_loader.c",
+      "target": "function:framework/core/host/src/hdf_driver_loader.c:HdfDriverEntryConstruct",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_driver_loader.c",
+      "target": "function:framework/core/host/src/hdf_driver_loader.c:HdfDriverEntryConstruct",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_driver_loader.c",
+      "target": "function:framework/core/host/src/hdf_driver_loader.c:HdfDriverLoaderReclaimDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_driver_loader.c",
+      "target": "function:framework/core/host/src/hdf_driver_loader.c:HdfDriverLoaderReclaimDriver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_driver_loader.c",
+      "target": "function:framework/core/host/src/hdf_driver_loader.c:HdfDriverLoaderConstruct",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/core/host/src/hdf_driver_loader.c",
+      "target": "function:framework/core/host/src/hdf_driver_loader.c:HdfDriverLoaderConstruct",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

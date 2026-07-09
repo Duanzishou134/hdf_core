@@ -1,0 +1,287 @@
+{
+  "nodes": [
+    {
+      "id": "file:interfaces/inner_api/hdi/base/hdi_smq.h",
+      "type": "file",
+      "name": "hdi_smq.h",
+      "filePath": "interfaces/inner_api/hdi/base/hdi_smq.h",
+      "summary": "定义共享内存队列（SharedMemQueue）模板类，提供跨进程共享内存通信机制，支持阻塞/非阻塞读写、超时等待和异步同步模式。",
+      "tags": ["data-structure", "ipc", "shared-memory", "template", "queue"],
+      "complexity": "complex",
+      "languageNotes": "使用C++模板实现泛型共享内存队列，结合原子操作和mmap实现跨进程数据同步。"
+    },
+    {
+      "id": "file:interfaces/inner_api/hdi/base/native_buffer.h",
+      "type": "file",
+      "name": "native_buffer.h",
+      "filePath": "interfaces/inner_api/hdi/base/native_buffer.h",
+      "summary": "定义NativeBuffer结构体及相关接口，用于描述和管理原生缓冲区对象，支持内存分配和信息查询。",
+      "tags": ["data-structure", "buffer-management", "hdi"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:interfaces/inner_api/hdi/devmgr_hdi.h",
+      "type": "file",
+      "name": "devmgr_hdi.h",
+      "filePath": "interfaces/inner_api/hdi/devmgr_hdi.h",
+      "summary": "定义设备管理器HDI接口，提供设备加载、卸载和服务获取等设备管理能力。",
+      "tags": ["api-handler", "device-management", "hdi"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:interfaces/inner_api/hdi/hdf_device_manager_interface_code.h",
+      "type": "file",
+      "name": "hdf_device_manager_interface_code.h",
+      "filePath": "interfaces/inner_api/hdi/hdf_device_manager_interface_code.h",
+      "summary": "定义设备管理器接口的命令码枚举，用于规范设备管理相关IPC调用的命令标识。",
+      "tags": ["type-definition", "ipc", "device-management"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:interfaces/inner_api/hdi/hdi_base.h",
+      "type": "file",
+      "name": "hdi_base.h",
+      "filePath": "interfaces/inner_api/hdi/hdi_base.h",
+      "summary": "定义HDI基础接口类，作为所有硬件设备接口的基类，提供接口描述符获取和引用计数管理。",
+      "tags": ["type-definition", "hdi", "base-class"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:interfaces/inner_api/hdi/hdi_support.h",
+      "type": "file",
+      "name": "hdi_support.h",
+      "filePath": "interfaces/inner_api/hdi/hdi_support.h",
+      "summary": "定义HDI辅助宏和模板函数，包括hdi_facecast和hdi_objcast等类型转换辅助工具，简化HDI接口代理对象的获取。",
+      "tags": ["utility", "type-conversion", "hdi", "template"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:interfaces/inner_api/hdi/idevmgr_hdi.h",
+      "type": "file",
+      "name": "idevmgr_hdi.h",
+      "filePath": "interfaces/inner_api/hdi/idevmgr_hdi.h",
+      "summary": "定义设备管理器的IDL接口类，声明设备枚举、设备信息获取和服务管理等相关方法。",
+      "tags": ["api-handler", "hdi", "device-management", "idl"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:interfaces/inner_api/hdi/iservmgr_hdi.h",
+      "type": "file",
+      "name": "iservmgr_hdi.h",
+      "filePath": "interfaces/inner_api/hdi/iservmgr_hdi.h",
+      "summary": "定义服务管理器IDL接口类，声明服务注册、服务获取和服务状态监听等核心方法。",
+      "tags": ["api-handler", "hdi", "service-management", "idl"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:interfaces/inner_api/hdi/iservstat_listener_hdi.h",
+      "type": "file",
+      "name": "iservstat_listener_hdi.h",
+      "filePath": "interfaces/inner_api/hdi/iservstat_listener_hdi.h",
+      "summary": "定义服务状态监听器IDL接口，当服务启动或停止时通过回调通知监听者。",
+      "tags": ["api-handler", "hdi", "event-handler", "idl"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:interfaces/inner_api/hdi/object_collector.h",
+      "type": "file",
+      "name": "object_collector.h",
+      "filePath": "interfaces/inner_api/hdi/object_collector.h",
+      "summary": "定义对象收集器机制，通过ObjectCollector管理构造函数注册与对象创建，配合hdi-gen工具自动生成的ObjectDelegator实现IPC stub对象的自动注册。",
+      "tags": ["factory", "hdi", "ipc", "template", "code-generation"],
+      "complexity": "moderate",
+      "languageNotes": "使用静态单例ObjectCollector和模板类ObjectDelegator实现接口名到构造函数的自动映射注册机制。"
+    },
+    {
+      "id": "file:interfaces/inner_api/hdi/servmgr_hdi.h",
+      "type": "file",
+      "name": "servmgr_hdi.h",
+      "filePath": "interfaces/inner_api/hdi/servmgr_hdi.h",
+      "summary": "定义服务管理器HDI的具体实现声明，提供服务注册、注销和服务获取的外部函数接口。",
+      "tags": ["api-handler", "hdi", "service-management"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:interfaces/inner_api/hdi/servstat_listener_hdi.h",
+      "type": "file",
+      "name": "servstat_listener_hdi.h",
+      "filePath": "interfaces/inner_api/hdi/servstat_listener_hdi.h",
+      "summary": "定义服务状态监听器的具体实现声明，用于注册和注销服务状态变化监听回调。",
+      "tags": ["api-handler", "hdi", "event-handler"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:interfaces/inner_api/hdi/stub_collector.h",
+      "type": "file",
+      "name": "stub_collector.h",
+      "filePath": "interfaces/inner_api/hdi/stub_collector.h",
+      "summary": "定义IPC Stub对象收集器，管理Stub对象的生命周期，提供Stub注册、查找和释放功能。",
+      "tags": ["ipc", "service-management", "hdi"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:interfaces/inner_api/host/shared/hdf_device_desc.h",
+      "type": "file",
+      "name": "hdf_device_desc.h",
+      "filePath": "interfaces/inner_api/host/shared/hdf_device_desc.h",
+      "summary": "核心驱动描述头文件，定义HdfDriverEntry驱动入口结构体、IDeviceIoService服务接口、HdfDeviceObject设备对象以及驱动注册宏HDF_INIT，是HDF驱动框架的核心入口。",
+      "tags": ["entry-point", "data-structure", "driver-framework", "core"],
+      "complexity": "complex",
+      "languageNotes": "包含驱动入口注册宏HDF_INIT和服务订阅机制SubscriberCallback，是HDF驱动开发的必用头文件。"
+    },
+    {
+      "id": "file:interfaces/inner_api/host/shared/hdf_device_info.h",
+      "type": "file",
+      "name": "hdf_device_info.h",
+      "filePath": "interfaces/inner_api/host/shared/hdf_device_info.h",
+      "summary": "定义HDF设备信息结构体，包含设备ID、驱动名称、服务和客户端私有数据指针，用于描述单个驱动设备实例的元信息。",
+      "tags": ["data-structure", "driver-framework"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:interfaces/inner_api/host/shared/hdf_device_node.h",
+      "type": "file",
+      "name": "hdf_device_node.h",
+      "filePath": "interfaces/inner_api/host/shared/hdf_device_node.h",
+      "summary": "定义HDF设备节点结构体，管理设备树中的节点信息，包括设备对象、设备Token和服务列表。",
+      "tags": ["data-structure", "driver-framework", "device-tree"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:interfaces/inner_api/host/shared/hdf_device_object.h",
+      "type": "file",
+      "name": "hdf_device_object.h",
+      "filePath": "interfaces/inner_api/host/shared/hdf_device_object.h",
+      "summary": "定义HDF设备对象的操作函数声明，包括设备对象创建、删除和服务接口设置。",
+      "tags": ["data-structure", "driver-framework"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:interfaces/inner_api/host/shared/hdf_device.h",
+      "type": "file",
+      "name": "hdf_device.h",
+      "filePath": "interfaces/inner_api/host/shared/hdf_device.h",
+      "summary": "定义HDF设备管理外部接口，提供设备添加、设备删除和设备服务获取等操作函数声明。",
+      "tags": ["api-handler", "driver-framework", "device-management"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:interfaces/inner_api/host/shared/hdf_driver.h",
+      "type": "file",
+      "name": "hdf_driver.h",
+      "filePath": "interfaces/inner_api/host/shared/hdf_driver.h",
+      "summary": "定义HDF驱动抽象接口，声明驱动初始化、绑定和释放的通用操作函数。",
+      "tags": ["api-handler", "driver-framework"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:interfaces/inner_api/host/shared/hdf_pm.h",
+      "type": "file",
+      "name": "hdf_pm.h",
+      "filePath": "interfaces/inner_api/host/shared/hdf_pm.h",
+      "summary": "定义HDF电源管理接口，提供设备挂起、唤醒和电源状态查询等操作函数声明。",
+      "tags": ["api-handler", "power-management", "driver-framework"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:interfaces/inner_api/host/uhdf/devhost_dump_reg.h",
+      "type": "file",
+      "name": "devhost_dump_reg.h",
+      "filePath": "interfaces/inner_api/host/uhdf/devhost_dump_reg.h",
+      "summary": "定义设备宿主（DevHost）的dump信息注册接口，用于将驱动内部状态信息注册到dump系统供调试使用。",
+      "tags": ["debugging", "driver-framework", "dump"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:interfaces/inner_api/host/uhdf/hdf_device_section.h",
+      "type": "file",
+      "name": "hdf_device_section.h",
+      "filePath": "interfaces/inner_api/host/uhdf/hdf_device_section.h",
+      "summary": "定义HDF设备段（Device Section）声明宏，用于驱动编译时将驱动入口信息放入特定段以便框架加载。",
+      "tags": ["build-system", "driver-framework", "macro"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:interfaces/inner_api/host/uhdf/hdf_load_vdi.h",
+      "type": "file",
+      "name": "hdf_load_vdi.h",
+      "filePath": "interfaces/inner_api/host/uhdf/hdf_load_vdi.h",
+      "summary": "定义VDI（Vendor Driver Interface）动态加载接口，支持运行时加载和卸载厂商驱动模块。",
+      "tags": ["api-handler", "driver-framework", "dynamic-loading"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:interfaces/inner_api/ipc/hdf_dump_reg.h",
+      "type": "file",
+      "name": "hdf_dump_reg.h",
+      "filePath": "interfaces/inner_api/ipc/hdf_dump_reg.h",
+      "summary": "定义IPC层的dump信息注册管理接口，支持在IPC通信层面注册和获取驱动调试信息。",
+      "tags": ["debugging", "ipc", "dump"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:interfaces/inner_api/ipc/hdf_remote_service.h",
+      "type": "file",
+      "name": "hdf_remote_service.h",
+      "filePath": "interfaces/inner_api/ipc/hdf_remote_service.h",
+      "summary": "定义HDF远程服务C语言接口，封装C++ IPC机制为C接口，提供服务对象注册、死亡通知和远程调用调度功能。",
+      "tags": ["ipc", "service-management", "api-handler", "c-interface"],
+      "complexity": "moderate",
+      "languageNotes": "通过C语言结构体封装C++ IPC对象指针，在C和C++边界实现类型安全的IPC通信适配。"
+    },
+    {
+      "id": "class:interfaces/inner_api/hdi/base/hdi_smq.h:SharedMemQueue",
+      "type": "class",
+      "name": "SharedMemQueue",
+      "filePath": "interfaces/inner_api/hdi/base/hdi_smq.h",
+      "lineRange": [76, 270],
+      "summary": "共享内存队列模板类，基于mmap共享内存和原子操作实现跨进程的FIFO消息队列，支持阻塞/非阻塞模式和超时机制。",
+      "tags": ["ipc", "template", "shared-memory", "queue"],
+      "complexity": "complex",
+      "languageNotes": "使用C++模板泛型化元素类型，通过mmap映射ashmem实现共享内存，std::atomic保证跨进程并发安全。"
+    },
+    {
+      "id": "class:interfaces/inner_api/hdi/object_collector.h:ObjectCollector",
+      "type": "class",
+      "name": "ObjectCollector",
+      "filePath": "interfaces/inner_api/hdi/object_collector.h",
+      "lineRange": [56, 85],
+      "summary": "对象收集器单例类，管理接口名到对象构造函数的映射，支持构造函数注册、注销和基于接口名的对象创建。",
+      "tags": ["factory", "singleton", "hdi", "ipc"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:interfaces/inner_api/hdi/object_collector.h:ObjectDelegator",
+      "type": "class",
+      "name": "ObjectDelegator",
+      "filePath": "interfaces/inner_api/hdi/object_collector.h",
+      "lineRange": [92, 105],
+      "summary": "对象委托器模板类，在构造和析构时自动向ObjectCollector注册和注销对象构造函数，配合hdi-gen工具实现自动代码生成。",
+      "tags": ["factory", "template", "hdi", "code-generation"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:interfaces/inner_api/hdi/base/hdi_smq.h",
+      "target": "class:interfaces/inner_api/hdi/base/hdi_smq.h:SharedMemQueue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:interfaces/inner_api/hdi/object_collector.h",
+      "target": "class:interfaces/inner_api/hdi/object_collector.h:ObjectCollector",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:interfaces/inner_api/hdi/object_collector.h",
+      "target": "class:interfaces/inner_api/hdi/object_collector.h:ObjectDelegator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    }
+  ]
+}

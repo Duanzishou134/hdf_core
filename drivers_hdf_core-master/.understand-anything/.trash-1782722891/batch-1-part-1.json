@@ -1,0 +1,3266 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/tools/hc-gen/src/ast.cpp",
+      "type": "file",
+      "name": "ast.cpp",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "summary": "HCS配置编译器AST节点实现文件，提供AstObject、ConfigNode、ConfigTerm、ConfigArray等核心AST类的构造函数和方法实现，支持节点增删改查、引用展开、继承展开、字节码反序列化构建及AST遍历变换功能。",
+      "tags": [
+        "ast",
+        "data-model",
+        "serialization",
+        "configuration",
+        "tree-traversal"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/src/ast.h",
+      "type": "file",
+      "name": "ast.h",
+      "filePath": "framework/tools/hc-gen/src/ast.h",
+      "summary": "HCS配置编译器AST类型定义头文件，声明AstObject基类及ConfigNode、ConfigTerm、ConfigArray派生类，定义节点类型枚举、引用类型枚举及AST树的Walk遍历方法，是hc-gen的核心数据结构层。",
+      "tags": [
+        "type-definition",
+        "data-model",
+        "ast",
+        "core-data-structure"
+      ],
+      "complexity": "complex",
+      "languageNotes": "包含对象类型枚举（PARSEROP_UINT8~PARSEROP_DELETE）和节点引用类型枚举（NODE_NOREF~NODE_INHERIT），AstObject为基类含Copy/Move/Merge虚方法，派生类ConfigNode/ConfigTerm/ConfigArray分别表示配置节点、属性和数组"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "type": "file",
+      "name": "bytecode_gen.cpp",
+      "filePath": "framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "summary": "HCS字节码生成器实现，将AST树转换为二进制字节码格式并写入文件，包含字节码大小计算、对齐填充、十六进制dump输出等功能，按字节码操作码逐节点序列化AST。",
+      "tags": [
+        "compiler",
+        "serialization",
+        "binary-format",
+        "code-generation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:framework/tools/hc-gen/src/bytecode_gen.h",
+      "type": "file",
+      "name": "bytecode_gen.h",
+      "filePath": "framework/tools/hc-gen/src/bytecode_gen.h",
+      "summary": "HCS字节码生成器头文件，声明ByteCodeGen类及其Output、Initialize等接口，负责将HCS配置AST编译为紧凑的二进制字节码。",
+      "tags": [
+        "compiler",
+        "interface",
+        "binary-format"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:AstObject",
+      "type": "function",
+      "name": "AstObject",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        21,
+        37
+      ],
+      "summary": "AstObject类构造函数，初始化AST对象的基本属性（名称、类型、整数值、字符串值、源码位置）。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:AstObject",
+      "type": "function",
+      "name": "AstObject",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        39,
+        42
+      ],
+      "summary": "AstObject类构造函数，初始化AST对象的基本属性（名称、类型、整数值、字符串值、源码位置）。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:AstObject",
+      "type": "function",
+      "name": "AstObject",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        44,
+        47
+      ],
+      "summary": "AstObject类构造函数，初始化AST对象的基本属性（名称、类型、整数值、字符串值、源码位置）。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:AstObject",
+      "type": "function",
+      "name": "AstObject",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        49,
+        62
+      ],
+      "summary": "AstObject类构造函数，初始化AST对象的基本属性（名称、类型、整数值、字符串值、源码位置）。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:AstObject",
+      "type": "function",
+      "name": "AstObject",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        64,
+        67
+      ],
+      "summary": "AstObject类构造函数，初始化AST对象的基本属性（名称、类型、整数值、字符串值、源码位置）。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:AstObject",
+      "type": "function",
+      "name": "AstObject",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        69,
+        72
+      ],
+      "summary": "AstObject类构造函数，初始化AST对象的基本属性（名称、类型、整数值、字符串值、源码位置）。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:~AstObject",
+      "type": "function",
+      "name": "~AstObject",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        74,
+        79
+      ],
+      "summary": "AstObject析构函数，清理子节点链表。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:FitIntegerValueType",
+      "type": "function",
+      "name": "FitIntegerValueType",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        102,
+        113
+      ],
+      "summary": "FitIntegerValueType函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:AddChild",
+      "type": "function",
+      "name": "AddChild",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        115,
+        132
+      ],
+      "summary": "向当前节点添加子节点，若子节点与已有节点同名同类型则合并。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:AddPeer",
+      "type": "function",
+      "name": "AddPeer",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        134,
+        162
+      ],
+      "summary": "将兄弟节点插入到当前节点的同级位置，处理链表操作。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Merge",
+      "type": "function",
+      "name": "Merge",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        212,
+        230
+      ],
+      "summary": "合并两个AST对象，将源对象的属性和子节点合并到目标对象中。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Copy",
+      "type": "function",
+      "name": "Copy",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        232,
+        246
+      ],
+      "summary": "复制源AST对象的内容到当前对象，支持覆盖模式。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Move",
+      "type": "function",
+      "name": "Move",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        248,
+        255
+      ],
+      "summary": "移动源AST对象的子节点到当前对象。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:SourceInfo",
+      "type": "function",
+      "name": "SourceInfo",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        257,
+        265
+      ],
+      "summary": "生成包含文件名和行号的源码位置信息字符串。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Remove",
+      "type": "function",
+      "name": "Remove",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        267,
+        272
+      ],
+      "summary": "Remove函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Lookup",
+      "type": "function",
+      "name": "Lookup",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        274,
+        286
+      ],
+      "summary": "按名称和类型在子节点链表中查找匹配的AST对象。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:IsNumber",
+      "type": "function",
+      "name": "IsNumber",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        288,
+        291
+      ],
+      "summary": "IsNumber函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:IsNode",
+      "type": "function",
+      "name": "IsNode",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        293,
+        296
+      ],
+      "summary": "IsNode函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:IsTerm",
+      "type": "function",
+      "name": "IsTerm",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        298,
+        301
+      ],
+      "summary": "IsTerm函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:IsArray",
+      "type": "function",
+      "name": "IsArray",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        303,
+        306
+      ],
+      "summary": "IsArray函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Separate",
+      "type": "function",
+      "name": "Separate",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        308,
+        329
+      ],
+      "summary": "将当前节点从父节点的子节点链表中分离出来。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:SetParent",
+      "type": "function",
+      "name": "SetParent",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        331,
+        334
+      ],
+      "summary": "SetParent函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:SetSize",
+      "type": "function",
+      "name": "SetSize",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        336,
+        339
+      ],
+      "summary": "SetSize函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:SetSubSize",
+      "type": "function",
+      "name": "SetSubSize",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        341,
+        344
+      ],
+      "summary": "SetSubSize函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:GetSubSize",
+      "type": "function",
+      "name": "GetSubSize",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        346,
+        349
+      ],
+      "summary": "GetSubSize函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:SetHash",
+      "type": "function",
+      "name": "SetHash",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        351,
+        354
+      ],
+      "summary": "SetHash函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:GetSize",
+      "type": "function",
+      "name": "GetSize",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        356,
+        359
+      ],
+      "summary": "GetSize函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:GetHash",
+      "type": "function",
+      "name": "GetHash",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        361,
+        364
+      ],
+      "summary": "GetHash函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Next",
+      "type": "function",
+      "name": "Next",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        366,
+        369
+      ],
+      "summary": "Next函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Child",
+      "type": "function",
+      "name": "Child",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        371,
+        374
+      ],
+      "summary": "Child函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:IntegerValue",
+      "type": "function",
+      "name": "IntegerValue",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        386,
+        389
+      ],
+      "summary": "IntegerValue函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Type",
+      "type": "function",
+      "name": "Type",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        391,
+        394
+      ],
+      "summary": "Type函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:OpCode",
+      "type": "function",
+      "name": "OpCode",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        396,
+        399
+      ],
+      "summary": "OpCode函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:SetOpCode",
+      "type": "function",
+      "name": "SetOpCode",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        401,
+        404
+      ],
+      "summary": "SetOpCode函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:HasDuplicateChild",
+      "type": "function",
+      "name": "HasDuplicateChild",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        406,
+        409
+      ],
+      "summary": "HasDuplicateChild函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:IsElders",
+      "type": "function",
+      "name": "IsElders",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        411,
+        421
+      ],
+      "summary": "判断给定子节点是否为当前节点的上级节点（在父链上）。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Parent",
+      "type": "function",
+      "name": "Parent",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        423,
+        426
+      ],
+      "summary": "Parent函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:ConfigNode",
+      "type": "function",
+      "name": "ConfigNode",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        428,
+        435
+      ],
+      "summary": "ConfigNode类构造函数，表示HCS中的配置节点（大括号块）。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:ConfigNode",
+      "type": "function",
+      "name": "ConfigNode",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        437,
+        445
+      ],
+      "summary": "ConfigNode类构造函数，表示HCS中的配置节点（大括号块）。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:ConfigNode",
+      "type": "function",
+      "name": "ConfigNode",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        447,
+        455
+      ],
+      "summary": "ConfigNode类构造函数，表示HCS中的配置节点（大括号块）。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:GetNodeType",
+      "type": "function",
+      "name": "GetNodeType",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        496,
+        499
+      ],
+      "summary": "GetNodeType函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Merge",
+      "type": "function",
+      "name": "Merge",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        506,
+        541
+      ],
+      "summary": "合并两个AST对象，将源对象的属性和子节点合并到目标对象中。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:SetNodeType",
+      "type": "function",
+      "name": "SetNodeType",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        543,
+        546
+      ],
+      "summary": "SetNodeType函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:SetRefPath",
+      "type": "function",
+      "name": "SetRefPath",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        548,
+        551
+      ],
+      "summary": "SetRefPath函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:HasDuplicateChild",
+      "type": "function",
+      "name": "HasDuplicateChild",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        553,
+        568
+      ],
+      "summary": "HasDuplicateChild函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:InheritExpand",
+      "type": "function",
+      "name": "InheritExpand",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        570,
+        588
+      ],
+      "summary": "展开继承引用，将模板节点的属性复制到引用该模板的节点中。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:RefExpand",
+      "type": "function",
+      "name": "RefExpand",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        590,
+        610
+      ],
+      "summary": "展开节点引用，将引用目标节点的内容展开到当前节点中。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Copy",
+      "type": "function",
+      "name": "Copy",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        612,
+        632
+      ],
+      "summary": "复制源AST对象的内容到当前对象，支持覆盖模式。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Move",
+      "type": "function",
+      "name": "Move",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        634,
+        637
+      ],
+      "summary": "移动源AST对象的子节点到当前对象。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:NodeRefExpand",
+      "type": "function",
+      "name": "NodeRefExpand",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        639,
+        648
+      ],
+      "summary": "处理节点引用展开，对引用路径进行解析并调用RefExpand。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:NodeCopyExpand",
+      "type": "function",
+      "name": "NodeCopyExpand",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        650,
+        657
+      ],
+      "summary": "处理节点复制展开，对复制引用路径进行解析并调用Copy。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Compare",
+      "type": "function",
+      "name": "Compare",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        659,
+        675
+      ],
+      "summary": "递归比较两个AST节点的结构是否相同。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:InheritIndex",
+      "type": "function",
+      "name": "InheritIndex",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        677,
+        680
+      ],
+      "summary": "InheritIndex函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:InheritCount",
+      "type": "function",
+      "name": "InheritCount",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        682,
+        685
+      ],
+      "summary": "InheritCount函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:TemplateSignNum",
+      "type": "function",
+      "name": "TemplateSignNum",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        687,
+        690
+      ],
+      "summary": "TemplateSignNum函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:SetTemplateSignNum",
+      "type": "function",
+      "name": "SetTemplateSignNum",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        692,
+        695
+      ],
+      "summary": "SetTemplateSignNum函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:IsBaseNode",
+      "type": "function",
+      "name": "IsBaseNode",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        702,
+        717
+      ],
+      "summary": "判断当前配置节点是否为基类节点（非模板、非引用）。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:ConfigTerm",
+      "type": "function",
+      "name": "ConfigTerm",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        719,
+        724
+      ],
+      "summary": "ConfigTerm类构造函数，表示HCS中的属性键值对。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:ConfigTerm",
+      "type": "function",
+      "name": "ConfigTerm",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        726,
+        733
+      ],
+      "summary": "ConfigTerm类构造函数，表示HCS中的属性键值对。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:ConfigTerm",
+      "type": "function",
+      "name": "ConfigTerm",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        735,
+        742
+      ],
+      "summary": "ConfigTerm类构造函数，表示HCS中的属性键值对。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Merge",
+      "type": "function",
+      "name": "Merge",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        765,
+        777
+      ],
+      "summary": "合并两个AST对象，将源对象的属性和子节点合并到目标对象中。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:RefExpand",
+      "type": "function",
+      "name": "RefExpand",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        779,
+        799
+      ],
+      "summary": "展开节点引用，将引用目标节点的内容展开到当前节点中。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Copy",
+      "type": "function",
+      "name": "Copy",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        801,
+        811
+      ],
+      "summary": "复制源AST对象的内容到当前对象，支持覆盖模式。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Move",
+      "type": "function",
+      "name": "Move",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        813,
+        816
+      ],
+      "summary": "移动源AST对象的子节点到当前对象。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:RefNode",
+      "type": "function",
+      "name": "RefNode",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        818,
+        821
+      ],
+      "summary": "RefNode函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:SetSigNum",
+      "type": "function",
+      "name": "SetSigNum",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        823,
+        826
+      ],
+      "summary": "SetSigNum函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:SigNum",
+      "type": "function",
+      "name": "SigNum",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        828,
+        831
+      ],
+      "summary": "SigNum函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:ConfigArray",
+      "type": "function",
+      "name": "ConfigArray",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        833,
+        833
+      ],
+      "summary": "ConfigArray类构造函数，表示HCS中的数组类型。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:ConfigArray",
+      "type": "function",
+      "name": "ConfigArray",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        835,
+        844
+      ],
+      "summary": "ConfigArray类构造函数，表示HCS中的数组类型。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:ConfigArray",
+      "type": "function",
+      "name": "ConfigArray",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        846,
+        849
+      ],
+      "summary": "ConfigArray类构造函数，表示HCS中的数组类型。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:AddChild",
+      "type": "function",
+      "name": "AddChild",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        861,
+        870
+      ],
+      "summary": "向当前节点添加子节点，若子节点与已有节点同名同类型则合并。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Merge",
+      "type": "function",
+      "name": "Merge",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        872,
+        883
+      ],
+      "summary": "合并两个AST对象，将源对象的属性和子节点合并到目标对象中。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Copy",
+      "type": "function",
+      "name": "Copy",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        885,
+        897
+      ],
+      "summary": "复制源AST对象的内容到当前对象，支持覆盖模式。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:ArraySize",
+      "type": "function",
+      "name": "ArraySize",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        904,
+        907
+      ],
+      "summary": "ArraySize函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:ArrayType",
+      "type": "function",
+      "name": "ArrayType",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        909,
+        912
+      ],
+      "summary": "ArrayType函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Build",
+      "type": "function",
+      "name": "Build",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        914,
+        926
+      ],
+      "summary": "AST对象工厂方法，根据对象类型创建对应的ConfigNode/ConfigTerm/ConfigArray实例。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Dump",
+      "type": "function",
+      "name": "Dump",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        928,
+        935
+      ],
+      "summary": "调试输出AST树的结构信息，递归打印节点和子节点。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:GetAstRoot",
+      "type": "function",
+      "name": "GetAstRoot",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        937,
+        940
+      ],
+      "summary": "获取AST树的根节点。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Merge",
+      "type": "function",
+      "name": "Merge",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        942,
+        963
+      ],
+      "summary": "合并两个AST对象，将源对象的属性和子节点合并到目标对象中。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Expand",
+      "type": "function",
+      "name": "Expand",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        965,
+        985
+      ],
+      "summary": "执行AST的完整展开流程，依次处理节点引用展开、删除引用展开、属性引用展开及继承展开。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:NodeExpandRef",
+      "type": "function",
+      "name": "NodeExpandRef",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        987,
+        1019
+      ],
+      "summary": "NodeExpandRef函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:NodeExpandDelete",
+      "type": "function",
+      "name": "NodeExpandDelete",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        1021,
+        1040
+      ],
+      "summary": "NodeExpandDelete函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:NodeExpandTermRef",
+      "type": "function",
+      "name": "NodeExpandTermRef",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        1042,
+        1060
+      ],
+      "summary": "NodeExpandTermRef函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:NodeExpand",
+      "type": "function",
+      "name": "NodeExpand",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        1062,
+        1076
+      ],
+      "summary": "执行节点级展开，协调NodeExpandRef、NodeExpandDelete和NodeExpandTermRef。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:InheritExpand",
+      "type": "function",
+      "name": "InheritExpand",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        1078,
+        1094
+      ],
+      "summary": "展开继承引用，将模板节点的属性复制到引用该模板的节点中。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:RedefineCheck",
+      "type": "function",
+      "name": "RedefineCheck",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        1096,
+        1112
+      ],
+      "summary": "检查AST树中是否存在重复定义的节点。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:Lookup",
+      "type": "function",
+      "name": "Lookup",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        1114,
+        1137
+      ],
+      "summary": "按名称和类型在子节点链表中查找匹配的AST对象。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.cpp:SplitNodePath",
+      "type": "function",
+      "name": "SplitNodePath",
+      "filePath": "framework/tools/hc-gen/src/ast.cpp",
+      "lineRange": [
+        1139,
+        1162
+      ],
+      "summary": "将用点号分隔的节点路径字符串拆分为路径段列表。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeGen",
+      "type": "function",
+      "name": "ByteCodeGen",
+      "filePath": "framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "lineRange": [
+        17,
+        23
+      ],
+      "summary": "ByteCodeGen类构造函数，初始化字节码生成器。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Output",
+      "type": "function",
+      "name": "Output",
+      "filePath": "framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "lineRange": [
+        25,
+        48
+      ],
+      "summary": "执行字节码生成输出的主流程，包括初始化、转换、写入和可选的hexdump生成。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Initialize",
+      "type": "function",
+      "name": "Initialize",
+      "filePath": "framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "lineRange": [
+        50,
+        72
+      ],
+      "summary": "初始化宏定义生成器，打开输出文件。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeConvert",
+      "type": "function",
+      "name": "ByteCodeConvert",
+      "filePath": "framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "lineRange": [
+        74,
+        91
+      ],
+      "summary": "遍历AST树并将每个节点的类型转换为对应的字节码操作码。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Align",
+      "type": "function",
+      "name": "Align",
+      "filePath": "framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "lineRange": [
+        93,
+        96
+      ],
+      "summary": "Align函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Write",
+      "type": "function",
+      "name": "Write",
+      "filePath": "framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "lineRange": [
+        114,
+        117
+      ],
+      "summary": "将数据写入字节码输出流，支持字节对齐填充。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Write",
+      "type": "function",
+      "name": "Write",
+      "filePath": "framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "lineRange": [
+        128,
+        140
+      ],
+      "summary": "将数据写入字节码输出流，支持字节对齐填充。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:CalculateSize",
+      "type": "function",
+      "name": "CalculateSize",
+      "filePath": "framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "lineRange": [
+        142,
+        167
+      ],
+      "summary": "递归计算AST树序列化为字节码所需的总字节数。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWrite",
+      "type": "function",
+      "name": "ByteCodeWrite",
+      "filePath": "framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "lineRange": [
+        169,
+        189
+      ],
+      "summary": "执行字节码写入的主流程，写入头部信息和所有节点数据。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWriteWalk",
+      "type": "function",
+      "name": "ByteCodeWriteWalk",
+      "filePath": "framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "lineRange": [
+        191,
+        239
+      ],
+      "summary": "AST遍历回调，将每个节点按操作码格式序列化写入。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:FsWrite",
+      "type": "function",
+      "name": "FsWrite",
+      "filePath": "framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "lineRange": [
+        241,
+        248
+      ],
+      "summary": "FsWrite函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:WriteBad",
+      "type": "function",
+      "name": "WriteBad",
+      "filePath": "framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "lineRange": [
+        250,
+        257
+      ],
+      "summary": "WriteBad函数",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:HexdumpInitialize",
+      "type": "function",
+      "name": "HexdumpInitialize",
+      "filePath": "framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "lineRange": [
+        259,
+        278
+      ],
+      "summary": "初始化hexdump输出文件。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Hexdump",
+      "type": "function",
+      "name": "Hexdump",
+      "filePath": "framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "lineRange": [
+        280,
+        293
+      ],
+      "summary": "生成字节码文件的十六进制可读输出。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:HexdumpOutput",
+      "type": "function",
+      "name": "HexdumpOutput",
+      "filePath": "framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "lineRange": [
+        295,
+        330
+      ],
+      "summary": "将字节码内容格式化为十六进制dump文本输出。",
+      "tags": [
+        "exported",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.h:Ast",
+      "type": "function",
+      "name": "Ast",
+      "filePath": "framework/tools/hc-gen/src/ast.h",
+      "lineRange": [
+        0,
+        0
+      ],
+      "summary": "Ast函数（头文件内联/模板定义）",
+      "tags": [
+        "function",
+        "inline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.h:WalkForward",
+      "type": "function",
+      "name": "WalkForward",
+      "filePath": "framework/tools/hc-gen/src/ast.h",
+      "lineRange": [
+        0,
+        0
+      ],
+      "summary": "AST前向遍历模板方法，从当前节点沿parent链向前遍历并对每个节点执行回调。",
+      "tags": [
+        "function",
+        "inline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.h:WalkBackward",
+      "type": "function",
+      "name": "WalkBackward",
+      "filePath": "framework/tools/hc-gen/src/ast.h",
+      "lineRange": [
+        0,
+        0
+      ],
+      "summary": "AST后向遍历模板方法，从根节点沿child链向后遍历并对每个节点执行回调。",
+      "tags": [
+        "function",
+        "inline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/tools/hc-gen/src/ast.h:WalkRound",
+      "type": "function",
+      "name": "WalkRound",
+      "filePath": "framework/tools/hc-gen/src/ast.h",
+      "lineRange": [
+        0,
+        0
+      ],
+      "summary": "AST双向遍历模板方法，先执行backward回调再执行forward回调。",
+      "tags": [
+        "function",
+        "inline"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:AstObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:AstObject",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:~AstObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:~AstObject",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:FitIntegerValueType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:FitIntegerValueType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:AddChild",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:AddChild",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:AddPeer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:AddPeer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Merge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Merge",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Copy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Copy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Move",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Move",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SourceInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SourceInfo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Remove",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Remove",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Lookup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Lookup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IsNumber",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IsNumber",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IsNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IsNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IsTerm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IsTerm",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IsArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IsArray",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Separate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Separate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetParent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetParent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetSize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetSubSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetSubSize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetSubSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetSubSize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetHash",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetHash",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetSize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetHash",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetHash",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Next",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Next",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Child",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Child",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IntegerValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IntegerValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Type",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Type",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:OpCode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:OpCode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetOpCode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetOpCode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:HasDuplicateChild",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:HasDuplicateChild",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IsElders",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IsElders",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Parent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Parent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:ConfigNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:ConfigNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetNodeType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetNodeType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetNodeType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetNodeType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetRefPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetRefPath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:InheritExpand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:InheritExpand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:RefExpand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:RefExpand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:NodeRefExpand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:NodeRefExpand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:NodeCopyExpand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:NodeCopyExpand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Compare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Compare",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:InheritIndex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:InheritIndex",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:InheritCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:InheritCount",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:TemplateSignNum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:TemplateSignNum",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetTemplateSignNum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetTemplateSignNum",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IsBaseNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IsBaseNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:ConfigTerm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:ConfigTerm",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:RefNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:RefNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetSigNum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetSigNum",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SigNum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SigNum",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:ConfigArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:ConfigArray",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:ArraySize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:ArraySize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:ArrayType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:ArrayType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Build",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Build",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Dump",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Dump",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetAstRoot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetAstRoot",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Expand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Expand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:NodeExpandRef",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:NodeExpandRef",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:NodeExpandDelete",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:NodeExpandDelete",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:NodeExpandTermRef",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:NodeExpandTermRef",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:NodeExpand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:NodeExpand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:RedefineCheck",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:RedefineCheck",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SplitNodePath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SplitNodePath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeGen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeGen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Output",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Output",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Initialize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Initialize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeConvert",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeConvert",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Align",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Align",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Write",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Write",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:CalculateSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:CalculateSize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWrite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWrite",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWriteWalk",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWriteWalk",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:FsWrite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:FsWrite",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:WriteBad",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:WriteBad",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:HexdumpInitialize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:HexdumpInitialize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Hexdump",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Hexdump",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:HexdumpOutput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:HexdumpOutput",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "file:framework/tools/hc-gen/src/ast.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "file:framework/tools/hc-gen/src/bytecode_gen.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "file:framework/tools/hc-gen/src/decompile.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "file:framework/tools/hc-gen/src/macro_gen.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "file:framework/tools/hc-gen/src/lexer.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "file:framework/tools/hc-gen/src/logger.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "file:framework/tools/hc-gen/src/opcode.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "file:framework/tools/hc-gen/src/option.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "file:framework/tools/hc-gen/src/parser.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "file:framework/tools/hc-gen/src/text_gen.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "file:framework/tools/hc-gen/src/types.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "file:framework/tools/hc-gen/src/file.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.h",
+      "target": "file:framework/tools/hc-gen/src/types.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/bytecode_gen.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/ast.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/logger.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/opcode.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/option.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.h",
+      "target": "file:framework/tools/hc-gen/src/ast.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.cpp",
+      "target": "file:framework/tools/hc-gen/src/ast.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/bytecode_gen.cpp",
+      "target": "file:framework/tools/hc-gen/src/bytecode_gen.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/ast.h:WalkForward",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Parent",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/ast.h:WalkBackward",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Parent",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/ast.h:WalkRound",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Parent",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Output",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldGenHexDump",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Initialize",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetOutputName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Initialize",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetSourceNameBase",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:Initialize",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldAlign",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeConvert",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IsNode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeConvert",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetNodeType",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeConvert",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Separate",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeConvert",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Type",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeConvert",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SourceInfo",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeConvert",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetOpCode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:CalculateSize",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Type",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:CalculateSize",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:OpCode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:CalculateSize",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Child",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:CalculateSize",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetSize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:CalculateSize",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Next",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:CalculateSize",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetSize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:CalculateSize",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetSubSize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWrite",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:ShouldAlign",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWrite",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetSize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWrite",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetAstRoot",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWrite",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetVersion",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWriteWalk",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:SetHash",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWriteWalk",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:OpCode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWriteWalk",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:IntegerValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWriteWalk",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Type",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWriteWalk",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetSubSize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWriteWalk",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:ArraySize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWriteWalk",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:Parent",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWriteWalk",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:GetHash",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:ByteCodeWriteWalk",
+      "target": "function:framework/tools/hc-gen/src/ast.cpp:RefNode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/tools/hc-gen/src/bytecode_gen.cpp:HexdumpOutput",
+      "target": "function:framework/tools/hc-gen/src/option.cpp:GetSymbolPrefix",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.h",
+      "target": "function:framework/tools/hc-gen/src/ast.h:Ast",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.h",
+      "target": "function:framework/tools/hc-gen/src/ast.h:WalkForward",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.h",
+      "target": "function:framework/tools/hc-gen/src/ast.h:WalkBackward",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/tools/hc-gen/src/ast.h",
+      "target": "function:framework/tools/hc-gen/src/ast.h:WalkRound",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

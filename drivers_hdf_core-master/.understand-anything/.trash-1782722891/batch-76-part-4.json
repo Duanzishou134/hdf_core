@@ -1,0 +1,833 @@
+{
+  "nodes": [
+    {
+      "id": "file:framework/model/camera/device_manager/include/camera_device_manager.h",
+      "type": "file",
+      "name": "camera_device_manager.h",
+      "filePath": "framework/model/camera/device_manager/include/camera_device_manager.h",
+      "summary": "相机设备管理器头文件，定义相机设备工厂、设备结构体和设备驱动管理器相关数据结构与接口。",
+      "tags": [
+        "camera",
+        "device-manager",
+        "header-only",
+        "type-definition",
+        "factory-pattern"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:framework/model/camera/device_manager/src/camera_device_manager.c",
+      "type": "file",
+      "name": "camera_device_manager.c",
+      "filePath": "framework/model/camera/device_manager/src/camera_device_manager.c",
+      "summary": "相机设备管理器实现，提供相机设备注册/注销、设备表管理、驱动工厂注册及管理器初始化/去初始化。",
+      "tags": [
+        "camera",
+        "device-manager",
+        "device-registry",
+        "factory-registration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/device_manager/src/camera_device_manager.c:FindAvailableIndex",
+      "type": "function",
+      "name": "FindAvailableIndex",
+      "filePath": "framework/model/camera/device_manager/src/camera_device_manager.c",
+      "lineRange": [
+        27,
+        37
+      ],
+      "summary": "FindAvailableIndex——工具函数函数，位于camera_device_manager.c第27-37行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/device_manager/src/camera_device_manager.c:AddCameraDeviceToTable",
+      "type": "function",
+      "name": "AddCameraDeviceToTable",
+      "filePath": "framework/model/camera/device_manager/src/camera_device_manager.c",
+      "lineRange": [
+        39,
+        51
+      ],
+      "summary": "AddCameraDeviceToTable——工具函数函数，位于camera_device_manager.c第39-51行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/device_manager/src/camera_device_manager.c:RemoveCameraDeviceFromTable",
+      "type": "function",
+      "name": "RemoveCameraDeviceFromTable",
+      "filePath": "framework/model/camera/device_manager/src/camera_device_manager.c",
+      "lineRange": [
+        53,
+        63
+      ],
+      "summary": "RemoveCameraDeviceFromTable——工具函数函数，位于camera_device_manager.c第53-63行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/device_manager/src/camera_device_manager.c:CameraDeviceRelease",
+      "type": "function",
+      "name": "CameraDeviceRelease",
+      "filePath": "framework/model/camera/device_manager/src/camera_device_manager.c",
+      "lineRange": [
+        65,
+        74
+      ],
+      "summary": "CameraDeviceRelease——生命周期函数，位于camera_device_manager.c第65-74行。",
+      "tags": [
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/device_manager/src/camera_device_manager.c:CameraDeviceDriverFactoryRegister",
+      "type": "function",
+      "name": "CameraDeviceDriverFactoryRegister",
+      "filePath": "framework/model/camera/device_manager/src/camera_device_manager.c",
+      "lineRange": [
+        149,
+        169
+      ],
+      "summary": "CameraDeviceDriverFactoryRegister——工具函数函数，位于camera_device_manager.c第149-169行。",
+      "tags": [
+        "driver"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/device_manager/src/camera_device_manager.c:DeviceDriverManagerDeInit",
+      "type": "function",
+      "name": "DeviceDriverManagerDeInit",
+      "filePath": "framework/model/camera/device_manager/src/camera_device_manager.c",
+      "lineRange": [
+        171,
+        184
+      ],
+      "summary": "DeviceDriverManagerDeInit——生命周期函数，位于camera_device_manager.c第171-184行。",
+      "tags": [
+        "lifecycle",
+        "driver"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/camera/dispatch/include/camera_dispatch.h",
+      "type": "file",
+      "name": "camera_dispatch.h",
+      "filePath": "framework/model/camera/dispatch/include/camera_dispatch.h",
+      "summary": "相机命令分发头文件，声明相机命令分发函数原型。",
+      "tags": [
+        "camera",
+        "dispatch",
+        "header-only",
+        "interface"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "type": "file",
+      "name": "camera_dispatch.c",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "summary": "相机命令分发实现，提供相机设备打开/关闭、电源管理及各设备命令的统一分发路由功能。",
+      "tags": [
+        "camera",
+        "dispatch",
+        "command-routing",
+        "device-operations"
+      ],
+      "complexity": "complex",
+      "languageNotes": "实现了统一的相机命令分发框架，将所有相机子设备操作通过命令表路由到对应的设备实现。"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CheckDeviceOps",
+      "type": "function",
+      "name": "CheckDeviceOps",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        26,
+        78
+      ],
+      "summary": "CheckDeviceOps——工具函数函数，位于camera_dispatch.c第26-78行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraOpenCamera",
+      "type": "function",
+      "name": "CameraOpenCamera",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        80,
+        125
+      ],
+      "summary": "CameraOpenCamera——工具函数函数，位于camera_dispatch.c第80-125行。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdOpenCamera",
+      "type": "function",
+      "name": "CameraCmdOpenCamera",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        127,
+        150
+      ],
+      "summary": "CameraCmdOpenCamera——命令处理函数，位于camera_dispatch.c第127-150行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdCloseCamera",
+      "type": "function",
+      "name": "CameraCmdCloseCamera",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        152,
+        180
+      ],
+      "summary": "CameraCmdCloseCamera——命令处理函数，位于camera_dispatch.c第152-180行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdPowerUp",
+      "type": "function",
+      "name": "CameraCmdPowerUp",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        182,
+        192
+      ],
+      "summary": "CameraCmdPowerUp——电源管理、命令处理函数，位于camera_dispatch.c第182-192行。",
+      "tags": [
+        "power-management",
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdPowerDown",
+      "type": "function",
+      "name": "CameraCmdPowerDown",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        194,
+        204
+      ],
+      "summary": "CameraCmdPowerDown——电源管理、命令处理函数，位于camera_dispatch.c第194-204行。",
+      "tags": [
+        "power-management",
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdQueryConfig",
+      "type": "function",
+      "name": "CameraCmdQueryConfig",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        206,
+        216
+      ],
+      "summary": "CameraCmdQueryConfig——配置解析、命令处理函数，位于camera_dispatch.c第206-216行。",
+      "tags": [
+        "config-parsing",
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdEnumDevice",
+      "type": "function",
+      "name": "CameraCmdEnumDevice",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        218,
+        228
+      ],
+      "summary": "CameraCmdEnumDevice——命令处理函数，位于camera_dispatch.c第218-228行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdGetConfig",
+      "type": "function",
+      "name": "CameraCmdGetConfig",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        230,
+        240
+      ],
+      "summary": "CameraCmdGetConfig——配置解析、寄存器操作、命令处理函数，位于camera_dispatch.c第230-240行。",
+      "tags": [
+        "config-parsing",
+        "register-io",
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdSetConfig",
+      "type": "function",
+      "name": "CameraCmdSetConfig",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        242,
+        252
+      ],
+      "summary": "CameraCmdSetConfig——配置解析、寄存器操作、命令处理函数，位于camera_dispatch.c第242-252行。",
+      "tags": [
+        "config-parsing",
+        "register-io",
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdGetFormat",
+      "type": "function",
+      "name": "CameraCmdGetFormat",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        254,
+        268
+      ],
+      "summary": "CameraCmdGetFormat——寄存器操作、命令处理函数，位于camera_dispatch.c第254-268行。",
+      "tags": [
+        "register-io",
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdSetFormat",
+      "type": "function",
+      "name": "CameraCmdSetFormat",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        270,
+        284
+      ],
+      "summary": "CameraCmdSetFormat——寄存器操作、命令处理函数，位于camera_dispatch.c第270-284行。",
+      "tags": [
+        "register-io",
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdGetCrop",
+      "type": "function",
+      "name": "CameraCmdGetCrop",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        286,
+        300
+      ],
+      "summary": "CameraCmdGetCrop——寄存器操作、命令处理函数，位于camera_dispatch.c第286-300行。",
+      "tags": [
+        "register-io",
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdSetCrop",
+      "type": "function",
+      "name": "CameraCmdSetCrop",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        302,
+        316
+      ],
+      "summary": "CameraCmdSetCrop——寄存器操作、命令处理函数，位于camera_dispatch.c第302-316行。",
+      "tags": [
+        "register-io",
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdGetFPS",
+      "type": "function",
+      "name": "CameraCmdGetFPS",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        318,
+        332
+      ],
+      "summary": "CameraCmdGetFPS——寄存器操作、命令处理函数，位于camera_dispatch.c第318-332行。",
+      "tags": [
+        "register-io",
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdSetFPS",
+      "type": "function",
+      "name": "CameraCmdSetFPS",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        334,
+        348
+      ],
+      "summary": "CameraCmdSetFPS——寄存器操作、命令处理函数，位于camera_dispatch.c第334-348行。",
+      "tags": [
+        "register-io",
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdEnumFmt",
+      "type": "function",
+      "name": "CameraCmdEnumFmt",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        350,
+        364
+      ],
+      "summary": "CameraCmdEnumFmt——命令处理函数，位于camera_dispatch.c第350-364行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdGetAbility",
+      "type": "function",
+      "name": "CameraCmdGetAbility",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        366,
+        380
+      ],
+      "summary": "CameraCmdGetAbility——寄存器操作、命令处理函数，位于camera_dispatch.c第366-380行。",
+      "tags": [
+        "register-io",
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdQueueInit",
+      "type": "function",
+      "name": "CameraCmdQueueInit",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        382,
+        396
+      ],
+      "summary": "CameraCmdQueueInit——生命周期、命令处理函数，位于camera_dispatch.c第382-396行。",
+      "tags": [
+        "lifecycle",
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdReqMemory",
+      "type": "function",
+      "name": "CameraCmdReqMemory",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        398,
+        412
+      ],
+      "summary": "CameraCmdReqMemory——命令处理函数，位于camera_dispatch.c第398-412行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdQueryMemory",
+      "type": "function",
+      "name": "CameraCmdQueryMemory",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        414,
+        428
+      ],
+      "summary": "CameraCmdQueryMemory——命令处理函数，位于camera_dispatch.c第414-428行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdStreamQueue",
+      "type": "function",
+      "name": "CameraCmdStreamQueue",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        430,
+        444
+      ],
+      "summary": "CameraCmdStreamQueue——命令处理函数，位于camera_dispatch.c第430-444行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdStreamDeQueue",
+      "type": "function",
+      "name": "CameraCmdStreamDeQueue",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        446,
+        461
+      ],
+      "summary": "CameraCmdStreamDeQueue——命令处理函数，位于camera_dispatch.c第446-461行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdStreamOn",
+      "type": "function",
+      "name": "CameraCmdStreamOn",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        463,
+        477
+      ],
+      "summary": "CameraCmdStreamOn——命令处理函数，位于camera_dispatch.c第463-477行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdStreamOff",
+      "type": "function",
+      "name": "CameraCmdStreamOff",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        479,
+        493
+      ],
+      "summary": "CameraCmdStreamOff——命令处理函数，位于camera_dispatch.c第479-493行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:framework/model/camera/dispatch/src/camera_dispatch.c:HdfCameraDispatch",
+      "type": "function",
+      "name": "HdfCameraDispatch",
+      "filePath": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "lineRange": [
+        521,
+        542
+      ],
+      "summary": "HdfCameraDispatch——命令处理函数，位于camera_dispatch.c第521-542行。",
+      "tags": [
+        "command-handler"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:framework/model/camera/device_manager/src/camera_device_manager.c",
+      "target": "function:framework/model/camera/device_manager/src/camera_device_manager.c:FindAvailableIndex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/device_manager/src/camera_device_manager.c",
+      "target": "function:framework/model/camera/device_manager/src/camera_device_manager.c:AddCameraDeviceToTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/device_manager/src/camera_device_manager.c",
+      "target": "function:framework/model/camera/device_manager/src/camera_device_manager.c:RemoveCameraDeviceFromTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/device_manager/src/camera_device_manager.c",
+      "target": "function:framework/model/camera/device_manager/src/camera_device_manager.c:CameraDeviceRelease",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/device_manager/src/camera_device_manager.c",
+      "target": "function:framework/model/camera/device_manager/src/camera_device_manager.c:CameraDeviceRelease",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/device_manager/src/camera_device_manager.c",
+      "target": "function:framework/model/camera/device_manager/src/camera_device_manager.c:CameraDeviceDriverFactoryRegister",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/device_manager/src/camera_device_manager.c",
+      "target": "function:framework/model/camera/device_manager/src/camera_device_manager.c:CameraDeviceDriverFactoryRegister",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/device_manager/src/camera_device_manager.c",
+      "target": "function:framework/model/camera/device_manager/src/camera_device_manager.c:DeviceDriverManagerDeInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/device_manager/src/camera_device_manager.c",
+      "target": "function:framework/model/camera/device_manager/src/camera_device_manager.c:DeviceDriverManagerDeInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/device_manager/src/camera_device_manager.c:CameraDeviceRelease",
+      "target": "function:framework/model/camera/device_manager/src/camera_device_manager.c:RemoveCameraDeviceFromTable",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CheckDeviceOps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraOpenCamera",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdOpenCamera",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdCloseCamera",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdPowerUp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdPowerDown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdQueryConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdEnumDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdGetConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdSetConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdGetFormat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdSetFormat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdGetCrop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdSetCrop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdGetFPS",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdSetFPS",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdEnumFmt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdGetAbility",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdQueueInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdReqMemory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdQueryMemory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdStreamQueue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdStreamDeQueue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdStreamOn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdStreamOff",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:HdfCameraDispatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:framework/model/camera/dispatch/src/camera_dispatch.c",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:HdfCameraDispatch",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraOpenCamera",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CheckDeviceOps",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraCmdOpenCamera",
+      "target": "function:framework/model/camera/dispatch/src/camera_dispatch.c:CameraOpenCamera",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

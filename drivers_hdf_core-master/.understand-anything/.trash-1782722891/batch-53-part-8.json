@@ -1,0 +1,117 @@
+{
+  "nodes": [
+    {
+      "id": "file:adapter/khdf/liteos_m/test/BUILD.gn",
+      "type": "file",
+      "name": "BUILD.gn",
+      "filePath": "adapter/khdf/liteos_m/test/BUILD.gn",
+      "summary": "LiteOS-M平台BUILD.gn构建配置，定义轻量级系统的编译目标。",
+      "tags": [
+        "构建系统",
+        "gn",
+        "liteos-m",
+        "编译目标"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos_m/test/sample_driver/BUILD.gn",
+      "type": "file",
+      "name": "BUILD.gn",
+      "filePath": "adapter/khdf/liteos_m/test/sample_driver/BUILD.gn",
+      "summary": "LiteOS-M平台BUILD.gn构建配置，定义轻量级系统的编译目标。",
+      "tags": [
+        "构建系统",
+        "gn",
+        "liteos-m",
+        "编译目标"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:adapter/khdf/liteos_m/test/sample_driver/include/sample_service.h",
+      "type": "file",
+      "name": "sample_service.h",
+      "filePath": "adapter/khdf/liteos_m/test/sample_driver/include/sample_service.h",
+      "summary": "示例服务头文件，定义示例驱动的服务接口和数据结构。",
+      "tags": [
+        "头文件",
+        "示例",
+        "服务接口"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/khdf/liteos_m/test/BUILD.gn",
+      "target": "file:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos_m/test/BUILD.gn",
+      "target": "function:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c:SampleServiceSetData",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos_m/test/BUILD.gn",
+      "target": "function:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c:HdfSampleDriverRelease",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos_m/test/BUILD.gn",
+      "target": "function:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c:HdfSampleDriverBind",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos_m/test/BUILD.gn",
+      "target": "function:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c:HdfSampleDriverInit",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos_m/test/sample_driver/BUILD.gn",
+      "target": "file:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos_m/test/sample_driver/BUILD.gn",
+      "target": "function:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c:SampleServiceSetData",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos_m/test/sample_driver/BUILD.gn",
+      "target": "function:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c:HdfSampleDriverRelease",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos_m/test/sample_driver/BUILD.gn",
+      "target": "function:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c:HdfSampleDriverBind",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:adapter/khdf/liteos_m/test/sample_driver/BUILD.gn",
+      "target": "function:adapter/khdf/liteos_m/test/sample_driver/src/sample_driver.c:HdfSampleDriverInit",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

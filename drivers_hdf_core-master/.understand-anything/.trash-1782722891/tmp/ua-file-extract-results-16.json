@@ -1,0 +1,239 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "adapter/uhdf2/utils/src/hcs_parser/hcs_blob_load.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 75,
+      "nonEmptyLines": 70,
+      "functions": [
+        {
+          "name": "IsHcbFile",
+          "startLine": 26,
+          "endLine": 33,
+          "params": [
+            "fname"
+          ]
+        },
+        {
+          "name": "OpenHcsBlobFile",
+          "startLine": 35,
+          "endLine": 75,
+          "params": [
+            "hcsBlobPath",
+            "hcsBlob"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "OpenHcsBlobFile",
+          "line": 35,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IsHcbFile",
+          "callee": "strstr",
+          "lineNumber": 28
+        },
+        {
+          "caller": "OpenHcsBlobFile",
+          "callee": "IsHcbFile",
+          "lineNumber": 39
+        },
+        {
+          "caller": "OpenHcsBlobFile",
+          "callee": "HDF_LOGE",
+          "lineNumber": 40
+        },
+        {
+          "caller": "OpenHcsBlobFile",
+          "callee": "realpath",
+          "lineNumber": 45
+        },
+        {
+          "caller": "OpenHcsBlobFile",
+          "callee": "HDF_LOGE",
+          "lineNumber": 46
+        },
+        {
+          "caller": "OpenHcsBlobFile",
+          "callee": "fopen",
+          "lineNumber": 49
+        },
+        {
+          "caller": "OpenHcsBlobFile",
+          "callee": "HDF_LOGE",
+          "lineNumber": 52
+        },
+        {
+          "caller": "OpenHcsBlobFile",
+          "callee": "fseek",
+          "lineNumber": 55
+        },
+        {
+          "caller": "OpenHcsBlobFile",
+          "callee": "ftell",
+          "lineNumber": 56
+        },
+        {
+          "caller": "OpenHcsBlobFile",
+          "callee": "HDF_LOGE",
+          "lineNumber": 59
+        },
+        {
+          "caller": "OpenHcsBlobFile",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 62
+        },
+        {
+          "caller": "OpenHcsBlobFile",
+          "callee": "HDF_LOGE",
+          "lineNumber": 65
+        },
+        {
+          "caller": "OpenHcsBlobFile",
+          "callee": "fseek",
+          "lineNumber": 68
+        },
+        {
+          "caller": "OpenHcsBlobFile",
+          "callee": "fread",
+          "lineNumber": 69
+        },
+        {
+          "caller": "OpenHcsBlobFile",
+          "callee": "fclose",
+          "lineNumber": 72
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/uhdf2/utils/src/hcs_parser/hcs_blob_load.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 23,
+      "nonEmptyLines": 19,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "adapter/uhdf2/utils/src/hcs_parser/hcs_dm_parser.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 86,
+      "nonEmptyLines": 79,
+      "functions": [
+        {
+          "name": "ReleaseHcsTree",
+          "startLine": 30,
+          "endLine": 36,
+          "params": []
+        },
+        {
+          "name": "SetHcsBlobPath",
+          "startLine": 38,
+          "endLine": 47,
+          "params": [
+            "path"
+          ]
+        },
+        {
+          "name": "CreateHcsToTree",
+          "startLine": 49,
+          "endLine": 72,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "DeviceResourceNode",
+          "startLine": 26,
+          "endLine": 26,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "DeviceResourceNode",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "ReleaseHcsTree",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "SetHcsBlobPath",
+          "line": 38,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ReleaseHcsTree",
+          "callee": "OsalMemFree",
+          "lineNumber": 32
+        },
+        {
+          "caller": "ReleaseHcsTree",
+          "callee": "OsalMemFree",
+          "lineNumber": 34
+        },
+        {
+          "caller": "SetHcsBlobPath",
+          "callee": "OsalMemFree",
+          "lineNumber": 41
+        },
+        {
+          "caller": "SetHcsBlobPath",
+          "callee": "strdup",
+          "lineNumber": 45
+        },
+        {
+          "caller": "CreateHcsToTree",
+          "callee": "OpenHcsBlobFile",
+          "lineNumber": 53
+        },
+        {
+          "caller": "CreateHcsToTree",
+          "callee": "HcsCheckBlobFormat",
+          "lineNumber": 58
+        },
+        {
+          "caller": "CreateHcsToTree",
+          "callee": "HcsDecompile",
+          "lineNumber": 62
+        },
+        {
+          "caller": "CreateHcsToTree",
+          "callee": "ReleaseHcsTree",
+          "lineNumber": 69
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    }
+  ]
+}

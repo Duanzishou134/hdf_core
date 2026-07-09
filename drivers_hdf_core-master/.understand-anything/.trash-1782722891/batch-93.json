@@ -1,0 +1,2066 @@
+{
+  "nodes": [
+    {
+      "id": "framework/support/posix/src/osal_sem.c",
+      "name": "osal_sem.c",
+      "type": "file",
+      "language": "c",
+      "path": "framework/support/posix/src/osal_sem.c",
+      "summary": "POSIX信号量封装层，基于POSIX sem_*系列函数提供OsalSemInit/Wait/Post/Destroy四个接口，封装了信号量的初始化、等待（含超时）、发送和销毁操作，包含完整的错误处理与内存管理逻辑。",
+      "tags": ["POSIX适配层", "信号量", "同步原语", "OSAL"],
+      "languageNotes": "C语言实现，POSIX兼容层；使用sem_init/sem_wait/sem_timedwait/sem_post/sem_destroy等POSIX标准信号量API",
+      "metrics": {"totalLines": 117, "nonEmptyLines": 100, "functionCount": 4, "classCount": 0}
+    },
+    {
+      "id": "framework/support/posix/src/osal_spinlock.c",
+      "name": "osal_spinlock.c",
+      "type": "file",
+      "language": "c",
+      "path": "framework/support/posix/src/osal_spinlock.c",
+      "summary": "POSIX自旋锁封装层，基于pthread_spin_*系列函数提供OsalSpinInit/Destroy/Lock/Unlock四个接口，封装了自旋锁的初始化、销毁、加锁和解锁操作，适用于短临界区的忙等待同步。",
+      "tags": ["POSIX适配层", "自旋锁", "同步原语", "OSAL"],
+      "languageNotes": "C语言实现，POSIX兼容层；使用pthread_spin_init/pthread_spin_destroy/pthread_spin_lock/pthread_spin_unlock等POSIX自旋锁API",
+      "metrics": {"totalLines": 102, "nonEmptyLines": 81, "functionCount": 4, "classCount": 0}
+    },
+    {
+      "id": "framework/support/posix/src/osal_thread.c",
+      "name": "osal_thread.c",
+      "type": "file",
+      "language": "c",
+      "path": "framework/support/posix/src/osal_thread.c",
+      "summary": "POSIX线程封装层，提供完整的线程管理功能，包含ThreadWrapper结构体和OsalThreadCreate/Destroy/Start等接口，支持线程创建、销毁、启动、调度策略设置、优先级重映射等操作，基于pthread API实现。",
+      "tags": ["POSIX适配层", "线程管理", "OSAL"],
+      "languageNotes": "C语言实现，POSIX兼容层；使用pthread_create/pthread_setname_np/pthread_detach/pthread_attr_*系列等POSIX线程API",
+      "metrics": {"totalLines": 196, "nonEmptyLines": 172, "functionCount": 6, "classCount": 1}
+    },
+    {
+      "id": "framework/support/posix/src/osal_time.c",
+      "name": "osal_time.c",
+      "type": "file",
+      "language": "c",
+      "path": "framework/support/posix/src/osal_time.c",
+      "summary": "POSIX时间管理封装层，提供OsalGetTime/DiffTime/Sleep/MSleep/USleep/UDelay/MDelay/GetSysTimeMs等8个时间相关接口，涵盖时间获取、时间差计算、秒/毫秒/微秒级休眠与延迟、系统毫秒时间戳等功能。",
+      "tags": ["POSIX适配层", "时间管理", "OSAL"],
+      "languageNotes": "C语言实现，POSIX兼容层；使用clock_gettime/sleep/nanosleep等POSIX时间API",
+      "metrics": {"totalLines": 117, "nonEmptyLines": 96, "functionCount": 8, "classCount": 0}
+    },
+    {
+      "id": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "name": "hdf_osal_test_posix.cpp",
+      "type": "file",
+      "language": "cpp",
+      "path": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "summary": "POSIX OSAL单元测试文件，包含OsalTestPosix测试类，提供SetUpTestCase/TearDownTestCase/SetUp/TearDown等测试框架方法和HdfOsalUserEntry测试入口函数，用于验证POSIX适配层的OSAL功能正确性。",
+      "tags": ["单元测试", "POSIX适配层", "OSAL"],
+      "languageNotes": "C++实现，使用GTest风格的测试框架宏（SetUpTestCase/TearDownTestCase），测试用例通过OSAL_TEST_FUNC_DEFINE宏注册",
+      "metrics": {"totalLines": 584, "nonEmptyLines": 548, "functionCount": 5, "classCount": 1}
+    },
+    {
+      "id": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "name": "hdf_osal_test.cpp",
+      "type": "file",
+      "language": "cpp",
+      "path": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "summary": "通用OSAL单元测试文件，包含OsalTest测试类，提供HDF服务管理（HdfTestOpenService/HdfTestCloseService）、目录操作（OsalCreateDir/mkdir/rmdir）、测试用例注册执行等功能，是OSAL层的核心测试文件。",
+      "tags": ["单元测试", "OSAL"],
+      "languageNotes": "C++实现，使用GTest风格的测试框架，通过OSAL_TEST_FUNC_DEFINE宏注册测试用例，测试HDF服务生命周期",
+      "metrics": {"totalLines": 1049, "nonEmptyLines": 1008, "functionCount": 5, "classCount": 1}
+    },
+    {
+      "id": "framework/test/coretest/hdf_core_test_for_huks",
+      "name": "hdf_core_test_for_huks",
+      "type": "file",
+      "language": "unknown",
+      "path": "framework/test/coretest/hdf_core_test_for_huks",
+      "summary": "HDF核心测试配置文件/脚本，用于HUKS（华为统一密钥管理服务）相关的核心功能测试。",
+      "tags": ["测试脚本", "HUKS"],
+      "languageNotes": "未知格式的小型配置文件或测试脚本",
+      "metrics": {"totalLines": 7, "nonEmptyLines": 8}
+    },
+    {
+      "id": "framework/test/fuzztest/BUILD.gn",
+      "name": "BUILD.gn",
+      "type": "file",
+      "language": "gn",
+      "path": "framework/test/fuzztest/BUILD.gn",
+      "summary": "模糊测试根目录构建配置文件（GN/Ninja），定义模糊测试的顶层构建目标组，管理所有子目录模糊测试模块的编译依赖。",
+      "tags": ["构建配置", "模糊测试", "GN"],
+      "languageNotes": "GN构建语言（Google Ninja构建系统的元构建工具）",
+      "metrics": {"totalLines": 31, "nonEmptyLines": 30}
+    },
+    {
+      "id": "framework/test/fuzztest/devicemanagerstart_fuzzer/BUILD.gn",
+      "name": "BUILD.gn",
+      "type": "file",
+      "language": "gn",
+      "path": "framework/test/fuzztest/devicemanagerstart_fuzzer/BUILD.gn",
+      "summary": "设备管理器启动服务模糊测试构建配置，定义devicemanagerstart_fuzzer可执行目标的源文件、依赖库和编译选项。",
+      "tags": ["构建配置", "模糊测试", "GN", "设备管理器"],
+      "languageNotes": "GN构建语言，配置libFuzzer模糊测试目标",
+      "metrics": {"totalLines": 90, "nonEmptyLines": 80}
+    },
+    {
+      "id": "framework/test/fuzztest/devicemanagerstart_fuzzer/corpus/init",
+      "name": "init",
+      "type": "file",
+      "language": "unknown",
+      "path": "framework/test/fuzztest/devicemanagerstart_fuzzer/corpus/init",
+      "summary": "设备管理器启动服务模糊测试的语料库初始种子文件，为libFuzzer提供初始输入数据以引导模糊测试的探索路径。",
+      "tags": ["模糊测试", "语料库", "种子数据"],
+      "languageNotes": "二进制/文本混合的模糊测试种子文件",
+      "metrics": {"totalLines": 6, "nonEmptyLines": 6}
+    },
+    {
+      "id": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp",
+      "name": "devicemanagerstart_fuzzer.cpp",
+      "type": "file",
+      "language": "cpp",
+      "path": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp",
+      "summary": "设备管理器启动服务模糊测试实现，包含DeviceManagerStartServiceFuzzTest模糊测试函数（测试DevmgrService获取、StartService调用、Uevent接收、Dump注册、Sbuf数据写入等路径）和LLVMFuzzerTestOneInput入口函数。",
+      "tags": ["模糊测试", "设备管理器", "libFuzzer"],
+      "languageNotes": "C++实现，使用libFuzzer框架，LLVMFuzzerTestOneInput为extern \"C\"入口点",
+      "metrics": {"totalLines": 86, "nonEmptyLines": 74, "functionCount": 2, "classCount": 0}
+    },
+    {
+      "id": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.h",
+      "name": "devicemanagerstart_fuzzer.h",
+      "type": "file",
+      "language": "c",
+      "path": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.h",
+      "summary": "设备管理器启动服务模糊测试的头文件，声明模糊测试所需的类型和前置声明。",
+      "tags": ["头文件", "模糊测试"],
+      "languageNotes": "C语言头文件",
+      "metrics": {"totalLines": 13, "nonEmptyLines": 11}
+    },
+    {
+      "id": "framework/test/fuzztest/devicemanagerstart_fuzzer/project.xml",
+      "name": "project.xml",
+      "type": "config",
+      "language": "xml",
+      "path": "framework/test/fuzztest/devicemanagerstart_fuzzer/project.xml",
+      "summary": "设备管理器启动服务模糊测试的XML项目配置文件，定义测试模块的项目元信息与构建参数。",
+      "tags": ["项目配置", "XML", "模糊测试"],
+      "languageNotes": "XML格式的HDF项目配置文件",
+      "metrics": {"totalLines": 17, "nonEmptyLines": 16}
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/BUILD.gn",
+      "name": "BUILD.gn",
+      "type": "file",
+      "language": "gn",
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/BUILD.gn",
+      "summary": "查询可用设备信息模糊测试（C接口）构建配置，定义queryusabledeviceInfo_fuzzer目标的源文件、依赖和编译参数。",
+      "tags": ["构建配置", "模糊测试", "GN", "设备管理器"],
+      "languageNotes": "GN构建语言",
+      "metrics": {"totalLines": 40, "nonEmptyLines": 31}
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/corpus/init",
+      "name": "init",
+      "type": "file",
+      "language": "unknown",
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/corpus/init",
+      "summary": "查询可用设备信息模糊测试的语料库初始种子文件，为fuzzer提供起始输入数据。",
+      "tags": ["模糊测试", "语料库", "种子数据"],
+      "languageNotes": "模糊测试种子文件",
+      "metrics": {"totalLines": 6, "nonEmptyLines": 6}
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/project.xml",
+      "name": "project.xml",
+      "type": "config",
+      "language": "xml",
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/project.xml",
+      "summary": "查询可用设备信息模糊测试的XML项目配置文件。",
+      "tags": ["项目配置", "XML", "模糊测试"],
+      "languageNotes": "XML格式的HDF项目配置文件",
+      "metrics": {"totalLines": 17, "nonEmptyLines": 16}
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp",
+      "name": "queryusabledeviceInfo_fuzzer.cpp",
+      "type": "file",
+      "language": "cpp",
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp",
+      "summary": "查询不可用设备信息模糊测试（C接口），QueryUnusableDeviceInfoFuzzTest函数通过WriteBuffer/ReadUint32解析模糊输入，调用HDIDeviceManagerGet/QueryUnusableDeviceInfo/HDIDeviceManagerRelease测试设备信息查询路径。",
+      "tags": ["模糊测试", "设备管理器", "libFuzzer", "C接口"],
+      "languageNotes": "C++实现，测试HDIDeviceManager C接口的设备查询功能",
+      "metrics": {"totalLines": 58, "nonEmptyLines": 50, "functionCount": 2, "classCount": 0}
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.h",
+      "name": "queryusabledeviceInfo_fuzzer.h",
+      "type": "file",
+      "language": "c",
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.h",
+      "summary": "查询可用设备信息模糊测试头文件，声明模糊测试函数签名和必要的前置类型。",
+      "tags": ["头文件", "模糊测试"],
+      "languageNotes": "C语言头文件",
+      "metrics": {"totalLines": 14, "nonEmptyLines": 11}
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/BUILD.gn",
+      "name": "BUILD.gn",
+      "type": "file",
+      "language": "gn",
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/BUILD.gn",
+      "summary": "卸载设备模糊测试（C接口）构建配置，定义unloaddevice_fuzzer目标的编译与链接参数。",
+      "tags": ["构建配置", "模糊测试", "GN", "设备管理器"],
+      "languageNotes": "GN构建语言",
+      "metrics": {"totalLines": 40, "nonEmptyLines": 31}
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/corpus/init",
+      "name": "init",
+      "type": "file",
+      "language": "unknown",
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/corpus/init",
+      "summary": "卸载设备模糊测试的语料库初始种子文件。",
+      "tags": ["模糊测试", "语料库", "种子数据"],
+      "languageNotes": "模糊测试种子文件",
+      "metrics": {"totalLines": 7, "nonEmptyLines": 6}
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/project.xml",
+      "name": "project.xml",
+      "type": "config",
+      "language": "xml",
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/project.xml",
+      "summary": "卸载设备模糊测试的XML项目配置文件。",
+      "tags": ["项目配置", "XML", "模糊测试"],
+      "languageNotes": "XML格式的HDF项目配置文件",
+      "metrics": {"totalLines": 17, "nonEmptyLines": 16}
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "name": "unloaddevice_fuzzer.cpp",
+      "type": "file",
+      "language": "cpp",
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "summary": "卸载设备模糊测试（C接口），UnloadDeviceFuzzTest函数通过WriteBuffer/ReadCString解析模糊输入，调用HDIDeviceManagerGet/LoadDevice/UnloadDevice/HDIDeviceManagerRelease测试完整的设备加载-卸载生命周期路径。",
+      "tags": ["模糊测试", "设备管理器", "libFuzzer", "C接口"],
+      "languageNotes": "C++实现，测试HDIDeviceManager C接口的设备加载/卸载功能",
+      "metrics": {"totalLines": 60, "nonEmptyLines": 51, "functionCount": 2, "classCount": 0}
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.h",
+      "name": "unloaddevice_fuzzer.h",
+      "type": "file",
+      "language": "c",
+      "path": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.h",
+      "summary": "卸载设备模糊测试头文件。",
+      "tags": ["头文件", "模糊测试"],
+      "languageNotes": "C语言头文件",
+      "metrics": {"totalLines": 14, "nonEmptyLines": 11}
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/BUILD.gn",
+      "name": "BUILD.gn",
+      "type": "file",
+      "language": "gn",
+      "path": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/BUILD.gn",
+      "summary": "加载设备模糊测试（C++接口）构建配置，定义loaddevice_fuzzer C++模糊测试目标的编译参数与依赖。",
+      "tags": ["构建配置", "模糊测试", "GN", "设备管理器"],
+      "languageNotes": "GN构建语言",
+      "metrics": {"totalLines": 53, "nonEmptyLines": 45}
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/corpus/init",
+      "name": "init",
+      "type": "file",
+      "language": "unknown",
+      "path": "framework/test/fuzztest/devmgr_cpp_fuzzer/loaddevice_fuzzer/corpus/init",
+      "summary": "加载设备模糊测试（C++接口）的语料库初始种子文件。",
+      "tags": ["模糊测试", "语料库", "种子数据"],
+      "languageNotes": "模糊测试种子文件",
+      "metrics": {"totalLines": 6, "nonEmptyLines": 6}
+    },
+    {
+      "id": "framework/support/posix/src/osal_sem.c#OsalSemInit",
+      "name": "OsalSemInit",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_sem.c",
+      "startLine": 21,
+      "endLine": 46,
+      "params": ["sem", "value"],
+      "summary": "初始化POSIX信号量，分配内存并通过sem_init创建底层信号量对象，初始化失败时清理已分配资源并记录错误日志。",
+      "tags": ["信号量", "初始化", "POSIX"],
+      "languageNotes": "C函数，返回int32_t状态码"
+    },
+    {
+      "id": "framework/support/posix/src/osal_sem.c#OsalSemWait",
+      "name": "OsalSemWait",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_sem.c",
+      "startLine": 49,
+      "endLine": 83,
+      "params": ["sem", "ms"],
+      "summary": "等待信号量，支持超时机制：超时参数为0时使用sem_wait无限等待，非0时通过clock_gettime+sem_timedwait实现定时等待，超时或错误均记录日志。",
+      "tags": ["信号量", "等待", "超时", "POSIX"],
+      "languageNotes": "C函数，支持毫秒级超时的信号量等待"
+    },
+    {
+      "id": "framework/support/posix/src/osal_sem.c#OsalSemPost",
+      "name": "OsalSemPost",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_sem.c",
+      "startLine": 85,
+      "endLine": 98,
+      "params": ["sem"],
+      "summary": "发送信号量（V操作），通过sem_post唤醒一个等待该信号量的线程，包含空指针检查和错误日志记录。",
+      "tags": ["信号量", "发送", "POSIX"],
+      "languageNotes": "C函数，对POSIX sem_post的封装"
+    },
+    {
+      "id": "framework/support/posix/src/osal_sem.c#OsalSemDestroy",
+      "name": "OsalSemDestroy",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_sem.c",
+      "startLine": 100,
+      "endLine": 116,
+      "params": ["sem"],
+      "summary": "销毁信号量，先调用sem_destroy销毁底层POSIX信号量，再通过OsalMemFree释放为包装结构分配的内存。",
+      "tags": ["信号量", "销毁", "POSIX"],
+      "languageNotes": "C函数，负责信号量的完整清理"
+    },
+    {
+      "id": "framework/support/posix/src/osal_spinlock.c#OsalSpinInit",
+      "name": "OsalSpinInit",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_spinlock.c",
+      "startLine": 17,
+      "endLine": 44,
+      "params": ["spinlock"],
+      "summary": "初始化自旋锁，通过OsalMemCalloc分配内存并调用pthread_spin_init创建底层自旋锁对象，失败时回滚已分配资源。",
+      "tags": ["自旋锁", "初始化", "POSIX"],
+      "languageNotes": "C函数，基于pthread_spin_init实现"
+    },
+    {
+      "id": "framework/support/posix/src/osal_spinlock.c#OsalSpinDestroy",
+      "name": "OsalSpinDestroy",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_spinlock.c",
+      "startLine": 46,
+      "endLine": 65,
+      "params": ["spinlock"],
+      "summary": "销毁自旋锁，调用pthread_spin_destroy销毁底层自旋锁后通过OsalMemFree释放包装内存。",
+      "tags": ["自旋锁", "销毁", "POSIX"],
+      "languageNotes": "C函数"
+    },
+    {
+      "id": "framework/support/posix/src/osal_spinlock.c#OsalSpinLock",
+      "name": "OsalSpinLock",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_spinlock.c",
+      "startLine": 67,
+      "endLine": 83,
+      "params": ["spinlock"],
+      "summary": "获取自旋锁（加锁），调用pthread_spin_lock进行忙等待直到获取锁，包含空指针检查和错误日志。",
+      "tags": ["自旋锁", "加锁", "POSIX"],
+      "languageNotes": "C函数，忙等待同步原语"
+    },
+    {
+      "id": "framework/support/posix/src/osal_spinlock.c#OsalSpinUnlock",
+      "name": "OsalSpinUnlock",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_spinlock.c",
+      "startLine": 85,
+      "endLine": 101,
+      "params": ["spinlock"],
+      "summary": "释放自旋锁（解锁），调用pthread_spin_unlock释放锁，包含空指针检查和错误日志。",
+      "tags": ["自旋锁", "解锁", "POSIX"],
+      "languageNotes": "C函数"
+    },
+    {
+      "id": "framework/support/posix/src/osal_thread.c#ThreadWrapper",
+      "name": "ThreadWrapper",
+      "type": "class",
+      "file": "framework/support/posix/src/osal_thread.c",
+      "startLine": 28,
+      "endLine": 32,
+      "methods": [],
+      "properties": ["threadEntry", "entryPara", "id"],
+      "summary": "线程包装结构体，封装线程入口函数指针、入口参数和线程ID，作为用户线程函数与pthread之间的中间层。",
+      "tags": ["结构体", "线程", "包装器", "POSIX"],
+      "languageNotes": "C语言struct类型，用于OSAL线程管理的内部数据结构"
+    },
+    {
+      "id": "framework/support/posix/src/osal_thread.c#OsalThreadRemapSched",
+      "name": "OsalThreadRemapSched",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_thread.c",
+      "startLine": 49,
+      "endLine": 60,
+      "params": ["priority", "param"],
+      "summary": "重映射线程调度优先级，将OSAL优先级值转换为POSIX sched_param结构体中的调度优先级。",
+      "tags": ["线程", "调度", "优先级"],
+      "languageNotes": "C函数，内部使用的调度优先级转换函数"
+    },
+    {
+      "id": "framework/support/posix/src/osal_thread.c#OsalThreadCreate",
+      "name": "OsalThreadCreate",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_thread.c",
+      "startLine": 62,
+      "endLine": 83,
+      "params": ["thread", "threadEntry", "entryPara"],
+      "summary": "创建线程包装对象，通过OsalMemCalloc分配ThreadWrapper内存，设置线程入口函数和参数，初始化线程ID。",
+      "tags": ["线程", "创建", "POSIX"],
+      "languageNotes": "C函数，创建线程元数据结构，实际pthread在OsalThreadStart中创建"
+    },
+    {
+      "id": "framework/support/posix/src/osal_thread.c#OsalThreadDestroy",
+      "name": "OsalThreadDestroy",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_thread.c",
+      "startLine": 85,
+      "endLine": 92,
+      "params": ["thread"],
+      "summary": "销毁线程包装对象，通过OsalMemFree释放ThreadWrapper占用的内存。",
+      "tags": ["线程", "销毁", "POSIX"],
+      "languageNotes": "C函数，释放线程元数据内存"
+    },
+    {
+      "id": "framework/support/posix/src/osal_thread.c#OsalCreatePthread",
+      "name": "OsalCreatePthread",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_thread.c",
+      "startLine": 94,
+      "endLine": 119,
+      "params": ["threadId", "attribute", "para", "name"],
+      "summary": "创建底层pthread线程，执行pthread_create创建线程、pthread_setname_np设置线程名、pthread_detach分离线程、pthread_attr_destroy销毁属性对象等完整流程。",
+      "tags": ["线程", "pthread", "创建"],
+      "languageNotes": "C函数，底层pthread创建的封装"
+    },
+    {
+      "id": "framework/support/posix/src/osal_thread.c#OsalThreadSetSchedPolicy",
+      "name": "OsalThreadSetSchedPolicy",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_thread.c",
+      "startLine": 121,
+      "endLine": 142,
+      "params": ["attribute", "policy"],
+      "summary": "设置线程调度策略，通过pthread_attr_setinheritsched和pthread_attr_setschedpolicy设置线程属性的继承调度和调度策略。",
+      "tags": ["线程", "调度策略", "POSIX"],
+      "languageNotes": "C函数，配置pthread的调度属性"
+    },
+    {
+      "id": "framework/support/posix/src/osal_thread.c#OsalThreadStart",
+      "name": "OsalThreadStart",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_thread.c",
+      "startLine": 144,
+      "endLine": 196,
+      "params": ["thread", "param"],
+      "summary": "启动线程的完整流程：初始化pthread属性（pthread_attr_init）、设置栈大小、获取/设置调度参数、设置调度策略，最后调用OsalCreatePthread创建底层线程，失败时调用OsalThreadDestroy清理。",
+      "tags": ["线程", "启动", "调度", "POSIX"],
+      "languageNotes": "C函数，OSAL线程启动的主入口，编排完整的线程创建流程"
+    },
+    {
+      "id": "framework/support/posix/src/osal_time.c#OsalGetTime",
+      "name": "OsalGetTime",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_time.c",
+      "startLine": 20,
+      "endLine": 35,
+      "params": ["time"],
+      "summary": "获取当前系统时间，通过clock_gettime获取CLOCK_MONOTONIC单调时钟时间并填充到OsalTimespec结构体中。",
+      "tags": ["时间", "获取", "POSIX"],
+      "languageNotes": "C函数，使用CLOCK_MONOTONIC单调时钟"
+    },
+    {
+      "id": "framework/support/posix/src/osal_time.c#OsalDiffTime",
+      "name": "OsalDiffTime",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_time.c",
+      "startLine": 37,
+      "endLine": 65,
+      "params": ["start", "end", "diff"],
+      "summary": "计算两个时间点之间的差值，处理秒和纳秒的借位运算，包含完整的时间参数合法性校验（空指针、负时间差等）。",
+      "tags": ["时间", "差值计算", "POSIX"],
+      "languageNotes": "C函数，处理纳秒级精度的时间差计算"
+    },
+    {
+      "id": "framework/support/posix/src/osal_time.c#OsalSleep",
+      "name": "OsalSleep",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_time.c",
+      "startLine": 67,
+      "endLine": 70,
+      "params": ["sec"],
+      "summary": "秒级休眠，直接调用POSIX sleep函数挂起当前线程指定秒数。",
+      "tags": ["时间", "休眠", "POSIX"],
+      "languageNotes": "C函数，基于sleep(3)实现"
+    },
+    {
+      "id": "framework/support/posix/src/osal_time.c#OsalMSleep",
+      "name": "OsalMSleep",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_time.c",
+      "startLine": 73,
+      "endLine": 84,
+      "params": ["ms"],
+      "summary": "毫秒级休眠，将毫秒转换为秒+纳秒后调用nanosleep实现精确休眠，包含错误日志记录。",
+      "tags": ["时间", "休眠", "毫秒"],
+      "languageNotes": "C函数，基于nanosleep实现毫秒级精度"
+    },
+    {
+      "id": "framework/support/posix/src/osal_time.c#OsalUSleep",
+      "name": "OsalUSleep",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_time.c",
+      "startLine": 86,
+      "endLine": 97,
+      "params": ["us"],
+      "summary": "微秒级休眠，将微秒转换为秒+纳秒后调用nanosleep实现高精度休眠。",
+      "tags": ["时间", "休眠", "微秒"],
+      "languageNotes": "C函数，基于nanosleep实现微秒级精度"
+    },
+    {
+      "id": "framework/support/posix/src/osal_time.c#OsalUDelay",
+      "name": "OsalUDelay",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_time.c",
+      "startLine": 99,
+      "endLine": 102,
+      "params": ["us"],
+      "summary": "微秒级忙等待延迟，通过循环等待实现微秒级延迟（不释放CPU）。",
+      "tags": ["时间", "延迟", "微秒", "忙等待"],
+      "languageNotes": "C函数，忙等待实现的高精度微秒延迟"
+    },
+    {
+      "id": "framework/support/posix/src/osal_time.c#OsalMDelay",
+      "name": "OsalMDelay",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_time.c",
+      "startLine": 104,
+      "endLine": 107,
+      "params": ["ms"],
+      "summary": "毫秒级忙等待延迟，通过循环调用OsalUDelay实现毫秒级忙等待。",
+      "tags": ["时间", "延迟", "毫秒", "忙等待"],
+      "languageNotes": "C函数，基于OsalUDelay循环实现的毫秒忙等待"
+    },
+    {
+      "id": "framework/support/posix/src/osal_time.c#OsalGetSysTimeMs",
+      "name": "OsalGetSysTimeMs",
+      "type": "function",
+      "file": "framework/support/posix/src/osal_time.c",
+      "startLine": 109,
+      "endLine": 117,
+      "params": [],
+      "summary": "获取系统运行毫秒时间戳，通过调用OsalGetTime获取单调时钟时间后转换为毫秒值。",
+      "tags": ["时间", "时间戳", "毫秒"],
+      "languageNotes": "C函数，返回uint64_t毫秒时间戳"
+    },
+    {
+      "id": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#OsalTestPosix",
+      "name": "OsalTestPosix",
+      "type": "class",
+      "file": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "startLine": 22,
+      "endLine": 32,
+      "methods": ["SetUpTestCase", "TearDownTestCase", "HdfOsalUserEntry", "SetUp", "TearDown"],
+      "properties": ["OSAL_TEST_TIME", "OSAL_WAIT_END_TIME"],
+      "summary": "POSIX OSAL单元测试类，继承测试框架基类，提供测试用例生命周期的SetUp/TearDown方法、测试用例套件级别的SetUpTestCase/TearDownTestCase以及用户入口HdfOsalUserEntry。",
+      "tags": ["单元测试", "测试类", "POSIX", "OSAL"],
+      "languageNotes": "C++类，使用GTest风格测试框架"
+    },
+    {
+      "id": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#HdfOsalUserEntry",
+      "name": "HdfOsalUserEntry",
+      "type": "function",
+      "file": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "startLine": 34,
+      "endLine": 54,
+      "params": ["cmd"],
+      "summary": "POSIX OSAL测试用户入口函数，编排测试流程：OsaTestBegin开始测试、OsaTestEnd结束测试、OsaTestALLResult汇总结果、OsalGetTestResult获取测试结果并打印。",
+      "tags": ["单元测试", "测试入口"],
+      "languageNotes": "C++函数，测试用例的主编排函数"
+    },
+    {
+      "id": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#SetUpTestCase",
+      "name": "SetUpTestCase",
+      "type": "function",
+      "file": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "startLine": 61,
+      "endLine": 67,
+      "params": [],
+      "summary": "测试用例套件级别初始化，通过OSAL_TEST_FUNC_DEFINE宏注册测试用例并在其间插入sleep等待，确保测试环境准备就绪。",
+      "tags": ["单元测试", "测试初始化"],
+      "languageNotes": "C++静态方法，测试套件级SetUp"
+    },
+    {
+      "id": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#TearDownTestCase",
+      "name": "TearDownTestCase",
+      "type": "function",
+      "file": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "startLine": 69,
+      "endLine": 71,
+      "params": [],
+      "summary": "测试用例套件级别清理，在所有测试用例执行完成后进行资源回收。",
+      "tags": ["单元测试", "测试清理"],
+      "languageNotes": "C++静态方法，测试套件级TearDown"
+    },
+    {
+      "id": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#SetUp",
+      "name": "SetUp",
+      "type": "function",
+      "file": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "startLine": 73,
+      "endLine": 75,
+      "params": [],
+      "summary": "单个测试用例级别初始化，在每个测试用例执行前调用。",
+      "tags": ["单元测试", "测试初始化"],
+      "languageNotes": "C++方法，测试用例级SetUp"
+    },
+    {
+      "id": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#TearDown",
+      "name": "TearDown",
+      "type": "function",
+      "file": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "startLine": 77,
+      "endLine": 79,
+      "params": [],
+      "summary": "单个测试用例级别清理，在每个测试用例执行后调用。",
+      "tags": ["单元测试", "测试清理"],
+      "languageNotes": "C++方法，测试用例级TearDown"
+    },
+    {
+      "id": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#OsalTest",
+      "name": "OsalTest",
+      "type": "class",
+      "file": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "startLine": 41,
+      "endLine": 50,
+      "methods": ["SetUpTestCase", "TearDownTestCase", "SetUp", "TearDown"],
+      "properties": ["OSAL_TEST_TIME", "OSAL_WAIT_END_TIME"],
+      "summary": "通用OSAL单元测试类，提供HDF服务生命周期管理（HdfTestOpenService/HdfTestCloseService）、测试用例注册（OSAL_TEST_FUNC_DEFINE）和标准测试框架方法。",
+      "tags": ["单元测试", "测试类", "OSAL"],
+      "languageNotes": "C++类，测试HDF驱动框架的OSAL抽象层"
+    },
+    {
+      "id": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#OsalCreateDir",
+      "name": "OsalCreateDir",
+      "type": "function",
+      "file": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "startLine": 52,
+      "endLine": 65,
+      "params": ["flag"],
+      "summary": "创建和清理测试目录，依次创建目录（mkdir）、删除目录（rmdir）以验证文件系统操作在OSAL环境中的可用性。",
+      "tags": ["单元测试", "目录操作"],
+      "languageNotes": "C++函数，测试文件系统目录操作"
+    },
+    {
+      "id": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#SetUpTestCase",
+      "name": "SetUpTestCase",
+      "type": "function",
+      "file": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "startLine": 66,
+      "endLine": 74,
+      "params": [],
+      "summary": "测试套件初始化：调用HdfTestOpenService打开HDF测试服务、OsalCreateDir创建测试目录、注册OSAL测试用例并插入等待间隔。",
+      "tags": ["单元测试", "测试初始化", "HDF服务"],
+      "languageNotes": "C++静态方法，测试套件级SetUp"
+    },
+    {
+      "id": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#TearDownTestCase",
+      "name": "TearDownTestCase",
+      "type": "function",
+      "file": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "startLine": 76,
+      "endLine": 79,
+      "params": [],
+      "summary": "测试套件清理，调用HdfTestCloseService关闭HDF测试服务。",
+      "tags": ["单元测试", "测试清理", "HDF服务"],
+      "languageNotes": "C++静态方法，测试套件级TearDown"
+    },
+    {
+      "id": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#SetUp",
+      "name": "SetUp",
+      "type": "function",
+      "file": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "startLine": 81,
+      "endLine": 83,
+      "params": [],
+      "summary": "单个测试用例级初始化。",
+      "tags": ["单元测试", "测试初始化"],
+      "languageNotes": "C++方法"
+    },
+    {
+      "id": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#TearDown",
+      "name": "TearDown",
+      "type": "function",
+      "file": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "startLine": 85,
+      "endLine": 87,
+      "params": [],
+      "summary": "单个测试用例级清理。",
+      "tags": ["单元测试", "测试清理"],
+      "languageNotes": "C++方法"
+    },
+    {
+      "id": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "name": "DeviceManagerStartServiceFuzzTest",
+      "type": "function",
+      "file": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp",
+      "startLine": 30,
+      "endLine": 72,
+      "params": ["rawData", "size"],
+      "summary": "设备管理器启动服务模糊测试核心函数，测试设备管理器服务的完整启动流程：获取DevmgrService实例、StartService多次调用、Uevent接收启动、Dump函数注册、Sbuf缓冲区的读写与回收。",
+      "tags": ["模糊测试", "设备管理器", "服务启动"],
+      "languageNotes": "C++函数，模糊测试目标函数"
+    },
+    {
+      "id": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#LLVMFuzzerTestOneInput",
+      "name": "LLVMFuzzerTestOneInput",
+      "type": "function",
+      "file": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp",
+      "startLine": 76,
+      "endLine": 87,
+      "params": ["data", "size"],
+      "summary": "libFuzzer标准入口函数，接收模糊测试引擎生成的随机数据，调用DeviceManagerStartServiceFuzzTest执行实际测试逻辑。",
+      "tags": ["模糊测试", "libFuzzer", "入口函数"],
+      "languageNotes": "C++ extern \"C\"函数，libFuzzer框架要求的标准接口"
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp#QueryUnusableDeviceInfoFuzzTest",
+      "name": "QueryUnusableDeviceInfoFuzzTest",
+      "type": "function",
+      "file": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp",
+      "startLine": 20,
+      "endLine": 45,
+      "params": ["rawData", "size"],
+      "summary": "查询不可用设备信息模糊测试函数，通过WriteBuffer/ReadUint32解析模糊输入数据，调用HDIDeviceManagerGet获取设备管理器、QueryUnusableDeviceInfo查询不可用设备、HDIDeviceManagerRelease释放资源。",
+      "tags": ["模糊测试", "设备管理器", "设备查询", "C接口"],
+      "languageNotes": "C++函数，测试HDIDeviceManager C接口的设备信息查询"
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp#LLVMFuzzerTestOneInput",
+      "name": "LLVMFuzzerTestOneInput",
+      "type": "function",
+      "file": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp",
+      "startLine": 49,
+      "endLine": 58,
+      "params": ["data", "size"],
+      "summary": "libFuzzer标准入口函数，调用OHOS命名空间下的QueryUnusableDeviceInfoFuzzTest执行设备信息查询模糊测试。",
+      "tags": ["模糊测试", "libFuzzer", "入口函数"],
+      "languageNotes": "C++ extern \"C\"函数，libFuzzer框架接口"
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp#UnloadDeviceFuzzTest",
+      "name": "UnloadDeviceFuzzTest",
+      "type": "function",
+      "file": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "startLine": 20,
+      "endLine": 47,
+      "params": ["rawData", "size"],
+      "summary": "卸载设备模糊测试函数，通过WriteBuffer/ReadCString解析模糊输入获取设备服务名，调用HDIDeviceManagerGet获取设备管理器、LoadDevice加载设备、UnloadDevice卸载设备、HDIDeviceManagerRelease释放资源，完整测试设备加载-卸载生命周期。",
+      "tags": ["模糊测试", "设备管理器", "设备卸载", "C接口"],
+      "languageNotes": "C++函数，测试HDIDeviceManager C接口的设备加载卸载"
+    },
+    {
+      "id": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp#LLVMFuzzerTestOneInput",
+      "name": "LLVMFuzzerTestOneInput",
+      "type": "function",
+      "file": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "startLine": 51,
+      "endLine": 60,
+      "params": ["data", "size"],
+      "summary": "libFuzzer标准入口函数，调用OHOS命名空间下的UnloadDeviceFuzzTest执行设备卸载模糊测试。",
+      "tags": ["模糊测试", "libFuzzer", "入口函数"],
+      "languageNotes": "C++ extern \"C\"函数，libFuzzer框架接口"
+    }
+  ],
+  "edges": [
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.h",
+      "type": "imports",
+      "metadata": {}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.h",
+      "type": "imports",
+      "metadata": {}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.h",
+      "type": "imports",
+      "metadata": {}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c",
+      "target": "framework/support/posix/src/osal_sem.c#OsalSemInit",
+      "type": "exports",
+      "metadata": {"line": 21}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c",
+      "target": "framework/support/posix/src/osal_sem.c#OsalSemWait",
+      "type": "exports",
+      "metadata": {"line": 49}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c",
+      "target": "framework/support/posix/src/osal_sem.c#OsalSemPost",
+      "type": "exports",
+      "metadata": {"line": 85}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c",
+      "target": "framework/support/posix/src/osal_sem.c#OsalSemDestroy",
+      "type": "exports",
+      "metadata": {"line": 100}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c",
+      "target": "framework/support/posix/src/osal_spinlock.c#OsalSpinInit",
+      "type": "exports",
+      "metadata": {"line": 17}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c",
+      "target": "framework/support/posix/src/osal_spinlock.c#OsalSpinDestroy",
+      "type": "exports",
+      "metadata": {"line": 46}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c",
+      "target": "framework/support/posix/src/osal_spinlock.c#OsalSpinLock",
+      "type": "exports",
+      "metadata": {"line": 67}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c",
+      "target": "framework/support/posix/src/osal_spinlock.c#OsalSpinUnlock",
+      "type": "exports",
+      "metadata": {"line": 85}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c",
+      "target": "framework/support/posix/src/osal_thread.c#ThreadWrapper",
+      "type": "exports",
+      "metadata": {"line": 28}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c",
+      "target": "framework/support/posix/src/osal_thread.c#OsalThreadCreate",
+      "type": "exports",
+      "metadata": {"line": 62}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c",
+      "target": "framework/support/posix/src/osal_thread.c#OsalThreadDestroy",
+      "type": "exports",
+      "metadata": {"line": 85}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c",
+      "target": "framework/support/posix/src/osal_thread.c#OsalThreadStart",
+      "type": "exports",
+      "metadata": {"line": 144}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c",
+      "target": "framework/support/posix/src/osal_time.c#OsalGetTime",
+      "type": "exports",
+      "metadata": {"line": 20}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c",
+      "target": "framework/support/posix/src/osal_time.c#OsalDiffTime",
+      "type": "exports",
+      "metadata": {"line": 37}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c",
+      "target": "framework/support/posix/src/osal_time.c#OsalSleep",
+      "type": "exports",
+      "metadata": {"line": 67}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c",
+      "target": "framework/support/posix/src/osal_time.c#OsalMSleep",
+      "type": "exports",
+      "metadata": {"line": 73}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c",
+      "target": "framework/support/posix/src/osal_time.c#OsalUSleep",
+      "type": "exports",
+      "metadata": {"line": 86}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c",
+      "target": "framework/support/posix/src/osal_time.c#OsalUDelay",
+      "type": "exports",
+      "metadata": {"line": 99}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c",
+      "target": "framework/support/posix/src/osal_time.c#OsalMDelay",
+      "type": "exports",
+      "metadata": {"line": 104}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c",
+      "target": "framework/support/posix/src/osal_time.c#OsalGetSysTimeMs",
+      "type": "exports",
+      "metadata": {"line": 109}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#OsalTestPosix",
+      "type": "exports",
+      "metadata": {"line": 22}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#HdfOsalUserEntry",
+      "type": "exports",
+      "metadata": {"line": 34}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#SetUpTestCase",
+      "type": "exports",
+      "metadata": {"line": 61}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#TearDownTestCase",
+      "type": "exports",
+      "metadata": {"line": 69}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#SetUp",
+      "type": "exports",
+      "metadata": {"line": 73}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#TearDown",
+      "type": "exports",
+      "metadata": {"line": 77}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#OsalTest",
+      "type": "exports",
+      "metadata": {"line": 41}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#SetUpTestCase",
+      "type": "exports",
+      "metadata": {"line": 66}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#TearDownTestCase",
+      "type": "exports",
+      "metadata": {"line": 76}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#SetUp",
+      "type": "exports",
+      "metadata": {"line": 81}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#TearDown",
+      "type": "exports",
+      "metadata": {"line": 85}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp#QueryUnusableDeviceInfoFuzzTest",
+      "type": "exports",
+      "metadata": {"line": 20}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp#UnloadDeviceFuzzTest",
+      "type": "exports",
+      "metadata": {"line": 20}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c",
+      "target": "framework/support/posix/src/osal_sem.c#OsalSemInit",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c",
+      "target": "framework/support/posix/src/osal_sem.c#OsalSemWait",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c",
+      "target": "framework/support/posix/src/osal_sem.c#OsalSemPost",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c",
+      "target": "framework/support/posix/src/osal_sem.c#OsalSemDestroy",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c",
+      "target": "framework/support/posix/src/osal_spinlock.c#OsalSpinInit",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c",
+      "target": "framework/support/posix/src/osal_spinlock.c#OsalSpinDestroy",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c",
+      "target": "framework/support/posix/src/osal_spinlock.c#OsalSpinLock",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c",
+      "target": "framework/support/posix/src/osal_spinlock.c#OsalSpinUnlock",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c",
+      "target": "framework/support/posix/src/osal_thread.c#ThreadWrapper",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c",
+      "target": "framework/support/posix/src/osal_thread.c#OsalThreadRemapSched",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c",
+      "target": "framework/support/posix/src/osal_thread.c#OsalThreadCreate",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c",
+      "target": "framework/support/posix/src/osal_thread.c#OsalThreadDestroy",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c",
+      "target": "framework/support/posix/src/osal_thread.c#OsalCreatePthread",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c",
+      "target": "framework/support/posix/src/osal_thread.c#OsalThreadSetSchedPolicy",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c",
+      "target": "framework/support/posix/src/osal_thread.c#OsalThreadStart",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c",
+      "target": "framework/support/posix/src/osal_time.c#OsalGetTime",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c",
+      "target": "framework/support/posix/src/osal_time.c#OsalDiffTime",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c",
+      "target": "framework/support/posix/src/osal_time.c#OsalSleep",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c",
+      "target": "framework/support/posix/src/osal_time.c#OsalMSleep",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c",
+      "target": "framework/support/posix/src/osal_time.c#OsalUSleep",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c",
+      "target": "framework/support/posix/src/osal_time.c#OsalUDelay",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c",
+      "target": "framework/support/posix/src/osal_time.c#OsalMDelay",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c",
+      "target": "framework/support/posix/src/osal_time.c#OsalGetSysTimeMs",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#OsalTestPosix",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#HdfOsalUserEntry",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#SetUpTestCase",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#TearDownTestCase",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#SetUp",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#TearDown",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#OsalTest",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#OsalCreateDir",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#SetUpTestCase",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#TearDownTestCase",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#SetUp",
+      "type": "contains"
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#TearDown",
+      "type": "contains"
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "type": "contains"
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#LLVMFuzzerTestOneInput",
+      "type": "contains"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp#QueryUnusableDeviceInfoFuzzTest",
+      "type": "contains"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp#LLVMFuzzerTestOneInput",
+      "type": "contains"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp#UnloadDeviceFuzzTest",
+      "type": "contains"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "target": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp#LLVMFuzzerTestOneInput",
+      "type": "contains"
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/BUILD.gn",
+      "target": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp",
+      "type": "configures"
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/project.xml",
+      "target": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp",
+      "type": "configures"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/BUILD.gn",
+      "target": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp",
+      "type": "configures"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/project.xml",
+      "target": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp",
+      "type": "configures"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/BUILD.gn",
+      "target": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "type": "configures"
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/project.xml",
+      "target": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp",
+      "type": "configures"
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemInit",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 26}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemInit",
+      "target": "OsalMemCalloc",
+      "type": "calls",
+      "metadata": {"lineNumber": 32}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemInit",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 34}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemInit",
+      "target": "sem_init",
+      "type": "calls",
+      "metadata": {"lineNumber": 38}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemInit",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 39}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemInit",
+      "target": "OsalMemFree",
+      "type": "calls",
+      "metadata": {"lineNumber": 40}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemWait",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 52}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemWait",
+      "target": "sem_wait",
+      "type": "calls",
+      "metadata": {"lineNumber": 57}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemWait",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 58}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemWait",
+      "target": "memset_s",
+      "type": "calls",
+      "metadata": {"lineNumber": 63}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemWait",
+      "target": "clock_gettime",
+      "type": "calls",
+      "metadata": {"lineNumber": 64}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemWait",
+      "target": "(time_t)",
+      "type": "calls",
+      "metadata": {"lineNumber": 66}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemWait",
+      "target": "sem_timedwait",
+      "type": "calls",
+      "metadata": {"lineNumber": 71}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemWait",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 76}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemPost",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 88}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemPost",
+      "target": "sem_post",
+      "type": "calls",
+      "metadata": {"lineNumber": 92}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemPost",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 93}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemDestroy",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 103}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemDestroy",
+      "target": "sem_destroy",
+      "type": "calls",
+      "metadata": {"lineNumber": 107}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemDestroy",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 109}
+    },
+    {
+      "source": "framework/support/posix/src/osal_sem.c#OsalSemDestroy",
+      "target": "OsalMemFree",
+      "type": "calls",
+      "metadata": {"lineNumber": 112}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c#OsalSpinInit",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 23}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c#OsalSpinInit",
+      "target": "OsalMemCalloc",
+      "type": "calls",
+      "metadata": {"lineNumber": 29}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c#OsalSpinInit",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 31}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c#OsalSpinInit",
+      "target": "pthread_spin_init",
+      "type": "calls",
+      "metadata": {"lineNumber": 35}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c#OsalSpinInit",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 37}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c#OsalSpinInit",
+      "target": "OsalMemFree",
+      "type": "calls",
+      "metadata": {"lineNumber": 38}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c#OsalSpinDestroy",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 51}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c#OsalSpinDestroy",
+      "target": "pthread_spin_destroy",
+      "type": "calls",
+      "metadata": {"lineNumber": 55}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c#OsalSpinDestroy",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 57}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c#OsalSpinDestroy",
+      "target": "OsalMemFree",
+      "type": "calls",
+      "metadata": {"lineNumber": 61}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c#OsalSpinLock",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 72}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c#OsalSpinLock",
+      "target": "pthread_spin_lock",
+      "type": "calls",
+      "metadata": {"lineNumber": 76}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c#OsalSpinLock",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 78}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c#OsalSpinUnlock",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 90}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c#OsalSpinUnlock",
+      "target": "pthread_spin_unlock",
+      "type": "calls",
+      "metadata": {"lineNumber": 94}
+    },
+    {
+      "source": "framework/support/posix/src/osal_spinlock.c#OsalSpinUnlock",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 96}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadCreate",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 67}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadCreate",
+      "target": "OsalMemCalloc",
+      "type": "calls",
+      "metadata": {"lineNumber": 72}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadCreate",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 74}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadDestroy",
+      "target": "OsalMemFree",
+      "type": "calls",
+      "metadata": {"lineNumber": 88}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalCreatePthread",
+      "target": "pthread_create",
+      "type": "calls",
+      "metadata": {"lineNumber": 96}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalCreatePthread",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 98}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalCreatePthread",
+      "target": "strncpy_s",
+      "type": "calls",
+      "metadata": {"lineNumber": 103}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalCreatePthread",
+      "target": "pthread_setname_np",
+      "type": "calls",
+      "metadata": {"lineNumber": 105}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalCreatePthread",
+      "target": "pthread_detach",
+      "type": "calls",
+      "metadata": {"lineNumber": 108}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalCreatePthread",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 110}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalCreatePthread",
+      "target": "pthread_attr_destroy",
+      "type": "calls",
+      "metadata": {"lineNumber": 113}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalCreatePthread",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 115}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadSetSchedPolicy",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 127}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadSetSchedPolicy",
+      "target": "pthread_attr_setinheritsched",
+      "type": "calls",
+      "metadata": {"lineNumber": 130}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadSetSchedPolicy",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 132}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadSetSchedPolicy",
+      "target": "pthread_attr_setschedpolicy",
+      "type": "calls",
+      "metadata": {"lineNumber": 135}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadSetSchedPolicy",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 137}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadStart",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 150}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadStart",
+      "target": "pthread_attr_init",
+      "type": "calls",
+      "metadata": {"lineNumber": 156}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadStart",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 158}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadStart",
+      "target": "pthread_attr_setstacksize",
+      "type": "calls",
+      "metadata": {"lineNumber": 165}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadStart",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 167}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadStart",
+      "target": "pthread_attr_getschedparam",
+      "type": "calls",
+      "metadata": {"lineNumber": 172}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadStart",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 174}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadStart",
+      "target": "framework/support/posix/src/osal_thread.c#OsalThreadRemapSched",
+      "type": "calls",
+      "metadata": {"lineNumber": 178}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadStart",
+      "target": "pthread_attr_setschedparam",
+      "type": "calls",
+      "metadata": {"lineNumber": 180}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadStart",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 182}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadStart",
+      "target": "framework/support/posix/src/osal_thread.c#OsalThreadSetSchedPolicy",
+      "type": "calls",
+      "metadata": {"lineNumber": 185}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadStart",
+      "target": "framework/support/posix/src/osal_thread.c#OsalCreatePthread",
+      "type": "calls",
+      "metadata": {"lineNumber": 186}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadStart",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 188}
+    },
+    {
+      "source": "framework/support/posix/src/osal_thread.c#OsalThreadStart",
+      "target": "framework/support/posix/src/osal_thread.c#OsalThreadDestroy",
+      "type": "calls",
+      "metadata": {"lineNumber": 194}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c#OsalGetTime",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 25}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c#OsalGetTime",
+      "target": "memset_s",
+      "type": "calls",
+      "metadata": {"lineNumber": 29}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c#OsalGetTime",
+      "target": "clock_gettime",
+      "type": "calls",
+      "metadata": {"lineNumber": 30}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c#OsalDiffTime",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 42}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c#OsalDiffTime",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 47}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c#OsalDiffTime",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 58}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c#OsalSleep",
+      "target": "sleep",
+      "type": "calls",
+      "metadata": {"lineNumber": 69}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c#OsalMSleep",
+      "target": "nanosleep",
+      "type": "calls",
+      "metadata": {"lineNumber": 80}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c#OsalMSleep",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 82}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c#OsalUSleep",
+      "target": "nanosleep",
+      "type": "calls",
+      "metadata": {"lineNumber": 93}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c#OsalUSleep",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 95}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c#OsalGetSysTimeMs",
+      "target": "memset_s",
+      "type": "calls",
+      "metadata": {"lineNumber": 113}
+    },
+    {
+      "source": "framework/support/posix/src/osal_time.c#OsalGetSysTimeMs",
+      "target": "framework/support/posix/src/osal_time.c#OsalGetTime",
+      "type": "calls",
+      "metadata": {"lineNumber": 114}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#HdfOsalUserEntry",
+      "target": "OsaTestBegin",
+      "type": "calls",
+      "metadata": {"lineNumber": 39}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#HdfOsalUserEntry",
+      "target": "OsaTestEnd",
+      "type": "calls",
+      "metadata": {"lineNumber": 41}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#HdfOsalUserEntry",
+      "target": "OsaTestALLResult",
+      "type": "calls",
+      "metadata": {"lineNumber": 43}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#HdfOsalUserEntry",
+      "target": "OsalGetTestResult",
+      "type": "calls",
+      "metadata": {"lineNumber": 45}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#HdfOsalUserEntry",
+      "target": "printf",
+      "type": "calls",
+      "metadata": {"lineNumber": 51}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#SetUpTestCase",
+      "target": "OSAL_TEST_FUNC_DEFINE",
+      "type": "calls",
+      "metadata": {"lineNumber": 63}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#SetUpTestCase",
+      "target": "sleep",
+      "type": "calls",
+      "metadata": {"lineNumber": 64}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#SetUpTestCase",
+      "target": "OSAL_TEST_FUNC_DEFINE",
+      "type": "calls",
+      "metadata": {"lineNumber": 65}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test_posix.cpp#SetUpTestCase",
+      "target": "sleep",
+      "type": "calls",
+      "metadata": {"lineNumber": 66}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#OsalCreateDir",
+      "target": "mkdir",
+      "type": "calls",
+      "metadata": {"lineNumber": 59}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#OsalCreateDir",
+      "target": "rmdir",
+      "type": "calls",
+      "metadata": {"lineNumber": 61}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#OsalCreateDir",
+      "target": "printf",
+      "type": "calls",
+      "metadata": {"lineNumber": 63}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#SetUpTestCase",
+      "target": "HdfTestOpenService",
+      "type": "calls",
+      "metadata": {"lineNumber": 68}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#SetUpTestCase",
+      "target": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#OsalCreateDir",
+      "type": "calls",
+      "metadata": {"lineNumber": 69}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#SetUpTestCase",
+      "target": "OSAL_TEST_FUNC_DEFINE",
+      "type": "calls",
+      "metadata": {"lineNumber": 70}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#SetUpTestCase",
+      "target": "sleep",
+      "type": "calls",
+      "metadata": {"lineNumber": 71}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#SetUpTestCase",
+      "target": "OSAL_TEST_FUNC_DEFINE",
+      "type": "calls",
+      "metadata": {"lineNumber": 72}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#SetUpTestCase",
+      "target": "sleep",
+      "type": "calls",
+      "metadata": {"lineNumber": 73}
+    },
+    {
+      "source": "framework/support/posix/test/unittest/common/hdf_osal_test.cpp#TearDownTestCase",
+      "target": "HdfTestCloseService",
+      "type": "calls",
+      "metadata": {"lineNumber": 78}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "target": "HDF_LOGI",
+      "type": "calls",
+      "metadata": {"lineNumber": 32}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "target": "DevmgrServiceGetInstance",
+      "type": "calls",
+      "metadata": {"lineNumber": 34}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 36}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "target": "StartService",
+      "type": "calls",
+      "metadata": {"lineNumber": 41}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "target": "HDF_LOGI",
+      "type": "calls",
+      "metadata": {"lineNumber": 42}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "target": "StartService",
+      "type": "calls",
+      "metadata": {"lineNumber": 43}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "target": "HDF_LOGI",
+      "type": "calls",
+      "metadata": {"lineNumber": 45}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "target": "DevMgrUeventReceiveStart",
+      "type": "calls",
+      "metadata": {"lineNumber": 49}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "target": "DevMgrRegisterDumpFunc",
+      "type": "calls",
+      "metadata": {"lineNumber": 50}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "target": "reinterpret_cast<struct DevmgrServiceFull *>",
+      "type": "calls",
+      "metadata": {"lineNumber": 52}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "target": "HDF_LOGI",
+      "type": "calls",
+      "metadata": {"lineNumber": 55}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "target": "HdfSbufTypedObtain",
+      "type": "calls",
+      "metadata": {"lineNumber": 58}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 60}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "target": "HdfSbufWriteBuffer",
+      "type": "calls",
+      "metadata": {"lineNumber": 64}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 65}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "target": "HdfSbufRecycle",
+      "type": "calls",
+      "metadata": {"lineNumber": 66}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "target": "HDF_LOGI",
+      "type": "calls",
+      "metadata": {"lineNumber": 70}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#LLVMFuzzerTestOneInput",
+      "target": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#DeviceManagerStartServiceFuzzTest",
+      "type": "calls",
+      "metadata": {"lineNumber": 81}
+    },
+    {
+      "source": "framework/test/fuzztest/devicemanagerstart_fuzzer/devicemanagerstart_fuzzer.cpp#LLVMFuzzerTestOneInput",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 83}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp#QueryUnusableDeviceInfoFuzzTest",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 23}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp#QueryUnusableDeviceInfoFuzzTest",
+      "target": "WriteBuffer",
+      "type": "calls",
+      "metadata": {"lineNumber": 29}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp#QueryUnusableDeviceInfoFuzzTest",
+      "target": "ReadUint32",
+      "type": "calls",
+      "metadata": {"lineNumber": 31}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp#QueryUnusableDeviceInfoFuzzTest",
+      "target": "HDIDeviceManagerGet",
+      "type": "calls",
+      "metadata": {"lineNumber": 32}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp#QueryUnusableDeviceInfoFuzzTest",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 34}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp#QueryUnusableDeviceInfoFuzzTest",
+      "target": "QueryUnusableDeviceInfo",
+      "type": "calls",
+      "metadata": {"lineNumber": 38}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp#QueryUnusableDeviceInfoFuzzTest",
+      "target": "HDIDeviceManagerRelease",
+      "type": "calls",
+      "metadata": {"lineNumber": 42}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/queryusabledeviceInfo_fuzzer/queryusabledeviceInfo_fuzzer.cpp#LLVMFuzzerTestOneInput",
+      "target": "OHOS::QueryUnusableDeviceInfoFuzzTest",
+      "type": "calls",
+      "metadata": {"lineNumber": 56}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp#UnloadDeviceFuzzTest",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 23}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp#UnloadDeviceFuzzTest",
+      "target": "WriteBuffer",
+      "type": "calls",
+      "metadata": {"lineNumber": 29}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp#UnloadDeviceFuzzTest",
+      "target": "ReadCString",
+      "type": "calls",
+      "metadata": {"lineNumber": 30}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp#UnloadDeviceFuzzTest",
+      "target": "HDIDeviceManagerGet",
+      "type": "calls",
+      "metadata": {"lineNumber": 31}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp#UnloadDeviceFuzzTest",
+      "target": "HDF_LOGE",
+      "type": "calls",
+      "metadata": {"lineNumber": 33}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp#UnloadDeviceFuzzTest",
+      "target": "LoadDevice",
+      "type": "calls",
+      "metadata": {"lineNumber": 37}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp#UnloadDeviceFuzzTest",
+      "target": "UnloadDevice",
+      "type": "calls",
+      "metadata": {"lineNumber": 41}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp#UnloadDeviceFuzzTest",
+      "target": "HDIDeviceManagerRelease",
+      "type": "calls",
+      "metadata": {"lineNumber": 44}
+    },
+    {
+      "source": "framework/test/fuzztest/devmgr_c_fuzzer/unloaddevice_fuzzer/unloaddevice_fuzzer.cpp#LLVMFuzzerTestOneInput",
+      "target": "OHOS::UnloadDeviceFuzzTest",
+      "type": "calls",
+      "metadata": {"lineNumber": 58}
+    }
+  ],
+  "stats": {
+    "totalFiles": 25,
+    "totalNodes": 66,
+    "totalEdges": 219,
+    "edgeCounts": {
+      "imports": 3,
+      "exports": 33,
+      "contains": 41,
+      "calls": 136,
+      "configures": 6
+    },
+    "fileCategories": {
+      "code": 22,
+      "config": 3
+    },
+    "languages": {
+      "c": 7,
+      "cpp": 5,
+      "gn": 5,
+      "xml": 3,
+      "unknown": 5
+    }
+  }
+}

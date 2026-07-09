@@ -1,0 +1,7053 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "framework/model/camera/buffer_manager/src/buffer_queue.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 310,
+      "nonEmptyLines": 277,
+      "functions": [
+        {
+          "name": "BufferQueueStop",
+          "startLine": 20,
+          "endLine": 49,
+          "params": [
+            "queue"
+          ]
+        },
+        {
+          "name": "BufferQueueCheckMmapOps",
+          "startLine": 51,
+          "endLine": 58,
+          "params": [
+            "queue"
+          ]
+        },
+        {
+          "name": "BufferQueueCheckUserPtrOps",
+          "startLine": 60,
+          "endLine": 67,
+          "params": [
+            "queue"
+          ]
+        },
+        {
+          "name": "BufferQueueCheckDmaBufOps",
+          "startLine": 69,
+          "endLine": 77,
+          "params": [
+            "queue"
+          ]
+        },
+        {
+          "name": "BufferQueueCheckMemOps",
+          "startLine": 79,
+          "endLine": 98,
+          "params": [
+            "queue",
+            "memType"
+          ]
+        },
+        {
+          "name": "BufferQueueFree",
+          "startLine": 100,
+          "endLine": 130,
+          "params": [
+            "queue",
+            "count"
+          ]
+        },
+        {
+          "name": "BufferQueueReleaseBuffers",
+          "startLine": 132,
+          "endLine": 154,
+          "params": [
+            "queue",
+            "userRequest"
+          ]
+        },
+        {
+          "name": "BufferQueueAllocBuffers",
+          "startLine": 156,
+          "endLine": 199,
+          "params": [
+            "queue",
+            "memType",
+            "numBuffers",
+            "numPlanes",
+            "planeSizes"
+          ]
+        },
+        {
+          "name": "BufferQueueRequestBuffers",
+          "startLine": 201,
+          "endLine": 234,
+          "params": [
+            "queue",
+            "userRequest",
+            "numBuffers",
+            "numPlanes",
+            "planeSizes"
+          ]
+        },
+        {
+          "name": "BufferQueueStart",
+          "startLine": 236,
+          "endLine": 271,
+          "params": [
+            "queue"
+          ]
+        },
+        {
+          "name": "BufferQueuePrepare",
+          "startLine": 273,
+          "endLine": 310,
+          "params": [
+            "queue",
+            "userBuffer"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BufferQueueStop",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "BufferQueueCheckMemOps",
+          "line": 79,
+          "isDefault": false
+        },
+        {
+          "name": "BufferQueueReleaseBuffers",
+          "line": 132,
+          "isDefault": false
+        },
+        {
+          "name": "BufferQueueRequestBuffers",
+          "line": 201,
+          "isDefault": false
+        },
+        {
+          "name": "BufferQueueStart",
+          "line": 236,
+          "isDefault": false
+        },
+        {
+          "name": "BufferQueuePrepare",
+          "line": 273,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BufferQueueStop",
+          "callee": "OsalAtomicRead",
+          "lineNumber": 24
+        },
+        {
+          "caller": "BufferQueueStop",
+          "callee": "CameraBufferDone",
+          "lineNumber": 27
+        },
+        {
+          "caller": "BufferQueueStop",
+          "callee": "HDF_LOGI",
+          "lineNumber": 30
+        },
+        {
+          "caller": "BufferQueueStop",
+          "callee": "OsalAtomicRead",
+          "lineNumber": 30
+        },
+        {
+          "caller": "BufferQueueStop",
+          "callee": "DListHeadInit",
+          "lineNumber": 38
+        },
+        {
+          "caller": "BufferQueueStop",
+          "callee": "DListHeadInit",
+          "lineNumber": 39
+        },
+        {
+          "caller": "BufferQueueStop",
+          "callee": "OsalAtomicSet",
+          "lineNumber": 40
+        },
+        {
+          "caller": "BufferQueueStop",
+          "callee": "wake_up_interruptible",
+          "lineNumber": 41
+        },
+        {
+          "caller": "BufferQueueStop",
+          "callee": "CameraBufferSyncForUser",
+          "lineNumber": 45
+        },
+        {
+          "caller": "BufferQueueCheckMemOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 82
+        },
+        {
+          "caller": "BufferQueueCheckMemOps",
+          "callee": "BufferQueueCheckMmapOps",
+          "lineNumber": 85
+        },
+        {
+          "caller": "BufferQueueCheckMemOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 86
+        },
+        {
+          "caller": "BufferQueueCheckMemOps",
+          "callee": "BufferQueueCheckUserPtrOps",
+          "lineNumber": 89
+        },
+        {
+          "caller": "BufferQueueCheckMemOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 90
+        },
+        {
+          "caller": "BufferQueueCheckMemOps",
+          "callee": "BufferQueueCheckDmaBufOps",
+          "lineNumber": 93
+        },
+        {
+          "caller": "BufferQueueCheckMemOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 94
+        },
+        {
+          "caller": "BufferQueueFree",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "BufferQueueFree",
+          "callee": "HDF_LOGE",
+          "lineNumber": 116
+        },
+        {
+          "caller": "BufferQueueFree",
+          "callee": "CameraBufferFree",
+          "lineNumber": 119
+        },
+        {
+          "caller": "BufferQueueFree",
+          "callee": "OsalMemFree",
+          "lineNumber": 120
+        },
+        {
+          "caller": "BufferQueueFree",
+          "callee": "DListHeadInit",
+          "lineNumber": 127
+        },
+        {
+          "caller": "BufferQueueReleaseBuffers",
+          "callee": "HDF_LOGE",
+          "lineNumber": 138
+        },
+        {
+          "caller": "BufferQueueReleaseBuffers",
+          "callee": "HDF_LOGE",
+          "lineNumber": 142
+        },
+        {
+          "caller": "BufferQueueReleaseBuffers",
+          "callee": "OsalMutexLock",
+          "lineNumber": 148
+        },
+        {
+          "caller": "BufferQueueReleaseBuffers",
+          "callee": "BufferQueueStop",
+          "lineNumber": 149
+        },
+        {
+          "caller": "BufferQueueReleaseBuffers",
+          "callee": "BufferQueueFree",
+          "lineNumber": 150
+        },
+        {
+          "caller": "BufferQueueReleaseBuffers",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 151
+        },
+        {
+          "caller": "BufferQueueAllocBuffers",
+          "callee": "OsalMemCalloc",
+          "lineNumber": 166
+        },
+        {
+          "caller": "BufferQueueAllocBuffers",
+          "callee": "HDF_LOGE",
+          "lineNumber": 168
+        },
+        {
+          "caller": "BufferQueueAllocBuffers",
+          "callee": "CameraBufferAllocMmapPlanes",
+          "lineNumber": 186
+        },
+        {
+          "caller": "BufferQueueAllocBuffers",
+          "callee": "HDF_LOGE",
+          "lineNumber": 188
+        },
+        {
+          "caller": "BufferQueueAllocBuffers",
+          "callee": "OsalMemFree",
+          "lineNumber": 190
+        },
+        {
+          "caller": "BufferQueueAllocBuffers",
+          "callee": "CameraBufferSetupOffsets",
+          "lineNumber": 193
+        },
+        {
+          "caller": "BufferQueueAllocBuffers",
+          "callee": "HDF_LOGI",
+          "lineNumber": 196
+        },
+        {
+          "caller": "BufferQueueRequestBuffers",
+          "callee": "BufferQueueAllocBuffers",
+          "lineNumber": 207
+        },
+        {
+          "caller": "BufferQueueRequestBuffers",
+          "callee": "HDF_LOGE",
+          "lineNumber": 210
+        },
+        {
+          "caller": "BufferQueueRequestBuffers",
+          "callee": "queueSetup",
+          "lineNumber": 216
+        },
+        {
+          "caller": "BufferQueueRequestBuffers",
+          "callee": "OsalMutexLock",
+          "lineNumber": 223
+        },
+        {
+          "caller": "BufferQueueRequestBuffers",
+          "callee": "BufferQueueFree",
+          "lineNumber": 226
+        },
+        {
+          "caller": "BufferQueueRequestBuffers",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 227
+        },
+        {
+          "caller": "BufferQueueRequestBuffers",
+          "callee": "OsalMutexUnlock",
+          "lineNumber": 230
+        },
+        {
+          "caller": "BufferQueueStart",
+          "callee": "container_of",
+          "lineNumber": 241
+        },
+        {
+          "caller": "BufferQueueStart",
+          "callee": "container_of",
+          "lineNumber": 242
+        },
+        {
+          "caller": "BufferQueueStart",
+          "callee": "DLIST_FOR_EACH_ENTRY",
+          "lineNumber": 244
+        },
+        {
+          "caller": "BufferQueueStart",
+          "callee": "CameraBufferEnqueue",
+          "lineNumber": 245
+        },
+        {
+          "caller": "BufferQueueStart",
+          "callee": "startStreaming",
+          "lineNumber": 252
+        },
+        {
+          "caller": "BufferQueueStart",
+          "callee": "OsalAtomicRead",
+          "lineNumber": 258
+        },
+        {
+          "caller": "BufferQueueStart",
+          "callee": "CameraBufferDone",
+          "lineNumber": 262
+        },
+        {
+          "caller": "BufferQueueStart",
+          "callee": "HDF_LOGW",
+          "lineNumber": 265
+        },
+        {
+          "caller": "BufferQueueStart",
+          "callee": "OsalAtomicRead",
+          "lineNumber": 265
+        },
+        {
+          "caller": "BufferQueueStart",
+          "callee": "DListIsEmpty",
+          "lineNumber": 267
+        },
+        {
+          "caller": "BufferQueueStart",
+          "callee": "HDF_LOGW",
+          "lineNumber": 268
+        },
+        {
+          "caller": "BufferQueuePrepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 279
+        },
+        {
+          "caller": "BufferQueuePrepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 283
+        },
+        {
+          "caller": "BufferQueuePrepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 287
+        },
+        {
+          "caller": "BufferQueuePrepare",
+          "callee": "CameraBufferCheckPlanes",
+          "lineNumber": 293
+        },
+        {
+          "caller": "BufferQueuePrepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 298
+        },
+        {
+          "caller": "BufferQueuePrepare",
+          "callee": "CameraBufferSetCacheSync",
+          "lineNumber": 303
+        },
+        {
+          "caller": "BufferQueuePrepare",
+          "callee": "CameraBufferCheckPlaneLength",
+          "lineNumber": 304
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 11,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/camera/buffer_manager/src/camera_buffer_manager.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 366,
+      "nonEmptyLines": 315,
+      "functions": [
+        {
+          "name": "CameraBufferDone",
+          "startLine": 19,
+          "endLine": 47,
+          "params": [
+            "buffer",
+            "state"
+          ]
+        },
+        {
+          "name": "BufferQueueFindPlaneByOffset",
+          "startLine": 49,
+          "endLine": 72,
+          "params": [
+            "queue",
+            "off",
+            "bufferId",
+            "planeId"
+          ]
+        },
+        {
+          "name": "BufferQueueInit",
+          "startLine": 89,
+          "endLine": 123,
+          "params": [
+            "queue"
+          ]
+        },
+        {
+          "name": "BufferQueueRequest",
+          "startLine": 126,
+          "endLine": 174,
+          "params": [
+            "queue",
+            "userRequest"
+          ]
+        },
+        {
+          "name": "BufferQueueQueryBuffer",
+          "startLine": 177,
+          "endLine": 194,
+          "params": [
+            "queue",
+            "userBuffer"
+          ]
+        },
+        {
+          "name": "BufferQueueReturnBuffer",
+          "startLine": 197,
+          "endLine": 236,
+          "params": [
+            "queue",
+            "userBuffer"
+          ]
+        },
+        {
+          "name": "WaitForDoneBuffer",
+          "startLine": 238,
+          "endLine": 268,
+          "params": [
+            "queue",
+            "blocking"
+          ]
+        },
+        {
+          "name": "GetDoneBuffer",
+          "startLine": 270,
+          "endLine": 289,
+          "params": [
+            "queue",
+            "buffer",
+            "userBuffer"
+          ]
+        },
+        {
+          "name": "BufferQueueAcquireBuffer",
+          "startLine": 292,
+          "endLine": 325,
+          "params": [
+            "queue",
+            "userBuffer"
+          ]
+        },
+        {
+          "name": "BufferQueueStreamOn",
+          "startLine": 328,
+          "endLine": 344,
+          "params": [
+            "queue"
+          ]
+        },
+        {
+          "name": "BufferQueueStreamOff",
+          "startLine": 347,
+          "endLine": 356,
+          "params": [
+            "queue"
+          ]
+        },
+        {
+          "name": "BufferQueueSetQueueForMmap",
+          "startLine": 358,
+          "endLine": 361,
+          "params": [
+            "queue"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "BufferQueue",
+          "startLine": 17,
+          "endLine": 17,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "BufferQueue",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "CameraBufferDone",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "BufferQueueFindPlaneByOffset",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "BufferQueueInit",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "BufferQueueRequest",
+          "line": 126,
+          "isDefault": false
+        },
+        {
+          "name": "BufferQueueQueryBuffer",
+          "line": 177,
+          "isDefault": false
+        },
+        {
+          "name": "BufferQueueReturnBuffer",
+          "line": 197,
+          "isDefault": false
+        },
+        {
+          "name": "BufferQueueAcquireBuffer",
+          "line": 292,
+          "isDefault": false
+        },
+        {
+          "name": "BufferQueueStreamOn",
+          "line": 328,
+          "isDefault": false
+        },
+        {
+          "name": "BufferQueueStreamOff",
+          "line": 347,
+          "isDefault": false
+        },
+        {
+          "name": "BufferQueueSetQueueForMmap",
+          "line": 358,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CameraBufferDone",
+          "callee": "HDF_LOGI",
+          "lineNumber": 31
+        },
+        {
+          "caller": "CameraBufferDone",
+          "callee": "CameraBufferSyncForUser",
+          "lineNumber": 34
+        },
+        {
+          "caller": "CameraBufferDone",
+          "callee": "OsalSpinLockIrqSave",
+          "lineNumber": 36
+        },
+        {
+          "caller": "CameraBufferDone",
+          "callee": "DListInsertTail",
+          "lineNumber": 39
+        },
+        {
+          "caller": "CameraBufferDone",
+          "callee": "OsalAtomicDec",
+          "lineNumber": 42
+        },
+        {
+          "caller": "CameraBufferDone",
+          "callee": "OsalSpinUnlockIrqRestore",
+          "lineNumber": 43
+        },
+        {
+          "caller": "CameraBufferDone",
+          "callee": "wake_up",
+          "lineNumber": 45
+        },
+        {
+          "caller": "BufferQueueInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "BufferQueueInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 101
+        },
+        {
+          "caller": "BufferQueueInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "BufferQueueInit",
+          "callee": "DListHeadInit",
+          "lineNumber": 114
+        },
+        {
+          "caller": "BufferQueueInit",
+          "callee": "DListHeadInit",
+          "lineNumber": 115
+        },
+        {
+          "caller": "BufferQueueInit",
+          "callee": "OsalSpinInit",
+          "lineNumber": 116
+        },
+        {
+          "caller": "BufferQueueInit",
+          "callee": "OsalMutexInit",
+          "lineNumber": 117
+        },
+        {
+          "caller": "BufferQueueInit",
+          "callee": "init_waitqueue_head",
+          "lineNumber": 118
+        },
+        {
+          "caller": "BufferQueueInit",
+          "callee": "MemoryAdapterQueueImpInit",
+          "lineNumber": 119
+        },
+        {
+          "caller": "BufferQueueRequest",
+          "callee": "BufferQueueCheckMemOps",
+          "lineNumber": 134
+        },
+        {
+          "caller": "BufferQueueRequest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 136
+        },
+        {
+          "caller": "BufferQueueRequest",
+          "callee": "BufferQueueReleaseBuffers",
+          "lineNumber": 139
+        },
+        {
+          "caller": "BufferQueueRequest",
+          "callee": "HDF_LOGW",
+          "lineNumber": 146
+        },
+        {
+          "caller": "BufferQueueRequest",
+          "callee": "queueSetup",
+          "lineNumber": 152
+        },
+        {
+          "caller": "BufferQueueRequest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 155
+        },
+        {
+          "caller": "BufferQueueRequest",
+          "callee": "HDF_LOGE",
+          "lineNumber": 159
+        },
+        {
+          "caller": "BufferQueueRequest",
+          "callee": "BufferQueueRequestBuffers",
+          "lineNumber": 168
+        },
+        {
+          "caller": "BufferQueueQueryBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 183
+        },
+        {
+          "caller": "BufferQueueQueryBuffer",
+          "callee": "CameraBufferCheckPlanes",
+          "lineNumber": 188
+        },
+        {
+          "caller": "BufferQueueQueryBuffer",
+          "callee": "CameraBufferToUserBuffer",
+          "lineNumber": 190
+        },
+        {
+          "caller": "BufferQueueReturnBuffer",
+          "callee": "BufferQueuePrepare",
+          "lineNumber": 204
+        },
+        {
+          "caller": "BufferQueueReturnBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 209
+        },
+        {
+          "caller": "BufferQueueReturnBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 214
+        },
+        {
+          "caller": "BufferQueueReturnBuffer",
+          "callee": "CameraBufferFromUserBuffer",
+          "lineNumber": 218
+        },
+        {
+          "caller": "BufferQueueReturnBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 220
+        },
+        {
+          "caller": "BufferQueueReturnBuffer",
+          "callee": "CameraBufferQueueBuffer",
+          "lineNumber": 224
+        },
+        {
+          "caller": "BufferQueueReturnBuffer",
+          "callee": "CameraBufferToUserBuffer",
+          "lineNumber": 225
+        },
+        {
+          "caller": "BufferQueueReturnBuffer",
+          "callee": "BufferQueueStart",
+          "lineNumber": 229
+        },
+        {
+          "caller": "BufferQueueReturnBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 231
+        },
+        {
+          "caller": "WaitForDoneBuffer",
+          "callee": "DListIsEmpty",
+          "lineNumber": 246
+        },
+        {
+          "caller": "WaitForDoneBuffer",
+          "callee": "MemoryAdapterDriverMutexLock",
+          "lineNumber": 255
+        },
+        {
+          "caller": "WaitForDoneBuffer",
+          "callee": "wait_event_interruptible",
+          "lineNumber": 256
+        },
+        {
+          "caller": "WaitForDoneBuffer",
+          "callee": "DListIsEmpty",
+          "lineNumber": 256
+        },
+        {
+          "caller": "WaitForDoneBuffer",
+          "callee": "MemoryAdapterDriverMutexUnLock",
+          "lineNumber": 258
+        },
+        {
+          "caller": "WaitForDoneBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 262
+        },
+        {
+          "caller": "GetDoneBuffer",
+          "callee": "WaitForDoneBuffer",
+          "lineNumber": 276
+        },
+        {
+          "caller": "GetDoneBuffer",
+          "callee": "OsalSpinLockIrqSave",
+          "lineNumber": 280
+        },
+        {
+          "caller": "GetDoneBuffer",
+          "callee": "DLIST_FIRST_ENTRY",
+          "lineNumber": 281
+        },
+        {
+          "caller": "GetDoneBuffer",
+          "callee": "CameraBufferCheckPlanes",
+          "lineNumber": 282
+        },
+        {
+          "caller": "GetDoneBuffer",
+          "callee": "DListRemove",
+          "lineNumber": 284
+        },
+        {
+          "caller": "GetDoneBuffer",
+          "callee": "OsalSpinUnlockIrqRestore",
+          "lineNumber": 286
+        },
+        {
+          "caller": "BufferQueueAcquireBuffer",
+          "callee": "GetDoneBuffer",
+          "lineNumber": 300
+        },
+        {
+          "caller": "BufferQueueAcquireBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 302
+        },
+        {
+          "caller": "BufferQueueAcquireBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 307
+        },
+        {
+          "caller": "BufferQueueAcquireBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 310
+        },
+        {
+          "caller": "BufferQueueAcquireBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 313
+        },
+        {
+          "caller": "BufferQueueAcquireBuffer",
+          "callee": "CameraBufferToUserBuffer",
+          "lineNumber": 318
+        },
+        {
+          "caller": "BufferQueueAcquireBuffer",
+          "callee": "DListRemove",
+          "lineNumber": 319
+        },
+        {
+          "caller": "BufferQueueStreamOn",
+          "callee": "BufferQueueStart",
+          "lineNumber": 336
+        },
+        {
+          "caller": "BufferQueueStreamOn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 338
+        },
+        {
+          "caller": "BufferQueueStreamOff",
+          "callee": "BufferQueueStop",
+          "lineNumber": 349
+        },
+        {
+          "caller": "BufferQueueStreamOff",
+          "callee": "HDF_LOGD",
+          "lineNumber": 353
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 11,
+        "functionCount": 12,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/model/camera/buffer_manager/src/camera_buffer.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 564,
+      "nonEmptyLines": 498,
+      "functions": [
+        {
+          "name": "CameraBufferSyncForUser",
+          "startLine": 19,
+          "endLine": 35,
+          "params": [
+            "buffer"
+          ]
+        },
+        {
+          "name": "CameraBufferFreeMmapPlanes",
+          "startLine": 37,
+          "endLine": 48,
+          "params": [
+            "buffer"
+          ]
+        },
+        {
+          "name": "CameraBufferFreeUserPtrPlanes",
+          "startLine": 50,
+          "endLine": 63,
+          "params": [
+            "buffer"
+          ]
+        },
+        {
+          "name": "CameraBufferFreeDmaPlane",
+          "startLine": 65,
+          "endLine": 82,
+          "params": [
+            "buffer",
+            "plane"
+          ]
+        },
+        {
+          "name": "CameraBufferFreeDmaPlanes",
+          "startLine": 84,
+          "endLine": 91,
+          "params": [
+            "buffer"
+          ]
+        },
+        {
+          "name": "CameraBufferFree",
+          "startLine": 93,
+          "endLine": 103,
+          "params": [
+            "buffer"
+          ]
+        },
+        {
+          "name": "CameraBufferAllocMmapPlane",
+          "startLine": 105,
+          "endLine": 129,
+          "params": [
+            "buffer",
+            "planeNum"
+          ]
+        },
+        {
+          "name": "CameraBufferAllocMmapPlanes",
+          "startLine": 131,
+          "endLine": 153,
+          "params": [
+            "buffer"
+          ]
+        },
+        {
+          "name": "CameraBufferSetupOffsets",
+          "startLine": 155,
+          "endLine": 174,
+          "params": [
+            "buffer"
+          ]
+        },
+        {
+          "name": "CameraBufferCheckPlanes",
+          "startLine": 176,
+          "endLine": 187,
+          "params": [
+            "buffer",
+            "userBuffer"
+          ]
+        },
+        {
+          "name": "CameraBufferToUserBuffer",
+          "startLine": 189,
+          "endLine": 229,
+          "params": [
+            "buffer",
+            "userBuffer"
+          ]
+        },
+        {
+          "name": "CameraBufferEnqueue",
+          "startLine": 231,
+          "endLine": 241,
+          "params": [
+            "buffer"
+          ]
+        },
+        {
+          "name": "CameraBufferQueueBuffer",
+          "startLine": 243,
+          "endLine": 255,
+          "params": [
+            "buffer"
+          ]
+        },
+        {
+          "name": "CameraBufferSetCacheSync",
+          "startLine": 257,
+          "endLine": 267,
+          "params": [
+            "queue",
+            "buffer"
+          ]
+        },
+        {
+          "name": "CameraBufferCheckPlaneLength",
+          "startLine": 269,
+          "endLine": 290,
+          "params": [
+            "buffer",
+            "userBuffer"
+          ]
+        },
+        {
+          "name": "CameraBufferPrepareMmap",
+          "startLine": 292,
+          "endLine": 301,
+          "params": [
+            "buffer",
+            "planes"
+          ]
+        },
+        {
+          "name": "CameraBufferPrepareUserPtrPlane",
+          "startLine": 303,
+          "endLine": 333,
+          "params": [
+            "buffer",
+            "planeNum",
+            "userPtr",
+            "length"
+          ]
+        },
+        {
+          "name": "CameraBufferPrepareUserPtr",
+          "startLine": 335,
+          "endLine": 361,
+          "params": [
+            "buffer",
+            "planes"
+          ]
+        },
+        {
+          "name": "CameraBufferAttachDmaPlane",
+          "startLine": 363,
+          "endLine": 402,
+          "params": [
+            "buffer",
+            "planeNum",
+            "planes"
+          ]
+        },
+        {
+          "name": "CameraBufferAttachDmaBuffer",
+          "startLine": 404,
+          "endLine": 415,
+          "params": [
+            "buffer",
+            "planes"
+          ]
+        },
+        {
+          "name": "CameraBufferMapDmaBuffer",
+          "startLine": 417,
+          "endLine": 445,
+          "params": [
+            "buffer",
+            "planes"
+          ]
+        },
+        {
+          "name": "CameraBufferPrepareDma",
+          "startLine": 447,
+          "endLine": 466,
+          "params": [
+            "buffer",
+            "planes"
+          ]
+        },
+        {
+          "name": "CameraBufferPrepare",
+          "startLine": 468,
+          "endLine": 492,
+          "params": [
+            "queue",
+            "buffer",
+            "planes"
+          ]
+        },
+        {
+          "name": "CameraBufferGetPlanesFromUserBuffer",
+          "startLine": 494,
+          "endLine": 517,
+          "params": [
+            "buffer",
+            "planes",
+            "userBuffer"
+          ]
+        },
+        {
+          "name": "CameraBufferSyncForDevice",
+          "startLine": 519,
+          "endLine": 534,
+          "params": [
+            "buffer"
+          ]
+        },
+        {
+          "name": "CameraBufferFromUserBuffer",
+          "startLine": 536,
+          "endLine": 564,
+          "params": [
+            "buffer",
+            "userBuffer"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "CameraBufferSyncForUser",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "CameraBufferFree",
+          "line": 93,
+          "isDefault": false
+        },
+        {
+          "name": "CameraBufferAllocMmapPlanes",
+          "line": 131,
+          "isDefault": false
+        },
+        {
+          "name": "CameraBufferSetupOffsets",
+          "line": 155,
+          "isDefault": false
+        },
+        {
+          "name": "CameraBufferCheckPlanes",
+          "line": 176,
+          "isDefault": false
+        },
+        {
+          "name": "CameraBufferToUserBuffer",
+          "line": 189,
+          "isDefault": false
+        },
+        {
+          "name": "CameraBufferEnqueue",
+          "line": 231,
+          "isDefault": false
+        },
+        {
+          "name": "CameraBufferQueueBuffer",
+          "line": 243,
+          "isDefault": false
+        },
+        {
+          "name": "CameraBufferSetCacheSync",
+          "line": 257,
+          "isDefault": false
+        },
+        {
+          "name": "CameraBufferCheckPlaneLength",
+          "line": 269,
+          "isDefault": false
+        },
+        {
+          "name": "CameraBufferFromUserBuffer",
+          "line": 536,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CameraBufferSyncForUser",
+          "callee": "syncForUser",
+          "lineNumber": 30
+        },
+        {
+          "caller": "CameraBufferFreeMmapPlanes",
+          "callee": "mmapFree",
+          "lineNumber": 44
+        },
+        {
+          "caller": "CameraBufferFreeUserPtrPlanes",
+          "callee": "freeUserPtr",
+          "lineNumber": 57
+        },
+        {
+          "caller": "CameraBufferFreeDmaPlane",
+          "callee": "unmapDmaBuf",
+          "lineNumber": 71
+        },
+        {
+          "caller": "CameraBufferFreeDmaPlane",
+          "callee": "detachDmaBuf",
+          "lineNumber": 75
+        },
+        {
+          "caller": "CameraBufferFreeDmaPlane",
+          "callee": "MemoryAdapterPutDmaBuffer",
+          "lineNumber": 78
+        },
+        {
+          "caller": "CameraBufferFreeDmaPlanes",
+          "callee": "CameraBufferFreeDmaPlane",
+          "lineNumber": 89
+        },
+        {
+          "caller": "CameraBufferFree",
+          "callee": "CameraBufferFreeMmapPlanes",
+          "lineNumber": 97
+        },
+        {
+          "caller": "CameraBufferFree",
+          "callee": "CameraBufferFreeDmaPlanes",
+          "lineNumber": 99
+        },
+        {
+          "caller": "CameraBufferFree",
+          "callee": "CameraBufferFreeUserPtrPlanes",
+          "lineNumber": 101
+        },
+        {
+          "caller": "CameraBufferAllocMmapPlane",
+          "callee": "MemoryAdapterPageAlign",
+          "lineNumber": 110
+        },
+        {
+          "caller": "CameraBufferAllocMmapPlane",
+          "callee": "mmapAlloc",
+          "lineNumber": 116
+        },
+        {
+          "caller": "CameraBufferAllocMmapPlane",
+          "callee": "MemoryAdapterIsErrOrNullPtr",
+          "lineNumber": 121
+        },
+        {
+          "caller": "CameraBufferAllocMmapPlane",
+          "callee": "MemoryAdapterPtrErr",
+          "lineNumber": 123
+        },
+        {
+          "caller": "CameraBufferAllocMmapPlanes",
+          "callee": "CameraBufferAllocMmapPlane",
+          "lineNumber": 138
+        },
+        {
+          "caller": "CameraBufferAllocMmapPlanes",
+          "callee": "mmapFree",
+          "lineNumber": 148
+        },
+        {
+          "caller": "CameraBufferSetupOffsets",
+          "callee": "MemoryAdapterPageAlign",
+          "lineNumber": 164
+        },
+        {
+          "caller": "CameraBufferSetupOffsets",
+          "callee": "MemoryAdapterPageAlign",
+          "lineNumber": 166
+        },
+        {
+          "caller": "CameraBufferSetupOffsets",
+          "callee": "MemoryAdapterPageAlign",
+          "lineNumber": 172
+        },
+        {
+          "caller": "CameraBufferCheckPlanes",
+          "callee": "HDF_LOGE",
+          "lineNumber": 179
+        },
+        {
+          "caller": "CameraBufferCheckPlanes",
+          "callee": "HDF_LOGE",
+          "lineNumber": 183
+        },
+        {
+          "caller": "CameraBufferEnqueue",
+          "callee": "OsalAtomicInc",
+          "lineNumber": 236
+        },
+        {
+          "caller": "CameraBufferEnqueue",
+          "callee": "queueBuffer",
+          "lineNumber": 238
+        },
+        {
+          "caller": "CameraBufferQueueBuffer",
+          "callee": "DListInsertTail",
+          "lineNumber": 247
+        },
+        {
+          "caller": "CameraBufferQueueBuffer",
+          "callee": "CameraBufferEnqueue",
+          "lineNumber": 252
+        },
+        {
+          "caller": "CameraBufferPrepareUserPtrPlane",
+          "callee": "freeUserPtr",
+          "lineNumber": 310
+        },
+        {
+          "caller": "CameraBufferPrepareUserPtrPlane",
+          "callee": "HDF_LOGW",
+          "lineNumber": 312
+        },
+        {
+          "caller": "CameraBufferPrepareUserPtrPlane",
+          "callee": "allocUserPtr",
+          "lineNumber": 322
+        },
+        {
+          "caller": "CameraBufferPrepareUserPtrPlane",
+          "callee": "MemoryAdapterIsErrPtr",
+          "lineNumber": 327
+        },
+        {
+          "caller": "CameraBufferPrepareUserPtrPlane",
+          "callee": "MemoryAdapterPtrErr",
+          "lineNumber": 328
+        },
+        {
+          "caller": "CameraBufferPrepareUserPtr",
+          "callee": "CameraBufferPrepareUserPtrPlane",
+          "lineNumber": 349
+        },
+        {
+          "caller": "CameraBufferPrepareUserPtr",
+          "callee": "CameraBufferFreeUserPtrPlanes",
+          "lineNumber": 358
+        },
+        {
+          "caller": "CameraBufferPrepareUserPtr",
+          "callee": "HDF_LOGE",
+          "lineNumber": 359
+        },
+        {
+          "caller": "CameraBufferAttachDmaPlane",
+          "callee": "MemoryAdapterGetDmaBuffer",
+          "lineNumber": 367
+        },
+        {
+          "caller": "CameraBufferAttachDmaPlane",
+          "callee": "MemoryAdapterIsErrOrNullPtr",
+          "lineNumber": 368
+        },
+        {
+          "caller": "CameraBufferAttachDmaPlane",
+          "callee": "HDF_LOGE",
+          "lineNumber": 369
+        },
+        {
+          "caller": "CameraBufferAttachDmaPlane",
+          "callee": "MemoryAdapterDmaBufSize",
+          "lineNumber": 373
+        },
+        {
+          "caller": "CameraBufferAttachDmaPlane",
+          "callee": "MemoryAdapterPutDmaBuffer",
+          "lineNumber": 376
+        },
+        {
+          "caller": "CameraBufferAttachDmaPlane",
+          "callee": "HDF_LOGE",
+          "lineNumber": 377
+        },
+        {
+          "caller": "CameraBufferAttachDmaPlane",
+          "callee": "MemoryAdapterPutDmaBuffer",
+          "lineNumber": 381
+        },
+        {
+          "caller": "CameraBufferAttachDmaPlane",
+          "callee": "CameraBufferFreeDmaPlane",
+          "lineNumber": 384
+        },
+        {
+          "caller": "CameraBufferAttachDmaPlane",
+          "callee": "attachDmaBuf",
+          "lineNumber": 391
+        },
+        {
+          "caller": "CameraBufferAttachDmaPlane",
+          "callee": "MemoryAdapterIsErrPtr",
+          "lineNumber": 394
+        },
+        {
+          "caller": "CameraBufferAttachDmaPlane",
+          "callee": "MemoryAdapterPtrErr",
+          "lineNumber": 395
+        },
+        {
+          "caller": "CameraBufferAttachDmaPlane",
+          "callee": "MemoryAdapterPutDmaBuffer",
+          "lineNumber": 396
+        },
+        {
+          "caller": "CameraBufferAttachDmaBuffer",
+          "callee": "CameraBufferAttachDmaPlane",
+          "lineNumber": 409
+        },
+        {
+          "caller": "CameraBufferMapDmaBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 428
+        },
+        {
+          "caller": "CameraBufferMapDmaBuffer",
+          "callee": "mapDmaBuf",
+          "lineNumber": 431
+        },
+        {
+          "caller": "CameraBufferMapDmaBuffer",
+          "callee": "HDF_LOGE",
+          "lineNumber": 433
+        },
+        {
+          "caller": "CameraBufferPrepareDma",
+          "callee": "CameraBufferAttachDmaBuffer",
+          "lineNumber": 451
+        },
+        {
+          "caller": "CameraBufferPrepareDma",
+          "callee": "HDF_LOGE",
+          "lineNumber": 453
+        },
+        {
+          "caller": "CameraBufferPrepareDma",
+          "callee": "CameraBufferMapDmaBuffer",
+          "lineNumber": 456
+        },
+        {
+          "caller": "CameraBufferPrepareDma",
+          "callee": "HDF_LOGE",
+          "lineNumber": 458
+        },
+        {
+          "caller": "CameraBufferPrepareDma",
+          "callee": "CameraBufferFreeDmaPlanes",
+          "lineNumber": 464
+        },
+        {
+          "caller": "CameraBufferPrepare",
+          "callee": "CameraBufferPrepareMmap",
+          "lineNumber": 474
+        },
+        {
+          "caller": "CameraBufferPrepare",
+          "callee": "CameraBufferPrepareUserPtr",
+          "lineNumber": 477
+        },
+        {
+          "caller": "CameraBufferPrepare",
+          "callee": "CameraBufferPrepareDma",
+          "lineNumber": 480
+        },
+        {
+          "caller": "CameraBufferPrepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 483
+        },
+        {
+          "caller": "CameraBufferPrepare",
+          "callee": "HDF_LOGE",
+          "lineNumber": 488
+        },
+        {
+          "caller": "CameraBufferSyncForDevice",
+          "callee": "syncForDevice",
+          "lineNumber": 529
+        },
+        {
+          "caller": "CameraBufferFromUserBuffer",
+          "callee": "memset_s",
+          "lineNumber": 551
+        },
+        {
+          "caller": "CameraBufferFromUserBuffer",
+          "callee": "CameraBufferGetPlanesFromUserBuffer",
+          "lineNumber": 552
+        },
+        {
+          "caller": "CameraBufferFromUserBuffer",
+          "callee": "CameraBufferPrepare",
+          "lineNumber": 556
+        },
+        {
+          "caller": "CameraBufferFromUserBuffer",
+          "callee": "CameraBufferSyncForDevice",
+          "lineNumber": 560
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 11,
+        "functionCount": 26,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/camera/core/include/camera_core.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 17,
+      "nonEmptyLines": 13,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/camera/core/src/camera_core.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 260,
+      "nonEmptyLines": 228,
+      "functions": [
+        {
+          "name": "HdfCameraGetConfig",
+          "startLine": 24,
+          "endLine": 31,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HdfCameraReleaseInterface",
+          "startLine": 44,
+          "endLine": 79,
+          "params": [
+            "deviceName",
+            "factory"
+          ]
+        },
+        {
+          "name": "HdfCameraInitInterfaces",
+          "startLine": 81,
+          "endLine": 117,
+          "params": [
+            "deviceName",
+            "factory"
+          ]
+        },
+        {
+          "name": "HdfCameraDeinitInterface",
+          "startLine": 119,
+          "endLine": 130,
+          "params": [
+            "deviceName",
+            "factory"
+          ]
+        },
+        {
+          "name": "HdfCameraDeinitDevice",
+          "startLine": 132,
+          "endLine": 151,
+          "params": [
+            "deviceName"
+          ]
+        },
+        {
+          "name": "HdfCameraInitDevice",
+          "startLine": 153,
+          "endLine": 171,
+          "params": [
+            "deviceName"
+          ]
+        },
+        {
+          "name": "HdfCameraDriverInit",
+          "startLine": 173,
+          "endLine": 209,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HdfCameraGetDeviceInitStatus",
+          "startLine": 211,
+          "endLine": 214,
+          "params": []
+        },
+        {
+          "name": "HdfCameraDriverBind",
+          "startLine": 216,
+          "endLine": 231,
+          "params": [
+            "device"
+          ]
+        },
+        {
+          "name": "HdfCameraDriverRelease",
+          "startLine": 233,
+          "endLine": 250,
+          "params": [
+            "device"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HdfDriverEntry",
+          "startLine": 252,
+          "endLine": 252,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "HdfCameraDeinitDevice",
+          "line": 132,
+          "isDefault": false
+        },
+        {
+          "name": "HdfCameraGetDeviceInitStatus",
+          "line": 211,
+          "isDefault": false
+        },
+        {
+          "name": "HdfDriverEntry",
+          "line": 252,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HdfCameraGetConfig",
+          "callee": "HdfParseCameraConfig",
+          "lineNumber": 26
+        },
+        {
+          "caller": "HdfCameraGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 27
+        },
+        {
+          "caller": "HdfCameraReleaseInterface",
+          "callee": "CameraDeviceGetByName",
+          "lineNumber": 50
+        },
+        {
+          "caller": "HdfCameraReleaseInterface",
+          "callee": "HDF_LOGI",
+          "lineNumber": 52
+        },
+        {
+          "caller": "HdfCameraReleaseInterface",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 55
+        },
+        {
+          "caller": "HdfCameraReleaseInterface",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "HdfCameraReleaseInterface",
+          "callee": "deinit",
+          "lineNumber": 60
+        },
+        {
+          "caller": "HdfCameraReleaseInterface",
+          "callee": "HDF_LOGE",
+          "lineNumber": 62
+        },
+        {
+          "caller": "HdfCameraReleaseInterface",
+          "callee": "CameraDeviceRelease",
+          "lineNumber": 66
+        },
+        {
+          "caller": "HdfCameraReleaseInterface",
+          "callee": "HDF_LOGE",
+          "lineNumber": 68
+        },
+        {
+          "caller": "HdfCameraReleaseInterface",
+          "callee": "release",
+          "lineNumber": 73
+        },
+        {
+          "caller": "HdfCameraReleaseInterface",
+          "callee": "HDF_LOGI",
+          "lineNumber": 76
+        },
+        {
+          "caller": "HdfCameraInitInterfaces",
+          "callee": "build",
+          "lineNumber": 87
+        },
+        {
+          "caller": "HdfCameraInitInterfaces",
+          "callee": "HDF_LOGE",
+          "lineNumber": 89
+        },
+        {
+          "caller": "HdfCameraInitInterfaces",
+          "callee": "HDF_LOGI",
+          "lineNumber": 94
+        },
+        {
+          "caller": "HdfCameraInitInterfaces",
+          "callee": "CameraDeviceCreate",
+          "lineNumber": 98
+        },
+        {
+          "caller": "HdfCameraInitInterfaces",
+          "callee": "strlen",
+          "lineNumber": 98
+        },
+        {
+          "caller": "HdfCameraInitInterfaces",
+          "callee": "HDF_LOGE",
+          "lineNumber": 100
+        },
+        {
+          "caller": "HdfCameraInitInterfaces",
+          "callee": "init",
+          "lineNumber": 106
+        },
+        {
+          "caller": "HdfCameraInitInterfaces",
+          "callee": "HDF_LOGE",
+          "lineNumber": 108
+        },
+        {
+          "caller": "HdfCameraInitInterfaces",
+          "callee": "release",
+          "lineNumber": 110
+        },
+        {
+          "caller": "HdfCameraInitInterfaces",
+          "callee": "CameraDeviceRelease",
+          "lineNumber": 113
+        },
+        {
+          "caller": "HdfCameraDeinitInterface",
+          "callee": "HdfCameraReleaseInterface",
+          "lineNumber": 123
+        },
+        {
+          "caller": "HdfCameraDeinitInterface",
+          "callee": "HDF_LOGE",
+          "lineNumber": 125
+        },
+        {
+          "caller": "HdfCameraDeinitInterface",
+          "callee": "HDF_LOGI",
+          "lineNumber": 128
+        },
+        {
+          "caller": "HdfCameraDeinitDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 137
+        },
+        {
+          "caller": "HdfCameraDeinitDevice",
+          "callee": "HdfCameraGetDriverFactory",
+          "lineNumber": 140
+        },
+        {
+          "caller": "HdfCameraDeinitDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 142
+        },
+        {
+          "caller": "HdfCameraDeinitDevice",
+          "callee": "HdfCameraDeinitInterface",
+          "lineNumber": 145
+        },
+        {
+          "caller": "HdfCameraDeinitDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 147
+        },
+        {
+          "caller": "HdfCameraInitDevice",
+          "callee": "HdfCameraGetDriverFactory",
+          "lineNumber": 158
+        },
+        {
+          "caller": "HdfCameraInitDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 160
+        },
+        {
+          "caller": "HdfCameraInitDevice",
+          "callee": "HdfCameraInitInterfaces",
+          "lineNumber": 164
+        },
+        {
+          "caller": "HdfCameraInitDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 166
+        },
+        {
+          "caller": "HdfCameraInitDevice",
+          "callee": "HDF_LOGD",
+          "lineNumber": 168
+        },
+        {
+          "caller": "HdfCameraDriverInit",
+          "callee": "HDF_LOGI",
+          "lineNumber": 175
+        },
+        {
+          "caller": "HdfCameraDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 181
+        },
+        {
+          "caller": "HdfCameraDriverInit",
+          "callee": "HdfCameraGetConfig",
+          "lineNumber": 184
+        },
+        {
+          "caller": "HdfCameraDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 186
+        },
+        {
+          "caller": "HdfCameraDriverInit",
+          "callee": "HdfCameraGetConfigRoot",
+          "lineNumber": 189
+        },
+        {
+          "caller": "HdfCameraDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 191
+        },
+        {
+          "caller": "HdfCameraDriverInit",
+          "callee": "HdfCameraAddDevice",
+          "lineNumber": 194
+        },
+        {
+          "caller": "HdfCameraDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 196
+        },
+        {
+          "caller": "HdfCameraDriverInit",
+          "callee": "HdfCameraInitDevice",
+          "lineNumber": 200
+        },
+        {
+          "caller": "HdfCameraDriverInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 202
+        },
+        {
+          "caller": "HdfCameraDriverInit",
+          "callee": "HDF_LOGD",
+          "lineNumber": 207
+        },
+        {
+          "caller": "HdfCameraDriverBind",
+          "callee": "HDF_LOGE",
+          "lineNumber": 224
+        },
+        {
+          "caller": "HdfCameraDriverBind",
+          "callee": "HDF_LOGD",
+          "lineNumber": 229
+        },
+        {
+          "caller": "HdfCameraDriverRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 235
+        },
+        {
+          "caller": "HdfCameraDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 237
+        },
+        {
+          "caller": "HdfCameraDriverRelease",
+          "callee": "HDF_LOGE",
+          "lineNumber": 242
+        },
+        {
+          "caller": "HdfCameraDriverRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 245
+        },
+        {
+          "caller": "HdfCameraDriverRelease",
+          "callee": "HdfCameraDelDevice",
+          "lineNumber": 247
+        },
+        {
+          "caller": "HdfCameraDriverRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 249
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 10,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/model/camera/device_impl/include/camera_common_device.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 39,
+      "nonEmptyLines": 33,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/camera/device_impl/include/camera_flash.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/camera/device_impl/include/camera_isp.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/camera/device_impl/include/camera_lens.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/camera/device_impl/include/camera_sensor.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/camera/device_impl/include/camera_stream.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 30,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/camera/device_impl/include/camera_uvc.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/camera/device_impl/include/camera_vcm.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/camera/device_impl/src/camera_common_device.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 155,
+      "nonEmptyLines": 140,
+      "functions": [
+        {
+          "name": "CommonDevicePowerOperation",
+          "startLine": 24,
+          "endLine": 60,
+          "params": [
+            "comDev",
+            "power"
+          ]
+        },
+        {
+          "name": "CommonDeviceFillSubDeviceConfig",
+          "startLine": 62,
+          "endLine": 95,
+          "params": [
+            "type",
+            "comDev",
+            "subDev"
+          ]
+        },
+        {
+          "name": "CommonDeviceQueryConfig",
+          "startLine": 97,
+          "endLine": 112,
+          "params": [
+            "comDev"
+          ]
+        },
+        {
+          "name": "CommonDeviceEnumDevice",
+          "startLine": 114,
+          "endLine": 125,
+          "params": [
+            "comDev"
+          ]
+        },
+        {
+          "name": "CommonDeviceGetConfig",
+          "startLine": 127,
+          "endLine": 142,
+          "params": [
+            "comDev"
+          ]
+        },
+        {
+          "name": "CommonDeviceSetConfig",
+          "startLine": 144,
+          "endLine": 155,
+          "params": [
+            "comDev"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "CommonDevicePowerOperation",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "CommonDeviceQueryConfig",
+          "line": 97,
+          "isDefault": false
+        },
+        {
+          "name": "CommonDeviceEnumDevice",
+          "line": 114,
+          "isDefault": false
+        },
+        {
+          "name": "CommonDeviceGetConfig",
+          "line": 127,
+          "isDefault": false
+        },
+        {
+          "name": "CommonDeviceSetConfig",
+          "line": 144,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CommonDevicePowerOperation",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 30
+        },
+        {
+          "caller": "CommonDevicePowerOperation",
+          "callee": "HDF_LOGE",
+          "lineNumber": 32
+        },
+        {
+          "caller": "CommonDevicePowerOperation",
+          "callee": "GetDeviceOps",
+          "lineNumber": 35
+        },
+        {
+          "caller": "CommonDevicePowerOperation",
+          "callee": "HDF_LOGE",
+          "lineNumber": 37
+        },
+        {
+          "caller": "CommonDevicePowerOperation",
+          "callee": "HDF_LOGE",
+          "lineNumber": 44
+        },
+        {
+          "caller": "CommonDevicePowerOperation",
+          "callee": "powerUp",
+          "lineNumber": 47
+        },
+        {
+          "caller": "CommonDevicePowerOperation",
+          "callee": "HDF_LOGE",
+          "lineNumber": 51
+        },
+        {
+          "caller": "CommonDevicePowerOperation",
+          "callee": "powerDown",
+          "lineNumber": 54
+        },
+        {
+          "caller": "CommonDevicePowerOperation",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "CommonDeviceFillSubDeviceConfig",
+          "callee": "GetSensorDeviceOps",
+          "lineNumber": 73
+        },
+        {
+          "caller": "CommonDeviceFillSubDeviceConfig",
+          "callee": "GetIspDeviceOps",
+          "lineNumber": 76
+        },
+        {
+          "caller": "CommonDeviceFillSubDeviceConfig",
+          "callee": "GetVcmDeviceOps",
+          "lineNumber": 79
+        },
+        {
+          "caller": "CommonDeviceFillSubDeviceConfig",
+          "callee": "GetLensDeviceOps",
+          "lineNumber": 82
+        },
+        {
+          "caller": "CommonDeviceFillSubDeviceConfig",
+          "callee": "GetFlashDeviceOps",
+          "lineNumber": 85
+        },
+        {
+          "caller": "CommonDeviceFillSubDeviceConfig",
+          "callee": "GetUvcDeviceOps",
+          "lineNumber": 88
+        },
+        {
+          "caller": "CommonDeviceFillSubDeviceConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 91
+        },
+        {
+          "caller": "CommonDeviceQueryConfig",
+          "callee": "CameraDeviceGetCtrlConfig",
+          "lineNumber": 102
+        },
+        {
+          "caller": "CommonDeviceQueryConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 103
+        },
+        {
+          "caller": "CommonDeviceQueryConfig",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 104
+        },
+        {
+          "caller": "CommonDeviceQueryConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 105
+        },
+        {
+          "caller": "CommonDeviceQueryConfig",
+          "callee": "CommonDeviceFillSubDeviceConfig",
+          "lineNumber": 108
+        },
+        {
+          "caller": "CommonDeviceQueryConfig",
+          "callee": "queryConfig",
+          "lineNumber": 109
+        },
+        {
+          "caller": "CommonDeviceQueryConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 110
+        },
+        {
+          "caller": "CommonDeviceEnumDevice",
+          "callee": "CameraDeviceGetCtrlConfig",
+          "lineNumber": 119
+        },
+        {
+          "caller": "CommonDeviceEnumDevice",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 120
+        },
+        {
+          "caller": "CommonDeviceEnumDevice",
+          "callee": "CommonDeviceFillSubDeviceConfig",
+          "lineNumber": 121
+        },
+        {
+          "caller": "CommonDeviceEnumDevice",
+          "callee": "enumDevice",
+          "lineNumber": 122
+        },
+        {
+          "caller": "CommonDeviceEnumDevice",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 123
+        },
+        {
+          "caller": "CommonDeviceGetConfig",
+          "callee": "CameraDeviceGetCtrlConfig",
+          "lineNumber": 132
+        },
+        {
+          "caller": "CommonDeviceGetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 133
+        },
+        {
+          "caller": "CommonDeviceGetConfig",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 134
+        },
+        {
+          "caller": "CommonDeviceGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 135
+        },
+        {
+          "caller": "CommonDeviceGetConfig",
+          "callee": "CommonDeviceFillSubDeviceConfig",
+          "lineNumber": 138
+        },
+        {
+          "caller": "CommonDeviceGetConfig",
+          "callee": "getConfig",
+          "lineNumber": 139
+        },
+        {
+          "caller": "CommonDeviceGetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 140
+        },
+        {
+          "caller": "CommonDeviceSetConfig",
+          "callee": "CameraDeviceGetCtrlConfig",
+          "lineNumber": 149
+        },
+        {
+          "caller": "CommonDeviceSetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 150
+        },
+        {
+          "caller": "CommonDeviceSetConfig",
+          "callee": "CommonDeviceFillSubDeviceConfig",
+          "lineNumber": 151
+        },
+        {
+          "caller": "CommonDeviceSetConfig",
+          "callee": "setConfig",
+          "lineNumber": 152
+        },
+        {
+          "caller": "CommonDeviceSetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 153
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 6,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/camera/device_impl/src/camera_flash.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 180,
+      "nonEmptyLines": 163,
+      "functions": [
+        {
+          "name": "CameraCmdFlashQueryConfig",
+          "startLine": 17,
+          "endLine": 40,
+          "params": [
+            "subDev"
+          ]
+        },
+        {
+          "name": "CameraFlashGetConfig",
+          "startLine": 42,
+          "endLine": 54,
+          "params": [
+            "camDev",
+            "devId",
+            "ctrlConfig"
+          ]
+        },
+        {
+          "name": "CheckFlashGetConfigId",
+          "startLine": 56,
+          "endLine": 72,
+          "params": [
+            "deviceConfig",
+            "ctrlConfig",
+            "devId"
+          ]
+        },
+        {
+          "name": "CameraCmdFlashGetConfig",
+          "startLine": 74,
+          "endLine": 96,
+          "params": [
+            "subDev"
+          ]
+        },
+        {
+          "name": "CameraFlashSetConfig",
+          "startLine": 98,
+          "endLine": 110,
+          "params": [
+            "camDev",
+            "devId",
+            "ctrlConfig"
+          ]
+        },
+        {
+          "name": "CheckFlashSetConfigId",
+          "startLine": 112,
+          "endLine": 128,
+          "params": [
+            "deviceConfig",
+            "ctrlConfig",
+            "devId"
+          ]
+        },
+        {
+          "name": "CameraCmdFlashSetConfig",
+          "startLine": 130,
+          "endLine": 151,
+          "params": [
+            "subDev"
+          ]
+        },
+        {
+          "name": "CameraCmdFlashEnumDevice",
+          "startLine": 153,
+          "endLine": 167,
+          "params": [
+            "subDev"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "DeviceConfigOps",
+          "startLine": 169,
+          "endLine": 169,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "CameraCmdFlashQueryConfig",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "CameraCmdFlashGetConfig",
+          "line": 74,
+          "isDefault": false
+        },
+        {
+          "name": "CameraCmdFlashSetConfig",
+          "line": 130,
+          "isDefault": false
+        },
+        {
+          "name": "CameraCmdFlashEnumDevice",
+          "line": 153,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceConfigOps",
+          "line": 169,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CameraCmdFlashQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 30
+        },
+        {
+          "caller": "CameraCmdFlashQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 31
+        },
+        {
+          "caller": "CameraCmdFlashQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 32
+        },
+        {
+          "caller": "CameraCmdFlashQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 33
+        },
+        {
+          "caller": "CameraCmdFlashQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 34
+        },
+        {
+          "caller": "CameraCmdFlashQueryConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 35
+        },
+        {
+          "caller": "CameraFlashGetConfig",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 44
+        },
+        {
+          "caller": "CameraFlashGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 46
+        },
+        {
+          "caller": "CameraFlashGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "CameraFlashGetConfig",
+          "callee": "getConfig",
+          "lineNumber": 53
+        },
+        {
+          "caller": "CheckFlashGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 63
+        },
+        {
+          "caller": "CheckFlashGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 68
+        },
+        {
+          "caller": "CameraCmdFlashGetConfig",
+          "callee": "CheckFlashGetConfigId",
+          "lineNumber": 84
+        },
+        {
+          "caller": "CameraCmdFlashGetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 85
+        },
+        {
+          "caller": "CameraCmdFlashGetConfig",
+          "callee": "CameraFlashGetConfig",
+          "lineNumber": 86
+        },
+        {
+          "caller": "CameraCmdFlashGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 88
+        },
+        {
+          "caller": "CameraCmdFlashGetConfig",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 91
+        },
+        {
+          "caller": "CameraCmdFlashGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "CameraFlashSetConfig",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 100
+        },
+        {
+          "caller": "CameraFlashSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 102
+        },
+        {
+          "caller": "CameraFlashSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "CameraFlashSetConfig",
+          "callee": "setConfig",
+          "lineNumber": 109
+        },
+        {
+          "caller": "CheckFlashSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "CheckFlashSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 124
+        },
+        {
+          "caller": "CameraCmdFlashSetConfig",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 140
+        },
+        {
+          "caller": "CameraCmdFlashSetConfig",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 141
+        },
+        {
+          "caller": "CameraCmdFlashSetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 142
+        },
+        {
+          "caller": "CameraCmdFlashSetConfig",
+          "callee": "CheckFlashSetConfigId",
+          "lineNumber": 143
+        },
+        {
+          "caller": "CameraCmdFlashSetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 144
+        },
+        {
+          "caller": "CameraCmdFlashSetConfig",
+          "callee": "CameraFlashSetConfig",
+          "lineNumber": 145
+        },
+        {
+          "caller": "CameraCmdFlashSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 147
+        },
+        {
+          "caller": "CameraCmdFlashEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 160
+        },
+        {
+          "caller": "CameraCmdFlashEnumDevice",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 161
+        },
+        {
+          "caller": "CameraCmdFlashEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 162
+        },
+        {
+          "caller": "CameraCmdFlashEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 163
+        },
+        {
+          "caller": "CameraCmdFlashEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 164
+        },
+        {
+          "caller": "CameraCmdFlashEnumDevice",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 165
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 8,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/model/camera/device_impl/src/camera_isp.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 269,
+      "nonEmptyLines": 253,
+      "functions": [
+        {
+          "name": "CameraCmdIspQueryConfig",
+          "startLine": 17,
+          "endLine": 40,
+          "params": [
+            "subDev"
+          ]
+        },
+        {
+          "name": "CameraIspGetConfig",
+          "startLine": 42,
+          "endLine": 54,
+          "params": [
+            "camDev",
+            "devId",
+            "ctrlConfig"
+          ]
+        },
+        {
+          "name": "CheckIspGetConfigId",
+          "startLine": 56,
+          "endLine": 114,
+          "params": [
+            "deviceConfig",
+            "ctrlConfig",
+            "devId"
+          ]
+        },
+        {
+          "name": "CameraCmdIspGetConfig",
+          "startLine": 116,
+          "endLine": 138,
+          "params": [
+            "subDev"
+          ]
+        },
+        {
+          "name": "CameraIspSetConfig",
+          "startLine": 140,
+          "endLine": 152,
+          "params": [
+            "camDev",
+            "devId",
+            "ctrlConfig"
+          ]
+        },
+        {
+          "name": "CheckIspSetConfigId",
+          "startLine": 154,
+          "endLine": 212,
+          "params": [
+            "deviceConfig",
+            "ctrlConfig",
+            "devId"
+          ]
+        },
+        {
+          "name": "CameraCmdIspSetConfig",
+          "startLine": 214,
+          "endLine": 235,
+          "params": [
+            "subDev"
+          ]
+        },
+        {
+          "name": "CameraCmdIspEnumDevice",
+          "startLine": 237,
+          "endLine": 257,
+          "params": [
+            "subDev"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "DeviceConfigOps",
+          "startLine": 259,
+          "endLine": 259,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "CameraCmdIspQueryConfig",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "CameraCmdIspGetConfig",
+          "line": 116,
+          "isDefault": false
+        },
+        {
+          "name": "CameraCmdIspSetConfig",
+          "line": 214,
+          "isDefault": false
+        },
+        {
+          "name": "CameraCmdIspEnumDevice",
+          "line": 237,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceConfigOps",
+          "line": 259,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CameraCmdIspQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 30
+        },
+        {
+          "caller": "CameraCmdIspQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 31
+        },
+        {
+          "caller": "CameraCmdIspQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 32
+        },
+        {
+          "caller": "CameraCmdIspQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 33
+        },
+        {
+          "caller": "CameraCmdIspQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 34
+        },
+        {
+          "caller": "CameraCmdIspQueryConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 35
+        },
+        {
+          "caller": "CameraIspGetConfig",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 44
+        },
+        {
+          "caller": "CameraIspGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 46
+        },
+        {
+          "caller": "CameraIspGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "CameraIspGetConfig",
+          "callee": "getConfig",
+          "lineNumber": 53
+        },
+        {
+          "caller": "CheckIspGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 63
+        },
+        {
+          "caller": "CheckIspGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 69
+        },
+        {
+          "caller": "CheckIspGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 75
+        },
+        {
+          "caller": "CheckIspGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 81
+        },
+        {
+          "caller": "CheckIspGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 87
+        },
+        {
+          "caller": "CheckIspGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 93
+        },
+        {
+          "caller": "CheckIspGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 99
+        },
+        {
+          "caller": "CheckIspGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 105
+        },
+        {
+          "caller": "CheckIspGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 110
+        },
+        {
+          "caller": "CameraCmdIspGetConfig",
+          "callee": "CheckIspGetConfigId",
+          "lineNumber": 126
+        },
+        {
+          "caller": "CameraCmdIspGetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 127
+        },
+        {
+          "caller": "CameraCmdIspGetConfig",
+          "callee": "CameraIspGetConfig",
+          "lineNumber": 128
+        },
+        {
+          "caller": "CameraCmdIspGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 130
+        },
+        {
+          "caller": "CameraCmdIspGetConfig",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 133
+        },
+        {
+          "caller": "CameraCmdIspGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 134
+        },
+        {
+          "caller": "CameraIspSetConfig",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 142
+        },
+        {
+          "caller": "CameraIspSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 144
+        },
+        {
+          "caller": "CameraIspSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 148
+        },
+        {
+          "caller": "CameraIspSetConfig",
+          "callee": "setConfig",
+          "lineNumber": 151
+        },
+        {
+          "caller": "CheckIspSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 161
+        },
+        {
+          "caller": "CheckIspSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 167
+        },
+        {
+          "caller": "CheckIspSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 173
+        },
+        {
+          "caller": "CheckIspSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 179
+        },
+        {
+          "caller": "CheckIspSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 185
+        },
+        {
+          "caller": "CheckIspSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 191
+        },
+        {
+          "caller": "CheckIspSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 197
+        },
+        {
+          "caller": "CheckIspSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 203
+        },
+        {
+          "caller": "CheckIspSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 208
+        },
+        {
+          "caller": "CameraCmdIspSetConfig",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 224
+        },
+        {
+          "caller": "CameraCmdIspSetConfig",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 225
+        },
+        {
+          "caller": "CameraCmdIspSetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 226
+        },
+        {
+          "caller": "CameraCmdIspSetConfig",
+          "callee": "CheckIspSetConfigId",
+          "lineNumber": 227
+        },
+        {
+          "caller": "CameraCmdIspSetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 228
+        },
+        {
+          "caller": "CameraCmdIspSetConfig",
+          "callee": "CameraIspSetConfig",
+          "lineNumber": 229
+        },
+        {
+          "caller": "CameraCmdIspSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 231
+        },
+        {
+          "caller": "CameraCmdIspEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 244
+        },
+        {
+          "caller": "CameraCmdIspEnumDevice",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 245
+        },
+        {
+          "caller": "CameraCmdIspEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 246
+        },
+        {
+          "caller": "CameraCmdIspEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 247
+        },
+        {
+          "caller": "CameraCmdIspEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 248
+        },
+        {
+          "caller": "CameraCmdIspEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 249
+        },
+        {
+          "caller": "CameraCmdIspEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 250
+        },
+        {
+          "caller": "CameraCmdIspEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 251
+        },
+        {
+          "caller": "CameraCmdIspEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 252
+        },
+        {
+          "caller": "CameraCmdIspEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 253
+        },
+        {
+          "caller": "CameraCmdIspEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 254
+        },
+        {
+          "caller": "CameraCmdIspEnumDevice",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 255
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 8,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/model/camera/device_impl/src/camera_lens.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 185,
+      "nonEmptyLines": 167,
+      "functions": [
+        {
+          "name": "CameraCmdLensQueryConfig",
+          "startLine": 17,
+          "endLine": 40,
+          "params": [
+            "subDev"
+          ]
+        },
+        {
+          "name": "CameraLensGetConfig",
+          "startLine": 42,
+          "endLine": 54,
+          "params": [
+            "camDev",
+            "devId",
+            "ctrlConfig"
+          ]
+        },
+        {
+          "name": "CheckLensGetConfigId",
+          "startLine": 56,
+          "endLine": 72,
+          "params": [
+            "deviceConfig",
+            "ctrlConfig",
+            "devId"
+          ]
+        },
+        {
+          "name": "CameraCmdLensGetConfig",
+          "startLine": 74,
+          "endLine": 96,
+          "params": [
+            "subDev"
+          ]
+        },
+        {
+          "name": "CameraLensSetConfig",
+          "startLine": 98,
+          "endLine": 110,
+          "params": [
+            "camDev",
+            "devId",
+            "ctrlConfig"
+          ]
+        },
+        {
+          "name": "CheckLensSetConfigId",
+          "startLine": 112,
+          "endLine": 135,
+          "params": [
+            "deviceConfig",
+            "ctrlConfig",
+            "devId"
+          ]
+        },
+        {
+          "name": "CameraCmdLensSetConfig",
+          "startLine": 137,
+          "endLine": 158,
+          "params": [
+            "subDev"
+          ]
+        },
+        {
+          "name": "CameraCmdLensEnumDevice",
+          "startLine": 160,
+          "endLine": 173,
+          "params": [
+            "subDev"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "DeviceConfigOps",
+          "startLine": 175,
+          "endLine": 175,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "CameraCmdLensQueryConfig",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "CameraCmdLensGetConfig",
+          "line": 74,
+          "isDefault": false
+        },
+        {
+          "name": "CameraCmdLensSetConfig",
+          "line": 137,
+          "isDefault": false
+        },
+        {
+          "name": "CameraCmdLensEnumDevice",
+          "line": 160,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceConfigOps",
+          "line": 175,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CameraCmdLensQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 30
+        },
+        {
+          "caller": "CameraCmdLensQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 31
+        },
+        {
+          "caller": "CameraCmdLensQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 32
+        },
+        {
+          "caller": "CameraCmdLensQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 33
+        },
+        {
+          "caller": "CameraCmdLensQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 34
+        },
+        {
+          "caller": "CameraCmdLensQueryConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 35
+        },
+        {
+          "caller": "CameraLensGetConfig",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 44
+        },
+        {
+          "caller": "CameraLensGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 46
+        },
+        {
+          "caller": "CameraLensGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "CameraLensGetConfig",
+          "callee": "getConfig",
+          "lineNumber": 53
+        },
+        {
+          "caller": "CheckLensGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 63
+        },
+        {
+          "caller": "CheckLensGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 68
+        },
+        {
+          "caller": "CameraCmdLensGetConfig",
+          "callee": "CheckLensGetConfigId",
+          "lineNumber": 84
+        },
+        {
+          "caller": "CameraCmdLensGetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 85
+        },
+        {
+          "caller": "CameraCmdLensGetConfig",
+          "callee": "CameraLensGetConfig",
+          "lineNumber": 86
+        },
+        {
+          "caller": "CameraCmdLensGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 88
+        },
+        {
+          "caller": "CameraCmdLensGetConfig",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 91
+        },
+        {
+          "caller": "CameraCmdLensGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "CameraLensSetConfig",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 100
+        },
+        {
+          "caller": "CameraLensSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 102
+        },
+        {
+          "caller": "CameraLensSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 106
+        },
+        {
+          "caller": "CameraLensSetConfig",
+          "callee": "setConfig",
+          "lineNumber": 109
+        },
+        {
+          "caller": "CheckLensSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 118
+        },
+        {
+          "caller": "CheckLensSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 125
+        },
+        {
+          "caller": "CheckLensSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 131
+        },
+        {
+          "caller": "CameraCmdLensSetConfig",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 147
+        },
+        {
+          "caller": "CameraCmdLensSetConfig",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 148
+        },
+        {
+          "caller": "CameraCmdLensSetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 149
+        },
+        {
+          "caller": "CameraCmdLensSetConfig",
+          "callee": "CheckLensSetConfigId",
+          "lineNumber": 150
+        },
+        {
+          "caller": "CameraCmdLensSetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 151
+        },
+        {
+          "caller": "CameraCmdLensSetConfig",
+          "callee": "CameraLensSetConfig",
+          "lineNumber": 152
+        },
+        {
+          "caller": "CameraCmdLensSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 154
+        },
+        {
+          "caller": "CameraCmdLensEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 167
+        },
+        {
+          "caller": "CameraCmdLensEnumDevice",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 168
+        },
+        {
+          "caller": "CameraCmdLensEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 169
+        },
+        {
+          "caller": "CameraCmdLensEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 170
+        },
+        {
+          "caller": "CameraCmdLensEnumDevice",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 171
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 8,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/model/camera/device_impl/src/camera_sensor.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 210,
+      "nonEmptyLines": 188,
+      "functions": [
+        {
+          "name": "CameraCmdSensorQueryConfig",
+          "startLine": 17,
+          "endLine": 40,
+          "params": [
+            "subDev"
+          ]
+        },
+        {
+          "name": "CameraSensorGetConfig",
+          "startLine": 42,
+          "endLine": 54,
+          "params": [
+            "camDev",
+            "devId",
+            "ctrlConfig"
+          ]
+        },
+        {
+          "name": "CheckSensorGetConfigId",
+          "startLine": 56,
+          "endLine": 87,
+          "params": [
+            "deviceConfig",
+            "ctrlConfig",
+            "devId"
+          ]
+        },
+        {
+          "name": "CameraCmdSensorGetConfig",
+          "startLine": 89,
+          "endLine": 111,
+          "params": [
+            "subDev"
+          ]
+        },
+        {
+          "name": "CameraSensorSetConfig",
+          "startLine": 113,
+          "endLine": 125,
+          "params": [
+            "camDev",
+            "devId",
+            "ctrlConfig"
+          ]
+        },
+        {
+          "name": "CheckSensorSetConfigId",
+          "startLine": 127,
+          "endLine": 158,
+          "params": [
+            "deviceConfig",
+            "ctrlConfig",
+            "devId"
+          ]
+        },
+        {
+          "name": "CameraCmdSensorSetConfig",
+          "startLine": 160,
+          "endLine": 181,
+          "params": [
+            "subDev"
+          ]
+        },
+        {
+          "name": "CameraCmdSensorEnumDevice",
+          "startLine": 183,
+          "endLine": 198,
+          "params": [
+            "subDev"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "DeviceConfigOps",
+          "startLine": 200,
+          "endLine": 200,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "CameraCmdSensorQueryConfig",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "CameraCmdSensorGetConfig",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "CameraCmdSensorSetConfig",
+          "line": 160,
+          "isDefault": false
+        },
+        {
+          "name": "CameraCmdSensorEnumDevice",
+          "line": 183,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceConfigOps",
+          "line": 200,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CameraCmdSensorQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 30
+        },
+        {
+          "caller": "CameraCmdSensorQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 31
+        },
+        {
+          "caller": "CameraCmdSensorQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 32
+        },
+        {
+          "caller": "CameraCmdSensorQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 33
+        },
+        {
+          "caller": "CameraCmdSensorQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 34
+        },
+        {
+          "caller": "CameraCmdSensorQueryConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 35
+        },
+        {
+          "caller": "CameraSensorGetConfig",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 44
+        },
+        {
+          "caller": "CameraSensorGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 46
+        },
+        {
+          "caller": "CameraSensorGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "CameraSensorGetConfig",
+          "callee": "getConfig",
+          "lineNumber": 53
+        },
+        {
+          "caller": "CheckSensorGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 62
+        },
+        {
+          "caller": "CheckSensorGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 70
+        },
+        {
+          "caller": "CheckSensorGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 77
+        },
+        {
+          "caller": "CheckSensorGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 83
+        },
+        {
+          "caller": "CameraCmdSensorGetConfig",
+          "callee": "CheckSensorGetConfigId",
+          "lineNumber": 99
+        },
+        {
+          "caller": "CameraCmdSensorGetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 100
+        },
+        {
+          "caller": "CameraCmdSensorGetConfig",
+          "callee": "CameraSensorGetConfig",
+          "lineNumber": 101
+        },
+        {
+          "caller": "CameraCmdSensorGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "CameraCmdSensorGetConfig",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 106
+        },
+        {
+          "caller": "CameraCmdSensorGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 107
+        },
+        {
+          "caller": "CameraSensorSetConfig",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 115
+        },
+        {
+          "caller": "CameraSensorSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 117
+        },
+        {
+          "caller": "CameraSensorSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 121
+        },
+        {
+          "caller": "CameraSensorSetConfig",
+          "callee": "setConfig",
+          "lineNumber": 124
+        },
+        {
+          "caller": "CheckSensorSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 133
+        },
+        {
+          "caller": "CheckSensorSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 141
+        },
+        {
+          "caller": "CheckSensorSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 148
+        },
+        {
+          "caller": "CheckSensorSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 154
+        },
+        {
+          "caller": "CameraCmdSensorSetConfig",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 170
+        },
+        {
+          "caller": "CameraCmdSensorSetConfig",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 171
+        },
+        {
+          "caller": "CameraCmdSensorSetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 172
+        },
+        {
+          "caller": "CameraCmdSensorSetConfig",
+          "callee": "CheckSensorSetConfigId",
+          "lineNumber": 173
+        },
+        {
+          "caller": "CameraCmdSensorSetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 174
+        },
+        {
+          "caller": "CameraCmdSensorSetConfig",
+          "callee": "CameraSensorSetConfig",
+          "lineNumber": 175
+        },
+        {
+          "caller": "CameraCmdSensorSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 177
+        },
+        {
+          "caller": "CameraCmdSensorEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 190
+        },
+        {
+          "caller": "CameraCmdSensorEnumDevice",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 191
+        },
+        {
+          "caller": "CameraCmdSensorEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 192
+        },
+        {
+          "caller": "CameraCmdSensorEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 193
+        },
+        {
+          "caller": "CameraCmdSensorEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 194
+        },
+        {
+          "caller": "CameraCmdSensorEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 195
+        },
+        {
+          "caller": "CameraCmdSensorEnumDevice",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 196
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 8,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/model/camera/device_impl/src/camera_stream.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 793,
+      "nonEmptyLines": 729,
+      "functions": [
+        {
+          "name": "StreamGetImageSetting",
+          "startLine": 19,
+          "endLine": 60,
+          "params": [
+            "comDev",
+            "ctrlConfig",
+            "cmd"
+          ]
+        },
+        {
+          "name": "StreamSetImageSetting",
+          "startLine": 62,
+          "endLine": 103,
+          "params": [
+            "comDev",
+            "ctrlConfig",
+            "cmd"
+          ]
+        },
+        {
+          "name": "CameraSendFmtData",
+          "startLine": 105,
+          "endLine": 115,
+          "params": [
+            "rspData",
+            "ctrlConfig"
+          ]
+        },
+        {
+          "name": "CameraGetFormat",
+          "startLine": 117,
+          "endLine": 130,
+          "params": [
+            "comDev"
+          ]
+        },
+        {
+          "name": "CameraReceiveFmtData",
+          "startLine": 132,
+          "endLine": 142,
+          "params": [
+            "camId",
+            "driverName",
+            "reqData",
+            "ctrlConfig"
+          ]
+        },
+        {
+          "name": "CameraSetFormat",
+          "startLine": 144,
+          "endLine": 157,
+          "params": [
+            "comDev"
+          ]
+        },
+        {
+          "name": "CameraSendCropData",
+          "startLine": 159,
+          "endLine": 169,
+          "params": [
+            "rspData",
+            "ctrlConfig"
+          ]
+        },
+        {
+          "name": "CameraGetCrop",
+          "startLine": 171,
+          "endLine": 184,
+          "params": [
+            "comDev"
+          ]
+        },
+        {
+          "name": "CameraReceiveCropData",
+          "startLine": 186,
+          "endLine": 196,
+          "params": [
+            "reqData",
+            "ctrlConfig"
+          ]
+        },
+        {
+          "name": "CameraSetCrop",
+          "startLine": 198,
+          "endLine": 211,
+          "params": [
+            "comDev"
+          ]
+        },
+        {
+          "name": "CameraGetFPSData",
+          "startLine": 213,
+          "endLine": 221,
+          "params": [
+            "rspData",
+            "ctrlConfig"
+          ]
+        },
+        {
+          "name": "CameraGetFPS",
+          "startLine": 223,
+          "endLine": 236,
+          "params": [
+            "comDev"
+          ]
+        },
+        {
+          "name": "CameraSetFPSData",
+          "startLine": 238,
+          "endLine": 249,
+          "params": [
+            "camId",
+            "driverName",
+            "reqData",
+            "ctrlConfig"
+          ]
+        },
+        {
+          "name": "CameraSetFPS",
+          "startLine": 251,
+          "endLine": 264,
+          "params": [
+            "comDev"
+          ]
+        },
+        {
+          "name": "CameraStreamEnumFmt",
+          "startLine": 266,
+          "endLine": 291,
+          "params": [
+            "camDev",
+            "driverName",
+            "camId",
+            "enumFormat",
+            "cmd"
+          ]
+        },
+        {
+          "name": "CameraEnumFmtData",
+          "startLine": 293,
+          "endLine": 312,
+          "params": [
+            "camDev",
+            "driverName",
+            "camId",
+            "enumFmt",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraEnumFramesizesData",
+          "startLine": 314,
+          "endLine": 333,
+          "params": [
+            "camDev",
+            "driverName",
+            "camId",
+            "enumFmt",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraEnumFrameintervalData",
+          "startLine": 335,
+          "endLine": 354,
+          "params": [
+            "camDev",
+            "driverName",
+            "camId",
+            "enumFmt",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraEnumFmt",
+          "startLine": 356,
+          "endLine": 397,
+          "params": [
+            "comDev"
+          ]
+        },
+        {
+          "name": "CameraWriteAbilityData",
+          "startLine": 399,
+          "endLine": 409,
+          "params": [
+            "rspData",
+            "capability"
+          ]
+        },
+        {
+          "name": "CameraStreamGetAbility",
+          "startLine": 411,
+          "endLine": 442,
+          "params": [
+            "comDev"
+          ]
+        },
+        {
+          "name": "CameraStreamEnumDevice",
+          "startLine": 444,
+          "endLine": 485,
+          "params": [
+            "comDev"
+          ]
+        },
+        {
+          "name": "CameraQueueInit",
+          "startLine": 487,
+          "endLine": 521,
+          "params": [
+            "comDev"
+          ]
+        },
+        {
+          "name": "CameraDeviceReqMemory",
+          "startLine": 523,
+          "endLine": 543,
+          "params": [
+            "camDev",
+            "driverName",
+            "camId",
+            "requestData"
+          ]
+        },
+        {
+          "name": "CameraReqMemory",
+          "startLine": 545,
+          "endLine": 561,
+          "params": [
+            "comDev"
+          ]
+        },
+        {
+          "name": "CameraDeviceQueryMemory",
+          "startLine": 563,
+          "endLine": 586,
+          "params": [
+            "camDev",
+            "driverName",
+            "camId",
+            "userBuffer",
+            "flag"
+          ]
+        },
+        {
+          "name": "CameraQueryMemory",
+          "startLine": 588,
+          "endLine": 629,
+          "params": [
+            "comDev"
+          ]
+        },
+        {
+          "name": "CameraDeviceStreamQueue",
+          "startLine": 631,
+          "endLine": 652,
+          "params": [
+            "camDev",
+            "driverName",
+            "camId",
+            "userBuffer"
+          ]
+        },
+        {
+          "name": "CameraStreamQueue",
+          "startLine": 654,
+          "endLine": 680,
+          "params": [
+            "comDev"
+          ]
+        },
+        {
+          "name": "CameraDeviceStreamDequeue",
+          "startLine": 682,
+          "endLine": 702,
+          "params": [
+            "camDev",
+            "driverName",
+            "camId",
+            "userBuffer"
+          ]
+        },
+        {
+          "name": "CameraStreamDeQueue",
+          "startLine": 704,
+          "endLine": 727,
+          "params": [
+            "comDev"
+          ]
+        },
+        {
+          "name": "CameraStreamOn",
+          "startLine": 729,
+          "endLine": 757,
+          "params": [
+            "comDev"
+          ]
+        },
+        {
+          "name": "CameraStreamOff",
+          "startLine": 759,
+          "endLine": 793,
+          "params": [
+            "comDev"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "CameraGetFormat",
+          "line": 117,
+          "isDefault": false
+        },
+        {
+          "name": "CameraSetFormat",
+          "line": 144,
+          "isDefault": false
+        },
+        {
+          "name": "CameraGetCrop",
+          "line": 171,
+          "isDefault": false
+        },
+        {
+          "name": "CameraSetCrop",
+          "line": 198,
+          "isDefault": false
+        },
+        {
+          "name": "CameraGetFPS",
+          "line": 223,
+          "isDefault": false
+        },
+        {
+          "name": "CameraSetFPS",
+          "line": 251,
+          "isDefault": false
+        },
+        {
+          "name": "CameraEnumFmt",
+          "line": 356,
+          "isDefault": false
+        },
+        {
+          "name": "CameraStreamGetAbility",
+          "line": 411,
+          "isDefault": false
+        },
+        {
+          "name": "CameraStreamEnumDevice",
+          "line": 444,
+          "isDefault": false
+        },
+        {
+          "name": "CameraQueueInit",
+          "line": 487,
+          "isDefault": false
+        },
+        {
+          "name": "CameraReqMemory",
+          "line": 545,
+          "isDefault": false
+        },
+        {
+          "name": "CameraQueryMemory",
+          "line": 588,
+          "isDefault": false
+        },
+        {
+          "name": "CameraStreamQueue",
+          "line": 654,
+          "isDefault": false
+        },
+        {
+          "name": "CameraStreamDeQueue",
+          "line": 704,
+          "isDefault": false
+        },
+        {
+          "name": "CameraStreamOn",
+          "line": 729,
+          "isDefault": false
+        },
+        {
+          "name": "CameraStreamOff",
+          "line": 759,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "StreamGetImageSetting",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 23
+        },
+        {
+          "caller": "StreamGetImageSetting",
+          "callee": "HDF_LOGE",
+          "lineNumber": 25
+        },
+        {
+          "caller": "StreamGetImageSetting",
+          "callee": "GetStreamNum",
+          "lineNumber": 28
+        },
+        {
+          "caller": "StreamGetImageSetting",
+          "callee": "HDF_LOGE",
+          "lineNumber": 33
+        },
+        {
+          "caller": "StreamGetImageSetting",
+          "callee": "HDF_LOGE",
+          "lineNumber": 40
+        },
+        {
+          "caller": "StreamGetImageSetting",
+          "callee": "streamGetFormat",
+          "lineNumber": 43
+        },
+        {
+          "caller": "StreamGetImageSetting",
+          "callee": "HDF_LOGE",
+          "lineNumber": 46
+        },
+        {
+          "caller": "StreamGetImageSetting",
+          "callee": "streamGetCrop",
+          "lineNumber": 49
+        },
+        {
+          "caller": "StreamGetImageSetting",
+          "callee": "HDF_LOGE",
+          "lineNumber": 52
+        },
+        {
+          "caller": "StreamGetImageSetting",
+          "callee": "streamGetFps",
+          "lineNumber": 55
+        },
+        {
+          "caller": "StreamGetImageSetting",
+          "callee": "HDF_LOGE",
+          "lineNumber": 57
+        },
+        {
+          "caller": "StreamSetImageSetting",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 66
+        },
+        {
+          "caller": "StreamSetImageSetting",
+          "callee": "HDF_LOGE",
+          "lineNumber": 68
+        },
+        {
+          "caller": "StreamSetImageSetting",
+          "callee": "GetStreamNum",
+          "lineNumber": 71
+        },
+        {
+          "caller": "StreamSetImageSetting",
+          "callee": "HDF_LOGE",
+          "lineNumber": 76
+        },
+        {
+          "caller": "StreamSetImageSetting",
+          "callee": "HDF_LOGE",
+          "lineNumber": 83
+        },
+        {
+          "caller": "StreamSetImageSetting",
+          "callee": "streamSetFormat",
+          "lineNumber": 86
+        },
+        {
+          "caller": "StreamSetImageSetting",
+          "callee": "HDF_LOGE",
+          "lineNumber": 89
+        },
+        {
+          "caller": "StreamSetImageSetting",
+          "callee": "streamSetCrop",
+          "lineNumber": 92
+        },
+        {
+          "caller": "StreamSetImageSetting",
+          "callee": "HDF_LOGE",
+          "lineNumber": 95
+        },
+        {
+          "caller": "StreamSetImageSetting",
+          "callee": "streamSetFps",
+          "lineNumber": 98
+        },
+        {
+          "caller": "StreamSetImageSetting",
+          "callee": "HDF_LOGE",
+          "lineNumber": 100
+        },
+        {
+          "caller": "CameraSendFmtData",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 109
+        },
+        {
+          "caller": "CameraSendFmtData",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 110
+        },
+        {
+          "caller": "CameraSendFmtData",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 111
+        },
+        {
+          "caller": "CameraSendFmtData",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 112
+        },
+        {
+          "caller": "CameraSendFmtData",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 113
+        },
+        {
+          "caller": "CameraGetFormat",
+          "callee": "StreamGetImageSetting",
+          "lineNumber": 122
+        },
+        {
+          "caller": "CameraGetFormat",
+          "callee": "HDF_LOGE",
+          "lineNumber": 124
+        },
+        {
+          "caller": "CameraGetFormat",
+          "callee": "CameraSendFmtData",
+          "lineNumber": 127
+        },
+        {
+          "caller": "CameraGetFormat",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 128
+        },
+        {
+          "caller": "CameraReceiveFmtData",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 137
+        },
+        {
+          "caller": "CameraReceiveFmtData",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 138
+        },
+        {
+          "caller": "CameraReceiveFmtData",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 139
+        },
+        {
+          "caller": "CameraReceiveFmtData",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 140
+        },
+        {
+          "caller": "CameraSetFormat",
+          "callee": "CameraReceiveFmtData",
+          "lineNumber": 149
+        },
+        {
+          "caller": "CameraSetFormat",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 150
+        },
+        {
+          "caller": "CameraSetFormat",
+          "callee": "StreamSetImageSetting",
+          "lineNumber": 151
+        },
+        {
+          "caller": "CameraSetFormat",
+          "callee": "HDF_LOGE",
+          "lineNumber": 153
+        },
+        {
+          "caller": "CameraSendCropData",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 163
+        },
+        {
+          "caller": "CameraSendCropData",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 164
+        },
+        {
+          "caller": "CameraSendCropData",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 165
+        },
+        {
+          "caller": "CameraSendCropData",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 166
+        },
+        {
+          "caller": "CameraSendCropData",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 167
+        },
+        {
+          "caller": "CameraGetCrop",
+          "callee": "StreamGetImageSetting",
+          "lineNumber": 176
+        },
+        {
+          "caller": "CameraGetCrop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 178
+        },
+        {
+          "caller": "CameraGetCrop",
+          "callee": "CameraSendCropData",
+          "lineNumber": 181
+        },
+        {
+          "caller": "CameraGetCrop",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 182
+        },
+        {
+          "caller": "CameraReceiveCropData",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 190
+        },
+        {
+          "caller": "CameraReceiveCropData",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 191
+        },
+        {
+          "caller": "CameraReceiveCropData",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 192
+        },
+        {
+          "caller": "CameraReceiveCropData",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 193
+        },
+        {
+          "caller": "CameraReceiveCropData",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 194
+        },
+        {
+          "caller": "CameraSetCrop",
+          "callee": "CameraReceiveCropData",
+          "lineNumber": 203
+        },
+        {
+          "caller": "CameraSetCrop",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 204
+        },
+        {
+          "caller": "CameraSetCrop",
+          "callee": "StreamSetImageSetting",
+          "lineNumber": 205
+        },
+        {
+          "caller": "CameraSetCrop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 207
+        },
+        {
+          "caller": "CameraGetFPSData",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 217
+        },
+        {
+          "caller": "CameraGetFPSData",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 218
+        },
+        {
+          "caller": "CameraGetFPSData",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 219
+        },
+        {
+          "caller": "CameraGetFPS",
+          "callee": "StreamGetImageSetting",
+          "lineNumber": 228
+        },
+        {
+          "caller": "CameraGetFPS",
+          "callee": "HDF_LOGE",
+          "lineNumber": 230
+        },
+        {
+          "caller": "CameraGetFPS",
+          "callee": "CameraGetFPSData",
+          "lineNumber": 233
+        },
+        {
+          "caller": "CameraGetFPS",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 234
+        },
+        {
+          "caller": "CameraSetFPSData",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 244
+        },
+        {
+          "caller": "CameraSetFPSData",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 245
+        },
+        {
+          "caller": "CameraSetFPSData",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 246
+        },
+        {
+          "caller": "CameraSetFPSData",
+          "callee": "CheckFrameRate",
+          "lineNumber": 247
+        },
+        {
+          "caller": "CameraSetFPS",
+          "callee": "CameraSetFPSData",
+          "lineNumber": 256
+        },
+        {
+          "caller": "CameraSetFPS",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 257
+        },
+        {
+          "caller": "CameraSetFPS",
+          "callee": "StreamSetImageSetting",
+          "lineNumber": 258
+        },
+        {
+          "caller": "CameraSetFPS",
+          "callee": "HDF_LOGE",
+          "lineNumber": 260
+        },
+        {
+          "caller": "CameraStreamEnumFmt",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 271
+        },
+        {
+          "caller": "CameraStreamEnumFmt",
+          "callee": "HDF_LOGE",
+          "lineNumber": 273
+        },
+        {
+          "caller": "CameraStreamEnumFmt",
+          "callee": "GetStreamNum",
+          "lineNumber": 276
+        },
+        {
+          "caller": "CameraStreamEnumFmt",
+          "callee": "HDF_LOGE",
+          "lineNumber": 281
+        },
+        {
+          "caller": "CameraStreamEnumFmt",
+          "callee": "HDF_LOGE",
+          "lineNumber": 285
+        },
+        {
+          "caller": "CameraStreamEnumFmt",
+          "callee": "streamEnumFormat",
+          "lineNumber": 288
+        },
+        {
+          "caller": "CameraEnumFmtData",
+          "callee": "CameraStreamEnumFmt",
+          "lineNumber": 298
+        },
+        {
+          "caller": "CameraEnumFmtData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 300
+        },
+        {
+          "caller": "CameraEnumFmtData",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 303
+        },
+        {
+          "caller": "CameraEnumFmtData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 304
+        },
+        {
+          "caller": "CameraEnumFmtData",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 307
+        },
+        {
+          "caller": "CameraEnumFmtData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 308
+        },
+        {
+          "caller": "CameraEnumFramesizesData",
+          "callee": "CameraStreamEnumFmt",
+          "lineNumber": 319
+        },
+        {
+          "caller": "CameraEnumFramesizesData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 321
+        },
+        {
+          "caller": "CameraEnumFramesizesData",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 324
+        },
+        {
+          "caller": "CameraEnumFramesizesData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 325
+        },
+        {
+          "caller": "CameraEnumFramesizesData",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 328
+        },
+        {
+          "caller": "CameraEnumFramesizesData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 329
+        },
+        {
+          "caller": "CameraEnumFrameintervalData",
+          "callee": "CameraStreamEnumFmt",
+          "lineNumber": 340
+        },
+        {
+          "caller": "CameraEnumFrameintervalData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 342
+        },
+        {
+          "caller": "CameraEnumFrameintervalData",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 345
+        },
+        {
+          "caller": "CameraEnumFrameintervalData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 346
+        },
+        {
+          "caller": "CameraEnumFrameintervalData",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 349
+        },
+        {
+          "caller": "CameraEnumFrameintervalData",
+          "callee": "HDF_LOGE",
+          "lineNumber": 350
+        },
+        {
+          "caller": "CameraEnumFmt",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 369
+        },
+        {
+          "caller": "CameraEnumFmt",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 370
+        },
+        {
+          "caller": "CameraEnumFmt",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 371
+        },
+        {
+          "caller": "CameraEnumFmt",
+          "callee": "CameraEnumFmtData",
+          "lineNumber": 375
+        },
+        {
+          "caller": "CameraEnumFmt",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 376
+        },
+        {
+          "caller": "CameraEnumFmt",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 379
+        },
+        {
+          "caller": "CameraEnumFmt",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 380
+        },
+        {
+          "caller": "CameraEnumFmt",
+          "callee": "CameraEnumFramesizesData",
+          "lineNumber": 381
+        },
+        {
+          "caller": "CameraEnumFmt",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 382
+        },
+        {
+          "caller": "CameraEnumFmt",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 385
+        },
+        {
+          "caller": "CameraEnumFmt",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 386
+        },
+        {
+          "caller": "CameraEnumFmt",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 387
+        },
+        {
+          "caller": "CameraEnumFmt",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 388
+        },
+        {
+          "caller": "CameraEnumFmt",
+          "callee": "CameraEnumFrameintervalData",
+          "lineNumber": 389
+        },
+        {
+          "caller": "CameraEnumFmt",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 390
+        },
+        {
+          "caller": "CameraEnumFmt",
+          "callee": "HDF_LOGE",
+          "lineNumber": 393
+        },
+        {
+          "caller": "CameraWriteAbilityData",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 403
+        },
+        {
+          "caller": "CameraWriteAbilityData",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 404
+        },
+        {
+          "caller": "CameraWriteAbilityData",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 405
+        },
+        {
+          "caller": "CameraWriteAbilityData",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 406
+        },
+        {
+          "caller": "CameraWriteAbilityData",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 407
+        },
+        {
+          "caller": "CameraStreamGetAbility",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 416
+        },
+        {
+          "caller": "CameraStreamGetAbility",
+          "callee": "HDF_LOGE",
+          "lineNumber": 419
+        },
+        {
+          "caller": "CameraStreamGetAbility",
+          "callee": "GetStreamNum",
+          "lineNumber": 422
+        },
+        {
+          "caller": "CameraStreamGetAbility",
+          "callee": "HDF_LOGE",
+          "lineNumber": 427
+        },
+        {
+          "caller": "CameraStreamGetAbility",
+          "callee": "HDF_LOGE",
+          "lineNumber": 431
+        },
+        {
+          "caller": "CameraStreamGetAbility",
+          "callee": "streamGetAbility",
+          "lineNumber": 434
+        },
+        {
+          "caller": "CameraStreamGetAbility",
+          "callee": "HDF_LOGE",
+          "lineNumber": 436
+        },
+        {
+          "caller": "CameraStreamGetAbility",
+          "callee": "CameraWriteAbilityData",
+          "lineNumber": 439
+        },
+        {
+          "caller": "CameraStreamGetAbility",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 440
+        },
+        {
+          "caller": "CameraStreamEnumDevice",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 454
+        },
+        {
+          "caller": "CameraStreamEnumDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 460
+        },
+        {
+          "caller": "CameraStreamEnumDevice",
+          "callee": "HdfCameraGetConfigRoot",
+          "lineNumber": 463
+        },
+        {
+          "caller": "CameraStreamEnumDevice",
+          "callee": "HDF_LOGE",
+          "lineNumber": 465
+        },
+        {
+          "caller": "CameraStreamEnumDevice",
+          "callee": "GetStreamNum",
+          "lineNumber": 468
+        },
+        {
+          "caller": "CameraStreamEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 472
+        },
+        {
+          "caller": "CameraStreamEnumDevice",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 473
+        },
+        {
+          "caller": "CameraStreamEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 474
+        },
+        {
+          "caller": "CameraStreamEnumDevice",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 475
+        },
+        {
+          "caller": "CameraStreamEnumDevice",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 476
+        },
+        {
+          "caller": "CameraStreamEnumDevice",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 477
+        },
+        {
+          "caller": "CameraStreamEnumDevice",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 478
+        },
+        {
+          "caller": "CameraStreamEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 479
+        },
+        {
+          "caller": "CameraStreamEnumDevice",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 481
+        },
+        {
+          "caller": "CameraStreamEnumDevice",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 483
+        },
+        {
+          "caller": "CameraQueueInit",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 493
+        },
+        {
+          "caller": "CameraQueueInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 495
+        },
+        {
+          "caller": "CameraQueueInit",
+          "callee": "GetStreamNum",
+          "lineNumber": 498
+        },
+        {
+          "caller": "CameraQueueInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 503
+        },
+        {
+          "caller": "CameraQueueInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 507
+        },
+        {
+          "caller": "CameraQueueInit",
+          "callee": "streamQueueInit",
+          "lineNumber": 510
+        },
+        {
+          "caller": "CameraQueueInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 512
+        },
+        {
+          "caller": "CameraQueueInit",
+          "callee": "BufferQueueInit",
+          "lineNumber": 515
+        },
+        {
+          "caller": "CameraQueueInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 517
+        },
+        {
+          "caller": "CameraDeviceReqMemory",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 528
+        },
+        {
+          "caller": "CameraDeviceReqMemory",
+          "callee": "HDF_LOGE",
+          "lineNumber": 530
+        },
+        {
+          "caller": "CameraDeviceReqMemory",
+          "callee": "GetStreamNum",
+          "lineNumber": 533
+        },
+        {
+          "caller": "CameraDeviceReqMemory",
+          "callee": "BufferQueueRequest",
+          "lineNumber": 537
+        },
+        {
+          "caller": "CameraDeviceReqMemory",
+          "callee": "HDF_LOGE",
+          "lineNumber": 539
+        },
+        {
+          "caller": "CameraReqMemory",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 551
+        },
+        {
+          "caller": "CameraReqMemory",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 552
+        },
+        {
+          "caller": "CameraReqMemory",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 553
+        },
+        {
+          "caller": "CameraReqMemory",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 554
+        },
+        {
+          "caller": "CameraReqMemory",
+          "callee": "CameraDeviceReqMemory",
+          "lineNumber": 555
+        },
+        {
+          "caller": "CameraReqMemory",
+          "callee": "HDF_LOGE",
+          "lineNumber": 557
+        },
+        {
+          "caller": "CameraDeviceQueryMemory",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 568
+        },
+        {
+          "caller": "CameraDeviceQueryMemory",
+          "callee": "HDF_LOGE",
+          "lineNumber": 570
+        },
+        {
+          "caller": "CameraDeviceQueryMemory",
+          "callee": "GetStreamNum",
+          "lineNumber": 573
+        },
+        {
+          "caller": "CameraDeviceQueryMemory",
+          "callee": "BufferQueueQueryBuffer",
+          "lineNumber": 577
+        },
+        {
+          "caller": "CameraDeviceQueryMemory",
+          "callee": "HDF_LOGE",
+          "lineNumber": 579
+        },
+        {
+          "caller": "CameraDeviceQueryMemory",
+          "callee": "BufferQueueSetQueueForMmap",
+          "lineNumber": 583
+        },
+        {
+          "caller": "CameraQueryMemory",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 596
+        },
+        {
+          "caller": "CameraQueryMemory",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 597
+        },
+        {
+          "caller": "CameraQueryMemory",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 598
+        },
+        {
+          "caller": "CameraQueryMemory",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 599
+        },
+        {
+          "caller": "CameraQueryMemory",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 601
+        },
+        {
+          "caller": "CameraQueryMemory",
+          "callee": "CameraDeviceQueryMemory",
+          "lineNumber": 602
+        },
+        {
+          "caller": "CameraQueryMemory",
+          "callee": "HDF_LOGE",
+          "lineNumber": 604
+        },
+        {
+          "caller": "CameraQueryMemory",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 609
+        },
+        {
+          "caller": "CameraQueryMemory",
+          "callee": "HDF_LOGE",
+          "lineNumber": 610
+        },
+        {
+          "caller": "CameraQueryMemory",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 613
+        },
+        {
+          "caller": "CameraQueryMemory",
+          "callee": "HDF_LOGE",
+          "lineNumber": 614
+        },
+        {
+          "caller": "CameraQueryMemory",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 618
+        },
+        {
+          "caller": "CameraQueryMemory",
+          "callee": "HDF_LOGE",
+          "lineNumber": 619
+        },
+        {
+          "caller": "CameraQueryMemory",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 623
+        },
+        {
+          "caller": "CameraQueryMemory",
+          "callee": "HDF_LOGE",
+          "lineNumber": 624
+        },
+        {
+          "caller": "CameraDeviceStreamQueue",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 636
+        },
+        {
+          "caller": "CameraDeviceStreamQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 638
+        },
+        {
+          "caller": "CameraDeviceStreamQueue",
+          "callee": "GetStreamNum",
+          "lineNumber": 641
+        },
+        {
+          "caller": "CameraDeviceStreamQueue",
+          "callee": "BufferQueueReturnBuffer",
+          "lineNumber": 646
+        },
+        {
+          "caller": "CameraDeviceStreamQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 648
+        },
+        {
+          "caller": "CameraStreamQueue",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 661
+        },
+        {
+          "caller": "CameraStreamQueue",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 662
+        },
+        {
+          "caller": "CameraStreamQueue",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 663
+        },
+        {
+          "caller": "CameraStreamQueue",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 665
+        },
+        {
+          "caller": "CameraStreamQueue",
+          "callee": "HdfSbufReadUint64",
+          "lineNumber": 667
+        },
+        {
+          "caller": "CameraStreamQueue",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 669
+        },
+        {
+          "caller": "CameraStreamQueue",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 671
+        },
+        {
+          "caller": "CameraStreamQueue",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 673
+        },
+        {
+          "caller": "CameraStreamQueue",
+          "callee": "CameraDeviceStreamQueue",
+          "lineNumber": 674
+        },
+        {
+          "caller": "CameraStreamQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 676
+        },
+        {
+          "caller": "CameraDeviceStreamDequeue",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 687
+        },
+        {
+          "caller": "CameraDeviceStreamDequeue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 689
+        },
+        {
+          "caller": "CameraDeviceStreamDequeue",
+          "callee": "GetStreamNum",
+          "lineNumber": 692
+        },
+        {
+          "caller": "CameraDeviceStreamDequeue",
+          "callee": "BufferQueueAcquireBuffer",
+          "lineNumber": 696
+        },
+        {
+          "caller": "CameraDeviceStreamDequeue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 698
+        },
+        {
+          "caller": "CameraStreamDeQueue",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 711
+        },
+        {
+          "caller": "CameraStreamDeQueue",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 712
+        },
+        {
+          "caller": "CameraStreamDeQueue",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 714
+        },
+        {
+          "caller": "CameraStreamDeQueue",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 715
+        },
+        {
+          "caller": "CameraStreamDeQueue",
+          "callee": "CameraDeviceStreamDequeue",
+          "lineNumber": 717
+        },
+        {
+          "caller": "CameraStreamDeQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 719
+        },
+        {
+          "caller": "CameraStreamDeQueue",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 722
+        },
+        {
+          "caller": "CameraStreamDeQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 723
+        },
+        {
+          "caller": "CameraStreamOn",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 735
+        },
+        {
+          "caller": "CameraStreamOn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 739
+        },
+        {
+          "caller": "CameraStreamOn",
+          "callee": "GetStreamNum",
+          "lineNumber": 742
+        },
+        {
+          "caller": "CameraStreamOn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 747
+        },
+        {
+          "caller": "CameraStreamOn",
+          "callee": "BufferQueueStreamOn",
+          "lineNumber": 751
+        },
+        {
+          "caller": "CameraStreamOn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 753
+        },
+        {
+          "caller": "CameraStreamOff",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 765
+        },
+        {
+          "caller": "CameraStreamOff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 769
+        },
+        {
+          "caller": "CameraStreamOff",
+          "callee": "GetStreamNum",
+          "lineNumber": 772
+        },
+        {
+          "caller": "CameraStreamOff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 777
+        },
+        {
+          "caller": "CameraStreamOff",
+          "callee": "stopStreaming",
+          "lineNumber": 784
+        },
+        {
+          "caller": "CameraStreamOff",
+          "callee": "BufferQueueStreamOff",
+          "lineNumber": 787
+        },
+        {
+          "caller": "CameraStreamOff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 789
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 16,
+        "functionCount": 33,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/camera/device_impl/src/camera_uvc.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 124,
+      "nonEmptyLines": 111,
+      "functions": [
+        {
+          "name": "CameraCmdUvcCheckDeviceOps",
+          "startLine": 19,
+          "endLine": 34,
+          "params": [
+            "deviceDriver",
+            "devId"
+          ]
+        },
+        {
+          "name": "CameraCmdUvcQueryConfig",
+          "startLine": 36,
+          "endLine": 60,
+          "params": [
+            "subDev"
+          ]
+        },
+        {
+          "name": "CameraCmdUvcSetConfig",
+          "startLine": 62,
+          "endLine": 77,
+          "params": [
+            "subDev"
+          ]
+        },
+        {
+          "name": "CameraCmdUvcGetConfig",
+          "startLine": 79,
+          "endLine": 96,
+          "params": [
+            "subDev"
+          ]
+        },
+        {
+          "name": "CameraCmdUvcEnumDevice",
+          "startLine": 98,
+          "endLine": 112,
+          "params": [
+            "subDev"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "DeviceConfigOps",
+          "startLine": 114,
+          "endLine": 114,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "CameraCmdUvcQueryConfig",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "CameraCmdUvcSetConfig",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "CameraCmdUvcGetConfig",
+          "line": 79,
+          "isDefault": false
+        },
+        {
+          "name": "CameraCmdUvcEnumDevice",
+          "line": 98,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceConfigOps",
+          "line": 114,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CameraCmdUvcCheckDeviceOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 22
+        },
+        {
+          "caller": "CameraCmdUvcCheckDeviceOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 26
+        },
+        {
+          "caller": "CameraCmdUvcCheckDeviceOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 30
+        },
+        {
+          "caller": "CameraCmdUvcQueryConfig",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 45
+        },
+        {
+          "caller": "CameraCmdUvcQueryConfig",
+          "callee": "CameraCmdUvcCheckDeviceOps",
+          "lineNumber": 47
+        },
+        {
+          "caller": "CameraCmdUvcQueryConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 48
+        },
+        {
+          "caller": "CameraCmdUvcQueryConfig",
+          "callee": "uvcQueryCtrl",
+          "lineNumber": 50
+        },
+        {
+          "caller": "CameraCmdUvcQueryConfig",
+          "callee": "HDF_LOGD",
+          "lineNumber": 51
+        },
+        {
+          "caller": "CameraCmdUvcQueryConfig",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 53
+        },
+        {
+          "caller": "CameraCmdUvcQueryConfig",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 54
+        },
+        {
+          "caller": "CameraCmdUvcQueryConfig",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 55
+        },
+        {
+          "caller": "CameraCmdUvcQueryConfig",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 56
+        },
+        {
+          "caller": "CameraCmdUvcQueryConfig",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 57
+        },
+        {
+          "caller": "CameraCmdUvcQueryConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 58
+        },
+        {
+          "caller": "CameraCmdUvcSetConfig",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 69
+        },
+        {
+          "caller": "CameraCmdUvcSetConfig",
+          "callee": "CameraCmdUvcCheckDeviceOps",
+          "lineNumber": 71
+        },
+        {
+          "caller": "CameraCmdUvcSetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 72
+        },
+        {
+          "caller": "CameraCmdUvcSetConfig",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 73
+        },
+        {
+          "caller": "CameraCmdUvcSetConfig",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 74
+        },
+        {
+          "caller": "CameraCmdUvcSetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 75
+        },
+        {
+          "caller": "CameraCmdUvcSetConfig",
+          "callee": "setConfig",
+          "lineNumber": 76
+        },
+        {
+          "caller": "CameraCmdUvcGetConfig",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 85
+        },
+        {
+          "caller": "CameraCmdUvcGetConfig",
+          "callee": "CameraCmdUvcCheckDeviceOps",
+          "lineNumber": 87
+        },
+        {
+          "caller": "CameraCmdUvcGetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 88
+        },
+        {
+          "caller": "CameraCmdUvcGetConfig",
+          "callee": "getConfig",
+          "lineNumber": 90
+        },
+        {
+          "caller": "CameraCmdUvcGetConfig",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 91
+        },
+        {
+          "caller": "CameraCmdUvcGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 92
+        },
+        {
+          "caller": "CameraCmdUvcEnumDevice",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 105
+        },
+        {
+          "caller": "CameraCmdUvcEnumDevice",
+          "callee": "CameraCmdUvcCheckDeviceOps",
+          "lineNumber": 107
+        },
+        {
+          "caller": "CameraCmdUvcEnumDevice",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 108
+        },
+        {
+          "caller": "CameraCmdUvcEnumDevice",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 109
+        },
+        {
+          "caller": "CameraCmdUvcEnumDevice",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 110
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/model/camera/device_impl/src/camera_vcm.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 212,
+      "nonEmptyLines": 190,
+      "functions": [
+        {
+          "name": "CameraCmdVcmQueryConfig",
+          "startLine": 17,
+          "endLine": 40,
+          "params": [
+            "subDev"
+          ]
+        },
+        {
+          "name": "CameraVcmGetConfig",
+          "startLine": 42,
+          "endLine": 54,
+          "params": [
+            "camDev",
+            "devId",
+            "ctrlConfig"
+          ]
+        },
+        {
+          "name": "CheckVcmGetConfigId",
+          "startLine": 56,
+          "endLine": 87,
+          "params": [
+            "deviceConfig",
+            "ctrlConfig",
+            "devId"
+          ]
+        },
+        {
+          "name": "CameraCmdVcmGetConfig",
+          "startLine": 89,
+          "endLine": 111,
+          "params": [
+            "subDev"
+          ]
+        },
+        {
+          "name": "CameraVcmSetConfig",
+          "startLine": 113,
+          "endLine": 125,
+          "params": [
+            "camDev",
+            "devId",
+            "ctrlConfig"
+          ]
+        },
+        {
+          "name": "CheckVcmSetConfigId",
+          "startLine": 127,
+          "endLine": 160,
+          "params": [
+            "deviceConfig",
+            "ctrlConfig",
+            "devId"
+          ]
+        },
+        {
+          "name": "CameraCmdVcmSetConfig",
+          "startLine": 162,
+          "endLine": 183,
+          "params": [
+            "subDev"
+          ]
+        },
+        {
+          "name": "CameraCmdVcmEnumDevice",
+          "startLine": 185,
+          "endLine": 200,
+          "params": [
+            "subDev"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "DeviceConfigOps",
+          "startLine": 202,
+          "endLine": 202,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "CameraCmdVcmQueryConfig",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "CameraCmdVcmGetConfig",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "CameraCmdVcmSetConfig",
+          "line": 162,
+          "isDefault": false
+        },
+        {
+          "name": "CameraCmdVcmEnumDevice",
+          "line": 185,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceConfigOps",
+          "line": 202,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CameraCmdVcmQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 30
+        },
+        {
+          "caller": "CameraCmdVcmQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 31
+        },
+        {
+          "caller": "CameraCmdVcmQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 32
+        },
+        {
+          "caller": "CameraCmdVcmQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 33
+        },
+        {
+          "caller": "CameraCmdVcmQueryConfig",
+          "callee": "HdfSbufWriteInt32",
+          "lineNumber": 34
+        },
+        {
+          "caller": "CameraCmdVcmQueryConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 35
+        },
+        {
+          "caller": "CameraVcmGetConfig",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 44
+        },
+        {
+          "caller": "CameraVcmGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 46
+        },
+        {
+          "caller": "CameraVcmGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 50
+        },
+        {
+          "caller": "CameraVcmGetConfig",
+          "callee": "getConfig",
+          "lineNumber": 53
+        },
+        {
+          "caller": "CheckVcmGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 62
+        },
+        {
+          "caller": "CheckVcmGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 69
+        },
+        {
+          "caller": "CheckVcmGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 77
+        },
+        {
+          "caller": "CheckVcmGetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 83
+        },
+        {
+          "caller": "CameraCmdVcmGetConfig",
+          "callee": "CheckVcmGetConfigId",
+          "lineNumber": 99
+        },
+        {
+          "caller": "CameraCmdVcmGetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 100
+        },
+        {
+          "caller": "CameraCmdVcmGetConfig",
+          "callee": "CameraVcmGetConfig",
+          "lineNumber": 101
+        },
+        {
+          "caller": "CameraCmdVcmGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 103
+        },
+        {
+          "caller": "CameraCmdVcmGetConfig",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 106
+        },
+        {
+          "caller": "CameraCmdVcmGetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 107
+        },
+        {
+          "caller": "CameraVcmSetConfig",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 115
+        },
+        {
+          "caller": "CameraVcmSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 117
+        },
+        {
+          "caller": "CameraVcmSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 121
+        },
+        {
+          "caller": "CameraVcmSetConfig",
+          "callee": "setConfig",
+          "lineNumber": 124
+        },
+        {
+          "caller": "CheckVcmSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 133
+        },
+        {
+          "caller": "CheckVcmSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 141
+        },
+        {
+          "caller": "CheckVcmSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 150
+        },
+        {
+          "caller": "CheckVcmSetConfigId",
+          "callee": "HDF_LOGE",
+          "lineNumber": 156
+        },
+        {
+          "caller": "CameraCmdVcmSetConfig",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 172
+        },
+        {
+          "caller": "CameraCmdVcmSetConfig",
+          "callee": "HdfSbufReadUint32",
+          "lineNumber": 173
+        },
+        {
+          "caller": "CameraCmdVcmSetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 174
+        },
+        {
+          "caller": "CameraCmdVcmSetConfig",
+          "callee": "CheckVcmSetConfigId",
+          "lineNumber": 175
+        },
+        {
+          "caller": "CameraCmdVcmSetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 176
+        },
+        {
+          "caller": "CameraCmdVcmSetConfig",
+          "callee": "CameraVcmSetConfig",
+          "lineNumber": 177
+        },
+        {
+          "caller": "CameraCmdVcmSetConfig",
+          "callee": "HDF_LOGE",
+          "lineNumber": 179
+        },
+        {
+          "caller": "CameraCmdVcmEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 192
+        },
+        {
+          "caller": "CameraCmdVcmEnumDevice",
+          "callee": "HdfSbufWriteString",
+          "lineNumber": 193
+        },
+        {
+          "caller": "CameraCmdVcmEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 194
+        },
+        {
+          "caller": "CameraCmdVcmEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 195
+        },
+        {
+          "caller": "CameraCmdVcmEnumDevice",
+          "callee": "HdfSbufWriteUint8",
+          "lineNumber": 196
+        },
+        {
+          "caller": "CameraCmdVcmEnumDevice",
+          "callee": "HdfSbufWriteUint32",
+          "lineNumber": 197
+        },
+        {
+          "caller": "CameraCmdVcmEnumDevice",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 198
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 8,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "framework/model/camera/device_manager/include/camera_device_manager.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 207,
+      "nonEmptyLines": 177,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/camera/device_manager/src/camera_device_manager.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 195,
+      "nonEmptyLines": 175,
+      "functions": [
+        {
+          "name": "ReleaseCameraDevice",
+          "startLine": 20,
+          "endLine": 25,
+          "params": [
+            "camDev"
+          ]
+        },
+        {
+          "name": "FindAvailableIndex",
+          "startLine": 27,
+          "endLine": 37,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "AddCameraDeviceToTable",
+          "startLine": 39,
+          "endLine": 51,
+          "params": [
+            "index",
+            "cameraDevice"
+          ]
+        },
+        {
+          "name": "RemoveCameraDeviceFromTable",
+          "startLine": 53,
+          "endLine": 63,
+          "params": [
+            "cameraDevice"
+          ]
+        },
+        {
+          "name": "CameraDeviceRelease",
+          "startLine": 65,
+          "endLine": 74,
+          "params": [
+            "camDev"
+          ]
+        },
+        {
+          "name": "CameraDeviceDriverFactoryRegister",
+          "startLine": 149,
+          "endLine": 169,
+          "params": [
+            "obj"
+          ]
+        },
+        {
+          "name": "DeviceDriverManagerDeInit",
+          "startLine": 171,
+          "endLine": 184,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "CameraDeviceDriverFactory",
+          "startLine": 17,
+          "endLine": 17,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "CameraDevice",
+          "startLine": 18,
+          "endLine": 18,
+          "methods": [],
+          "properties": []
+        },
+        {
+          "name": "CameraDeviceDriverManager",
+          "startLine": 186,
+          "endLine": 186,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "CameraDeviceDriverFactory",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "CameraDevice",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "CameraDeviceRelease",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "CameraDeviceDriverFactoryRegister",
+          "line": 149,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceDriverManagerDeInit",
+          "line": 171,
+          "isDefault": false
+        },
+        {
+          "name": "CameraDeviceDriverManager",
+          "line": 186,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ReleaseCameraDevice",
+          "callee": "OsalMemFree",
+          "lineNumber": 22
+        },
+        {
+          "caller": "ReleaseCameraDevice",
+          "callee": "HDF_LOGI",
+          "lineNumber": 23
+        },
+        {
+          "caller": "AddCameraDeviceToTable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 42
+        },
+        {
+          "caller": "AddCameraDeviceToTable",
+          "callee": "HDF_LOGE",
+          "lineNumber": 46
+        },
+        {
+          "caller": "CameraDeviceRelease",
+          "callee": "HDF_LOGI",
+          "lineNumber": 68
+        },
+        {
+          "caller": "CameraDeviceRelease",
+          "callee": "RemoveCameraDeviceFromTable",
+          "lineNumber": 71
+        },
+        {
+          "caller": "CameraDeviceRelease",
+          "callee": "OsalMemFree",
+          "lineNumber": 72
+        },
+        {
+          "caller": "CameraDeviceDriverFactoryRegister",
+          "callee": "HDF_LOGE",
+          "lineNumber": 153
+        },
+        {
+          "caller": "CameraDeviceDriverFactoryRegister",
+          "callee": "CameraDeviceDriverFactoryGetByName",
+          "lineNumber": 156
+        },
+        {
+          "caller": "CameraDeviceDriverFactoryRegister",
+          "callee": "HDF_LOGI",
+          "lineNumber": 157
+        },
+        {
+          "caller": "CameraDeviceDriverFactoryRegister",
+          "callee": "HDF_LOGI",
+          "lineNumber": 163
+        },
+        {
+          "caller": "CameraDeviceDriverFactoryRegister",
+          "callee": "HDF_LOGE",
+          "lineNumber": 167
+        },
+        {
+          "caller": "DeviceDriverManagerDeInit",
+          "callee": "releaseFactory",
+          "lineNumber": 179
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 7,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "framework/model/camera/dispatch/include/camera_dispatch.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 26,
+      "nonEmptyLines": 21,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "framework/model/camera/dispatch/src/camera_dispatch.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 542,
+      "nonEmptyLines": 481,
+      "functions": [
+        {
+          "name": "CheckDeviceOps",
+          "startLine": 26,
+          "endLine": 78,
+          "params": [
+            "camId",
+            "deviceDriver",
+            "rootConfig"
+          ]
+        },
+        {
+          "name": "CameraOpenCamera",
+          "startLine": 80,
+          "endLine": 125,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdOpenCamera",
+          "startLine": 127,
+          "endLine": 150,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdCloseCamera",
+          "startLine": 152,
+          "endLine": 180,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdPowerUp",
+          "startLine": 182,
+          "endLine": 192,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdPowerDown",
+          "startLine": 194,
+          "endLine": 204,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdQueryConfig",
+          "startLine": 206,
+          "endLine": 216,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdEnumDevice",
+          "startLine": 218,
+          "endLine": 228,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdGetConfig",
+          "startLine": 230,
+          "endLine": 240,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdSetConfig",
+          "startLine": 242,
+          "endLine": 252,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdGetFormat",
+          "startLine": 254,
+          "endLine": 268,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdSetFormat",
+          "startLine": 270,
+          "endLine": 284,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdGetCrop",
+          "startLine": 286,
+          "endLine": 300,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdSetCrop",
+          "startLine": 302,
+          "endLine": 316,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdGetFPS",
+          "startLine": 318,
+          "endLine": 332,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdSetFPS",
+          "startLine": 334,
+          "endLine": 348,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdEnumFmt",
+          "startLine": 350,
+          "endLine": 364,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdGetAbility",
+          "startLine": 366,
+          "endLine": 380,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdQueueInit",
+          "startLine": 382,
+          "endLine": 396,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdReqMemory",
+          "startLine": 398,
+          "endLine": 412,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdQueryMemory",
+          "startLine": 414,
+          "endLine": 428,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdStreamQueue",
+          "startLine": 430,
+          "endLine": 444,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdStreamDeQueue",
+          "startLine": 446,
+          "endLine": 461,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdStreamOn",
+          "startLine": 463,
+          "endLine": 477,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "CameraCmdStreamOff",
+          "startLine": 479,
+          "endLine": 493,
+          "params": [
+            "client",
+            "reqData",
+            "rspData"
+          ]
+        },
+        {
+          "name": "HdfCameraDispatch",
+          "startLine": 521,
+          "endLine": 542,
+          "params": [
+            "client",
+            "cmdId",
+            "reqData",
+            "rspData"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "CameraCmdHandle",
+          "startLine": 495,
+          "endLine": 495,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "CameraCmdHandle",
+          "line": 495,
+          "isDefault": false
+        },
+        {
+          "name": "HdfCameraDispatch",
+          "line": 521,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CheckDeviceOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 32
+        },
+        {
+          "caller": "CheckDeviceOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 40
+        },
+        {
+          "caller": "CheckDeviceOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 48
+        },
+        {
+          "caller": "CheckDeviceOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 56
+        },
+        {
+          "caller": "CheckDeviceOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 64
+        },
+        {
+          "caller": "CheckDeviceOps",
+          "callee": "HDF_LOGE",
+          "lineNumber": 72
+        },
+        {
+          "caller": "CameraOpenCamera",
+          "callee": "HdfCameraGetConfigRoot",
+          "lineNumber": 89
+        },
+        {
+          "caller": "CameraOpenCamera",
+          "callee": "HDF_LOGE",
+          "lineNumber": 91
+        },
+        {
+          "caller": "CameraOpenCamera",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 94
+        },
+        {
+          "caller": "CameraOpenCamera",
+          "callee": "HDF_LOGE",
+          "lineNumber": 96
+        },
+        {
+          "caller": "CameraOpenCamera",
+          "callee": "GetCameraId",
+          "lineNumber": 99
+        },
+        {
+          "caller": "CameraOpenCamera",
+          "callee": "strlen",
+          "lineNumber": 99
+        },
+        {
+          "caller": "CameraOpenCamera",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 100
+        },
+        {
+          "caller": "CameraOpenCamera",
+          "callee": "HDF_LOGE",
+          "lineNumber": 102
+        },
+        {
+          "caller": "CameraOpenCamera",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 105
+        },
+        {
+          "caller": "CameraOpenCamera",
+          "callee": "HDF_LOGE",
+          "lineNumber": 107
+        },
+        {
+          "caller": "CameraOpenCamera",
+          "callee": "CameraDeviceGetByName",
+          "lineNumber": 111
+        },
+        {
+          "caller": "CameraOpenCamera",
+          "callee": "HDF_LOGE",
+          "lineNumber": 113
+        },
+        {
+          "caller": "CameraOpenCamera",
+          "callee": "GetDeviceDriver",
+          "lineNumber": 117
+        },
+        {
+          "caller": "CameraOpenCamera",
+          "callee": "HDF_LOGE",
+          "lineNumber": 119
+        },
+        {
+          "caller": "CameraOpenCamera",
+          "callee": "CheckDeviceOps",
+          "lineNumber": 122
+        },
+        {
+          "caller": "CameraCmdOpenCamera",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 136
+        },
+        {
+          "caller": "CameraCmdOpenCamera",
+          "callee": "HDF_LOGE",
+          "lineNumber": 137
+        },
+        {
+          "caller": "CameraCmdOpenCamera",
+          "callee": "FindAvailableId",
+          "lineNumber": 140
+        },
+        {
+          "caller": "CameraCmdOpenCamera",
+          "callee": "AddPermissionId",
+          "lineNumber": 141
+        },
+        {
+          "caller": "CameraCmdOpenCamera",
+          "callee": "HDF_LOGE",
+          "lineNumber": 143
+        },
+        {
+          "caller": "CameraCmdOpenCamera",
+          "callee": "CameraOpenCamera",
+          "lineNumber": 147
+        },
+        {
+          "caller": "CameraCmdCloseCamera",
+          "callee": "HdfSbufReadInt32",
+          "lineNumber": 162
+        },
+        {
+          "caller": "CameraCmdCloseCamera",
+          "callee": "HDF_LOGE",
+          "lineNumber": 163
+        },
+        {
+          "caller": "CameraCmdCloseCamera",
+          "callee": "CheckPermission",
+          "lineNumber": 166
+        },
+        {
+          "caller": "CameraCmdCloseCamera",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 167
+        },
+        {
+          "caller": "CameraCmdCloseCamera",
+          "callee": "HdfSbufReadString",
+          "lineNumber": 168
+        },
+        {
+          "caller": "CameraCmdCloseCamera",
+          "callee": "HDF_LOGE",
+          "lineNumber": 170
+        },
+        {
+          "caller": "CameraCmdCloseCamera",
+          "callee": "RemovePermissionId",
+          "lineNumber": 173
+        },
+        {
+          "caller": "CameraCmdCloseCamera",
+          "callee": "HDF_LOGE",
+          "lineNumber": 175
+        },
+        {
+          "caller": "CameraCmdPowerUp",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 187
+        },
+        {
+          "caller": "CameraCmdPowerUp",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 188
+        },
+        {
+          "caller": "CameraCmdPowerUp",
+          "callee": "CommonDevicePowerOperation",
+          "lineNumber": 189
+        },
+        {
+          "caller": "CameraCmdPowerUp",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 190
+        },
+        {
+          "caller": "CameraCmdPowerDown",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 199
+        },
+        {
+          "caller": "CameraCmdPowerDown",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 200
+        },
+        {
+          "caller": "CameraCmdPowerDown",
+          "callee": "CommonDevicePowerOperation",
+          "lineNumber": 201
+        },
+        {
+          "caller": "CameraCmdPowerDown",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 202
+        },
+        {
+          "caller": "CameraCmdQueryConfig",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 211
+        },
+        {
+          "caller": "CameraCmdQueryConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 212
+        },
+        {
+          "caller": "CameraCmdQueryConfig",
+          "callee": "CommonDeviceQueryConfig",
+          "lineNumber": 213
+        },
+        {
+          "caller": "CameraCmdQueryConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 214
+        },
+        {
+          "caller": "CameraCmdEnumDevice",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 223
+        },
+        {
+          "caller": "CameraCmdEnumDevice",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 224
+        },
+        {
+          "caller": "CameraCmdEnumDevice",
+          "callee": "CommonDeviceEnumDevice",
+          "lineNumber": 225
+        },
+        {
+          "caller": "CameraCmdEnumDevice",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 226
+        },
+        {
+          "caller": "CameraCmdGetConfig",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 235
+        },
+        {
+          "caller": "CameraCmdGetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 236
+        },
+        {
+          "caller": "CameraCmdGetConfig",
+          "callee": "CommonDeviceGetConfig",
+          "lineNumber": 237
+        },
+        {
+          "caller": "CameraCmdGetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 238
+        },
+        {
+          "caller": "CameraCmdSetConfig",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 247
+        },
+        {
+          "caller": "CameraCmdSetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 248
+        },
+        {
+          "caller": "CameraCmdSetConfig",
+          "callee": "CommonDeviceSetConfig",
+          "lineNumber": 249
+        },
+        {
+          "caller": "CameraCmdSetConfig",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 250
+        },
+        {
+          "caller": "CameraCmdGetFormat",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 259
+        },
+        {
+          "caller": "CameraCmdGetFormat",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 260
+        },
+        {
+          "caller": "CameraCmdGetFormat",
+          "callee": "HDF_LOGE",
+          "lineNumber": 262
+        },
+        {
+          "caller": "CameraCmdGetFormat",
+          "callee": "CameraGetFormat",
+          "lineNumber": 265
+        },
+        {
+          "caller": "CameraCmdGetFormat",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 266
+        },
+        {
+          "caller": "CameraCmdSetFormat",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 275
+        },
+        {
+          "caller": "CameraCmdSetFormat",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 276
+        },
+        {
+          "caller": "CameraCmdSetFormat",
+          "callee": "HDF_LOGE",
+          "lineNumber": 278
+        },
+        {
+          "caller": "CameraCmdSetFormat",
+          "callee": "CameraSetFormat",
+          "lineNumber": 281
+        },
+        {
+          "caller": "CameraCmdSetFormat",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 282
+        },
+        {
+          "caller": "CameraCmdGetCrop",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 291
+        },
+        {
+          "caller": "CameraCmdGetCrop",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 292
+        },
+        {
+          "caller": "CameraCmdGetCrop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 294
+        },
+        {
+          "caller": "CameraCmdGetCrop",
+          "callee": "CameraGetCrop",
+          "lineNumber": 297
+        },
+        {
+          "caller": "CameraCmdGetCrop",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 298
+        },
+        {
+          "caller": "CameraCmdSetCrop",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 307
+        },
+        {
+          "caller": "CameraCmdSetCrop",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 308
+        },
+        {
+          "caller": "CameraCmdSetCrop",
+          "callee": "HDF_LOGE",
+          "lineNumber": 310
+        },
+        {
+          "caller": "CameraCmdSetCrop",
+          "callee": "CameraSetCrop",
+          "lineNumber": 313
+        },
+        {
+          "caller": "CameraCmdSetCrop",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 314
+        },
+        {
+          "caller": "CameraCmdGetFPS",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 323
+        },
+        {
+          "caller": "CameraCmdGetFPS",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 324
+        },
+        {
+          "caller": "CameraCmdGetFPS",
+          "callee": "HDF_LOGE",
+          "lineNumber": 326
+        },
+        {
+          "caller": "CameraCmdGetFPS",
+          "callee": "CameraGetFPS",
+          "lineNumber": 329
+        },
+        {
+          "caller": "CameraCmdGetFPS",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 330
+        },
+        {
+          "caller": "CameraCmdSetFPS",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 339
+        },
+        {
+          "caller": "CameraCmdSetFPS",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 340
+        },
+        {
+          "caller": "CameraCmdSetFPS",
+          "callee": "HDF_LOGE",
+          "lineNumber": 342
+        },
+        {
+          "caller": "CameraCmdSetFPS",
+          "callee": "CameraSetFPS",
+          "lineNumber": 345
+        },
+        {
+          "caller": "CameraCmdSetFPS",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 346
+        },
+        {
+          "caller": "CameraCmdEnumFmt",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 355
+        },
+        {
+          "caller": "CameraCmdEnumFmt",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 356
+        },
+        {
+          "caller": "CameraCmdEnumFmt",
+          "callee": "HDF_LOGE",
+          "lineNumber": 358
+        },
+        {
+          "caller": "CameraCmdEnumFmt",
+          "callee": "CameraEnumFmt",
+          "lineNumber": 361
+        },
+        {
+          "caller": "CameraCmdEnumFmt",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 362
+        },
+        {
+          "caller": "CameraCmdGetAbility",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 371
+        },
+        {
+          "caller": "CameraCmdGetAbility",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 372
+        },
+        {
+          "caller": "CameraCmdGetAbility",
+          "callee": "HDF_LOGE",
+          "lineNumber": 374
+        },
+        {
+          "caller": "CameraCmdGetAbility",
+          "callee": "CameraStreamGetAbility",
+          "lineNumber": 377
+        },
+        {
+          "caller": "CameraCmdGetAbility",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 378
+        },
+        {
+          "caller": "CameraCmdQueueInit",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 387
+        },
+        {
+          "caller": "CameraCmdQueueInit",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 388
+        },
+        {
+          "caller": "CameraCmdQueueInit",
+          "callee": "HDF_LOGE",
+          "lineNumber": 390
+        },
+        {
+          "caller": "CameraCmdQueueInit",
+          "callee": "CameraQueueInit",
+          "lineNumber": 393
+        },
+        {
+          "caller": "CameraCmdQueueInit",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 394
+        },
+        {
+          "caller": "CameraCmdReqMemory",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 403
+        },
+        {
+          "caller": "CameraCmdReqMemory",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 404
+        },
+        {
+          "caller": "CameraCmdReqMemory",
+          "callee": "HDF_LOGE",
+          "lineNumber": 406
+        },
+        {
+          "caller": "CameraCmdReqMemory",
+          "callee": "CameraReqMemory",
+          "lineNumber": 409
+        },
+        {
+          "caller": "CameraCmdReqMemory",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 410
+        },
+        {
+          "caller": "CameraCmdQueryMemory",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 419
+        },
+        {
+          "caller": "CameraCmdQueryMemory",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 420
+        },
+        {
+          "caller": "CameraCmdQueryMemory",
+          "callee": "HDF_LOGE",
+          "lineNumber": 422
+        },
+        {
+          "caller": "CameraCmdQueryMemory",
+          "callee": "CameraQueryMemory",
+          "lineNumber": 425
+        },
+        {
+          "caller": "CameraCmdQueryMemory",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 426
+        },
+        {
+          "caller": "CameraCmdStreamQueue",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 435
+        },
+        {
+          "caller": "CameraCmdStreamQueue",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 436
+        },
+        {
+          "caller": "CameraCmdStreamQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 438
+        },
+        {
+          "caller": "CameraCmdStreamQueue",
+          "callee": "CameraStreamQueue",
+          "lineNumber": 441
+        },
+        {
+          "caller": "CameraCmdStreamQueue",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 442
+        },
+        {
+          "caller": "CameraCmdStreamDeQueue",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 452
+        },
+        {
+          "caller": "CameraCmdStreamDeQueue",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 453
+        },
+        {
+          "caller": "CameraCmdStreamDeQueue",
+          "callee": "HDF_LOGE",
+          "lineNumber": 455
+        },
+        {
+          "caller": "CameraCmdStreamDeQueue",
+          "callee": "CameraStreamDeQueue",
+          "lineNumber": 458
+        },
+        {
+          "caller": "CameraCmdStreamDeQueue",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 459
+        },
+        {
+          "caller": "CameraCmdStreamOn",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 468
+        },
+        {
+          "caller": "CameraCmdStreamOn",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 469
+        },
+        {
+          "caller": "CameraCmdStreamOn",
+          "callee": "HDF_LOGE",
+          "lineNumber": 471
+        },
+        {
+          "caller": "CameraCmdStreamOn",
+          "callee": "CameraStreamOn",
+          "lineNumber": 474
+        },
+        {
+          "caller": "CameraCmdStreamOn",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 475
+        },
+        {
+          "caller": "CameraCmdStreamOff",
+          "callee": "CameraDispatchCommonInfo",
+          "lineNumber": 484
+        },
+        {
+          "caller": "CameraCmdStreamOff",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 485
+        },
+        {
+          "caller": "CameraCmdStreamOff",
+          "callee": "HDF_LOGE",
+          "lineNumber": 487
+        },
+        {
+          "caller": "CameraCmdStreamOff",
+          "callee": "CameraStreamOff",
+          "lineNumber": 490
+        },
+        {
+          "caller": "CameraCmdStreamOff",
+          "callee": "CHECK_RETURN_RET",
+          "lineNumber": 491
+        },
+        {
+          "caller": "HdfCameraDispatch",
+          "callee": "HDF_LOGD",
+          "lineNumber": 525
+        },
+        {
+          "caller": "HdfCameraDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 527
+        },
+        {
+          "caller": "HdfCameraDispatch",
+          "callee": "HDF_LOGE",
+          "lineNumber": 532
+        },
+        {
+          "caller": "HdfCameraDispatch",
+          "callee": "HDF_ARRAY_SIZE",
+          "lineNumber": 536
+        },
+        {
+          "caller": "HdfCameraDispatch",
+          "callee": "func",
+          "lineNumber": 538
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 26,
+        "classCount": 1
+      }
+    }
+  ]
+}

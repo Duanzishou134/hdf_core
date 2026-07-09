@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "file:adapter/khdf/liteos/model/usb/host/include/usb_pnp_notify.h",
+      "type": "file",
+      "name": "usb_pnp_notify.h",
+      "filePath": "adapter/khdf/liteos/model/usb/host/include/usb_pnp_notify.h",
+      "summary": "USB即插即用通知头文件，定义USB PNP通知的接口和数据结构。",
+      "tags": [
+        "头文件",
+        "usb",
+        "即插即用",
+        "接口定义"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:adapter/khdf/liteos/model/usb/host/Kconfig",
+      "type": "file",
+      "name": "Kconfig",
+      "filePath": "adapter/khdf/liteos/model/usb/host/Kconfig",
+      "summary": "LiteOS平台Kconfig配置，定义标准系统驱动功能的编译选项。",
+      "tags": [
+        "内核配置",
+        "kconfig",
+        "liteos",
+        "编译开关"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "service:adapter/khdf/liteos/model/usb/host/Makefile",
+      "type": "service",
+      "name": "Makefile",
+      "filePath": "adapter/khdf/liteos/model/usb/host/Makefile",
+      "summary": "USB模型驱动的Makefile构建脚本。",
+      "tags": [
+        "构建系统",
+        "makefile",
+        "usb"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/Kconfig",
+      "target": "file:adapter/khdf/liteos/model/usb/host/BUILD.gn",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:adapter/khdf/liteos/model/usb/host/Kconfig",
+      "target": "service:adapter/khdf/liteos/model/usb/host/Makefile",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}
