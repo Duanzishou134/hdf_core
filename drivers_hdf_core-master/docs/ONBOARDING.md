@@ -11,11 +11,17 @@
 3. [核心概念：HDF 驱动模型](#3-核心概念hdf-驱动模型)
 4. [L0 与 L1 加载机制详解](#4-l0-与-l1-加载机制详解)
 5. [各模块用户态/内核态代码映射](#5-各模块用户态内核态代码映射)
-6. [配置文件体系](#6-配置文件体系)
-7. [HDI 接口体系与 Linux/Android 对比](#7-hdi-接口体系与-linuxandroid-对比)
-8. [关键数据流](#8-关键数据流)
-9. [复杂度热点](#9-复杂度热点)
-10. [开发实践指南](#10-开发实践指南)
+6. [平台适配层 (adapter/) 详解](#6-平台适配层-adapter-详解)
+   - [6.1 内核态适配层 (adapter/khdf/)](#61-内核态适配层-adapterkhdf)
+   - [6.2 用户态适配层 — L1 标准系统 (adapter/uhdf2/)](#62-用户态适配层--l1-标准系统-adapteruhdf2)
+   - [6.3 用户态适配层 — L0 轻量/小型系统 (adapter/uhdf/)](#63-用户态适配层--l0-轻量小型系统-adapteruhdf)
+   - [6.4 SoC 板级平台驱动适配 (adapter/platform/)](#64-soc-板级平台驱动适配-adapterplatform)
+   - [6.5 适配层开发规则](#65-适配层开发规则)
+7. [配置文件体系](#7-配置文件体系)
+8. [HDI 接口体系与 Linux/Android 对比](#8-hdi-接口体系与-linuxandroid-对比)
+9. [关键数据流](#9-关键数据流)
+10. [复杂度热点](#10-复杂度热点)
+11. [开发实践指南](#11-开发实践指南)
 
 ---
 
@@ -70,16 +76,41 @@ drivers_hdf_core-master/
 │   │   ├── hdf-dev_eco_tool/# HDF 开发生态工具
 │   │   └── idl-gen/         # IDL 代码生成器
 │   └── utils/               # 基础数据结构和算法
-├── adapter/                 # 平台适配层
-│   ├── khdf/                # 内核态 HDF 实现
-│   │   ├── hongmeng/        # LiteOS (L0) 内核适配
-│   │   └── linux/           # Linux (L1) 内核适配
-│   ├── uhdf2/               # 用户态 HDF 实现 (L1)
-│   │   ├── hdi/             # HDI 客户端实现
-│   │   ├── host/            # 用户态 DevHost 进程实现
-│   │   ├── ipc/             # 用户态 IPC 通信
-│   │   └── manager/         # 用户态 DevMgr 进程实现
-│   └── platform/            # 平台设备适配器（CAN/GPIO等厂商驱动）
+├── adapter/                 # 平台适配层（内核态 + 用户态 + SoC 板级）
+│   ├── khdf/                # 内核态 HDF 实现（5 种内核适配）
+│   │   ├── hongmeng/        # 鸿蒙内核适配
+│   │   ├── linux/           # Linux 内核适配 (L1 标准系统)
+│   │   ├── liteos/          # LiteOS-A 内核适配 (L0 小型系统)
+│   │   ├── liteos_m/        # LiteOS-M 内核适配 (L0 轻量系统)
+│   │   └── uniproton/       # UniProton RTOS 内核适配
+│   ├── uhdf2/               # 用户态 HDF 实现 (L1 标准系统)
+│   │   ├── hcs/             # 用户态 HCS 配置（device_info.hcs、hdf.hcs 及模块私有配置）
+│   │   ├── hdi/             # HDI 客户端实现（IDeviceManager/IServiceManager）
+│   │   ├── host/            # 用户态 DevHost 进程实现（devhost 主程序）
+│   │   │   └── peripheral/  #   外设配置 (hdf_peripheral.cfg)
+│   │   ├── ipc/             # 用户态 IPC 桥接（C→C++ OHOS IPC 适配 + SBUF_IPC 实现）
+│   │   ├── manager/         # 用户态 DevMgr 进程实现（device_manager 主程序）
+│   │   │   └── *.cfg        #   hdf_devmgr.cfg、hdf_pnp.cfg
+│   │   ├── osal/            # 用户态 OSAL 实现
+│   │   ├── platform/        # 用户态平台驱动库（xxx_if_u.c 编译目标）
+│   │   ├── pub_utils/       # 公共工具函数
+│   │   ├── security/        # 安全模块
+│   │   ├── shared/          # 共享模块（配置加载、对象序列化）
+│   │   └── utils/           # 用户态工具（hcs_parser 等）
+│   ├── uhdf/                # 用户态 HDF 实现 (L0 轻量/小型系统)
+│   │   ├── manager/         # 轻量系统 DevMgr
+│   │   ├── platform/        # 轻量系统平台库
+│   │   ├── posix/           # POSIX 接口适配
+│   │   └── test/            # 测试用例
+│   └── platform/            # SoC 板级平台驱动适配（厂商控制器驱动实现）
+│       ├── can/             # CAN 控制器 SoC 驱动
+│       ├── gpio/            # GPIO 控制器 SoC 驱动
+│       ├── i2c/             # I2C 控制器 SoC 驱动
+│       ├── mipi_dsi/        # MIPI DSI 控制器 SoC 驱动
+│       ├── pwm/             # PWM 控制器 SoC 驱动
+│       ├── spi/             # SPI 控制器 SoC 驱动
+│       ├── uart/            # UART 控制器 SoC 驱动
+│       └── watchdog/        # Watchdog 控制器 SoC 驱动
 └── interfaces/              # 内部 API 接口定义
     └── inner_api/
         ├── core/            # 核心框架接口
@@ -126,11 +157,13 @@ drivers_hdf_core-master/
 │  └──────────────────────────────────────────────────────────┘   │
 │  ┌──────────────────────────────────────────────────────────┐   │
 │  │           内核适配层 (adapter/khdf)                         │   │
-│  │  Linux 内核模块接口 │ LiteOS UDK 接口                       │   │
+│  │  Linux 内核模块接口 │ LiteOS-A UDK 接口 │ LiteOS-M 接口     │   │
+│  │  鸿蒙内核接口 │ UniProton RTOS 接口                         │   │
 │  └──────────────────────────────────────────────────────────┘   │
 ├─────────────────────────────────────────────────────────────────┤
 │                    OS Kernel                                     │
-│         Linux Kernel (L1)  │  LiteOS (L0)                        │
+│   Linux Kernel (L1) │ LiteOS-A (L0) │ LiteOS-M (L0)             │
+│   鸿蒙内核 │ UniProton RTOS                                      │
 └─────────────────────────────────────────────────────────────────┘
 ```
 
@@ -190,20 +223,21 @@ HDF 定义了四种设备服务发布策略（定义在 `hdf_device_desc.h`）�
 
 ### 4.1 核心区分
 
-| 维度 | L0 (LiteOS/轻量设备) | L1 (Linux/标准设备) |
-|------|----------------------|---------------------|
-| **内核** | LiteOS | Linux Kernel |
+| 维度 | L0 (轻量/小型设备) | L1 (Linux/标准设备) |
+|------|-------------------|---------------------|
+| **内核** | LiteOS-A / LiteOS-M / 鸿蒙内核 / UniProton | Linux Kernel |
 | **运行模式** | 全内核态运行 | 内核态 + 用户态分离 |
 | **DevMgr** | 内核线程 | 独立用户进程 `device_manager` |
 | **DevHost** | 内核线程 | 独立用户进程 `devhost -i <id> -n <name>` |
-| **驱动加载** | `HDF_DRIVER_INIT` 宏将驱动放入 `.hdf.driver` 段 | `dlopen` 动态加载 .so 文件 |
-| **配置来源** | `.hdf.driver` 段 linker 符号 | HCS 配置树（编译为字节码） |
-| **入口** | `udk_module_init(HdfDeviceManagerInit)` | `late_initcall(DeviceManagerInit)` (内核态入口) |
+| **驱动加载** | `HDF_DRIVER_INIT` 宏将驱动放入 `.hdf.driver` 段 | 内核态: `module_init` 内核模块机制; 用户态: `dlopen` 动态加载 .so 文件 |
+| **配置来源** | `.hdf.driver` 段 linker 符号 | HCS 配置树（编译为字节码 .hcb） |
+| **入口** | 内核启动时调用各内核适配的 `DeviceManagerInit` | `late_initcall(DeviceManagerInit)` (内核态入口) |
 | **IPC** | 直接函数调用 | ioctl + 共享内存 (SMQ) |
+| **适配目录** | `adapter/khdf/liteos/` / `liteos_m/` / `hongmeng/` / `uniproton/` | `adapter/khdf/linux/` + `adapter/uhdf2/` |
 
-### 4.2 L0 (LiteOS) 加载流程
+### 4.2 L0 (LiteOS/鸿蒙/UniProton) 加载流程
 
-L0 上所有 HDF 组件运行在内核空间，为一个整体的内核二进制：
+L0 上所有 HDF 组件运行在内核空间，为一个整体的内核二进制。以鸿蒙内核适配为例（其他 L0 内核加载机制类似，适配代码位于 `adapter/khdf/<kernel>/`）：
 
 ```
 启动阶段:
@@ -251,7 +285,7 @@ L0 上所有 HDF 组件运行在内核空间，为一个整体的内核二进制
       └── HdfRegisterDriverEntry(driverEntry)  ← 将每个驱动加入全局驱动链表
 ```
 
-### 4.3 L1 (Linux) 加载流程
+### 4.3 L1 (Linux 内核态 + 用户态) 加载流程
 
 L1 分为内核态和用户态两部分：
 
@@ -464,9 +498,186 @@ struct HdfDriver *HdfDriverLoaderGetDriver(const char *moduleName)
 
 ---
 
-## 6. 配置文件体系
+## 6. 平台适配层 (adapter/) 详解
 
-### 6.1 HCS (HDF Configuration Source) 配置
+`adapter/` 目录是 HDF 跨平台能力的核心实现层，分为三个子层：
+
+```
+adapter/
+├── khdf/         ← 内核态适配（5 种内核 × 各自的 OSAL/Manager/Model/Platform）
+├── uhdf2/        ← 用户态适配（L1 标准系统：DevHost/DevMgr 进程 + IPC + HDI）
+├── uhdf/         ← 用户态适配（L0 轻量/小型系统）
+└── platform/     ← SoC 板级厂商驱动实现
+```
+
+### 6.1 内核态适配层 (adapter/khdf/)
+
+支持 **5 种内核**，每种内核的适配代码按统一的目录结构组织：
+
+| 内核 | 目录 | 适用系统级别 | OSAL 覆盖度 | Model 适配 | Platform 适配 |
+|------|------|-------------|------------|-----------|-------------|
+| **Linux** | `khdf/linux/` | L1 标准系统 | 完整 (thread/mutex/sem/spinlock/timer/mem/file/irq/io/cdev/firmware/workqueue) | audio/camera/display/input/misc/network/sensor/storage/usb | adc/clock/emmc/gpio/i2c/mipi_csi/mipi_dsi/mmc/pwm/regulator/rtc/sdio/spi/uart/watchdog |
+| **LiteOS-A** | `khdf/liteos/` | L0 小型系统 | 较完整 (LOS API) | audio/bus/display/input/misc/network/sensor/storage/usb | 有 |
+| **LiteOS-M** | `khdf/liteos_m/` | L0 轻量系统 | 精简 (部分功能不可用) | storage | 有 |
+| **HongMeng** | `khdf/hongmeng/` | 鸿蒙内核 | 中等 | — | — |
+| **UniProton** | `khdf/uniproton/` | 实时系统 | 最精简 (仅 timer/time/thread/spinlock/sem/mutex/mem) | — | 有 |
+
+#### 每种内核适配的标准子目录
+
+以 `khdf/linux/` 为例说明各子目录的职责：
+
+| 子目录 | 路径 | 职责 | 关键文件 |
+|--------|------|------|---------|
+| **osal/** | `khdf/linux/osal/src/` | OS 抽象层实现，封装内核 API | `osal_thread.c`, `osal_mutex.c`, `osal_sem.c`, `osal_spinlock.c`, `osal_timer.c`, `osal_mem.c`, `osal_file.c`, `osal_irq.c`, `osal_io.c`, `osal_cdev.c`, `osal_firmware.c`, `osal_workqueue.c` |
+| **manager/** | `khdf/linux/manager/src/` | DevMgr 内核态启动入口 | `devmgr_load.c` — `late_initcall(DeviceManagerInit)` |
+| **model/** | `khdf/linux/model/` | 设备模型内核适配（DMA buffer、总线适配等） | `audio/`, `camera/`, `display/`, `input/`, `misc/`, `network/`, `sensor/`, `storage/`, `usb/` |
+| **platform/** | `khdf/linux/platform/` | 平台设备内核态驱动适配 | `gpio/gpio_adapter.c`, `i2c/i2c_adapter.c`, `spi/spi_adapter.c`, `uart/uart_adapter.c` 等 |
+| **network/** | `khdf/linux/network/` | 网络设备内核态实现 | `src/hdf_netdev.c`, `include/hdf_netdev.h` |
+| **include/** | `khdf/linux/include/` | Linux 内核适配头文件 | `core/hdf_driver_module.h` (HDF_DRIVER_MODULE 宏) |
+
+#### 各内核适配的 OSAL 对比
+
+```
+接口能力          Linux   LiteOS-A   LiteOS-M   HongMeng   UniProton
+──────────────────────────────────────────────────────────────────
+osal_thread        ✅       ✅         ✅         ✅         ✅
+osal_mutex         ✅       ✅         ✅         ✅         ✅
+osal_sem           ✅       ✅         ✅         ✅         ✅
+osal_spinlock      ✅       ✅         ✅         ✅         ✅
+osal_timer         ✅       ✅         ✅         ✅         ✅
+osal_time          ✅       ✅         ✅         ✅         ✅
+osal_mem           ✅       ✅         ✅         ✅         ✅
+osal_file          ✅       ✅         ❌         ✅         ❌
+osal_irq           ✅       ✅         ❌         ✅         ❌
+osal_io            ✅       ✅         ❌         ✅         ❌
+osal_cdev          ✅       ✅         ❌         —          ❌
+osal_firmware      ✅       ✅         ❌         —          ❌
+osal_workqueue     ✅       ✅         ❌         —          ❌
+osal_atomic        ✅       ✅         ✅         —          ❌
+```
+
+> ❌ = 该内核不支持此能力，驱动需自行处理或通过其他机制实现。— = 未实现。
+
+#### L0 内核驱动注册
+
+各 L0 内核使用 `HDF_DRIVER_INIT` 宏将驱动放入 `.hdf.driver` 链接段：
+
+```c
+// framework/core/common/include/host/hdf_device_section.h:15
+#define HDF_DRIVER_INIT(module) \
+    const size_t USED_ATTR module##HdfEntry HDF_SECTION = (size_t)(&(module))
+```
+
+启动时 `HdfDriverEntryConstruct()` (`framework/core/host/src/hdf_driver_loader.c:16`) 遍历该段注册所有驱动。
+
+#### L1 Linux 内核驱动注册
+
+使用 Linux 内核模块机制：
+```c
+// adapter/khdf/linux/include/core/hdf_driver_module.h:27
+#define HDF_DRIVER_MODULE(module)                      \
+    static int __init hdf_driver_init(void) { ... }    \
+    static void __exit hdf_driver_exit(void) { ... }   \
+    module_init(hdf_driver_init);                       \
+    module_exit(hdf_driver_exit);
+```
+
+### 6.2 用户态适配层 — L1 标准系统 (adapter/uhdf2/)
+
+`uhdf2` 是 L1 (Linux) 标准系统的用户态实现，包含 12 个子模块：
+
+| 子目录 | 路径 | 职责 | 关键/入口文件 |
+|--------|------|------|-------------|
+| **host/** | `uhdf2/host/` | DevHost 进程实现 | `devhost.c` (main 函数，解析命令行 `devhost -i <id> -n <name>`); `src/devhost_service_full.c`; `src/devhost_service_stub.c`; `src/driver_loader_full.c` (dlopen 加载 .so); `src/device_service_stub.c`; `src/device_token_stub.c`; `src/devmgr_service_proxy.c`; `src/devsvc_manager_proxy.c`; `src/hdf_device_thread.c`; `src/devhost_object_config.c` |
+| **manager/** | `uhdf2/manager/` | DevMgr 进程实现 | `device_manager.c` (main 函数); `src/devmgr_service_full.c`; `src/devmgr_service_stub.c`; `src/driver_installer_full.c`; `src/devhost_service_proxy.c`; `src/device_token_proxy.c`; `src/devsvc_manager_stub.c`; `src/devmgr_object_config.c`; `src/devmgr_dump.c`; `src/devmgr_uevent.c`; `src/servstat_listener_holder.c` |
+| **ipc/** | `uhdf2/ipc/` | C→C++ IPC 桥接 | `src/hdf_remote_adapter.cpp` (HdfRemoteService↔IRemoteObject 桥接); `src/hdf_sbuf_impl_hipc.cpp` (SBUF_IPC 实现，基于 MessageParcel) |
+| **hdi/** | `uhdf2/hdi/` | HDI 客户端实现 | `src/` 下 IDeviceManager/IServiceManager 的 C++ 实现; `test/` 下 SMQ/BufferHandle/ObjectCollector 测试 |
+| **hcs/** | `uhdf2/hcs/` | 用户态 HCS 配置 | `default/device_info.hcs` (主设备配置); `default/hdf.hcs` (顶层入口); `camera/` (Camera 模块私有 HCS) |
+| **platform/** | `uhdf2/platform/` | 用户态平台驱动库 | `BUILD.gn` 编译 `xxx_if_u.c` 等用户态平台接口（通过 IPC 转发到内核态） |
+| **osal/** | `uhdf2/osal/` | 用户态 OSAL | 用户态 OS 适配实现（POSIX 线程/锁/信号量等） |
+| **shared/** | `uhdf2/shared/` | 共享模块 | 配置加载 (HcbConfigEntry)、对象序列化; `src/dev_attribute_serialize.c` |
+| **pub_utils/** | `uhdf2/pub_utils/` | 公共工具 | 通用辅助函数 |
+| **security/** | `uhdf2/security/` | 安全模块 | 用户态安全策略实现 |
+| **utils/** | `uhdf2/utils/` | 工具库 | `src/hcs_parser/` (用户态 HCS 解析) |
+| **test/** | `uhdf2/test/` | 测试资源 | `resource/config/`, `resource/manager/`, `resource/platform/`, `fuzztest/`, `unittest/` |
+
+#### uhdf2 关键配置文件
+
+| 文件 | 位置 | 作用 |
+|------|------|------|
+| `device_info.hcs` | `uhdf2/hcs/default/` | 定义 Host/Device/DeviceNode 配置（驱动的拓扑结构、moduleName、serviceName、policy、preload 等） |
+| `hdf.hcs` | `uhdf2/hcs/default/` | 顶层 HCS 入口，include 所有子模块配置 |
+| `hdf_devmgr.cfg` | `uhdf2/manager/` | 设备管理器配置：服务监听策略、IPC 端口 |
+| `hdf_peripheral.cfg` | `uhdf2/host/peripheral/` | 外设配置：设备节点属性、驱动绑定、硬件资源 |
+| `hdf_pnp.cfg` | `uhdf2/manager/` | 即插即用配置：设备热插拔策略和匹配规则 |
+
+#### uhdf2 关键 BUILD.gn 文件
+
+| 路径 | 构建目标 |
+|------|---------|
+| `uhdf2/host/BUILD.gn` | DevHost 可执行文件和驱动加载库 |
+| `uhdf2/manager/BUILD.gn` | DevMgr 可执行文件 (`device_manager`) |
+| `uhdf2/ipc/BUILD.gn` | IPC 桥接库 (`libhdf_ipc_adapter`) |
+| `uhdf2/hdi/BUILD.gn` | HDI 客户端库 |
+| `uhdf2/platform/BUILD.gn` | 用户态平台驱动库 (`xxx_if_u.c` 编译目标) |
+| `uhdf2/shared/BUILD.gn` | 共享模块库 |
+| `uhdf2/utils/BUILD.gn` | 用户态工具库 |
+
+### 6.3 用户态适配层 — L0 轻量/小型系统 (adapter/uhdf/)
+
+`uhdf/` 是 L0 轻量/小型系统的用户态实现，结构比 `uhdf2/` 更精简：
+
+| 子目录 | 职责 |
+|--------|------|
+| `manager/` | 轻量系统 DevMgr 实现 |
+| `platform/` | 轻量系统平台库 |
+| `posix/` | POSIX 接口适配层 |
+| `test/` | 测试用例 |
+
+### 6.4 SoC 板级平台驱动适配 (adapter/platform/)
+
+`adapter/platform/` 存放 **SoC 厂商** 提供的具体控制器驱动实现。这些驱动通过 `HdfDriverEntry` 注册到 HDF 框架，配合 HCS 中的 `device_info` 节点被加载。
+
+| 目录 | 驱动类型 | 说明 |
+|------|---------|------|
+| `can/` | CAN 控制器 | 控制器局域网总线驱动 |
+| `gpio/` | GPIO 控制器 | 通用输入输出引脚驱动 |
+| `i2c/` | I2C 控制器 | I²C 总线控制器驱动 |
+| `mipi_dsi/` | MIPI DSI 控制器 | 显示串行接口控制器驱动 |
+| `pwm/` | PWM 控制器 | 脉宽调制控制器驱动 |
+| `spi/` | SPI 控制器 | 串行外设接口控制器驱动 |
+| `uart/` | UART 控制器 | 通用异步收发器驱动 |
+| `watchdog/` | Watchdog 控制器 | 看门狗定时器驱动 |
+
+**与 `framework/support/platform/` 的关系**：
+- `framework/support/platform/` = 平台框架中间层（core/if/if_u 三层）— 定义控制器抽象
+- `adapter/khdf/<kernel>/platform/` = 内核态平台驱动适配（将内核 API 对接框架）
+- `adapter/platform/` = SoC 板级厂商驱动（实现具体硬件控制器的 `XxxCntlr.method` 方法表）
+
+```
+framework/support/platform/src/xxx_core.c   ← 控制器抽象与管理
+        │
+        ▼ 调用 cntlr->method->xxx()
+adapter/platform/<xxx>/                      ← SoC 厂商驱动实现
+        │
+        ▼ 操作硬件
+SoC 寄存器 / GPIO / 中断
+```
+
+### 6.5 适配层开发规则
+
+- **内核特定代码不放 `framework/`**：所有内核差异通过 `adapter/khdf/<kernel>/` 隔离，框架层通过 OSAL 接口访问。
+- **新增内核适配**：在 `adapter/khdf/<new_kernel>/` 中至少实现 osal/ 和 manager/ 子目录。
+- **Manager-Host 改动同步**：`framework/core/manager/` 和 `adapter/uhdf2/manager/`（或 `adapter/uhdf/manager/`）必须同步修改，框架层定义接口，适配层添加 IPC stub/proxy。
+- **Host 改动同步**：`framework/core/host/` 和 `adapter/uhdf2/host/`（或 `adapter/uhdf/host/`）同步修改。
+- **SoC 驱动不引用 core 内部头文件**：厂商驱动应使用 `framework/include/platform/xxx_if.h` 中定义的公共接口。
+- **配置改动双向同步**：修改 `.hcs` 后必须用 `hc-gen` 重新编译为 `.hcb`，确认运行时加载路径。
+
+---
+
+## 7. 配置文件体系
+
+### 7.1 HCS (HDF Configuration Source) 配置
 
 HCS 是 HDF 的核心配置语言，使用声明式语法描述设备和驱动配置。
 
@@ -527,7 +738,7 @@ root {
 }
 ```
 
-### 6.2 HCS 编译工具链
+### 7.2 HCS 编译工具链
 
 ```
 .hcs 源文件
@@ -542,7 +753,7 @@ hc-gen (HCS编译器)  ← framework/tools/hc-gen/
           └── 使用 HCS Tree API: HcsGetRootNode(), HcsGetNodeByMatchAttr()
 ```
 
-### 6.3 用户态运行时配置
+### 7.3 用户态运行时配置
 
 | 配置文件 | 位置 | 作用 |
 |----------|------|------|
@@ -552,7 +763,7 @@ hc-gen (HCS编译器)  ← framework/tools/hc-gen/
 | `config.ini` | `framework/tools/hdf_dev_eco_tool/resources/` | 生态工具配置 |
 | `settings.json` | `framework/tools/hdf_dev_eco_tool/resources/` | 生态工具 JSON 设置 |
 
-### 6.4 构建配置
+### 7.4 构建配置
 
 | 配置文件 | 位置 | 构建系统 |
 |----------|------|----------|
@@ -565,9 +776,9 @@ hc-gen (HCS编译器)  ← framework/tools/hc-gen/
 
 ---
 
-## 7. HDI 接口体系与 Linux/Android 对比
+## 8. HDI 接口体系与 Linux/Android 对比
 
-### 7.1 HDI (Hardware Driver Interface) 设计
+### 8.1 HDI (Hardware Driver Interface) 设计
 
 HDI 是 OpenHarmony 驱动子系统的对外接口层，采用 IDL (Interface Description Language) 定义，通过 `hdi-gen` 工具自动生成 C/C++ 桩代码。
 
@@ -589,7 +800,7 @@ HDI 是 OpenHarmony 驱动子系统的对外接口层，采用 IDL (Interface De
 └──────────────────────────────────────────┘
 ```
 
-### 7.2 核心 HDI 接口一览
+### 8.2 核心 HDI 接口一览
 
 #### 设备管理接口
 
@@ -653,7 +864,7 @@ int32_t GpioSetDir(uint16_t gpio, uint16_t dir);
 // ...
 ```
 
-### 7.3 HDF vs Linux vs Android 接口对比
+### 8.3 HDF vs Linux vs Android 接口对比
 
 | 维度 | OpenHarmony HDF | Linux Kernel | Android (AOSP) |
 |------|-----------------|-------------|----------------|
@@ -668,7 +879,7 @@ int32_t GpioSetDir(uint16_t gpio, uint16_t dir);
 | **热插拔** | hdf_pnp.cfg + DevMgr Uevent | udev/netlink | ueventd + healthd |
 | **IPC 机制** | 自研 HDF IPC (基于 ioctl + SMQ) | 无(子系统间无统一IPC) | Binder (AIDL/HIDL) |
 
-### 7.4 接口设计标准合规性评估
+### 8.4 接口设计标准合规性评估
 
 | 评估维度 | 评级 | 说明 |
 |----------|------|------|
@@ -682,7 +893,7 @@ int32_t GpioSetDir(uint16_t gpio, uint16_t dir);
 | **与 POSIX 兼容** | ✅ 良好 | `framework/support/posix/` 提供 POSIX 兼容层 |
 | **与 Linux 标准驱动兼容** | ⚠️ 有限 | HDF 驱动不能直接作为 Linux 标准驱动使用，需要适配层 |
 
-### 7.5 接口对比关键差异总结
+### 8.5 接口对比关键差异总结
 
 1. **集中式 vs 分布式管理**
    - HDF：DevMgr 集中管理所有设备生命周期
@@ -706,9 +917,9 @@ int32_t GpioSetDir(uint16_t gpio, uint16_t dir);
 
 ---
 
-## 8. 关键数据流
+## 9. 关键数据流
 
-### 8.1 设备加载完整调用链
+### 9.1 设备加载完整调用链
 
 ```
 HDIDeviceManager::LoadDevice(serviceName)     [应用层]
@@ -748,7 +959,7 @@ DevHostServiceAddDevice()                      [DevHost]
           └── DevmgrServiceClntAttachDevice(token)
 ```
 
-### 8.2 用户态到内核态的 GPIO 调用示例
+### 9.2 用户态到内核态的 GPIO 调用示例
 
 ```
 应用调用 GpioWrite(pin, value)
@@ -777,7 +988,7 @@ Linux gpiolib API (gpio_set_value, etc.)
 
 ---
 
-## 9. 复杂度热点
+## 10. 复杂度热点
 
 知识图谱标记的高复杂度文件（新人应谨慎修改）：
 
@@ -801,9 +1012,9 @@ Linux gpiolib API (gpio_set_value, etc.)
 
 ---
 
-## 10. 开发实践指南
+## 11. 开发实践指南
 
-### 10.1 编写一个新驱动的步骤
+### 11.1 编写一个新驱动的步骤
 
 **Step 1: 定义驱动入口**
 
@@ -888,9 +1099,9 @@ ohos_shared_library("my_driver") {
 }
 ```
 
-### 10.2 L0 和 L1 的差异化注意事项
+### 11.2 L0 和 L1 的差异化注意事项
 
-| 场景 | L0 (LiteOS) | L1 (Linux) |
+| 场景 | L0 (LiteOS/鸿蒙/UniProton) | L1 (Linux) |
 |------|-------------|-----------|
 | 内存分配 | `OsalMemAlloc/OsalMemFree` | 同 L0 + 可用 `malloc/free` |
 | 线程同步 | `OsalMutex*` / `OsalSpinLock*` | 同 L0 + 可用 `pthread` |
@@ -899,7 +1110,7 @@ ohos_shared_library("my_driver") {
 | 日志 | `HDF_LOGD/I/W/E()` | 同 L0 |
 | 用户态支持 | 无（全内核态） | `#ifdef __USER__` 条件编译 |
 
-### 10.3 调试工具
+### 11.3 调试工具
 
 - **hdf_dbg**: HDF 调试工具 (`framework/tools/hdf-dbg/`)
 - **hcs-view**: HCS 配置可视化 (`framework/tools/hcs-view/`)
@@ -907,7 +1118,7 @@ ohos_shared_library("my_driver") {
 - **DevMgrDump**: DevMgr 信息 dump (`adapter/uhdf2/manager/src/devmgr_dump.c`)
 - **日志标签**: 每个模块定义 `#define HDF_LOG_TAG xxx` 用于日志过滤
 
-### 10.4 知识图谱使用指南
+### 11.4 知识图谱使用指南
 
 项目附带了由 `understand-anything` 生成的完整知识图谱：
 - **位置**: `.understand-anything/knowledge-graph.json` (9.5MB)
@@ -925,7 +1136,8 @@ ohos_shared_library("my_driver") {
 | 驱动入口定义 | `interfaces/inner_api/host/shared/hdf_device_desc.h` |
 | 驱动加载宏 (L0) | `framework/core/common/include/host/hdf_device_section.h` |
 | 驱动加载宏 (L1内核) | `adapter/khdf/linux/include/core/hdf_driver_module.h` |
-| L0 启动入口 | `adapter/khdf/hongmeng/manager/src/devmgr_load.c` |
+| 鸿蒙内核启动入口 | `adapter/khdf/hongmeng/manager/src/devmgr_load.c` |
+| LiteOS-A 启动入口 | `adapter/khdf/liteos/manager/src/devmgr_load.c` |
 | L1 内核态启动入口 | `adapter/khdf/linux/manager/src/devmgr_load.c` |
 | DevMgr 启动服务 | `framework/core/common/src/devmgr_service_start.c` |
 | DevMgr 核心逻辑 | `framework/core/manager/src/devmgr_service.c` |
